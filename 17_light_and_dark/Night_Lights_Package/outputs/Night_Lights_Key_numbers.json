@@ -1,0 +1,249 @@
+{
+  "window_lon_lat": {
+    "west": 38.24121,
+    "south": -2.3,
+    "east": 51.75879,
+    "north": 13.5,
+    "true_scale_latitude": 5.6,
+    "km_per_inch_on_a_12_x_14_inch_page": 124.803,
+    "metres_per_degree_at_that_latitude": {
+      "latitude": 110584.9,
+      "longitude": 110791.7
+    }
+  },
+  "layer": "VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance",
+  "nights": [
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12"
+  ],
+  "radiance_units": "nW/(cm2 sr)",
+  "top_coded_at": 38.2,
+  "combined": {
+    "rule": "median of the six nights (mean of the two middle values) of the radiance at the middle of each tone",
+    "in_the_window": {
+      "pct_of_pixels_at_0_5_or_more": 0.4,
+      "pct_at_1_or_more": 0.206,
+      "pct_at_5_or_more": 0.0599,
+      "pixels_at_the_top": 312,
+      "pct_of_land_pixels_at_0_5_or_more": 0.605,
+      "pct_of_sea_pixels_at_0_5_or_more": 0.079
+    },
+    "dark_places_for_reference": {
+      "open ocean, 47 to 51 E, 2 S to 1 N": {
+        "median": 0.1,
+        "pct_99": 0.2,
+        "pct_99_9": 0.25,
+        "highest": 0.4
+      },
+      "inland, 46.5 to 48.5 E, 5.2 to 6.2 N": {
+        "median": 0.15,
+        "pct_99": 0.25,
+        "pct_99_9": 0.35,
+        "highest": 3.05
+      }
+    }
+  },
+  "display": {
+    "drawn_dark_below": 0.5,
+    "scale": "logarithmic from the dark point to the top of the scale",
+    "widened_by_pixels": 2,
+    "softened_sigma_pixels": 1.0,
+    "glow_sigma_pixels": 7.0,
+    "glow_gain": 0.55,
+    "pixel_km": 0.486
+  },
+  "east_west_scale_error_pct": {
+    "at_the_top": 2.35,
+    "at_the_bottom": -0.4
+  },
+  "names_on_the_map": {
+    "Hargeisa": {
+      "natural_earth_name": "Hargeysa",
+      "light_lon_lat": [
+        44.0598,
+        9.5552
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Berbera": {
+      "natural_earth_name": "Berbera",
+      "light_lon_lat": [
+        44.9958,
+        10.4247
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Burao": {
+      "natural_earth_name": "Burco",
+      "light_lon_lat": [
+        45.5386,
+        9.5206
+      ],
+      "median_within_10_km": 26.58
+    },
+    "Borama": {
+      "natural_earth_name": "Boorama",
+      "light_lon_lat": [
+        43.1846,
+        9.9332
+      ],
+      "median_within_10_km": 28.0
+    },
+    "Erigavo": {
+      "natural_earth_name": "Ceerigaabo",
+      "light_lon_lat": [
+        47.369,
+        10.6117
+      ],
+      "median_within_10_km": 9.02
+    },
+    "Las Anod": {
+      "natural_earth_name": "Laascaanood",
+      "light_lon_lat": [
+        47.3621,
+        8.4737
+      ],
+      "median_within_10_km": 5.85
+    },
+    "Bosaso": {
+      "natural_earth_name": "Boosaaso",
+      "light_lon_lat": [
+        49.1817,
+        11.2768
+      ],
+      "median_within_10_km": 34.68
+    },
+    "Garowe": {
+      "natural_earth_name": "Garoowe",
+      "light_lon_lat": [
+        48.4817,
+        8.4009
+      ],
+      "median_within_10_km": 20.18
+    },
+    "Galkayo": {
+      "natural_earth_name": "Gaalkacyo",
+      "light_lon_lat": [
+        47.4305,
+        6.7627
+      ],
+      "median_within_10_km": 6.15
+    },
+    "Mogadishu": {
+      "natural_earth_name": "Mogadishu",
+      "light_lon_lat": [
+        45.3222,
+        2.0301
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Kismayo": {
+      "natural_earth_name": "Kismaayo",
+      "light_lon_lat": [
+        42.5527,
+        -0.3579
+      ],
+      "median_within_10_km": 12.4
+    },
+    "Baidoa": {
+      "natural_earth_name": "Baydhabo",
+      "light_lon_lat": [
+        43.6537,
+        3.1184
+      ],
+      "median_within_10_km": 5.85
+    },
+    "Beledweyne": {
+      "natural_earth_name": "Beledweyne",
+      "light_lon_lat": [
+        45.2145,
+        4.7396
+      ],
+      "median_within_10_km": 4.8
+    },
+    "Djibouti": {
+      "natural_earth_name": "Djibouti",
+      "light_lon_lat": [
+        43.126,
+        11.5692
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Jijiga": {
+      "natural_earth_name": "Jijiga",
+      "light_lon_lat": [
+        42.8085,
+        9.3486
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Dire Dawa": {
+      "natural_earth_name": "Dire Dawa",
+      "light_lon_lat": [
+        41.8533,
+        9.6007
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Harar": {
+      "natural_earth_name": "Harar",
+      "light_lon_lat": [
+        42.1303,
+        9.306
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Addis Ababa": {
+      "natural_earth_name": "Addis Ababa",
+      "light_lon_lat": [
+        38.7491,
+        9.0118
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Adama": {
+      "natural_earth_name": "Nazret",
+      "light_lon_lat": [
+        39.2715,
+        8.5386
+      ],
+      "median_within_10_km": 19.22
+    },
+    "Hawassa": {
+      "natural_earth_name": "Awasa",
+      "light_lon_lat": [
+        38.4812,
+        7.0562
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Aden": {
+      "natural_earth_name": "Aden",
+      "light_lon_lat": [
+        45.0151,
+        12.8179
+      ],
+      "median_within_10_km": 38.2
+    },
+    "Garissa": {
+      "natural_earth_name": "Garissa",
+      "light_lon_lat": [
+        39.6521,
+        -0.447
+      ],
+      "median_within_10_km": 15.23
+    },
+    "Wajir": {
+      "natural_earth_name": "Wajir",
+      "light_lon_lat": [
+        40.0607,
+        1.7452
+      ],
+      "median_within_10_km": 13.5
+    }
+  }
+}

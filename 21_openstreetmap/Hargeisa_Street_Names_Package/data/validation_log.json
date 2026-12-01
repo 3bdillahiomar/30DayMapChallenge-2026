@@ -1,0 +1,61 @@
+{
+ "checked_at_utc": "2026-11-18T09:54:02Z",
+ "table": {
+  "ways": 10342,
+  "ways_with_name": 273,
+  "database_time_of_the_download": "2026-11-18T09:41:26Z"
+ },
+ "1_same_day_2026_07_27": {
+  "ohsome": {
+   "ways": 10030,
+   "ways_with_name": 227
+  },
+  "overpass": {
+   "ways": 10030,
+   "ways_with_name": 227
+  },
+  "done": true,
+  "equal": true
+ },
+ "2_now": {
+  "done": true,
+  "overpass_ways": 10342,
+  "overpass_ways_with_name": 273,
+  "database_times": [
+   "2026-11-18T09:56:41Z",
+   "2026-11-18T10:08:51Z"
+  ],
+  "equal_to_table": true,
+  "difference_if_any": [
+   0,
+   0
+  ]
+ },
+ "3_spot_check": {
+  "done": true,
+  "ways_checked": 40,
+  "seed": 21,
+  "database_time": "2026-11-18T10:09:50Z",
+  "differences": [],
+  "equal": true
+ },
+ "4_lengths": {
+  "projected_total_km": 3079.29,
+  "local_radius_m": 6357926,
+  "haversine_total_km": 3079.08,
+  "difference_pct": -0.007,
+  "ways_whose_length_in_the_box_exceeds_the_full_length": 0,
+  "ways_partly_outside_the_box": 92,
+  "equal": true
+ },
+ "5_history": {
+  "last_day_in_the_log": {
+   "highway_ways": 10030,
+   "highway_ways_with_name": 227
+  },
+  "equal": true
+ },
+ "checks_done": 5,
+ "checks_not_done": [],
+ "passed": true
+}

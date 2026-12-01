@@ -1,0 +1,409 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 22: Projections (\"The different ways of representing a globe on a flat surface. What does your favourite map projection say about you?\"), theme text read on 30daymapchallenge.com 2026-11-18",
+  "title": "The world measured from Hargeisa",
+  "version": "v1",
+  "what_it_is": "The land of the world and 14 labelled cities on an azimuthal equidistant projection centred on Hargeisa (9.560022 N, 44.065310 E, Natural Earth's point), on a sphere of radius 6,371.007 km. Distance and direction from Hargeisa are true; a straight line from the centre is the shortest route (a great circle) to a place; teal rings every 2,500 km; the edge of the circle, 20,015.109 km away, is one point, the opposite side of the Earth (9.56 S, 135.93 W, ocean). Parallels and meridians every 30 degrees. Shapes and areas stretch towards the edge. Nothing is estimated; no borders or country names are drawn.",
+  "sources": {
+    "land": {
+      "file": "downloads/natural_earth/land/ne_50m_land.geojson",
+      "source": "Natural Earth 1:50m land, https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson, fetched 2026-11-07 for Day 7 (copied here from 07_10_minute_map/Undersea_Cables_Package/downloads/natural_earth/; SHA-256 asserted in prepare_data.py); the version of the repository file was not recorded",
+      "features": 1420
+    },
+    "cities": {
+      "file": "downloads/natural_earth/populated_places_simple/ne_10m_populated_places_simple.zip",
+      "source": "Natural Earth 1:10m populated places (simple), version 5.1.2, https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places_simple.zip, fetched 2026-11-12 for Day 12 (copied here; SHA-256 asserted)",
+      "used_for": "the 14 labelled cities and the position of Hargeisa (9.560022 N, 44.065310 E; Natural Earth lists it with ADM0_A3 SOL, which is not used or shown)"
+    },
+    "raw_files_sha256": {
+      "land/ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+      "populated_places_simple/ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251"
+    },
+    "licence_and_credit": "Natural Earth terms of use (https://www.naturalearthdata.com/about/terms-of-use/), read 2026-11-18: all versions of the vector and raster data are in the public domain; no permission is needed; crediting the authors is unnecessary; the suggested citation is \"Made with Natural Earth.\" The image carries \"Natural Earth ... (public domain). Made with Natural Earth.\"",
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), read 2026-11-18"
+  },
+  "results": {
+    "centre": {
+      "name": "Hargeisa",
+      "source": "Natural Earth populated places 5.1.2",
+      "lat": 9.560022,
+      "lon": 44.06531
+    },
+    "sphere_radius_m": 6371007.181,
+    "rim_km": 20015.109,
+    "km_per_inch": 3776.436,
+    "antipode": {
+      "lat": -9.560022,
+      "lon": -135.93469
+    },
+    "north_pole_km_from_centre": 8944.5,
+    "south_pole_km_from_centre": 11070.6,
+    "land": {
+      "land_features": 1420,
+      "land_polygons": 1421,
+      "land_rings": 1422,
+      "land_holes": 1,
+      "land_vertices_after_densifying": 70708,
+      "max_edge_deg": 0.25,
+      "farthest_land_vertex_km": 19703.9
+    },
+    "cities": [
+      {
+        "name": "Nairobi",
+        "adm0_a3": "KEN",
+        "longitude": "36.814711",
+        "latitude": "-1.281401",
+        "distance_km_sphere": "1448.418",
+        "distance_km_as_labelled": "1400",
+        "distance_km_wgs84_geodesic": "1443.416",
+        "difference_pct": "-0.345",
+        "bearing_deg_projection": "214.04",
+        "bearing_deg_wgs84_geodesic": "214.219"
+      },
+      {
+        "name": "Cairo",
+        "adm0_a3": "EGY",
+        "longitude": "31.248022",
+        "latitude": "30.051906",
+        "distance_km_sphere": "2638.637",
+        "distance_km_as_labelled": "2600",
+        "distance_km_wgs84_geodesic": "2631.101",
+        "difference_pct": "-0.286",
+        "bearing_deg_projection": "331.5",
+        "bearing_deg_wgs84_geodesic": "331.353"
+      },
+      {
+        "name": "Dubai",
+        "adm0_a3": "ARE",
+        "longitude": "55.278029",
+        "latitude": "25.231942",
+        "distance_km_sphere": "2107.246",
+        "distance_km_as_labelled": "2100",
+        "distance_km_wgs84_geodesic": "2101.524",
+        "difference_pct": "-0.272",
+        "bearing_deg_projection": "32.79",
+        "bearing_deg_wgs84_geodesic": "32.957"
+      },
+      {
+        "name": "Mumbai",
+        "adm0_a3": "IND",
+        "longitude": "72.855043",
+        "latitude": "19.018936",
+        "distance_km_sphere": "3269.739",
+        "distance_km_as_labelled": "3300",
+        "distance_km_wgs84_geodesic": "3271.965",
+        "difference_pct": "0.068",
+        "bearing_deg_projection": "68.02",
+        "bearing_deg_wgs84_geodesic": "68.131"
+      },
+      {
+        "name": "Johannesburg",
+        "adm0_a3": "ZAF",
+        "longitude": "28.028064",
+        "latitude": "-26.168099",
+        "distance_km_sphere": "4334.507",
+        "distance_km_as_labelled": "4300",
+        "distance_km_wgs84_geodesic": "4316.949",
+        "difference_pct": "-0.405",
+        "bearing_deg_projection": "203.21",
+        "bearing_deg_wgs84_geodesic": "203.347"
+      },
+      {
+        "name": "Lagos",
+        "adm0_a3": "NGA",
+        "longitude": "3.389585",
+        "latitude": "6.445208",
+        "distance_km_sphere": "4489.765",
+        "distance_km_as_labelled": "4500",
+        "distance_km_wgs84_geodesic": "4494.909",
+        "difference_pct": "0.115",
+        "bearing_deg_projection": "268.72",
+        "bearing_deg_wgs84_geodesic": "268.75"
+      },
+      {
+        "name": "London",
+        "adm0_a3": "GBR",
+        "longitude": "-0.118668",
+        "latitude": "51.501941",
+        "distance_km_sphere": "6142.184",
+        "distance_km_as_labelled": "6100",
+        "distance_km_wgs84_geodesic": "6137.453",
+        "difference_pct": "-0.077",
+        "bearing_deg_projection": "328.12",
+        "bearing_deg_wgs84_geodesic": "327.998"
+      },
+      {
+        "name": "Moscow",
+        "adm0_a3": "RUS",
+        "longitude": "37.613577",
+        "latitude": "55.754110",
+        "distance_km_sphere": "5167.507",
+        "distance_km_as_labelled": "5200",
+        "distance_km_wgs84_geodesic": "5155.151",
+        "difference_pct": "-0.239",
+        "bearing_deg_projection": "355.0",
+        "bearing_deg_wgs84_geodesic": "354.97"
+      },
+      {
+        "name": "Beijing",
+        "adm0_a3": "CHN",
+        "longitude": "116.386340",
+        "latitude": "39.930838",
+        "distance_km_sphere": "7822.817",
+        "distance_km_as_labelled": "7800",
+        "distance_km_wgs84_geodesic": "7828.369",
+        "difference_pct": "0.071",
+        "bearing_deg_projection": "50.88",
+        "bearing_deg_wgs84_geodesic": "50.977"
+      },
+      {
+        "name": "Tokyo",
+        "adm0_a3": "JPN",
+        "longitude": "139.749462",
+        "latitude": "35.686963",
+        "distance_km_sphere": "9895.7",
+        "distance_km_as_labelled": "9900",
+        "distance_km_wgs84_geodesic": "9906.737",
+        "difference_pct": "0.112",
+        "bearing_deg_projection": "53.93",
+        "bearing_deg_wgs84_geodesic": "53.986"
+      },
+      {
+        "name": "Sydney",
+        "adm0_a3": "AUS",
+        "longitude": "151.183234",
+        "latitude": "-33.918065",
+        "distance_km_sphere": "12174.024",
+        "distance_km_as_labelled": "12200",
+        "distance_km_wgs84_geodesic": "12178.854",
+        "difference_pct": "0.04",
+        "bearing_deg_projection": "122.73",
+        "bearing_deg_wgs84_geodesic": "122.65"
+      },
+      {
+        "name": "São Paulo",
+        "adm0_a3": "BRA",
+        "longitude": "-46.626966",
+        "latitude": "-23.556734",
+        "distance_km_sphere": "10500.505",
+        "distance_km_as_labelled": "10500",
+        "distance_km_wgs84_geodesic": "10505.344",
+        "difference_pct": "0.046",
+        "bearing_deg_projection": "246.83",
+        "bearing_deg_wgs84_geodesic": "246.937"
+      },
+      {
+        "name": "Toronto",
+        "adm0_a3": "CAN",
+        "longitude": "-79.421967",
+        "latitude": "43.701926",
+        "distance_km_sphere": "11806.318",
+        "distance_km_as_labelled": "11800",
+        "distance_km_wgs84_geodesic": "11819.679",
+        "difference_pct": "0.113",
+        "bearing_deg_projection": "321.11",
+        "bearing_deg_wgs84_geodesic": "321.107"
+      },
+      {
+        "name": "Los Angeles",
+        "adm0_a3": "USA",
+        "longitude": "-118.181926",
+        "latitude": "33.991924",
+        "distance_km_sphere": "14822.286",
+        "distance_km_as_labelled": "14800",
+        "distance_km_wgs84_geodesic": "14835.364",
+        "difference_pct": "0.088",
+        "bearing_deg_projection": "339.67",
+        "bearing_deg_wgs84_geodesic": "339.771"
+      }
+    ],
+    "highest_latitude_of_the_shortest_route_deg": {
+      "Nairobi": 9.6,
+      "Cairo": 30.1,
+      "Dubai": 25.2,
+      "Mumbai": 19.0,
+      "Johannesburg": 9.6,
+      "Lagos": 9.6,
+      "London": 51.5,
+      "Moscow": 55.8,
+      "Beijing": 39.9,
+      "Tokyo": 37.1,
+      "Sydney": 9.6,
+      "São Paulo": 9.6,
+      "Toronto": 51.8,
+      "Los Angeles": 70.0
+    }
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T11:15:19Z",
+    "1_projection": {
+      "done": true,
+      "points": 3016,
+      "max_difference_m": 8e-06,
+      "equal": true
+    },
+    "2_distances": {
+      "done": true,
+      "cities": 14,
+      "max_abs_difference_pct": 0.405,
+      "equal": true,
+      "test": "sphere versus WGS 84 geodesic, below 0.6 per cent",
+      "worst": [
+        "Johannesburg",
+        "ZAF",
+        4334.507,
+        4316.949,
+        -0.405
+      ]
+    },
+    "3_bearings": {
+      "done": true,
+      "max_abs_difference_deg": 0.179,
+      "equal": true,
+      "test": "projection versus WGS 84 forward azimuth, below 0.5 degrees",
+      "worst": [
+        "Nairobi",
+        214.04,
+        214.219,
+        0.179
+      ]
+    },
+    "4_edge_and_poles": {
+      "done": true,
+      "rim_km": 20015.109,
+      "farthest_land_vertex_km": 19703.934,
+      "north_pole_km_above_centre": 8944.528,
+      "south_pole_km_below_centre": 11070.582,
+      "point_0.01_deg_from_antipode_km_inside_rim": 1.097,
+      "equal": true
+    },
+    "5_land": {
+      "done": true,
+      "features_in_the_natural_earth_file": 1420,
+      "polygons": 1421,
+      "shell_rings": 1421,
+      "hole_rings": 1,
+      "every_polygon_has_a_shell": true,
+      "equal": true
+    },
+    "6_antipode_is_ocean": {
+      "done": true,
+      "antipode": {
+        "lat": -9.560022,
+        "lon": -135.93469
+      },
+      "land_features_within_2_degrees": 0,
+      "land_features_within_5_degrees_positive_control": 6,
+      "equal": true
+    },
+    "checks_done": 6,
+    "passed": true
+  },
+  "method": "see the docstrings of prepare_data.py, validate_projection.py and make_map.py",
+  "checks": [
+    "the projection written out in numpy equals PROJ's own aeqd (gdaltransform, same sphere and centre) at 3,016 places (3,000 random, the 14 cities and the two poles) within 8e-06 m (test: below 1 m); the first run of this check failed because of a script error (numpy floats were written as 'np.float64(...)' to gdaltransform); fixed and an assertion added that every place gets its own answer",
+    "the distance of each city from the centre, read from the projected position, equals its haversine distance on the same sphere (asserted in prepare_data.py); against the WGS 84 geodesic (invgeod) the largest difference is 0.405 per cent (Johannesburg); test: below 0.6 per cent",
+    "the bearing of each city, read from the projected position, differs from the WGS 84 forward azimuth by at most 0.179 degrees (Nairobi); test: below 0.5 degrees",
+    "every land vertex lies within the rim (19,703.934 km at most, rim 20,015.109 km); the poles lie on the vertical axis at 8,944.528 km above and 11,070.582 km below the centre, as R x (90 degrees -/+ latitude of the centre) gives",
+    "the antipode is ocean: no land feature has its extent within 2 degrees of it (0); a box of 5 degrees catches 6 (positive control)",
+    "the highest latitude of each shortest route was computed by sampling the great circle (4,001 points) and, where the route peaks inside the arc, by the formula cos(lat) = sin(azimuth) cos(lat0); they agree within 0.05 degrees (asserted in make_map.py)",
+    "make_map.py asserts that the titles fit the page, that no text overlaps another text, that every city label lies inside the circle and every note and key line outside it, and that the sources band fits",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, four files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG and crops of it (the centre, the top-left key, the bottom) were looked at; two crops of the 600 dpi PNG (Tokyo and Beijing; the bottom band) were looked at on an earlier render that differs from the final one only in the position of the key and the wrapping of the two corner notes; the final Facebook JPEG was opened",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "only distances and directions from Hargeisa are true; shapes and areas stretch towards the edge, most near the rim: the small islands near the opposite side of the Earth (6 land features within 5 degrees of the antipode) are smeared into slivers along it",
+    "the sphere has the radius of equal surface area to the WGS 84 ellipsoid (6,371,007.181 m); distances on the WGS 84 ellipsoid differ by at most 0.405 per cent and bearings by at most 0.179 degrees for the 14 cities; labels are rounded to 100 km",
+    "the 14 cities are my selection, not a ranking or a sample; the points are Natural Earth's positions for those places (classes: admin-0 capital, admin-1 capital, populated place) and one point stands for a whole urban area",
+    "the shortest route on the map is a great circle on a sphere, not a flight path or a road: no airspace, borders or terrain are considered",
+    "land is Natural Earth 1:50m: small islands are left out and coasts are generalised; its edges are straight in longitude and latitude and were cut into pieces of at most 0.25 degrees before projecting; no borders and no country names are drawn",
+    "the Natural Earth point for Hargeisa carries the code SOL in the populated places file; only its coordinates are used",
+    "the land file was fetched from a GitHub mirror of Natural Earth on 2026-11-07; the file version was not recorded"
+  ],
+  "not_checked": [
+    "display on LinkedIn and Facebook",
+    "the version of the Natural Earth GitHub file",
+    "the map against a third-party implementation of the projection other than PROJ"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01",
+    "proj": "Rel. 9.8.1, April 10th, 2026"
+  },
+  "scripts": {
+    "prepare_data.py": "601a85bf020d5afc2195a2087b454e53509f9d78d1f1f7c4bbaa8dcb08c938cb",
+    "validate_projection.py": "6bb66803c56e15f94cab0554fd37e1e590b44dc4a8706b51bb798907ed236b4a",
+    "make_map.py": "3cf54fe885e7ee2d7172c5c679d35255d5bb73e122a530faf0638324af043994",
+    "package_outputs.py": "ab9d2a34c5558e020248574ae52ba5d4d005db21c789e9ea35e07142f4eb69ab",
+    "write_metadata.py": "29ce978de488a27a85f2ea48e2b8d8edd2ed54d482807c61ef0e94658e1d80e0"
+  },
+  "data_files": {
+    "cities.csv": {
+      "sha256": "ce61167b30f55d2056e72dfa76d84cf293908909f891fe5cf26cd492d68a7a27",
+      "bytes": 1288
+    },
+    "geodesic_check.csv": {
+      "sha256": "8c1cd3c1daaec2c4eb155e6cb8a0925d3ce9eab87b3ee9c5c85f747f26e39ede",
+      "bytes": 945
+    },
+    "land.npz": {
+      "sha256": "11fb2d3846c5167446466372bf7acfde39c2112d8a9566e348a9165354182498",
+      "bytes": 501360
+    },
+    "projection_log.json": {
+      "sha256": "db6a245b85b660c87f80542746ecc406c90ec17dbdce4c7ecb530f5f21d269a6",
+      "bytes": 636
+    },
+    "validation_log.json": {
+      "sha256": "b615887c0e32598b613a6724480e1ced1fcbba3bf51e639b58dce1663e270e0e",
+      "bytes": 1336
+    }
+  },
+  "post_text": {
+    "Post_Day22_LinkedIn.txt": "593ffe891b68419de00e0c3c30abb60c27d8d4be12d204d806bba26a60384ca4"
+  },
+  "outputs": {
+    "Hargeisa_World_Distances.csv": {
+      "sha256": "d3c7cc66e4808abfef0d7cce5e13e52bd5adf33b63553bf30f85aa26671d3807",
+      "bytes": 1241
+    },
+    "Hargeisa_World_Distances_Day22_Projections_v1.png": {
+      "sha256": "0e8ee6274a28cabfb96bd5ef458219511016fb0fd1f3848cbf5a05468827142b",
+      "bytes": 2044673
+    },
+    "Hargeisa_World_Distances_Day22_Projections_v1_600dpi.png": {
+      "sha256": "191157238be8de631f3a340fa1907d7635d0562b14895f331d23cae1804e1654",
+      "bytes": 4819189
+    },
+    "Hargeisa_World_Distances_Day22_Projections_v1_facebook.jpg": {
+      "sha256": "b83275876eb4471c0caf2bf3d5b030a63f6786e4c20dc4c3c5ad26531eeb7331",
+      "bytes": 534033
+    },
+    "Hargeisa_World_Distances_Key_numbers.json": {
+      "sha256": "ae9c1b14df4c785c509ac7d69eeb6bc3d24127d1f4e8259baf9d51d267eae0ad",
+      "bytes": 791
+    }
+  },
+  "posting_copies": {
+    "hargeisa_world_distances_linkedin maps/Hargeisa_World_Distances_Day22_Projections_v1_600dpi.png": {
+      "sha256": "191157238be8de631f3a340fa1907d7635d0562b14895f331d23cae1804e1654",
+      "bytes": 4819189
+    },
+    "hargeisa_world_distances_linkedin maps/Post_Day22_LinkedIn.txt": {
+      "sha256": "593ffe891b68419de00e0c3c30abb60c27d8d4be12d204d806bba26a60384ca4",
+      "bytes": 1084
+    },
+    "hargeisa_world_distances_facebook maps/Hargeisa_World_Distances_Day22_Projections_v1_facebook.jpg": {
+      "sha256": "b83275876eb4471c0caf2bf3d5b030a63f6786e4c20dc4c3c5ad26531eeb7331",
+      "bytes": 534033
+    }
+  }
+}

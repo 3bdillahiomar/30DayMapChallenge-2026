@@ -1,0 +1,16 @@
+{
+ "sample": 5000,
+ "native_value_available": 4998,
+ "relative_difference_median": 0.0036,
+ "relative_difference_p90": 0.0341,
+ "share_at_or_above_300_pct_grid_value": 41.44,
+ "share_at_or_above_300_pct_native_value": 41.52,
+ "share_at_or_above_300_pct_map_all_land": 41.0,
+ "equator_seam": {
+  "lat_above": 0.0,
+  "lat_below": -0.0025,
+  "row_mean_above_w_m2": 156.3,
+  "row_mean_below_w_m2": 97.8,
+  "median_row_step_w_m2": 0.1
+ }
+}

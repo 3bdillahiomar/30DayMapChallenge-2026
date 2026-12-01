@@ -1,0 +1,6 @@
+band,band_area_km2,buildings,share_of_frame_buildings_pct,cumulative_share_pct
+within 25 m,13.79,31887,5.95,5.95
+25 to 50 m,11.65,36170,6.75,12.71
+50 to 100 m,21.65,67204,12.55,25.26
+100 to 200 m,36.85,106022,19.80,45.06
+beyond 200 m,,294187,54.94,

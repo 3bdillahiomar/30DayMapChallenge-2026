@@ -1,0 +1,26 @@
+{
+ "passed": true,
+ "files": {
+  "Relief_QGIS_Day27_NewTool_v1.png": {
+   "size": [
+    3600,
+    4200
+   ],
+   "distinct_colours_in_a_sample_of_the_map": 12445
+  },
+  "Relief_QGIS_Day27_NewTool_v1_600dpi.png": {
+   "size": [
+    7200,
+    8400
+   ],
+   "distinct_colours_in_a_sample_of_the_map": 20691
+  },
+  "Relief_QGIS_Day27_NewTool_v1_facebook.jpg": {
+   "size": [
+    1755,
+    2048
+   ],
+   "distinct_colours_in_a_sample_of_the_map": 7589
+  }
+ }
+}

@@ -1,0 +1,4 @@
+inset,square_origin_e_m,square_origin_n_m,size_m,footprints_counted,rule
+Densest,531500,225750,1000,9008,"densest square overall; 250 m grid, footprints counted by bounding-box centre"
+North,540250,232500,1000,3960,"densest square wholly north of N 232,000; 250 m grid, footprints counted by bounding-box centre"
+East,545250,229500,1000,4294,"densest square wholly east of E 544,000; 250 m grid, footprints counted by bounding-box centre"

@@ -1,0 +1,63 @@
+{
+ "checks_done": 5,
+ "passed": true,
+ "checks": {
+  "1": {
+   "name": "files and the geometry of the strip",
+   "tiles": 6,
+   "cells": [
+    1953,
+    1100
+   ],
+   "strip_km": [
+    195.3,
+    110.0
+   ]
+  },
+  "2": {
+   "name": "positions (Kr\u00fcger series) and distance (Vincenty)",
+   "largest_position_difference_m": 0.0,
+   "berbera_to_hargeisa_ellipsoid_km": 142.31,
+   "on_the_utm_grid_km": 142.26
+  },
+  "3": {
+   "name": "heights against the QGIS map's raster",
+   "cells_compared": 20000,
+   "median_absolute_difference_m": 0.22,
+   "p95_m": 4.1,
+   "p99_m": 8.0,
+   "largest_m": 23.6,
+   "mean_difference_m": -0.055
+  },
+  "4": {
+   "name": "heights against single cells of the tiles",
+   "points": 400,
+   "median_absolute_difference_m": 0.38,
+   "p95_m": 5.2,
+   "largest_m": 12.0
+  },
+  "5": {
+   "name": "the sea and the places",
+   "sea_cells": 331138,
+   "sea_share_pct": 15.41,
+   "highest_m": 1998.8,
+   "places": {
+    "Berbera": {
+     "height_from_the_tiles_here_m": 13.5,
+     "height_in_R_m": 13.5,
+     "height_in_the_strip_cell_m": 14.2
+    },
+    "Hargeisa": {
+     "height_from_the_tiles_here_m": 1257.6,
+     "height_in_R_m": 1257.6,
+     "height_in_the_strip_cell_m": 1258.3
+    }
+   },
+   "qgis_map_heights_m": {
+    "Burco": 1036.7,
+    "Berbera": 13.9,
+    "Hargeisa": 1257.7
+   }
+  }
+ }
+}

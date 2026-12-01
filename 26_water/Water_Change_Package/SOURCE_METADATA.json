@@ -1,0 +1,429 @@
+{
+  "built_on": "2026-11-22",
+  "challenge": "#30DayMapChallenge 2026, Day 26: Water",
+  "title": "Where the water changed",
+  "version": "v1",
+  "what_it_is": "The JRC Global Surface Water layer 'water occurrence change intensity' (v1.4, 2021 edition: Landsat 5, 7 and 8, 1984-2021, 30 m) for the frame 28 to 62 E, 5 S to 24 N, counted in blocks of 0.01 degree and drawn in a Lambert azimuthal equal-area projection centred on 45 E, 9.5 N: water seen more often in 2000-2021 than in 1984-1999 (teal), less often (terracotta), as often as before (grey-blue). Water seen at least 50 percentage points more often: 19,087 km2; at least 50 points less often: 3,554 km2. The sea and a 3 km shore strip are not drawn.",
+  "sources": {
+    "jrc_global_surface_water_change": {
+      "dataset": "JRC Global Surface Water v1.4 (2021 edition), layer water occurrence change intensity",
+      "url_pattern": "https://storage.googleapis.com/global-surface-water/downloads2021/change/change_{c}_{r}v1_4_2021.tif",
+      "fetched_utc": "2026-11-21T16:38:37Z",
+      "record": "Landsat 5, 7 and 8, 16 March 1984 to 31 December 2021, 30 m",
+      "epochs": "1984-1999 against 2000-2021",
+      "citation": "Pekel, J.-F., Cottam, A., Gorelick, N., Belward, A. S. (2016) High-resolution mapping of global surface water and its long-term changes. Nature 540, 418-422, doi:10.1038/nature20584",
+      "credit": "Source: EC JRC/Google",
+      "terms": "Produced under the Copernicus Programme, free of charge, without restriction of use (Earth Engine catalogue page of JRC/GSW1_4, read 2026-11-21; the Copernicus Regulation itself was not opened)",
+      "tiles": {
+        "change_20E_30Nv1_4_2021.tif": {
+          "sha256": "06c2f7097dea7d073b320d357d5177ecfdb5797544936cd00cdccd8261753d8a",
+          "bytes": 12360954,
+          "last_modified": "Thu, 29 Sep 2022 17:28:23 GMT"
+        },
+        "change_20E_20Nv1_4_2021.tif": {
+          "sha256": "3898fde68a138f8c322acc38425b3d4ecef1f718fa5214e96bd499db31b8bfa5",
+          "bytes": 12494270,
+          "last_modified": "Thu, 29 Sep 2022 17:28:52 GMT"
+        },
+        "change_20E_10Nv1_4_2021.tif": {
+          "sha256": "68a1262c4fea1a1d7fa28b31ce231a9c74ca5e232570b9e0bf8c259578625376",
+          "bytes": 16595256,
+          "last_modified": "Thu, 29 Sep 2022 17:29:23 GMT"
+        },
+        "change_20E_0Nv1_4_2021.tif": {
+          "sha256": "e9d1fd20a4e3d16219cffb1ce4ecb3668e876db7f73b423599e1b18ea6856f33",
+          "bytes": 29215214,
+          "last_modified": "Thu, 29 Sep 2022 17:29:57 GMT"
+        },
+        "change_30E_30Nv1_4_2021.tif": {
+          "sha256": "c72d7f65c267e6bf3f10c0304258fadc2d7fe766927ce7031daf16f4d127eb1a",
+          "bytes": 20684832,
+          "last_modified": "Thu, 29 Sep 2022 17:28:24 GMT"
+        },
+        "change_30E_20Nv1_4_2021.tif": {
+          "sha256": "afc517cdc94a58edae31545c51cbbadc4e54ceafdf2597960394840e2853b166",
+          "bytes": 20571980,
+          "last_modified": "Thu, 29 Sep 2022 17:28:53 GMT"
+        },
+        "change_30E_10Nv1_4_2021.tif": {
+          "sha256": "5f25efbe5acc80a37269cfd59f89073a56a4e7bd22c101ac29ca7c6f37758540",
+          "bytes": 26630192,
+          "last_modified": "Thu, 29 Sep 2022 17:29:24 GMT"
+        },
+        "change_30E_0Nv1_4_2021.tif": {
+          "sha256": "866b00410c332c8ab9094892f3f4658278c908738a78537ed50b44ef058a69d0",
+          "bytes": 52495094,
+          "last_modified": "Thu, 29 Sep 2022 17:29:58 GMT"
+        },
+        "change_40E_30Nv1_4_2021.tif": {
+          "sha256": "09f1a63d9bc5ba5f22e415f26c5620b4921d546e306757e24c1bb65a5a0eff5c",
+          "bytes": 14856832,
+          "last_modified": "Thu, 29 Sep 2022 17:28:24 GMT"
+        },
+        "change_40E_20Nv1_4_2021.tif": {
+          "sha256": "b23774378a17fee6f6f12a72c385254acad6adf90fa66ee4941b30e6b683e102",
+          "bytes": 17664024,
+          "last_modified": "Thu, 29 Sep 2022 17:28:54 GMT"
+        },
+        "change_40E_10Nv1_4_2021.tif": {
+          "sha256": "25d474ced95750c60818b0bc2aae23ec4cb20d5bfea001c09720fb08c216c709",
+          "bytes": 14300260,
+          "last_modified": "Thu, 29 Sep 2022 17:29:25 GMT"
+        },
+        "change_40E_0Nv1_4_2021.tif": {
+          "sha256": "62944ba47d83edbf52abf3d01039e890c662e84a87ae6662e8d2a2599f00529c",
+          "bytes": 13477544,
+          "last_modified": "Thu, 29 Sep 2022 17:29:58 GMT"
+        },
+        "change_50E_30Nv1_4_2021.tif": {
+          "sha256": "cd50bbf5c71a35a083aa1cfcda53375eb1c38bfba7f99b73634a30d24db96c01",
+          "bytes": 24721582,
+          "last_modified": "Thu, 29 Sep 2022 17:28:25 GMT"
+        },
+        "change_50E_20Nv1_4_2021.tif": {
+          "sha256": "2e4fa641b082dd375184416e050c6b3f9f0645a18119dec2e4277bd8c459f3e0",
+          "bytes": 13002208,
+          "last_modified": "Thu, 29 Sep 2022 17:28:55 GMT"
+        },
+        "change_50E_10Nv1_4_2021.tif": {
+          "sha256": "30c1ca7dfb2fb81ef7a63728fdfc02dc13e0d220eec0b22fc8c44c8b31771149",
+          "bytes": 12220064,
+          "last_modified": "Thu, 29 Sep 2022 17:29:26 GMT"
+        },
+        "change_50E_0Nv1_4_2021.tif": {
+          "sha256": "a202fc4ff9e05f091a4da60cb89c4c5a6668b016eb4008552527d6eecd2f387d",
+          "bytes": 13027976,
+          "last_modified": "Thu, 29 Sep 2022 17:29:59 GMT"
+        },
+        "change_60E_30Nv1_4_2021.tif": {
+          "sha256": "027a657ec9b10f1386667c7eb7c3b848dabee88ff03425b486c12c542a79ed94",
+          "bytes": 57651692,
+          "last_modified": "Thu, 29 Sep 2022 17:28:26 GMT"
+        },
+        "change_60E_20Nv1_4_2021.tif": {
+          "sha256": "21dc45bcbdcfd310113428987ac0648a0c73eec46601c933b423b628e9b201ae",
+          "bytes": 12024218,
+          "last_modified": "Thu, 29 Sep 2022 17:28:56 GMT"
+        },
+        "change_60E_10Nv1_4_2021.tif": {
+          "sha256": "523199266c1baa395949aac7c7967baf832b133a0a81beeb6e94351ecca9b0cd",
+          "bytes": 12097636,
+          "last_modified": "Thu, 29 Sep 2022 17:29:26 GMT"
+        },
+        "change_60E_0Nv1_4_2021.tif": {
+          "sha256": "8f60f6cc0bd6a09926c60080eb2fb68dcf10a53e04aeaac5705a62b520c822c7",
+          "bytes": 12231756,
+          "last_modified": "Thu, 29 Sep 2022 17:30:00 GMT"
+        }
+      },
+      "codes": "0 to 200 change (100 = none, 0 = loss of 100 points, 200 = gain of 100 points); 253 not water; 254 no value; 255 no data (colour table of the tiles, Earth Engine catalogue page of JRC/GSW1_4 and Sentinel Hub readme agree; the JRC Data Users Guide was not read)"
+    },
+    "natural_earth": {
+      "land": {
+        "file": "downloads/natural_earth/land/ne_10m_land.zip",
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+      },
+      "lakes": {
+        "file": "downloads/natural_earth/lakes/ne_10m_lakes.zip",
+        "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+      },
+      "note": "Natural Earth 1:10m, public domain (\"Made with Natural Earth.\"): copies of the files of the Day 18 packages; the land is drawn, land and lakes make the sea mask"
+    }
+  },
+  "results": {
+    "frame_lon_lat": [
+      28.0,
+      -5.0,
+      62.0,
+      24.0
+    ],
+    "blocks": [
+      3400,
+      2900
+    ],
+    "block_degrees": 0.01,
+    "land_blocks_touch": 5850315,
+    "land_blocks_centre": 5842358,
+    "inland_blocks": 5801241,
+    "coast_strip_blocks_left_out": 49074,
+    "coast_strip_width_blocks": 3,
+    "totals": {
+      "frame_area_km2": 11850209.81693741,
+      "inland_block_area_km2": 6936126.085980445,
+      "gain_weighted_km2": 21350.784868920087,
+      "loss_weighted_km2": 4034.055435705308,
+      "net_weighted_km2": 17316.72943321478,
+      "no_change_water_km2": 64996.53564898395,
+      "gain_pixels_km2": 52046.827136840526,
+      "loss_pixels_km2": 24369.981115454495,
+      "not_water_km2": 6793225.677407667,
+      "no_value_254_255_km2": 1487.0646714987186,
+      "ever_water_km2": 141413.34390127897,
+      "gain_50_points_or_more_km2": 19087.49103617194,
+      "loss_50_points_or_more_km2": 3553.544425067832,
+      "blocks_with_no_value_pixels": 36284
+    },
+    "patches": {
+      "gain_patches_5km2_or_more": 298,
+      "loss_patches_5km2_or_more": 49
+    },
+    "map": {
+      "pixel_m": 1000.0,
+      "size": [
+        3788,
+        3260
+      ],
+      "extent_m": [
+        -1894000.0,
+        1894000.0,
+        -1600000.0,
+        1660000.0
+      ],
+      "alpha_mean": 0.9601612687110901
+    }
+  },
+  "validation": {
+    "passed": true,
+    "checks_done": 8,
+    "results": {
+      "1_files": {
+        "tiles": 20,
+        "sha256_equal": 20,
+        "server_size_and_date_equal": 20
+      },
+      "2_blocks_recounted": {
+        "blocks_from_the_local_tiles": 60,
+        "blocks_also_from_the_live_server": 12,
+        "live_windows_skipped_after_a_timeout": 0,
+        "with_water": 30,
+        "random": 30,
+        "mismatching_counts": 0
+      },
+      "3_tiles_gdalinfo_hist": {
+        "tiles": {
+          "change_40E_10Nv1_4_2021.tif": {
+            "stable": 34302856,
+            "gain": 1091036,
+            "loss": 858767,
+            "wgain": 75670054,
+            "wloss": 60837980
+          },
+          "change_50E_10Nv1_4_2021.tif": {
+            "stable": 7700834,
+            "gain": 11675,
+            "loss": 9349,
+            "wgain": 447277,
+            "wloss": 275281
+          }
+        },
+        "all_ten_sums_equal": true
+      },
+      "4_area": {
+        "frame_area_km2_from_blocks": 11850209.8,
+        "frame_area_km2_laea_polygon": 11850209.8,
+        "relative_difference": 1.4712344441892724e-09
+      },
+      "5_projection": {
+        "gain": {
+          "blocks_km2": 21350.8,
+          "map_km2": 21364.7,
+          "ratio": 1.00065
+        },
+        "loss": {
+          "blocks_km2": 4034.1,
+          "map_km2": 4038.0,
+          "ratio": 1.00097
+        },
+        "stable": {
+          "blocks_km2": 64996.5,
+          "map_km2": 65015.5,
+          "ratio": 1.00029
+        }
+      },
+      "6b_inland_rule": {
+        "land_blocks_tested": 600,
+        "disagreements_with_ray_casting": 0
+      },
+      "6_sea_mask": {
+        "random_blocks": 4000,
+        "land_by_ray_casting": 2397,
+        "agree_with_gdal_rasterize": 1.0,
+        "lakes_inside_mask": [
+          "Lake Victoria",
+          "Lake Turkana",
+          "Lake Tana",
+          "Lake Nasser",
+          "Lake Abaya",
+          "Lake Albert"
+        ],
+        "sea_points_outside_mask": [
+          "Red Sea",
+          "Gulf of Aden",
+          "Arabian Sea",
+          "off Mombasa"
+        ]
+      },
+      "7_places": {
+        "a reservoir on the Blue Nile, first filled 2020-2021": {
+          "max_gain_share_of_a_1km_block": 1.0
+        },
+        "a reservoir on the Nile filled 2008-2009": {
+          "max_gain_share_of_a_1km_block": 1.0
+        },
+        "a reservoir on the Blue Nile, raised in 2013": {
+          "max_gain_share_of_a_1km_block": 1.0
+        },
+        "lakes in a desert depression, filled from 1998": {
+          "max_gain_share_of_a_1km_block": 1.0
+        },
+        "the largest lake of the region": {
+          "max_unchanged_water_share": 0.997
+        },
+        "a big lake in the rift, always there": {
+          "max_unchanged_water_share": 1.0
+        },
+        "a lake that has dried up (information only, not asserted)": {
+          "max_loss_share": 0.893,
+          "max_gain_share": 0.803,
+          "max_unchanged_share": 0.028
+        }
+      },
+      "8_ranges": {
+        "blocks": 9860000,
+        "classes_add_up_to_1600_everywhere": true,
+        "layer_values_between_0_and_1": true
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_water_twice": {
+      "files_compared": 4,
+      "identical": true
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "3a36f08e307b1b46dfef87a0f89c41930e251a70d59718183147dda580387fcd",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "a482d24566ece66a3db17ee3a0f330a6664edbf00961234155cd6df26eee73ca",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of fetch_gsw.py, prepare_water.py, validate_water.py, make_map.py and repro_test.py",
+  "checks": [
+    "the 20 tiles equal tiles.csv (SHA-256) and the server reports the same size and Last-Modified (20 of 20)",
+    "60 blocks cut from the local tiles and counted with np.bincount, 12 of them also cut straight from the live server (0 live windows skipped after a timeout): every count equals blocks.npz (0 mismatches)",
+    "two whole tiles counted by gdalinfo -hist: the classes and the change points equal the sums of their blocks",
+    "block areas sum to 11,850,209.8 km2 and the frame polygon in the equal-area projection is 11,850,209.8 km2 (relative difference 1.5e-09)",
+    "the projected layers hold the water areas of the block layers: gain 1.00065, loss 1.00097, unchanged 1.00029",
+    "sea mask by ray casting through Natural Earth land and lakes: 4,000 random blocks, agreement 1.0; six lakes inside, four sea points outside; the 3 km rule tested on 600 land blocks (0 disagreements)",
+    "places where a gain or a lasting lake is published (three reservoirs, the desert-depression lakes, the largest lake, a rift lake) show a whole square of gain or of unchanged water within a few kilometres; a lake that dried up was looked at for information only",
+    "every share between 0 and 1; the six classes add up to 1,600 pixels in all 9,860,000 blocks; no byte value other than 0-200, 253, 254, 255",
+    "make_map.py asserts that the legend and the sea names are inside the frame over sea with no drawn water, that the scale bar and arrow are over empty land, that nothing else is printed in the frame, and that no country or area is named",
+    "check_post_numbers.py recomputes the numbers of the post from the tables",
+    "two runs of prepare_water.py gave identical files (4 compared); two runs of make_map.py gave byte-identical PNG, JSON and CSV at 300 dpi and at 600 dpi",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG, full-size crops of it and the final Facebook JPEG were looked at"
+  ],
+  "interpretation_limits": [
+    "the map shows a change in how often Landsat saw water, not a change in water: a value depends on the clear images of each period, and the numbers of images were not examined (they are in other JRC layers that were not used), so the size of this effect is not known",
+    "causes (dams and their filling, lake levels, wet and dry years, irrigation, flood plains, mining ponds) are outside what the data say; patch names in the README are my reading of coordinates",
+    "gain is much larger than loss (5.4 to 1 at 50 points); part is real (new reservoirs), part may come from the difference in observation counts, and the two cannot be separated with this layer",
+    "the sea and a 3 km shore strip are not drawn (a first version showed a coastal strip of 265 blocks as the largest loss; all lay within 2 km of the sea); changes at the coast are outside the map",
+    "blocks of 0.01 degree drawn on a 1 km grid at 338 km per inch: rivers and ponds narrower than a block show only as faint lines or specks",
+    "1,487 km2 of the inland area has no value (254, 255) and is not counted as change",
+    "Lambert azimuthal equal-area: areas are true, shapes bend away from the centre; the north arrow is true at the centre only"
+  ],
+  "not_checked": [
+    "the JRC Data Users Guide and the Copernicus Regulation (terms rest on the Earth Engine catalogue page)",
+    "the number of valid observations per period",
+    "a second source of water change",
+    "whether the patch names read from coordinates are right beyond their position",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_gsw.py": "1fd877d677414a348d78ebf6558749041bf270a3afb3f5555c411bde790a026e",
+    "prepare_water.py": "c57eca9ff69b4b244752c517b5bac99205fd951c3bab48c06fc912accf9e9ccb",
+    "validate_water.py": "2d21d69b05c5ec64cc7bced4c56f8b373767357ce3d74972d59c5ff6a2a985ca",
+    "make_map.py": "57f8041a8d33c3e6dea9308eaa2064c936390b289194893d219500e159c22274",
+    "package_outputs.py": "fbed1010cc41e001b85d0101ad13e7c54740c638f1d38cbb0b4eb7d24eeff5db",
+    "check_post_numbers.py": "0642a2d20a3f191fce73e3b6e17c7ee37e655c72291bce72686511f44697a868",
+    "repro_test.py": "af4b45f941550a32cb5f35b02cb9ac653095a02a997a91edf4a3fd2b5d796ccb",
+    "write_metadata.py": "6ee56c398901219cf3b7a9642e540affdaa9bcf647df70043bb8737e69b94a86"
+  },
+  "data_files": {
+    "blocks.npz": {
+      "sha256": "37bc49ba1d97dde885874a69d495d507ffe9c3924f92fe6ce1b71f4ba53b0558",
+      "bytes": 6465036
+    },
+    "map_layers.npz": {
+      "sha256": "324611d77cfb0b3642634b3778c8d9335f9c0a81d9399ab9548c28bc595a62ae",
+      "bytes": 6172427
+    },
+    "patches.csv": {
+      "sha256": "29160f5f9bb7db21c542490f26a52deb0d4d94768036349316e10a3caeef86ec",
+      "bytes": 9143
+    },
+    "repro_log.json": {
+      "sha256": "84c4445e3787cf14c41777db3e920031a753aaf4b4335939b2ee086cb9c13d20",
+      "bytes": 348
+    },
+    "validation_log.json": {
+      "sha256": "5a6967924657bb420e47cb32ff3d12cb8faf596bc37f9e149e7bf92c16e1879f",
+      "bytes": 2580
+    },
+    "water_log.json": {
+      "sha256": "1d57cd024883dd06881e6779a03742d213fdd6b76cfb92469e5469c95bec83c6",
+      "bytes": 5980
+    }
+  },
+  "post_text": {
+    "Post_Day26_Water_Change_LinkedIn.txt": "f6ef54dcbf2008dce430da6c031f9464093c1b242366e8114529ce9b18c2ae24"
+  },
+  "outputs": {
+    "Water_Change_Day26_Water_v1.png": {
+      "sha256": "3a36f08e307b1b46dfef87a0f89c41930e251a70d59718183147dda580387fcd",
+      "bytes": 2440262
+    },
+    "Water_Change_Day26_Water_v1_600dpi.png": {
+      "sha256": "a482d24566ece66a3db17ee3a0f330a6664edbf00961234155cd6df26eee73ca",
+      "bytes": 4162275
+    },
+    "Water_Change_Day26_Water_v1_facebook.jpg": {
+      "sha256": "180534d190c216810a9491ff2ba5a11bc9572f49b389a9780219270d00d1ba41",
+      "bytes": 391958
+    },
+    "Water_Change_Key_numbers.json": {
+      "sha256": "bf7d12b3542b3da365349892043b993d8715bde98a1250c7dcb18e2813f60c4d",
+      "bytes": 1593
+    },
+    "Water_Change_Largest_Patches.csv": {
+      "sha256": "29160f5f9bb7db21c542490f26a52deb0d4d94768036349316e10a3caeef86ec",
+      "bytes": 9143
+    }
+  },
+  "posting_copies": {
+    "water_change_linkedin maps/Post_Day26_Water_Change_LinkedIn.txt": {
+      "sha256": "f6ef54dcbf2008dce430da6c031f9464093c1b242366e8114529ce9b18c2ae24",
+      "bytes": 853
+    },
+    "water_change_linkedin maps/Water_Change_Day26_Water_v1_600dpi.png": {
+      "sha256": "a482d24566ece66a3db17ee3a0f330a6664edbf00961234155cd6df26eee73ca",
+      "bytes": 4162275
+    },
+    "water_change_facebook maps/Water_Change_Day26_Water_v1_facebook.jpg": {
+      "sha256": "180534d190c216810a9491ff2ba5a11bc9572f49b389a9780219270d00d1ba41",
+      "bytes": 391958
+    }
+  }
+}

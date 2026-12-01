@@ -1,0 +1,73 @@
+start_s,length_s,midi,frequency_hz,velocity,part,register
+0.0,3.6,36,65.406,0.522,bass,low
+0.0,0.9,60,261.626,0.322,arpeggio,middle
+0.0,1.5,76,659.255,0.506,melody,high
+0.5,0.9,64,329.628,0.264,arpeggio,middle
+1.0,0.9,67,391.995,0.334,arpeggio,middle
+1.5,0.9,72,523.251,0.279,arpeggio,high
+1.5,0.5,79,783.991,0.532,melody,high
+2.0,1.9,43,97.999,0.396,bass,low
+2.0,0.9,67,391.995,0.385,arpeggio,middle
+2.0,2.0,76,659.255,0.54,melody,high
+2.5,0.9,64,329.628,0.277,arpeggio,middle
+3.0,0.9,67,391.995,0.39,arpeggio,middle
+3.5,0.9,64,329.628,0.32,arpeggio,middle
+4.0,3.6,33,55.0,0.593,bass,low
+4.0,0.9,57,220.0,0.381,arpeggio,middle
+4.0,1.0,76,659.255,0.574,melody,high
+4.5,0.9,60,261.626,0.305,arpeggio,middle
+5.0,0.9,64,329.628,0.406,arpeggio,middle
+5.0,1.0,74,587.33,0.591,melody,high
+5.5,0.9,69,440.0,0.339,arpeggio,middle
+6.0,1.9,40,82.407,0.449,bass,low
+6.0,0.9,64,329.628,0.445,arpeggio,middle
+6.0,2.0,72,523.251,0.608,melody,high
+6.5,0.9,60,261.626,0.344,arpeggio,middle
+7.0,0.9,64,329.628,0.448,arpeggio,middle
+7.5,0.9,60,261.626,0.335,arpeggio,middle
+8.0,3.6,41,87.307,0.663,bass,low
+8.0,0.9,57,220.0,0.418,arpeggio,middle
+8.0,1.5,72,523.251,0.642,melody,high
+8.5,0.9,60,261.626,0.327,arpeggio,middle
+9.0,0.9,65,349.228,0.424,arpeggio,middle
+9.5,0.9,69,440.0,0.355,arpeggio,middle
+9.5,0.5,69,440.0,0.668,melody,middle
+10.0,1.9,48,130.813,0.503,bass,middle
+10.0,0.9,65,349.228,0.459,arpeggio,middle
+10.0,2.0,72,523.251,0.676,melody,high
+10.5,0.9,60,261.626,0.35,arpeggio,middle
+11.0,0.9,65,349.228,0.482,arpeggio,middle
+11.5,0.9,60,261.626,0.377,arpeggio,middle
+12.0,3.6,43,97.999,0.733,bass,low
+12.0,0.9,59,246.942,0.466,arpeggio,middle
+12.0,1.0,74,587.33,0.71,melody,high
+12.5,0.9,62,293.665,0.376,arpeggio,middle
+13.0,0.9,67,391.995,0.53,arpeggio,middle
+13.0,1.0,71,493.883,0.727,melody,middle
+13.5,0.9,71,493.883,0.399,arpeggio,middle
+14.0,1.9,50,146.832,0.556,bass,middle
+14.0,0.9,67,391.995,0.484,arpeggio,middle
+14.0,2.0,74,587.33,0.744,melody,high
+14.5,0.9,62,293.665,0.39,arpeggio,middle
+15.0,0.9,67,391.995,0.551,arpeggio,middle
+15.5,0.9,62,293.665,0.405,arpeggio,middle
+16.0,3.6,36,65.406,0.804,bass,low
+16.0,0.9,60,261.626,0.549,arpeggio,middle
+16.0,1.0,76,659.255,0.778,melody,high
+16.5,0.9,64,329.628,0.448,arpeggio,middle
+17.0,0.9,67,391.995,0.486,arpeggio,middle
+17.0,3.0,79,783.991,0.795,melody,high
+17.5,0.9,72,523.251,0.457,arpeggio,high
+18.0,1.9,43,97.999,0.609,bass,low
+18.0,0.9,67,391.995,0.543,arpeggio,middle
+18.5,0.9,64,329.628,0.423,arpeggio,middle
+19.0,0.9,67,391.995,0.547,arpeggio,middle
+19.5,0.9,64,329.628,0.462,arpeggio,middle
+20.0,5.0,36,65.406,0.8,final chord,low
+20.12,5.0,43,97.999,0.78,final chord,low
+20.24,5.0,52,164.814,0.76,final chord,middle
+20.36,5.0,59,246.942,0.74,final chord,middle
+20.48,5.0,64,329.628,0.72,final chord,middle
+20.6,5.0,67,391.995,0.7,final chord,middle
+20.72,5.0,72,523.251,0.68,final chord,high
+22.5,3.0,84,1046.502,0.42,final chord,high

@@ -1,0 +1,13 @@
+Day 25: Is this a map? 🚢 | #30DayMapChallenge
+
+A map of one place, drawn in time.
+
+One square for every day since 2019: how many cargo ships and tankers crossed the Bab el-Mandeb Strait, the place on the small map. Here east and north are replaced by the day of the year and the year.
+
+The strait averaged 74 a day in 2023 and about 33 a day in 2024 and 2025. The step down is in December 2023 and January 2024 (monthly average 65, then 39).
+
+Caution: the counts are estimated by IMF PortWatch from ship-tracking signals. Ships that switch them off are not counted, and past days can be revised.
+
+Data: IMF PortWatch (portwatch.imf.org), fetched 19 November 2026. Sources: Kpler; UN Global Platform; IMF PortWatch. Land: Natural Earth.
+
+#30DayMapChallenge #IsThisAMap #Shipping #DataViz

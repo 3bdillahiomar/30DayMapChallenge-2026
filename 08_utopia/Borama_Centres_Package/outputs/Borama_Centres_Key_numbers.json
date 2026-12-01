@@ -1,0 +1,50 @@
+{
+  "dpi": 300,
+  "png": "Borama_Centres_Day08_Utopia_v1.png",
+  "centres": 15,
+  "town_buildings": 30145,
+  "footprints_in_cutout": 42388,
+  "footprints_outside_town_in_frame": 1894,
+  "seed": 20261107,
+  "walk_m_per_min": 80.0,
+  "mean_walk_m": 365.7,
+  "median_walk_m": 351.4,
+  "p90_walk_m": 584.7,
+  "max_walk_m": 1404.5,
+  "share_within_400m_pct": 61.8,
+  "share_within_800m_pct": 97.7,
+  "share_beyond_800m_pct": 2.3,
+  "one_centre_mean_walk_m": 1377.5,
+  "buildings_per_centre": [
+    2926,
+    2845,
+    2492,
+    2492,
+    2461,
+    2385,
+    2173,
+    2159,
+    2042,
+    2031,
+    1492,
+    1464,
+    1411,
+    1104,
+    668
+  ],
+  "town_centre_lon_lat": [
+    43.1846,
+    9.9373
+  ],
+  "frame_e_m": [
+    296775.0,
+    305175.0
+  ],
+  "frame_n_m": [
+    1095446.0,
+    1102600.0
+  ],
+  "buildings_under_chart": 192,
+  "buildings_under_number_box": 0,
+  "glass_colours_used": 4
+}

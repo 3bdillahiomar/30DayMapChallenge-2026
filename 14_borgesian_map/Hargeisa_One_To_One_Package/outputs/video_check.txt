@@ -1,0 +1,14 @@
+file: Hargeisa_One_To_One_Day14_Borgesian_zoom_v5.mp4 (37834193 bytes)
+ffmpeg: 9.0
+stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 12479 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+frames counted: 582; duration 24.25 s
+last decoded frame vs the frame the script drew: mean absolute difference 1.82, 99.9th percentile 22, maximum 57 (of 255)
+decoded frames [60, 130, 200, 270, 340, 410] saved as Hargeisa_One_To_One_Day14_Borgesian_zoom_v5_decoded_sheet.png
+
+PASS  codec is H.264
+PASS  pixel format is yuv420p
+PASS  size is 1080x1350
+PASS  24 frames per second
+PASS  582 frames
+PASS  duration 24.25 s
+PASS  last decoded frame close to the drawn frame (mean difference under 5 of 255)

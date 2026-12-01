@@ -1,0 +1,13 @@
+The water behind the Kalqoray dam 💧 | #30DayMapChallenge
+
+Kalqoray is a dam built by the Hargeisa Water Agency, about 25 km north of Hargeisa. The film drapes Sentinel-2 satellite pictures, one every few days from 2024 to 2026, on a 3D model of the land.
+
+Seventy clear pictures from January 2024 to 26 April 2025 show an empty basin. On 13 May 2025 it holds 0.29 km² of water, nine days before the Agency announced the dam full. Since then the water has covered 0.18 to 0.30 km², lowest in March 2026 and back to 0.29 km² three weeks later.
+
+The water changes colour, from muddy brown to green.
+
+Caution: the water area comes from a simple index on the pictures.
+
+Pictures: contains modified Copernicus Sentinel data 2024-2026. Elevation: Copernicus GLO-30 (© DLR e.V., © Airbus; provided under COPERNICUS by the EU and ESA), modified. Dam dates: Hargeisa Water Agency.
+
+#30DayMapChallenge #Sentinel2 #RemoteSensing #Hargeisa #rayshader

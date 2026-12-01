@@ -1,0 +1,14 @@
+country_code,country,sites,sites_listened_1_year_or_more,sites_under_1_year,station_years,listed_as_operating,first_year
+ETH,Ethiopia,474,261,213,648.1,8,1994
+KEN,Kenya,1469,61,1408,235.7,8,1995
+TZA,United Republic of Tanzania,146,89,57,195.5,4,1994
+UGA,Uganda,83,64,19,165.1,2,1999
+OMN,Oman,147,61,86,130.6,2,2003
+YEM,Yemen,85,28,57,116.7,2,1999
+DJI,Djibouti,34,24,10,71.0,1,1985
+SYC,Seychelles,25,3,22,51.9,1,1980
+SAU,Saudi Arabia,12,9,3,47.0,2,1995
+RWA,Rwanda,5,1,4,18.3,1,2008
+ERI,Eritrea,15,13,2,16.3,0,2011
+sea,sea,2,0,2,0.0,0,2022
+SOM,Somalia,0,0,0,0.0,0,

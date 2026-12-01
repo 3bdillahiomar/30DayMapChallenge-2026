@@ -1,0 +1,50 @@
+{
+  "random_cells": {
+    "2": {
+      "cells": 600,
+      "agreement": 0.99,
+      "gdal_visible_share": 0.233,
+      "own_visible_share": 0.227,
+      "disagreements": 6,
+      "own_visible_gdal_hidden": 1,
+      "own_hidden_gdal_visible": 5
+    },
+    "20": {
+      "cells": 600,
+      "agreement": 0.99,
+      "gdal_visible_share": 0.26,
+      "own_visible_share": 0.253,
+      "disagreements": 6,
+      "own_visible_gdal_hidden": 1,
+      "own_hidden_gdal_visible": 5
+    },
+    "100": {
+      "cells": 600,
+      "agreement": 0.995,
+      "gdal_visible_share": 0.503,
+      "own_visible_share": 0.502,
+      "disagreements": 3,
+      "own_visible_gdal_hidden": 1,
+      "own_hidden_gdal_visible": 2
+    }
+  },
+  "seed": 20261105,
+  "checks": {
+    "observer_cell_visible": {
+      "2": true,
+      "20": true,
+      "100": true
+    },
+    "nested": true,
+    "dem_window_highest_m": 2445.4,
+    "dem_window_highest_km_from_osm_summit": 0.32,
+    "highest_osm_tagged_peak_within_45_km": [
+      2460.0,
+      "Shimbiris"
+    ],
+    "dem_window_km": [
+      51,
+      46
+    ]
+  }
+}

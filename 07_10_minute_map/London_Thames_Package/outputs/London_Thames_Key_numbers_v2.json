@@ -1,0 +1,32 @@
+{
+  "dpi": 300,
+  "png": "London_Thames_Day07_10MinuteMap_v2.png",
+  "river_km": 70.13,
+  "straight_km": 42.64,
+  "ratio": 1.645,
+  "osm_base_timestamp": "2026-11-07T18:07:06Z",
+  "entry_lon_lat": [
+    -0.37812,
+    51.40789
+  ],
+  "exit_lon_lat": [
+    0.22368,
+    51.48227
+  ],
+  "max_m_outside_polygon": 66,
+  "km_per_inch": 6.3,
+  "crs": "EPSG:27700",
+  "version": 2,
+  "palette": {
+    "bg": "#FBF8F1",
+    "band": "#FBF8F1",
+    "ink": "#182A36",
+    "muted": "#6F6A5B",
+    "teal": "#1E788A",
+    "rule": "#D8CFBC",
+    "amber": "#C68A0C",
+    "amber_text": "#AE7200",
+    "land": "#F0E9DF",
+    "edge": "#96907E"
+  }
+}

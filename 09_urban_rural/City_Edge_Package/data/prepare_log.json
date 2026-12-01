@@ -1,0 +1,188 @@
+{
+ "tiles_sha256": {
+  "163": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf",
+  "3d9": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4"
+ },
+ "half_square_m": 14000.0,
+ "link_m": 150.0,
+ "cities": {
+  "Hargeisa": {
+   "seed_e_n_m": [
+    397330.0,
+    1057526.0
+   ],
+   "seed_lon_lat": [
+    44.06445,
+    9.56562
+   ],
+   "lonlat_box": [
+    43.9194,
+    9.4256,
+    44.2094,
+    9.7056
+   ],
+   "tiles_covering_box": [
+    "163"
+   ],
+   "footprints_in_square": 194484,
+   "from_tile": {
+    "163": 194495
+   },
+   "repeated_plus_codes": 11,
+   "city_footprints": 177306,
+   "city_footprints_link_100_m": 174824,
+   "city_footprints_link_250_m": 181277,
+   "next_largest_cluster": 1549,
+   "outside_the_city": 17178,
+   "centre_e_n_m": [
+    397330,
+    1057526
+   ],
+   "centre_lon_lat": [
+    44.06445,
+    9.56562
+   ],
+   "shift_from_seed_m": [
+    0,
+    0
+   ],
+   "footprint_extent_e_m": [
+    383334,
+    411321
+   ],
+   "footprint_extent_n_m": [
+    1043530,
+    1071524
+   ]
+  },
+  "Borama": {
+   "seed_e_n_m": [
+    300975.0,
+    1099023.0
+   ],
+   "seed_lon_lat": [
+    43.18464,
+    9.93729
+   ],
+   "lonlat_box": [
+    43.0396,
+    9.7973,
+    43.3296,
+    10.0773
+   ],
+   "tiles_covering_box": [
+    "163"
+   ],
+   "footprints_in_square": 40522,
+   "from_tile": {
+    "163": 40522
+   },
+   "repeated_plus_codes": 0,
+   "city_footprints": 30145,
+   "city_footprints_link_100_m": 27961,
+   "city_footprints_link_250_m": 31539,
+   "next_largest_cluster": 274,
+   "outside_the_city": 10377,
+   "centre_e_n_m": [
+    300975,
+    1099023
+   ],
+   "centre_lon_lat": [
+    43.18464,
+    9.93729
+   ],
+   "shift_from_seed_m": [
+    0,
+    0
+   ],
+   "footprint_extent_e_m": [
+    286975,
+    314974
+   ],
+   "footprint_extent_n_m": [
+    1085023,
+    1113018
+   ]
+  },
+  "Berbera": {
+   "seed_e_n_m": [
+    501440.0,
+    1153760.0
+   ],
+   "seed_lon_lat": [
+    45.01316,
+    10.43728
+   ],
+   "lonlat_box": [
+    44.8682,
+    10.2973,
+    45.1582,
+    10.5773
+   ],
+   "tiles_covering_box": [
+    "163",
+    "3d9"
+   ],
+   "footprints_in_square": 18307,
+   "from_tile": {
+    "163": 1923,
+    "3d9": 16384
+   },
+   "repeated_plus_codes": 0,
+   "city_footprints": 15185,
+   "city_footprints_link_100_m": 14215,
+   "city_footprints_link_250_m": 16575,
+   "next_largest_cluster": 946,
+   "outside_the_city": 3122,
+   "centre_e_n_m": [
+    501440,
+    1153760
+   ],
+   "centre_lon_lat": [
+    45.01316,
+    10.43727
+   ],
+   "shift_from_seed_m": [
+    0,
+    0
+   ],
+   "footprint_extent_e_m": [
+    489131,
+    515284
+   ],
+   "footprint_extent_n_m": [
+    1139769,
+    1162094
+   ]
+  }
+ },
+ "tile_163_union_box": [
+  43.0396,
+  9.4256,
+  45.1582,
+  10.5773
+ ],
+ "tile_163_footprints_in_union_box": 386849,
+ "tile_3d9_union_box": [
+  44.8682,
+  10.2973,
+  45.1582,
+  10.5773
+ ],
+ "tile_3d9_footprints_in_union_box": 16406,
+ "earlier_packages_for_comparison": {
+  "Hargeisa": {
+   "footprints": 190035,
+   "city": 177316,
+   "note": "Day 3 file, source file and cut not re-derived here"
+  },
+  "Borama": {
+   "footprints": 42388,
+   "city": 30145
+  },
+  "Berbera": {
+   "footprints": 18006,
+   "city": 15185
+  }
+ }
+}

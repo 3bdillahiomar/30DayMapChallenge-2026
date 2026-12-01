@@ -1,0 +1,9 @@
+class,osm_highway_values,counted_in_total,segments_in_view,named_segments_in_view,km_in_view,share_of_built_km_pct
+Trunk & primary,primary primary_link trunk trunk_link,yes,47,29,86.8,3.1
+Secondary,secondary secondary_link,yes,56,21,27.0,1.0
+Tertiary,tertiary tertiary_link,yes,88,36,81.6,2.9
+Planned bypass,construction,no (planned route),1,1,43.4,
+Local streets,living_street residential unclassified,yes,9372,141,2442.2,86.3
+Service roads,service,yes,300,5,27.1,1.0
+Tracks & paths,path track,yes,254,1,166.0,5.9
+All built roads,,,10117,233,2830.8,100.0

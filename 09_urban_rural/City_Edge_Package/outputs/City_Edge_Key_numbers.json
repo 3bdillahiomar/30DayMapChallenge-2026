@@ -1,0 +1,79 @@
+{
+  "dpi": 300,
+  "png": "City_Edge_Day09_UrbanRural_v1.png",
+  "radius_km": 12.0,
+  "km_per_inch": 6.8,
+  "cell_m": 100.0,
+  "order": [
+    "Hargeisa",
+    "Borama",
+    "Berbera"
+  ],
+  "cells": {
+    "Hargeisa": {
+      "cells_with_buildings": 11757,
+      "densest_cell": 158,
+      "cells_40_plus": 1228
+    },
+    "Borama": {
+      "cells_with_buildings": 3732,
+      "densest_cell": 73,
+      "cells_40_plus": 160
+    },
+    "Berbera": {
+      "cells_with_buildings": 1773,
+      "densest_cell": 76,
+      "cells_40_plus": 94
+    }
+  },
+  "cities": {
+    "Hargeisa": {
+      "buildings_within_12km": 190333,
+      "city_buildings": 177306,
+      "half_way_km": 3.135,
+      "city_edge_km": 6.765,
+      "outside_city_pct": 6.84,
+      "share_pct": {
+        "1": 5.66,
+        "2": 22.95,
+        "3": 46.84,
+        "5": 81.4,
+        "8": 95.59,
+        "10": 98.17
+      },
+      "densest_square_half_way_km": 3.962
+    },
+    "Borama": {
+      "buildings_within_12km": 38112,
+      "city_buildings": 30145,
+      "half_way_km": 1.619,
+      "city_edge_km": 3.052,
+      "outside_city_pct": 20.9,
+      "share_pct": {
+        "1": 26.1,
+        "2": 64.0,
+        "3": 79.02,
+        "5": 85.49,
+        "8": 91.91,
+        "10": 96.5
+      },
+      "densest_square_half_way_km": 1.722
+    },
+    "Berbera": {
+      "buildings_within_12km": 18131,
+      "city_buildings": 15185,
+      "half_way_km": 1.148,
+      "city_edge_km": 3.614,
+      "outside_city_pct": 16.25,
+      "share_pct": {
+        "1": 40.87,
+        "2": 76.27,
+        "3": 85.4,
+        "5": 95.82,
+        "8": 98.17,
+        "10": 99.16
+      },
+      "densest_square_half_way_km": 1.264
+    }
+  }
+}

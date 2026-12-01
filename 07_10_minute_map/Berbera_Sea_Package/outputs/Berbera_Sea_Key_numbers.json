@@ -1,0 +1,51 @@
+{
+  "dpi": 300,
+  "png": "Berbera_Sea_Day07_10MinuteMap_v1.png",
+  "grid_cells": [
+    109,
+    97
+  ],
+  "grid_step_km": 1.853,
+  "window_lat": [
+    9.9,
+    11.7
+  ],
+  "window_lon": [
+    44.2,
+    45.8
+  ],
+  "berbera_lon_lat": [
+    44.96943,
+    10.42546
+  ],
+  "pier_nodes_used": 52,
+  "nearest_water_at_least_this_deep_km": {
+    "100": 10.1,
+    "200": 12.0,
+    "500": 21.3,
+    "1000": 33.3,
+    "1500": 75.3
+  },
+  "due_north_first_reaches_depth_km": {
+    "100": 8.6,
+    "200": 11.0,
+    "500": 21.7,
+    "1000": 34.7,
+    "1500": null
+  },
+  "depth_at_80_km_north_m": 1422,
+  "model_value_at_piers_m": 0.6,
+  "highest_cell_m": 1913.0,
+  "highest_cell_lat_lon": [
+    9.966667,
+    45.016667
+  ],
+  "highest_cell_km_from_berbera": 51.3,
+  "deepest_cell_m": 1937.0,
+  "deepest_cell_lat_lon": [
+    11.416667,
+    45.633333
+  ],
+  "deepest_cell_km_from_berbera": 131.9,
+  "sea_share_of_window_pct": 64.6
+}

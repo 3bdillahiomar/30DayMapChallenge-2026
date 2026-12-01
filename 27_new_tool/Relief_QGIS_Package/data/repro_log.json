@@ -1,0 +1,18 @@
+{
+ "process_terrain_twice": {
+  "files_compared": 6,
+  "identical": true
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "9758068e969ff51dfded97610adb44d9b29deed9e6a42b1a157e37e6b739e7dd",
+  "png_identical": true,
+  "project_text_identical": false,
+  "key_numbers_identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "3c32509513d508340b04d3ca62e365c13261acb73b9d1e64678e00363de3b193",
+  "png_identical": true,
+  "project_text_identical": false,
+  "key_numbers_identical": true
+ }
+}

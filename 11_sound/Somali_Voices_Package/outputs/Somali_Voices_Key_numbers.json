@@ -1,0 +1,42 @@
+{
+  "people_with_birthplace": 62,
+  "people_mapped": 36,
+  "towns": 15,
+  "sound": 19,
+  "poet_only": 17,
+  "mapped_by_town": {
+    "Mogadishu": 9,
+    "Hargeisa": 7,
+    "Barawa": 4,
+    "Berbera": 2,
+    "Kismayo": 2,
+    "Burao": 2,
+    "Buuhoodle": 2,
+    "Zeila": 1,
+    "Dinsoor": 1,
+    "Baidoa": 1,
+    "Beledweyne": 1,
+    "Jarahorato": 1,
+    "Dusmareb": 1,
+    "Garowe": 1,
+    "El Hur": 1
+  },
+  "not_mapped": {
+    "Bannaanka Dabagorayaale (a plain)": 1,
+    "Gobalka Gabiley (region, point is not the town)": 2,
+    "Mudug (region only)": 1,
+    "Puntland (state only)": 1,
+    "Sahil (region only)": 1,
+    "Somalia (country only)": 11,
+    "Somaliland (state only)": 1,
+    "abroad: Abu Dhabi": 1,
+    "abroad: Djibouti": 2,
+    "abroad: London": 1,
+    "abroad: Nairobi": 1,
+    "abroad: Rome": 1,
+    "abroad: Verona": 1
+  },
+  "unnamed_on_wikidata": 1,
+  "km_per_inch": 170.0,
+  "projection": "+proj=laea +lat_0=6 +lon_0=47 +datum=WGS84 +units=m"
+}

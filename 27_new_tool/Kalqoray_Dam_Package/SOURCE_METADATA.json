@@ -1,0 +1,363 @@
+{
+  "built_on": "2026-11-28",
+  "title": "The water behind the Kalqoray dam (Sentinel-2, 2024-2026)",
+  "version": "v1 (an extra film of the Day 27 theme; the Hargeisa climb package ../Relief_Rayshader_Package/ and its posting folders are untouched)",
+  "request": "the user asked for a water-body area of Somaliland \"like Dacar Budhuq\"; the satellite record showed almost no water there, and the user chose the Kalqoray dam and Sentinel-2",
+  "what_it_is": "289 pictures at 15 a second, every picture shown twice (30 fps, 19.27 s, 1080 x 1350, H.264, no sound): Sentinel-2 true-colour pictures of 124 dates draped on the elevation model of 3 x 3 km round the dam, the date and the water area, and the chart of the water area from September 2024 to November 2026",
+  "sources": {
+    "sentinel2_l2a": {
+      "catalogue": "https://earth-search.aws.element84.com/v1 (collection sentinel-2-l2a), files in the open sentinel-cogs bucket, no login",
+      "search": {
+        "file": "downloads/stac/search.json",
+        "sha256": "6c24e257f0acd1d7bc2cb61018cd84c09119fb46d93d4af304aba6f9c283bf95",
+        "bytes": 5952706
+      },
+      "scenes_listed": 263,
+      "scenes_read": 237,
+      "window": "E 387,400-395,400, N 1,076,800-1,084,800 (EPSG:32638), 800 x 800 pixels of 10 m",
+      "files": {
+        "count": 838,
+        "list": "downloads/s2/files.csv",
+        "sha256": "16ca7a4b5e0df4b566906fd75094b22ccf8c23ed4e1e8f1d905ed77d02018794",
+        "bytes": 204413
+      },
+      "credit": "Contains modified Copernicus Sentinel data 2024-2026",
+      "client_name": "personal-map-script/1.0"
+    },
+    "copernicus_glo30": {
+      "tiles": {
+        "N09_E043": {
+          "sha256": "23f73ba4d7bd7119e42b48a449ab6063067968d2dddccdcc4bb4cef652b581a3",
+          "bytes": 35870757
+        },
+        "N09_E044": {
+          "sha256": "bb4d5df8db347ac6abb9b81e2231ee9d4c46627b8c017458277b5ec426084726",
+          "bytes": 36246922
+        }
+      },
+      "credit": "produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "note": "the model was made before the dam; it shows no dam wall"
+    },
+    "hargeisa_water_agency": {
+      "pages": {
+        "largest-dam-in-somaliland-kalqoray-reaches-full-capacity.html": {
+          "sha256": "436de05ca604a71706c389206623db68f0885db65fd7b63cf8ed54ca808d12a7",
+          "bytes": 23875
+        },
+        "somaliland-president-attends-inauguration-of-kalqoray-reservoir.html": {
+          "sha256": "303d57e60b9f77a70a332647f7ad2c8f6eb56a466bbb01d4a2b9a60a2b56ab5a",
+          "bytes": 6956
+        },
+        "the-inauguration-of-the-kalqoray-dam.html": {
+          "sha256": "c8bf95a93ed842de9b49e74ccf69743d7ca78cdda90a5a63adf7aba2ab9f1e4e",
+          "bytes": 30571
+        }
+      },
+      "facts_used": [
+        "22 May 2025: the agency announces the successful filling of the dam (1.5 million m3)",
+        "4 September 2025: inauguration",
+        "largest dam in Somaliland, about 25 km north of Hargeisa (planning notice, read in a search summary)"
+      ]
+    }
+  },
+  "results": {
+    "scenes_read": 237,
+    "clear": 189,
+    "suspect": 2,
+    "used": 187,
+    "film_dates": 124,
+    "thresholds": {
+      "ndwi_above": -0.05,
+      "nir_reflectance_x10000_below": 1500
+    },
+    "zone_px": [
+      330,
+      330,
+      150
+    ],
+    "first_used_scene_with_water": {
+      "date": "2025-05-13",
+      "km2": 0.2949
+    },
+    "last_used_dry_scene_before": "2025-04-26",
+    "largest_used": {
+      "date": "2025-05-16",
+      "km2": 0.3001
+    },
+    "smallest_used_after_first_water": [
+      0.1765,
+      "2026-03-17"
+    ],
+    "suspect_dates": [
+      [
+        "2025-09-13",
+        0.1411
+      ],
+      [
+        "2025-09-20",
+        0.0088
+      ]
+    ],
+    "cloudy_dates_not_used": 48,
+    "frequency_pixels_ge_half": 2192
+  },
+  "validation": {
+    "checks_done": 7,
+    "passed": true,
+    "checks": {
+      "1": {
+        "name": "files and catalogue records",
+        "files": 838,
+        "records_asked_again": [
+          "S2B_38PLR_20260302_0_L2A",
+          "S2A_38PLR_20250910_0_L2A",
+          "S2C_38PLR_20260506_0_L2A",
+          "S2B_38PLR_20250126_0_L2A",
+          "S2C_38PLR_20250210_0_L2A"
+        ]
+      },
+      "2": {
+        "name": "windows equal the archive",
+        "scenes": [
+          "S2A_38PLR_20241013_0_L2A",
+          "S2B_38PLR_20240401_0_L2A",
+          "S2B_38PLR_20240322_0_L2A",
+          "S2A_38PLR_20250101_0_L2A",
+          "S2B_38PLR_20260819_0_L2A",
+          "S2B_38PLR_20251102_0_L2A"
+        ],
+        "bands": 12
+      },
+      "3": {
+        "name": "water counts by integer arithmetic equal the series",
+        "scenes": 237,
+        "largest_difference_px": 0
+      },
+      "4": {
+        "name": "the product's own water pixels are all found",
+        "scene_classification_water_px_in_the_zone": 12420,
+        "found_by_the_rule": 12417
+      },
+      "5": {
+        "name": "sensitivity of the rule",
+        "scenes": 40,
+        "median_area_ratio_to_the_rule": {
+          "ndwi_-0.15": 1.03,
+          "ndwi_0.05": 0.955,
+          "nir_0.25": 1.015
+        }
+      },
+      "6": {
+        "name": "dry before, wet after",
+        "dry_scenes": 70,
+        "first_water": "2025-05-13",
+        "first_km2": 0.2949,
+        "largest_in_may_2025": [
+          "2025-05-16",
+          0.3001
+        ],
+        "agency_date_for_the_full_dam": "2025-05-22"
+      },
+      "7": {
+        "name": "the film plan",
+        "pictures": 289,
+        "film_dates": 124,
+        "seconds_at_15_a_second": 19.27
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_water_twice": {
+      "files_compared": 4,
+      "identical": true,
+      "water_timeseries.csv": "f1d87537ab62c872110e246ca7d331281027dc350ffe46c71d2c2bae5b738727",
+      "film_dates.csv": "fdc3e3f0a3b89b0e06495ee1e9c2e80f2822f167a760a506db7068eaa214c308",
+      "water_frequency.npy": "b3a41584feee0e9f6a6f1c7a3840f3907afaff9cdda6c7e2aeb9e21d6c58eae7",
+      "prepare_log.json": "7300338d948d246e2b763d7fac2e388e2bdf1d4adfc86edce916589036f8d405"
+    },
+    "pictures_drawn_again": {
+      "pictures": [
+        1,
+        27,
+        144,
+        165,
+        289
+      ],
+      "identical": true
+    },
+    "mp4_encoded_again": {
+      "identical": true,
+      "mp4_sha256": "0d1ed9ca7843d5bfe628fbcd34f03fc5d2dadcbc493deb6cfdc7ff22a02b7cd1"
+    }
+  },
+  "video_check": [
+    "file: Kalqoray_Dam_Film_v1.mp4 (3445702 bytes)",
+    "ffmpeg: 9.0",
+    "stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 1427 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames counted: 578; duration 19.27 s; sound: none",
+    "decoded vs drawn key pictures (picture, mean abs difference): 1: 2.01; 17: 2.01; 27: 2.01; 47: 2.10; 165: 2.04; 289: 2.04",
+    "change between neighbouring pictures: largest 3.78 (picture 132 to 133, 2025-12-09 to 2025-12-12); mean 0.69; inside a pair: largest 0.02",
+    "",
+    "PASS  codec is H.264",
+    "PASS  pixel format is yuv420p",
+    "PASS  size is 1080x1350",
+    "PASS  30 frames per second",
+    "PASS  578 frames",
+    "PASS  duration 19.27 s",
+    "PASS  no sound track",
+    "PASS  six decoded key pictures close to the drawn pictures (mean difference under 3 of 255)",
+    "PASS  the two frames of every picture are alike (largest mean change inside a pair under 1.5)",
+    "PASS  no change between pictures above 12 (mean over 270 x 338 grey pixels)",
+    "PASS  the last frame belongs to the last date of the plan"
+  ],
+  "film_plan": {
+    "file": "data/film_plan.csv",
+    "sha256": "a282edfe06214b1c98d4df7bc46b53b1a9b1221adf92d2af495cbaaba8620881",
+    "bytes": 14500
+  },
+  "pictures": {
+    "count": 289,
+    "sha256_of_all_sha256": "efc03434b1574383b815224976c9131f2492d08e66d7028fd4c0764273e5be04"
+  },
+  "method": "see the docstrings of search_s2.py, fetch_s2_windows.py, prepare_water.py, validate_water.py, film_frames.R, encode_video.py and check_video.py",
+  "checks": [
+    "838 files equal their list; five catalogue records asked again are unchanged",
+    "twelve windows read again from the archive are identical",
+    "water counts by integer arithmetic equal the series in all 237 scenes",
+    "the product's own water pixels in the zone: 12417 of 12420 found by the rule",
+    "sensitivity: median area ratio {'ndwi_-0.15': 1.03, 'ndwi_0.05': 0.955, 'nir_0.25': 1.015}",
+    "dry before, wet after: 70 dry scenes, first water 2025-05-13",
+    "film plan consistent with the dates",
+    "MP4: 11 checks (video_check.txt)",
+    "two runs of prepare_water.py, five pictures drawn again and the MP4 encoded again were identical"
+  ],
+  "interpretation_limits": [
+    "the water area is measured with a rule on the pictures (near infrared below 0.15 and NDWI above -0.05, inside a square of 1.5 km); it counts pixels of 10 m, so edges are uncertain by a pixel; turbid and green water are found (a first rule, NDWI above 0.1, missed green water in July-August 2026 and was replaced)",
+    "two dates were left out of the chart and the film (2025-09-13 and 2025-09-20: thin cloud that the scene classification missed); 48 scenes with cloud over the dam were not used",
+    "no ground measurement: the volume of water, the depth and the level were not measured; the Agency's figures (1.5 million m3 full, later 1.8 million m3) were not checked",
+    "the elevation model (Copernicus GLO-30, 2011-2015 data) is older than the dam: it has no dam wall and no reservoir bed; the draped picture shows them",
+    "the picture of the film is drawn smoothed to 6.7 m cells from 10 m pixels; heights are drawn 6 times too high",
+    "the colours of the water (muddy brown in May 2025, green later) are seen in the pictures; their cause (sediment, algae, vegetation) was not examined"
+  ],
+  "not_checked": [
+    "the volume or depth of the water",
+    "the Agency's own records of the water level",
+    "a second satellite product (Landsat, Sentinel-1 radar) for the water area",
+    "the cause of the colour changes",
+    "display and autoplay on LinkedIn and Facebook; playback on a phone",
+    "the film was not watched playing: key pictures and stills were looked at"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "r": "R 4.5.3 in ../../.r-env with rayshader 0.41.2, terra, ragg (see ../Relief_Rayshader_Package/r_env_conda_explicit.txt)",
+    "other": "GDAL command-line tools (Homebrew)"
+  },
+  "scripts": {
+    "search_s2.py": "ac6471d5d50f29205966e7d800f400e4bafdc64ddb694120845e61f0e0c8ad97",
+    "fetch_s2_windows.py": "732b4dea9f8845205472c97557831f5b56b53cf8f001ee44db50177ae6a355e5",
+    "fetch_dem.py": "d524f903a21f3ea393c8403815c587b21aab07749a4dc8336419628e48944a39",
+    "prepare_water.py": "38fc6183bf44bf81c33c768aabc1bd5a2344be2ae8adfa4f4f04656f61700437",
+    "validate_water.py": "f2bf596ef6d48cfaa0297b701777851ccbc220d0a142e1c575e73aef8026ece7",
+    "film_frames.R": "7ff60c66aecd59a99ce0c2257a4cd05803b48915bf32dd0814f3baee1fe2770a",
+    "encode_video.py": "7018fe76330366e7bd463898e886c3c94e95f6b8419f911566d3dc87550c713e",
+    "check_video.py": "7f8b1513b19729ddf54f002ca32b2aafdea42a7177c98a5dda5e17bc5fa15a5d",
+    "check_post_numbers.py": "128d3eddd95a6ba5624c047a3d6957fa990ac040660730237503836ff8ffccfb",
+    "package_outputs.py": "53d7939677890b67042cf1d6aaad6eb1c8b3e9dc62daf663622a9cfa6bdf29db",
+    "repro_film.py": "d79f17e3b9b6caaf6029701cba8289f47944a92c95f13554c3790edc2b85b547",
+    "write_metadata.py": "e5c0aff05d6ff93a65691c6de176c38d2dc928d89244b2016adb750bf58e16af"
+  },
+  "data_files": {
+    "check_frames.npz": {
+      "sha256": "7006df7efe5fc7ebb608bca992a790094e715f8e32b6295ebaa3a819bfb191ab",
+      "bytes": 4636403
+    },
+    "dem_10m_s2grid.tif": {
+      "sha256": "cec66feb85489e059acf39d800daf9dd16146963917717452f911946d9e8a9bf",
+      "bytes": 1900519
+    },
+    "dem_tiles.vrt": {
+      "sha256": "1258da7d88a4a054b048fd8e1853f4c21c9746a39829a4969a997d561854490a",
+      "bytes": 1641
+    },
+    "film_dates.csv": {
+      "sha256": "fdc3e3f0a3b89b0e06495ee1e9c2e80f2822f167a760a506db7068eaa214c308",
+      "bytes": 5952
+    },
+    "film_plan.csv": {
+      "sha256": "a282edfe06214b1c98d4df7bc46b53b1a9b1221adf92d2af495cbaaba8620881",
+      "bytes": 14500
+    },
+    "prepare_log.json": {
+      "sha256": "7300338d948d246e2b763d7fac2e388e2bdf1d4adfc86edce916589036f8d405",
+      "bytes": 622
+    },
+    "repro_log.json": {
+      "sha256": "b3643284812da0b685fae868b8e39d14d8cc6a65c8b23ec7fd02937c288304cc",
+      "bytes": 681
+    },
+    "validation_log.json": {
+      "sha256": "8689a30851bd69655fb830774077fe1e6e1ac24a0be50d1aa8d96a3a420c7478",
+      "bytes": 1426
+    },
+    "water_frequency.npy": {
+      "sha256": "b3a41584feee0e9f6a6f1c7a3840f3907afaff9cdda6c7e2aeb9e21d6c58eae7",
+      "bytes": 640128
+    },
+    "water_timeseries.csv": {
+      "sha256": "f1d87537ab62c872110e246ca7d331281027dc350ffe46c71d2c2bae5b738727",
+      "bytes": 23047
+    }
+  },
+  "post_text": {
+    "Post_Kalqoray_Dam_Film_LinkedIn.txt": "ad1b1c89d7e124d518a9932bf1d803a368d637b5954d58a081626bea6949303d"
+  },
+  "outputs": {
+    "Kalqoray_Dam_Film_v1.mp4": {
+      "sha256": "0d1ed9ca7843d5bfe628fbcd34f03fc5d2dadcbc493deb6cfdc7ff22a02b7cd1",
+      "bytes": 3445702
+    },
+    "Kalqoray_Dam_Film_v1_keyframes.png": {
+      "sha256": "1d2c16873151be9fe815c2d92f95b72d6eb26c084e61b02324286c9fc47cc3a1",
+      "bytes": 500717
+    },
+    "Kalqoray_still_1_dry_basin_2025-04-01.png": {
+      "sha256": "88c02380d92ada7c6e418123b4b53b9e65b32a6db0dba50cb3ba7f64a7e23493",
+      "bytes": 480258
+    },
+    "Kalqoray_still_2_filled_2025-05-13.png": {
+      "sha256": "e2f516210929ebcb07352e0672fed737d0d6fd5f1b73fd20c372f239de286d95",
+      "bytes": 498419
+    },
+    "Kalqoray_still_3_lowest_2026-03-17.png": {
+      "sha256": "0c54bb6ca38dfe3cd8dbbbd3a69dd53837f1443925c7c80839e0344d1f640a0a",
+      "bytes": 467085
+    },
+    "Kalqoray_still_4_last_2026-11-27.png": {
+      "sha256": "4b210b627b2cca189b18523e2d38d533c419d1a4c2396c5178a3c9efac83467a",
+      "bytes": 506078
+    },
+    "video_check.txt": {
+      "sha256": "0c1a9c79f45ee26d9e1cb609f75db8f6ca44ee9b0d7b39d8bee87e900e3ff5d5",
+      "bytes": 1005
+    }
+  },
+  "posting_copies": {
+    "kalqoray_dam_linkedin maps/Kalqoray_Dam_Film_v1.mp4": {
+      "sha256": "0d1ed9ca7843d5bfe628fbcd34f03fc5d2dadcbc493deb6cfdc7ff22a02b7cd1",
+      "bytes": 3445702
+    },
+    "kalqoray_dam_linkedin maps/Post_Kalqoray_Dam_Film_LinkedIn.txt": {
+      "sha256": "ad1b1c89d7e124d518a9932bf1d803a368d637b5954d58a081626bea6949303d",
+      "bytes": 946
+    },
+    "kalqoray_dam_facebook maps/Kalqoray_Dam_Film_v1.mp4": {
+      "sha256": "0d1ed9ca7843d5bfe628fbcd34f03fc5d2dadcbc493deb6cfdc7ff22a02b7cd1",
+      "bytes": 3445702
+    }
+  }
+}

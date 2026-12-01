@@ -1,0 +1,115 @@
+{
+  "frames": 780,
+  "fps": 30,
+  "seconds": 26.0,
+  "size_px": [
+    1080,
+    1350
+  ],
+  "zoom_seconds": [
+    2.0,
+    20.0
+  ],
+  "start_width_km": 800.0,
+  "end_half_width_km": 21216.0,
+  "rim_km": 20015.109,
+  "centre": {
+    "name": "Hargeisa",
+    "source": "Natural Earth populated places 5.1.2",
+    "lat": 9.560022,
+    "lon": 44.06531
+  },
+  "sphere_radius_km": 6371.007181,
+  "ring_spacings_km": [
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000
+  ],
+  "circle_radius_km": 500,
+  "circles": [
+    {
+      "distance_km": 2500.0,
+      "bearing_deg": 157.5,
+      "stretch": 1.026
+    },
+    {
+      "distance_km": 5000.0,
+      "bearing_deg": 295.0,
+      "stretch": 1.111
+    },
+    {
+      "distance_km": 7500.0,
+      "bearing_deg": 72.5,
+      "stretch": 1.275
+    },
+    {
+      "distance_km": 10000.0,
+      "bearing_deg": 210.0,
+      "stretch": 1.57
+    },
+    {
+      "distance_km": 12500.0,
+      "bearing_deg": 347.5,
+      "stretch": 2.123
+    },
+    {
+      "distance_km": 15000.0,
+      "bearing_deg": 125.0,
+      "stretch": 3.326
+    },
+    {
+      "distance_km": 17500.0,
+      "bearing_deg": 262.5,
+      "stretch": 7.073
+    }
+  ],
+  "seconds_when_a_city_is_fully_visible": {
+    "Nairobi": 8.17,
+    "Cairo": 10.83,
+    "Dubai": 9.97,
+    "Mumbai": 12.47,
+    "Johannesburg": 13.2,
+    "Lagos": 14.0,
+    "London": 14.23,
+    "Moscow": 14.27,
+    "Beijing": 14.87,
+    "Tokyo": 16.5,
+    "Sydney": 17.8,
+    "São Paulo": 17.7,
+    "Toronto": 16.83,
+    "Los Angeles": 18.9,
+    "North Pole": 16.33,
+    "South Pole": 17.37
+  },
+  "captions": [
+    {
+      "from_s": 0.3,
+      "to_s": 5.5,
+      "text": "Rings mark true distance from Hargeisa."
+    },
+    {
+      "from_s": 5.9,
+      "to_s": 11.1,
+      "text": "A straight line from the centre is the shortest route."
+    },
+    {
+      "from_s": 11.5,
+      "to_s": 16.2,
+      "text": "Each teal shape is the same circle: a radius of 500 km on the Earth."
+    },
+    {
+      "from_s": 16.6,
+      "to_s": 20.2,
+      "text": "The farther from Hargeisa, the more a shape stretches."
+    },
+    {
+      "from_s": 20.6,
+      "to_s": 26.0,
+      "text": "The edge of the circle is one point: the opposite side of the Earth."
+    }
+  ]
+}

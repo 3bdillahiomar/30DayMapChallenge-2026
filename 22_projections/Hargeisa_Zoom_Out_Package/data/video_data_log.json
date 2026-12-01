@@ -1,0 +1,33 @@
+{
+ "circle_radius_km": 500.0,
+ "circles": 7,
+ "first_distance_km": 2500.0,
+ "step_km": 2500.0,
+ "bearing_start_deg": 20.0,
+ "bearing_turn_deg": 137.5,
+ "points_per_circle": 361,
+ "sphere_radius_m": 6371007.181,
+ "centre": {
+  "name": "Hargeisa",
+  "source": "Natural Earth populated places 5.1.2",
+  "lat": 9.560022,
+  "lon": 44.06531
+ },
+ "rim_km": 20015.109,
+ "largest_stretch_measured": 7.073,
+ "smallest_stretch_measured": 1.026,
+ "inputs": {
+  "land.npz": {
+   "sha256": "11fb2d3846c5167446466372bf7acfde39c2112d8a9566e348a9165354182498"
+  },
+  "cities.csv": {
+   "sha256": "ce61167b30f55d2056e72dfa76d84cf293908909f891fe5cf26cd492d68a7a27"
+  },
+  "projection_log.json": {
+   "sha256": "db6a245b85b660c87f80542746ecc406c90ec17dbdce4c7ecb530f5f21d269a6"
+  },
+  "validation_log.json": {
+   "sha256": "b615887c0e32598b613a6724480e1ced1fcbba3bf51e639b58dce1663e270e0e"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "passed": true,
+ "checks_done": 5,
+ "results": {
+  "1_cities_vs_proj": {
+   "cities": 14,
+   "largest_difference_m": 0.0495
+  },
+  "2_circles_vs_proj": {
+   "circles": 7,
+   "points_each": 361,
+   "largest_difference_m": 0.0
+  },
+  "3_circles_on_the_earth": {
+   "largest_radius_error_m": 0.5748,
+   "largest_centre_distance_error_m": 0.4208
+  },
+  "4_stretch": {
+   "largest_relative_difference_to_c_over_sin_c": 0.00967,
+   "largest_relative_radial_difference": 0.0118,
+   "largest_stretch": 7.073
+  },
+  "5_land": {
+   "vertices": 70708,
+   "farthest_vertex_km": 19703.934,
+   "rim_km": 20015.109
+  }
+ }
+}

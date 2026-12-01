@@ -1,0 +1,39 @@
+{
+  "png": "Djibouti_Figure_Ground_Day10_Prompting_v1.png",
+  "dpi": 300,
+  "pbf_sha256": "479c8adf1c1b7fe0f8b2d45d8f2819e0790d618606363f3b93ea4098829d8102",
+  "counts": {
+    "building_footprints_read": 130281,
+    "buildings_within_8km": 118172,
+    "buildings_in_frame": 129573,
+    "buildings_flagged_port": 1055,
+    "buildings_flagged_port_in_frame": 1055,
+    "industrial_areas": 122,
+    "port_areas_in_all": 45,
+    "port_areas_tagged": 21,
+    "industrial_areas_counted_as_port": 24,
+    "pier_or_quay_or_breakwater_lines": 29,
+    "pier_polygons": 15,
+    "breakwater_polygons": 2,
+    "quay_polygons": 0,
+    "harbour_landuse": 2,
+    "industrial_port": 2,
+    "docks": 0,
+    "cranes": 17,
+    "ferry_terminal_points": 2,
+    "coastline_ways": 23
+  },
+  "frame_m": [
+    16000.0,
+    20000.0
+  ],
+  "m_per_pixel": 4.44,
+  "crs": "EPSG:32638",
+  "sea_share_of_grid": 0.38,
+  "buildings_in_sea_mask_pct": 0.0,
+  "port_rule": {
+    "edge_m": 250.0,
+    "crane_m": 150.0,
+    "link_m": 100.0
+  }
+}

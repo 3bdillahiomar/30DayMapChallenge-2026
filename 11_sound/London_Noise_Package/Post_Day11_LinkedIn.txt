@@ -1,0 +1,13 @@
+Day 11: Senses: Sound 🔊 | #30DayMapChallenge
+
+The hum of London.
+
+Nearly a third of Greater London (31% of its area) sits above 55 decibels of road or rail noise, averaged over a full day and night. About 11% sits above 65.
+
+The map shows one thing: the louder of road and rail noise at every 10 m cell. Nothing else is drawn. The motorways on the outer edge, the corridors running in from the west and the railway lines fanning out from the centre appear on their own.
+
+Three cautions: these are modelled annual averages, not measurements; only road and rail are included (no aircraft, nightlife or building sites), so the white areas are not necessarily quiet; and the files are dated 2018, so newer roads and traffic changes are not in it.
+
+Data: GLA London Datastore, "Noise Pollution in London" (road and rail, Lden). Outline: GLA boundary (contains OS data © Crown copyright and database right).
+
+#30DayMapChallenge #Sound #NoisePollution #London #DataViz

@@ -1,0 +1,30 @@
+area,fao_area_code,m49,ne_adm0_a3,tonnes,flag,flag_description,milk_animals,milk_animals_flag,x_m,y_m,position
+Kenya,114,404,KEN,1098082.31,I,Value imputed by a receiving agency,1679624.0,I,-808515.6,-2137620.6,centroid
+Somalia,201,706,SOM+SOL,999966.74,I,Value imputed by a receiving agency,2509152.0,I,21571.6,-1820790.0,natural earth label point
+Pakistan,165,586,PAK,968000.0,A,Official figure,431000.0,A,2308630.0,1286722.8,centroid
+Mali,133,466,MLI,299181.0,A,Official figure,452161.0,A,-4946159.8,437804.6,centroid
+Ethiopia,238,231,ETH,229857.89,E,Estimated value,277281.0,I,-594415.2,-1253936.9,centroid
+Saudi Arabia,194,682,SAU,136204.44,E,Estimated value,278528.0,E,-34163.9,453461.8,centroid
+Niger,158,562,NER,111170.22,A,Official figure,248312.0,I,-3700397.4,105663.3,centroid
+United Arab Emirates,225,784,ARE,90683.7,E,Estimated value,353139.0,I,944652.6,461493.7,centroid
+Sudan,276,729,SDN,61493.16,I,Value imputed by a receiving agency,1692098.0,I,-1606205.2,-379573.9,centroid
+Chad,39,148,TCD,36598.18,I,Value imputed by a receiving agency,297247.0,I,-2793209.7,-314128.1,centroid
+Mauritania,136,478,MRT,26874.92,I,Value imputed by a receiving agency,110065.0,I,-5459673.3,1005854.5,centroid
+"China, mainland",41,156,CHN,22730.32,I,Value imputed by a receiving agency,124225.0,I,4801327.6,2951608.2,centroid
+Qatar,179,634,QAT,17189.94,I,Value imputed by a receiving agency,29371.0,I,622101.4,602671.8,centroid
+Kazakhstan,108,398,KAZ,16313.4,A,Official figure,90000.0,E,1670806.7,3258091.9,centroid
+Algeria,4,012,DZA,15407.46,I,Value imputed by a receiving agency,102669.0,I,-4009881.7,1475656.5,centroid
+Eritrea,178,232,ERI,12476.63,I,Value imputed by a receiving agency,78341.0,I,-658700.1,-504797.2,centroid
+Morocco,143,504,MAR,9661.1,I,Value imputed by a receiving agency,37548.0,I,-4891957.0,2027134.2,centroid
+India,100,356,IND,7976.41,E,Estimated value,47329.0,E,3448346.8,690741.5,centroid
+Afghanistan,2,004,AFG,6816.62,I,Value imputed by a receiving agency,21644.0,I,1928766.6,1674425.9,centroid
+Turkmenistan,213,795,TKM,6200.75,A,Official figure,125751.0,I,1257538.4,2181977.9,centroid
+Djibouti,72,262,DJI,6141.09,I,Value imputed by a receiving agency,30926.0,I,-265656.9,-914833.7,centroid
+Yemen,249,887,YEM,3352.55,E,Estimated value,123546.0,I,269523.2,-448681.5,centroid
+Libya,124,434,LBY,2245.83,I,Value imputed by a receiving agency,10983.0,I,-2631967.2,1012729.6,centroid
+Tunisia,222,788,TUN,1108.83,I,Value imputed by a receiving agency,3652.0,I,-3201622.8,1972878.8,centroid
+Mongolia,141,496,MNG,826.52,A,Official figure,75568.0,A,4138426.1,4019998.1,centroid
+Senegal,195,686,SEN,416.3,I,Value imputed by a receiving agency,1118.0,I,-6042245.6,469803.0,centroid
+Iraq,103,368,IRQ,397.03,I,Value imputed by a receiving agency,5919.0,E,-115012.9,1443307.5,centroid
+Burkina Faso,233,854,BFA,267.52,E,Estimated value,2533.0,E,-4915448.9,-201902.2,centroid
+Russian Federation,185,643,RUS,28.33,I,Value imputed by a receiving agency,182.0,I,,,not drawn (outside the frame)

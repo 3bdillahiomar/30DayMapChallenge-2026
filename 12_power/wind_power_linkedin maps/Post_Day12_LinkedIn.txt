@@ -1,0 +1,13 @@
+Day 12: Power ⚡ | #30DayMapChallenge
+
+The power in the wind.
+
+41% of the land has a mean wind power density of 300 W/m² or more at 100 m above the ground. The strongest winds are in the north, around the Horn and along the east coast; the south-west has the lowest values.
+
+Meanwhile only 44% of households here use electricity: 66% in urban areas, 17% in rural areas and 0.1% of nomadic households (national survey, 2020).
+
+Cautions: the wind is a modelled long-term average, not measurements, and power density is not what a wind farm would produce. It ignores grid, roads, ownership, security, cost and protected land. The Atlas has a seam at the Equator, and I left it as it is.
+
+Data: Global Wind Atlas v3 (DTU and the World Bank Group); Somali Health and Demographic Survey 2020; GHS-BUILT-S (JRC) as the land mask.
+
+#30DayMapChallenge #Power #WindEnergy #DataViz

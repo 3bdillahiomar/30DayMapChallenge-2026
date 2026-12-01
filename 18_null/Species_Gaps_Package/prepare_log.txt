@@ -1,0 +1,81 @@
+{
+ "frame_squares": 117480,
+ "frame_squares_with_a_record": 45847,
+ "frame_records_from_the_tiles": 14221825,
+ "counted": {
+  "squares": 45055,
+  "area_km2": 4266596.089413332,
+  "recorded_squares": 24323,
+  "blank_squares": 20732,
+  "blank_share_of_squares_pct": 46.0148707135723,
+  "blank_area_km2": 1961209.0924254877,
+  "blank_share_of_area_pct": 45.96659846222188,
+  "records": 11863073,
+  "lake_squares_in_the_units": 1152,
+  "lakes_used": 36
+ },
+ "by_class": {
+  "none": {
+   "squares": 20732,
+   "area_km2": 1961209.0924254877,
+   "records": 0
+  },
+  "1": {
+   "squares": 4339,
+   "area_km2": 410221.1185714324,
+   "records": 4339
+  },
+  "2 to 9": {
+   "squares": 7275,
+   "area_km2": 688688.6580932357,
+   "records": 30826
+  },
+  "10 to 99": {
+   "squares": 7326,
+   "area_km2": 694533.3785939362,
+   "records": 264855
+  },
+  "100 to 999": {
+   "squares": 4006,
+   "area_km2": 380805.4843711845,
+   "records": 1310707
+  },
+  "1,000 or more": {
+   "squares": 1377,
+   "area_km2": 131138.357358056,
+   "records": 10252346
+  }
+ },
+ "largest_blank_patch": {
+  "squares": 7106,
+  "area_km2": 674305.9654684039,
+  "centre_lon": 44.4006220535463,
+  "centre_lat": 5.780138208468196,
+  "west": 39.287109375,
+  "east": 51.15234375,
+  "south": -1.7578125,
+  "north": 11.953125,
+  "units": [
+   "DJI",
+   "ETH",
+   "KEN",
+   "SOL",
+   "SOM"
+  ],
+  "share_of_all_blank_area_pct": 34.38215578709504,
+  "patches": 1605,
+  "patches_over_10000_km2": 17,
+  "area_in_patches_over_10000_km2_pct": 73.48344284923226
+ }
+}
+ERI Eritrea 1336 53.97 13987
+DJI Djibouti 234 35.47 17426
+ETH Ethiopia 11927 50.3 956792
+SOL Somaliland 1792 60.21 19578
+SOM Somalia 4988 68.58 23641
+SDS South Sudan 6643 76.64 31547
+KEN Kenya 6036 27.29 5382845
+UGA Uganda 2172 6.58 2199024
+RWA Rwanda 257 0.39 446098
+BDI Burundi 263 0.76 88759
+TZA Tanzania 9407 27.05 2683376

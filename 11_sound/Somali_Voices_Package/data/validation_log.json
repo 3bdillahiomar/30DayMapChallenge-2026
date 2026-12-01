@@ -1,0 +1,11 @@
+{
+ "people_with_birthplace": 62,
+ "people_mapped": 36,
+ "sound": 19,
+ "poet_only": 17,
+ "per_town_equal": true,
+ "totals_equal": true,
+ "not_mapped_total": 26,
+ "not_mapped_in_json": 26,
+ "mapped_names_unique": true
+}

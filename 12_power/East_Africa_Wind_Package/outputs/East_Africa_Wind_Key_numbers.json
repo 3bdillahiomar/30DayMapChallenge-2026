@@ -1,0 +1,55 @@
+{
+  "region_land_km2": 4249378.0,
+  "region_land_km2_without_wind_value": 4367.5,
+  "region": {
+    "land_km2_with_wind_value": 4245010.5,
+    "median_w_m2": 99.5,
+    "p10_w_m2": 29.8,
+    "p90_w_m2": 311.6,
+    "mean_w_m2": 149.3,
+    "class_shares_pct": [
+      50.19,
+      27.72,
+      11.35,
+      4.39,
+      3.55,
+      1.61,
+      1.19
+    ],
+    "share_at_or_above_300_pct": 10.75
+  },
+  "classes": [
+    "under 100",
+    "100 to 200",
+    "200 to 300",
+    "300 to 400",
+    "400 to 600",
+    "600 to 800",
+    "800 and over"
+  ],
+  "boundaries_not_plain_international": [
+    "Disputed (please verify): SDS-ETH",
+    "Disputed (please verify): SDS-KEN",
+    "Disputed (please verify): SDS-SDN",
+    "Disputed (please verify): SOL-SOM",
+    "Disputed (please verify): TZA-MWI",
+    "Indefinite (please verify): SOM-ETH"
+  ],
+  "km_per_inch": 308.75,
+  "projection": "+proj=laea +lat_0=3 +lon_0=37.5 +datum=WGS84 +units=m",
+  "grid": {
+    "x_m": [
+      -1622000.0,
+      2083000.0
+    ],
+    "y_m": [
+      -1725000.0,
+      1755000.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      7410,
+      6960
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+file: Hargeisa_Connect_Day04_Clusters.mp4 (1397580 bytes)
+ffmpeg: 9.0
+stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 655 kb/s, 15 fps, 15 tbr, 15360 tbn (default)
+frames counted: 255; duration 17.00 s
+last decoded frame vs the frame the script drew: mean absolute difference 2.14, 99.9th percentile 29, maximum 75 (of 255)
+
+PASS  codec is H.264
+PASS  pixel format is yuv420p
+PASS  size is 1080x1350
+PASS  15 frames per second
+PASS  255 frames
+PASS  duration 17.00 s
+PASS  last decoded frame close to the drawn frame (mean difference under 5 of 255)

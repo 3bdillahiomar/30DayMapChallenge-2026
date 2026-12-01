@@ -1,0 +1,128 @@
+{
+  "reaches_drawn": 23065,
+  "both": {
+    "catchment_km2": 513009.8,
+    "reaches": 23065,
+    "by_unit": {
+      "Ethiopia": {
+        "reaches": 15486,
+        "catchment_km2": 335759.9,
+        "share_pct": 65.45,
+        "river_km": 76248.1
+      },
+      "Somalia": {
+        "reaches": 7132,
+        "catchment_km2": 167203.1,
+        "share_pct": 32.59,
+        "river_km": 40944.3
+      },
+      "Kenya": {
+        "reaches": 447,
+        "catchment_km2": 10046.8,
+        "share_pct": 1.96,
+        "river_km": 2493.2
+      }
+    }
+  },
+  "juba": {
+    "catchment_km2": 214759.0,
+    "reaches": 9883,
+    "by_unit": {
+      "Ethiopia": {
+        "reaches": 6788,
+        "catchment_km2": 146030.5,
+        "share_pct": 68.0,
+        "river_km": 33413.0
+      },
+      "Somalia": {
+        "reaches": 2648,
+        "catchment_km2": 58681.8,
+        "share_pct": 27.32,
+        "river_km": 13498.8
+      },
+      "Kenya": {
+        "reaches": 447,
+        "catchment_km2": 10046.8,
+        "share_pct": 4.68,
+        "river_km": 2493.2
+      }
+    }
+  },
+  "shabelle": {
+    "catchment_km2": 298250.7,
+    "reaches": 13182,
+    "by_unit": {
+      "Ethiopia": {
+        "reaches": 8698,
+        "catchment_km2": 189729.4,
+        "share_pct": 63.61,
+        "river_km": 42835.1
+      },
+      "Somalia": {
+        "reaches": 4484,
+        "catchment_km2": 108521.3,
+        "share_pct": 36.39,
+        "river_km": 27445.5
+      }
+    }
+  },
+  "juba_main_stem": {
+    "main_stem_reaches": 365,
+    "main_stem_km": 1555.5,
+    "source_xy_m": [
+      -376329.4,
+      254388.9
+    ],
+    "upstream_km2_at_the_first_main_stem_reach_in_Somalia": 142946.5,
+    "upstream_km2_at_the_foot": 214441.4,
+    "modelled_discharge_m3_s_there_and_at_the_foot": [
+      386.107,
+      316.382
+    ],
+    "units_along_the_main_stem": [
+      "Ethiopia",
+      "Somalia"
+    ]
+  },
+  "shabelle_main_stem": {
+    "main_stem_reaches": 522,
+    "main_stem_km": 2041.9,
+    "source_xy_m": [
+      -405108.5,
+      287270.9
+    ],
+    "upstream_km2_at_the_first_main_stem_reach_in_Somalia": 191733.7,
+    "upstream_km2_at_the_foot": 298252.8,
+    "modelled_discharge_m3_s_there_and_at_the_foot": [
+      219.388,
+      71.232
+    ],
+    "units_along_the_main_stem": [
+      "Ethiopia",
+      "Somalia"
+    ]
+  },
+  "width_classes_upstream_km2": [
+    100,
+    1000,
+    10000,
+    50000
+  ],
+  "km_per_inch": 109.62,
+  "projection": "+proj=laea +lat_0=4.5 +lon_0=42.5 +datum=WGS84 +units=m",
+  "grid": {
+    "x_m": [
+      -603000.0,
+      712500.0
+    ],
+    "y_m": [
+      -601000.0,
+      634500.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      2631,
+      2471
+    ]
+  }
+}

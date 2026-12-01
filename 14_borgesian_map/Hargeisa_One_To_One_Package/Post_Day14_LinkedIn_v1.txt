@@ -1,0 +1,11 @@
+Day 14: Borgesian map 🔍 | #30DayMapChallenge
+
+Hargeisa down to one to one.
+
+Borges imagined a map as large as the land it showed. So here is one spot in Hargeisa, seven times, each view ten times closer than the last. The city becomes a neighbourhood, then a few buildings, then a single corner. At 1:1 that corner is the same size on the page as on the ground, if you print the page 30 cm wide.
+
+The closer the map gets, the less it has to say. The data runs out long before the ground does.
+
+Data: Google Open Buildings.
+
+#30DayMapChallenge #BorgesianMap #Hargeisa #DataViz

@@ -1,0 +1,45 @@
+{
+ "spot_same_by_separate_code": true,
+ "coordinates_tested": 1049217,
+ "coordinates_not_a_whole_number_of_decimetres": 0,
+ "true_size": {
+  "1:1,000,000": {
+   "ground_width_m": 88900.0,
+   "ground_per_cm_of_page_m": 10000.0
+  },
+  "1:100,000": {
+   "ground_width_m": 8890.0,
+   "ground_per_cm_of_page_m": 1000.0
+  },
+  "1:10,000": {
+   "ground_width_m": 889.0,
+   "ground_per_cm_of_page_m": 100.0
+  },
+  "1:1,000": {
+   "ground_width_m": 88.9,
+   "ground_per_cm_of_page_m": 10.0
+  },
+  "1:100": {
+   "ground_width_m": 8.89,
+   "ground_per_cm_of_page_m": 1.0
+  },
+  "1:10": {
+   "ground_width_m": 0.889,
+   "ground_per_cm_of_page_m": 0.1
+  },
+  "1:1": {
+   "ground_width_m": 0.2819,
+   "ground_per_cm_of_page_m": 0.01
+  }
+ },
+ "outlines_reaching_into_the_view_exact_test": {
+  "1:100": 3,
+  "1:10": 2,
+  "1:1": 1
+ },
+ "outlines_by_bounding_box_as_drawn": {
+  "1:100": 3,
+  "1:10": 2,
+  "1:1": 1
+ }
+}

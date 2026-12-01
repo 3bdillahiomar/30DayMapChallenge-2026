@@ -1,0 +1,15 @@
+Day 29: Raster 🛰️ | #30DayMapChallenge
+
+How green the land was after the rains.
+
+One satellite picture turned into one number per pixel: greenness (NDVI), measured by the Sentinel-2 satellites on 10 June 2026. The map covers 110 km by 110 km between Borama and Hargeisa, 13 million pixels of 30 m.
+
+On that day 19% of the land was clearly green (NDVI of 0.3 or more). On 11 January, in the dry season, it was 1%. The same ground, five months apart.
+
+The green follows the river beds and thickens to the south-west. Within 15 km of Tog Wajaale 24% was green; within 15 km of Hargeisa, 5%.
+
+Caution: 0.3 is a rule of thumb, not a law, and one clear day is not a season.
+
+Data: contains modified Copernicus Sentinel data 2026. Towns: © OpenStreetMap contributors.
+
+#30DayMapChallenge #Raster #Sentinel2 #NDVI #Hargeisa

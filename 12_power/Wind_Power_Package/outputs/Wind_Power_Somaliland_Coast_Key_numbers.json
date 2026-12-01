@@ -1,0 +1,17 @@
+{
+  "window_km": [
+    350.0,
+    308.0
+  ],
+  "cell_m": 250.0,
+  "land_km2_in_window": 60467.6,
+  "land_cells_without_wind_value": 628,
+  "power_density_land_in_window_w_m2": {
+    "min": 26.3,
+    "median": 338.5,
+    "p90": 818.9,
+    "max": 5841.5
+  },
+  "km_per_inch": 29.91,
+  "projection": "+proj=laea +lat_0=6 +lon_0=47 +datum=WGS84 +units=m"
+}

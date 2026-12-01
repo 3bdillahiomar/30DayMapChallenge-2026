@@ -1,0 +1,68 @@
+{
+ "inputs_sha256": {
+  "bikes.json": "bc28faf950c729cdeb184cf8a189717a353b91bc6a527695b5b0e165cb4f9d5e",
+  "London_GLA_Boundary.shp": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+  "London_GLA_Boundary.shx": "40986fff03e794c0dd6c6b6e82a5b821ee354b114bd99bf896320d1a67b2e676",
+  "London_GLA_Boundary.dbf": "9face085fbb13de0acd8a052004846a42444555a9f39b120508a3306cf7730a0",
+  "London_GLA_Boundary.prj": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89"
+ },
+ "osm_base_timestamp": "2026-11-07T18:13:08Z",
+ "bike_rental_elements_all_schemes": 1341,
+ "network_used": "tfl_cycle_hire",
+ "docking_stations": 805,
+ "as_nodes": 783,
+ "as_ways_placed_at_their_centre": 22,
+ "outside_the_outline": 0,
+ "other_elements_left_out": {
+  "untagged": 406,
+  "Beryl - Watford": 59,
+  "Beryl": 22,
+  "Brompton Bike Hire": 21,
+  "Lime": 5,
+  "Beryl;Freebike": 4,
+  "Brompton": 4,
+  "Brompton Dock": 2,
+  "Mobike": 2,
+  "Lime Micromobility": 2,
+  "Swapfiets": 1,
+  "City of London": 1,
+  "Donkey Republic": 1,
+  "Hackney": 1,
+  "Go Stratford": 1,
+  "Transport for London": 1,
+  "Beryl - London Cargo Bike": 1,
+  "Lime Bikes": 1,
+  "TfL": 1
+ },
+ "outline_area_km2_on_the_grid": 1594.8,
+ "walk_m": 800.0,
+ "share_of_outline_area_within_m": {
+  "300": 6.18,
+  "500": 7.64,
+  "800": 8.97,
+  "1000": 9.75,
+  "2000": 13.53,
+  "5000": 26.47
+ },
+ "centre_of_docks_e_n_m": [
+  529935,
+  180540
+ ],
+ "radius_from_centre_km": {
+  "p50": 3.66,
+  "p90": 7.02,
+  "p95": 7.74,
+  "max": 9.36
+ },
+ "share_of_docks_within_5km_of_centre_pct": 70.4,
+ "outline_farthest_vertex_from_centre_km": 32.3,
+ "capacity_tag": {
+  "stations_with_capacity": 689,
+  "of": 805,
+  "sum": 17306,
+  "min": 4,
+  "median": 24,
+  "max": 64
+ },
+ "stations_sharing_a_10_m_position": 1
+}

@@ -1,0 +1,58 @@
+{
+ "checked_at_utc": "2026-11-18T09:20:02Z",
+ "fetched": [
+  "2026-11-18T09:14:29Z",
+  "2026-11-18T09:15:14Z"
+ ],
+ "1_calendar_years": {
+  "years": 53,
+  "sum_of_service_counts": 3152,
+  "events_in_table": 3152,
+  "mismatches": [],
+  "equal": true
+ },
+ "2_magnitude_thresholds": {
+  "at_or_above": {
+   "5.0": {
+    "service": 910,
+    "table": 910
+   },
+   "5.5": {
+    "service": 197,
+    "table": 197
+   },
+   "6.0": {
+    "service": 44,
+    "table": 44
+   },
+   "6.5": {
+    "service": 12,
+    "table": 12
+   }
+  },
+  "equal": true
+ },
+ "3_frame_box": {
+  "service": 2425,
+  "table": 2425,
+  "equal": true
+ },
+ "4_spot_check": {
+  "events_checked": 40,
+  "seed": 20,
+  "differences": [],
+  "equal": true
+ },
+ "5_hexagons_and_frame": {
+  "counts_add_up_to_all_events": true,
+  "independent_assignment_identical": true,
+  "cells_in_the_frame_by_centre": 1825,
+  "frame_area_over_cell_area": 1824.5,
+  "cells_within_1_percent": true,
+  "area_of_the_box_on_the_ellipsoid_km2": 11850210,
+  "area_of_the_projected_frame_km2": 11850208,
+  "frame_area_equal": true,
+  "equal": true
+ },
+ "passed": true
+}

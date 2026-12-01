@@ -1,0 +1,333 @@
+{
+ "tiles": {
+  "zoom": 5,
+  "columns": [
+   36,
+   41
+  ],
+  "rows": [
+   12,
+   18
+  ],
+  "tiles": 42,
+  "squares_with_a_record_in_the_tiles": 63896,
+  "sum_of_counts_in_the_tiles": 17855169,
+  "square_side_degrees": 0.087890625,
+  "requested_at_utc": "2026-11-19T16:50:49Z"
+ },
+ "frame_lon_lat": [
+  23.0,
+  -12.5,
+  52.0,
+  18.8
+ ],
+ "frame_squares": 117480,
+ "frame_squares_with_a_record": 45847,
+ "frame_records_from_the_tiles": 14221825,
+ "search_api_frame": {
+  "with_coordinate": 14363085,
+  "present_no_geospatial_issue": 14228257,
+  "kingdom_facet": [
+   {
+    "field": "KINGDOM_KEY",
+    "counts": [
+     {
+      "name": "1",
+      "count": 12415921
+     },
+     {
+      "name": "6",
+      "count": 1233831
+     },
+     {
+      "name": "5",
+      "count": 213691
+     },
+     {
+      "name": "3",
+      "count": 140270
+     },
+     {
+      "name": "4",
+      "count": 86998
+     },
+     {
+      "name": "7",
+      "count": 10162
+     },
+     {
+      "name": "8",
+      "count": 2113
+     },
+     {
+      "name": "2",
+      "count": 1437
+     },
+     {
+      "name": "0",
+      "count": 378
+     }
+    ]
+   }
+  ],
+  "basis_facet": [
+   {
+    "field": "BASIS_OF_RECORD",
+    "counts": [
+     {
+      "name": "HUMAN_OBSERVATION",
+      "count": 10828121
+     },
+     {
+      "name": "PRESERVED_SPECIMEN",
+      "count": 2052417
+     },
+     {
+      "name": "MATERIAL_SAMPLE",
+      "count": 676855
+     },
+     {
+      "name": "MACHINE_OBSERVATION",
+      "count": 394120
+     },
+     {
+      "name": "OCCURRENCE",
+      "count": 178791
+     },
+     {
+      "name": "LIVING_SPECIMEN",
+      "count": 55821
+     },
+     {
+      "name": "MATERIAL_CITATION",
+      "count": 29898
+     },
+     {
+      "name": "FOSSIL_SPECIMEN",
+      "count": 7664
+     },
+     {
+      "name": "OBSERVATION",
+      "count": 4570
+     }
+    ]
+   }
+  ]
+ },
+ "counted": {
+  "squares": 45055,
+  "area_km2": 4266596.089413332,
+  "recorded_squares": 24323,
+  "blank_squares": 20732,
+  "blank_share_of_squares_pct": 46.0148707135723,
+  "blank_area_km2": 1961209.0924254877,
+  "blank_share_of_area_pct": 45.96659846222188,
+  "records": 11863073,
+  "lake_squares_in_the_units": 1152,
+  "lakes_used": 36
+ },
+ "by_class": {
+  "none": {
+   "squares": 20732,
+   "area_km2": 1961209.0924254877,
+   "records": 0
+  },
+  "1": {
+   "squares": 4339,
+   "area_km2": 410221.1185714324,
+   "records": 4339
+  },
+  "2 to 9": {
+   "squares": 7275,
+   "area_km2": 688688.6580932357,
+   "records": 30826
+  },
+  "10 to 99": {
+   "squares": 7326,
+   "area_km2": 694533.3785939362,
+   "records": 264855
+  },
+  "100 to 999": {
+   "squares": 4006,
+   "area_km2": 380805.4843711845,
+   "records": 1310707
+  },
+  "1,000 or more": {
+   "squares": 1377,
+   "area_km2": 131138.357358056,
+   "records": 10252346
+  }
+ },
+ "units": [
+  {
+   "code": "ERI",
+   "unit": "Eritrea",
+   "squares": 1336,
+   "recorded": 615,
+   "blank": 721,
+   "blank_share_pct": 53.97,
+   "area_km2": 123020.0,
+   "blank_area_km2": 66429.0,
+   "records": 13987,
+   "records_per_1000_km2": 113.7
+  },
+  {
+   "code": "DJI",
+   "unit": "Djibouti",
+   "squares": 234,
+   "recorded": 151,
+   "blank": 83,
+   "blank_share_pct": 35.47,
+   "area_km2": 21881.0,
+   "blank_area_km2": 7757.0,
+   "records": 17426,
+   "records_per_1000_km2": 796.4
+  },
+  {
+   "code": "ETH",
+   "unit": "Ethiopia",
+   "squares": 11927,
+   "recorded": 5928,
+   "blank": 5999,
+   "blank_share_pct": 50.3,
+   "area_km2": 1125064.0,
+   "blank_area_km2": 566275.0,
+   "records": 956792,
+   "records_per_1000_km2": 850.4
+  },
+  {
+   "code": "SOL",
+   "unit": "Somaliland",
+   "squares": 1792,
+   "recorded": 713,
+   "blank": 1079,
+   "blank_share_pct": 60.21,
+   "area_km2": 168679.0,
+   "blank_area_km2": 101577.0,
+   "records": 19578,
+   "records_per_1000_km2": 116.1
+  },
+  {
+   "code": "SOM",
+   "unit": "Somalia",
+   "squares": 4988,
+   "recorded": 1567,
+   "blank": 3421,
+   "blank_share_pct": 68.58,
+   "area_km2": 474048.0,
+   "blank_area_km2": 325141.0,
+   "records": 23641,
+   "records_per_1000_km2": 49.9
+  },
+  {
+   "code": "SDS",
+   "unit": "South Sudan",
+   "squares": 6643,
+   "recorded": 1552,
+   "blank": 5091,
+   "blank_share_pct": 76.64,
+   "area_km2": 629032.0,
+   "blank_area_km2": 482082.0,
+   "records": 31547,
+   "records_per_1000_km2": 50.2
+  },
+  {
+   "code": "KEN",
+   "unit": "Kenya",
+   "squares": 6036,
+   "recorded": 4389,
+   "blank": 1647,
+   "blank_share_pct": 27.29,
+   "area_km2": 576055.0,
+   "blank_area_km2": 157158.0,
+   "records": 5382845,
+   "records_per_1000_km2": 9344.3
+  },
+  {
+   "code": "UGA",
+   "unit": "Uganda",
+   "squares": 2172,
+   "recorded": 2029,
+   "blank": 143,
+   "blank_share_pct": 6.58,
+   "area_km2": 207322.0,
+   "blank_area_km2": 13644.0,
+   "records": 2199024,
+   "records_per_1000_km2": 10606.8
+  },
+  {
+   "code": "RWA",
+   "unit": "Rwanda",
+   "squares": 257,
+   "recorded": 256,
+   "blank": 1,
+   "blank_share_pct": 0.39,
+   "area_km2": 24531.0,
+   "blank_area_km2": 95.0,
+   "records": 446098,
+   "records_per_1000_km2": 18185.0
+  },
+  {
+   "code": "BDI",
+   "unit": "Burundi",
+   "squares": 263,
+   "recorded": 261,
+   "blank": 2,
+   "blank_share_pct": 0.76,
+   "area_km2": 25077.0,
+   "blank_area_km2": 191.0,
+   "records": 88759,
+   "records_per_1000_km2": 3539.5
+  },
+  {
+   "code": "TZA",
+   "unit": "Tanzania",
+   "squares": 9407,
+   "recorded": 6862,
+   "blank": 2545,
+   "blank_share_pct": 27.05,
+   "area_km2": 891887.0,
+   "blank_area_km2": 240859.0,
+   "records": 2683376,
+   "records_per_1000_km2": 3008.7
+  }
+ ],
+ "largest_blank_patch": {
+  "squares": 7106,
+  "area_km2": 674305.9654684039,
+  "centre_lon": 44.4006220535463,
+  "centre_lat": 5.780138208468196,
+  "west": 39.287109375,
+  "east": 51.15234375,
+  "south": -1.7578125,
+  "north": 11.953125,
+  "units": [
+   "DJI",
+   "ETH",
+   "KEN",
+   "SOL",
+   "SOM"
+  ],
+  "share_of_all_blank_area_pct": 34.38215578709504,
+  "patches": 1605,
+  "patches_over_10000_km2": 17,
+  "area_in_patches_over_10000_km2_pct": 73.48344284923226
+ },
+ "projection": {
+  "name": "equirectangular, true scale at 3 N",
+  "radius_km": 6371.0,
+  "lon0": 37.5,
+  "lat0": 3.0
+ },
+ "records_in_squares_not_counted_in_the_frame": 2358752,
+ "boundary_line_classes_in_the_box": {
+  "Disputed (please verify)": 9,
+  "Indefinite (please verify)": 1,
+  "International boundary (verify)": 50
+ },
+ "land_rings": 55,
+ "unit_rings": 20,
+ "coast_lines": 32,
+ "lakes": 60,
+ "boundary_lines": 739
+}

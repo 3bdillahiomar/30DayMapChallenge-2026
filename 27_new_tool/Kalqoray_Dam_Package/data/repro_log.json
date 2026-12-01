@@ -1,0 +1,24 @@
+{
+ "prepare_water_twice": {
+  "files_compared": 4,
+  "identical": true,
+  "water_timeseries.csv": "f1d87537ab62c872110e246ca7d331281027dc350ffe46c71d2c2bae5b738727",
+  "film_dates.csv": "fdc3e3f0a3b89b0e06495ee1e9c2e80f2822f167a760a506db7068eaa214c308",
+  "water_frequency.npy": "b3a41584feee0e9f6a6f1c7a3840f3907afaff9cdda6c7e2aeb9e21d6c58eae7",
+  "prepare_log.json": "7300338d948d246e2b763d7fac2e388e2bdf1d4adfc86edce916589036f8d405"
+ },
+ "pictures_drawn_again": {
+  "pictures": [
+   1,
+   27,
+   144,
+   165,
+   289
+  ],
+  "identical": true
+ },
+ "mp4_encoded_again": {
+  "identical": true,
+  "mp4_sha256": "0d1ed9ca7843d5bfe628fbcd34f03fc5d2dadcbc493deb6cfdc7ff22a02b7cd1"
+ }
+}

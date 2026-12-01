@@ -1,0 +1,14 @@
+code,unit,sites,sites_listened_1_year_or_more,sites_under_1_year,station_years,listed_as_operating,first_year,median_km_to_nearest_site_ever_listed,median_km_to_nearest_site_listed_as_operating,share_of_area_over_300_km_from_a_site_listed_as_operating_pct
+ETH,Ethiopia,474,261,213,648.09,8,1994,46.2,305.9,51.4
+TZA,Tanzania,241,173,68,385.94,7,1994,52.4,180.0,12.6
+KEN,Kenya,1469,61,1408,235.71,8,1995,71.2,181.8,26.0
+UGA,Uganda,97,75,22,186.52,2,1999,34.9,153.8,10.6
+RWA,Rwanda,31,21,10,99.79,6,2008,22.1,45.1,0.0
+DJI,Djibouti,34,24,10,70.97,1,1985,23.1,72.5,0.0
+ERI,Eritrea,15,13,2,16.25,0,2011,101.5,504.9,88.6
+BDI,Burundi,1,1,0,13.56,1,2013,56.1,72.8,0.0
+SOL,Somaliland,0,0,0,0.0,0,,289.2,460.4,77.5
+SOM,Somalia,0,0,0,0.0,0,,380.0,761.1,100.0
+SDS,South Sudan,0,0,0,0.0,0,,325.0,696.0,93.3
+(other),other countries in the frame,182,88,94,406.89,30,,,,
+sea,at sea,1,0,1,0.03,0,,,,

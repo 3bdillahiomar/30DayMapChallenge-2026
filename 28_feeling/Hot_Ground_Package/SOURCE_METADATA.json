@@ -1,0 +1,927 @@
+{
+  "built_on": "2026-11-27",
+  "challenge": "#30DayMapChallenge 2026, Day 28: Feeling",
+  "title": "How hot the ground gets in East Africa",
+  "version": "v1 (a second Day 28 map; the first, the felt-earthquake map, is in ../Felt_Quakes_Package/)",
+  "request": "the user asked to change Day 28, chose the idea \"how hot the ground gets: the land surface temperature measured by satellite\" from a short list, and asked for an East Africa map",
+  "what_it_is": "The land surface temperature in each cell's hottest month of 2025 (the highest of twelve monthly means of clear-sky afternoon passes of NASA's Aqua satellite; cells of 0.05 degree), 23 to 52 E, 12.5 S to 18.8 N. Median over the land 43.5 C; 23.61 per cent of the land at 50 C or more; hottest cell 63.3 C. NASA's second product for the same instrument reads 4.8 C higher at the median.",
+  "sources": {
+    "nasa_gibs_map_layer": {
+      "layer": "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day",
+      "product": "MYD11C3 (MODIS/Aqua Land Surface Temperature/Emissivity Monthly L3 Global 0.05Deg CMG), versions 006 and 061 named by the service",
+      "service": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi (WMS 1.1.1, image/png, one picture pixel for one pixel of the \"2km\" grid)",
+      "grid": {
+        "layer": "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day",
+        "degrees_per_pixel": 0.017578125,
+        "box_west_south_east_north": [
+          22.9921875,
+          -12.515625,
+          52.013671875,
+          18.80859375
+        ],
+        "width": 1651,
+        "height": 1782,
+        "first_column": 11548,
+        "first_row": 4050,
+        "frame": [
+          23.0,
+          -12.5,
+          52.0,
+          18.8
+        ]
+      },
+      "fetched": "2026-11-27",
+      "files": {
+        "colormap.xml": {
+          "bytes": "49231",
+          "sha256": "b90c74d706d7e353ae8dad503b4aa2326f6abaa4dc32e82a99b98ca844a23912",
+          "source": "https://gibs.earthdata.nasa.gov/colormaps/v1.3/MODIS_Land_Surface_Temp.xml",
+          "checked_utc": "2026-11-27T20:28:04Z"
+        },
+        "layer.json": {
+          "bytes": "783",
+          "sha256": "cf63f2d3a1d9abe5947d7015423544b0186a53f088ce7446d9a8bcdb8ed6329c",
+          "source": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day.json",
+          "checked_utc": "2026-11-27T20:28:07Z"
+        },
+        "lst_2025-01.png": {
+          "bytes": "339789",
+          "sha256": "e164dc0383e77daf5e28d9565fb4e31e0531d925fda335b9220a0e5018de2f83",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-01-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:10Z"
+        },
+        "lst_2025-02.png": {
+          "bytes": "339488",
+          "sha256": "9b7b29b26f42a80d0336678d164cbd3430f94cd78711e6982b987614fae568f2",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-02-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:15Z"
+        },
+        "lst_2025-03.png": {
+          "bytes": "342428",
+          "sha256": "621da070743a3a3ed7496b9ba63d2b8386b1b43d3ac295dba16e38db2a62b680",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-03-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:19Z"
+        },
+        "lst_2025-04.png": {
+          "bytes": "340864",
+          "sha256": "e6dd5e4089f85167ab9f78472aab87ca2683f566231db7726b60fc59eb187894",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-04-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:21Z"
+        },
+        "lst_2025-05.png": {
+          "bytes": "337127",
+          "sha256": "739596c915c0a2886cb6ed9dd7fe25be1383e15f329e9da4b78f33fbe68fee0d",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-05-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:25Z"
+        },
+        "lst_2025-06.png": {
+          "bytes": "337715",
+          "sha256": "93790c248caa36a73178dd0f5e3792046062018a6d90ed12e4a5e5c5d1e49b45",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-06-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:28Z"
+        },
+        "lst_2025-07.png": {
+          "bytes": "337589",
+          "sha256": "05e00cbaaefdffd71bda3dfff064cc4c634109d3338a1ba1ae0b96e6387c00bd",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-07-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:33Z"
+        },
+        "lst_2025-08.png": {
+          "bytes": "344301",
+          "sha256": "d3b7c0ae6fd6090602dc198034a392268b339f7584be50973a8dc4a286d49d92",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-08-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:36Z"
+        },
+        "lst_2025-09.png": {
+          "bytes": "345662",
+          "sha256": "1dabc5f9e06054cfb3d34122d156e0a485944252b9daecaf4812cf93a6b6761e",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-09-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:39Z"
+        },
+        "lst_2025-10.png": {
+          "bytes": "341498",
+          "sha256": "8b3dd0a8367bea2f789b209d95ccf56528de265c82a41d15480a307ff8a0f239",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-10-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:43Z"
+        },
+        "lst_2025-11.png": {
+          "bytes": "334346",
+          "sha256": "5f2bdf125c2bbeb3dc48f651b8fbca0007ebb2df8cadf71169441bdae540c363",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-11-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:46Z"
+        },
+        "lst_2025-12.png": {
+          "bytes": "336814",
+          "sha256": "1e65a8335f614f01d54518472cb2a33e0c5aa087dba6cf827355d65602719ecf",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-12-01&STYLES=",
+          "checked_utc": "2026-11-27T20:28:50Z"
+        }
+      },
+      "acknowledgment": "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).",
+      "client_name": "personal-map-script/1.0, no login"
+    },
+    "nasa_gibs_comparison_layer": {
+      "layer": "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES",
+      "product": "MYD21C3 V061",
+      "use": "validation check 4 only",
+      "files": {
+        "layer.json": {
+          "bytes": "544",
+          "sha256": "ed69533eefa4a71575810038044d1cc0d0b1d79ad92821c7e8da32a3978405ec",
+          "source": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES.json",
+          "checked_utc": "2026-11-27T20:41:45Z"
+        },
+        "tes_2025-01.png": {
+          "bytes": "352178",
+          "sha256": "a2d3caff8541a90b6ca6b9177b400fa81ae7304962999f12cdcab98ae169738e",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-01-01&STYLES=",
+          "checked_utc": "2026-11-27T20:41:49Z"
+        },
+        "tes_2025-02.png": {
+          "bytes": "354788",
+          "sha256": "86baeaafdc4ee69755998fc910bb4e29ef036fa1281d683ae90332c2444c7b03",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-02-01&STYLES=",
+          "checked_utc": "2026-11-27T20:41:55Z"
+        },
+        "tes_2025-03.png": {
+          "bytes": "361624",
+          "sha256": "fcf120858b63b3df16b721608815342948f81b1c03d10375ecc53717c92bc5e0",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-03-01&STYLES=",
+          "checked_utc": "2026-11-27T20:41:58Z"
+        },
+        "tes_2025-04.png": {
+          "bytes": "365615",
+          "sha256": "5fa86ba016de8a20cecaf6baaea5dde496da6ea7b68db67ef754c9bf3a773022",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-04-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:02Z"
+        },
+        "tes_2025-05.png": {
+          "bytes": "352305",
+          "sha256": "71bfe5f939b3a22be88e89690521e441661c7d6555c3264c9eaa45f8773bf68d",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-05-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:05Z"
+        },
+        "tes_2025-06.png": {
+          "bytes": "350055",
+          "sha256": "f15cbe79a69d6b2b69799fcecf7f3d3e3467011d17c1fec5b3f903760e362bb1",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-06-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:09Z"
+        },
+        "tes_2025-07.png": {
+          "bytes": "357608",
+          "sha256": "f35f2b4fd9b932fd18339e85ef365fc03dca7147a6511d127cd10e9f79db7774",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-07-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:13Z"
+        },
+        "tes_2025-08.png": {
+          "bytes": "373552",
+          "sha256": "6f545a857bb0ba815f80de482c20e4982c74e0accc2d6d88d16ab268f53a5b39",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-08-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:16Z"
+        },
+        "tes_2025-09.png": {
+          "bytes": "358357",
+          "sha256": "9b15dab855d001d4e1749a99d9d4fd474369ec87f6b4301e0a30f684d3f352fa",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-09-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:20Z"
+        },
+        "tes_2025-10.png": {
+          "bytes": "358843",
+          "sha256": "db8f622f04b5e50bbfd5b41f6e467e0a2a0135d631a3d9d66579eda9251d0019",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-10-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:23Z"
+        },
+        "tes_2025-11.png": {
+          "bytes": "346968",
+          "sha256": "3e6933bd58e301df1cd095fae0b50717015d0c37e57fa37c81270064abaa8462",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-11-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:27Z"
+        },
+        "tes_2025-12.png": {
+          "bytes": "354890",
+          "sha256": "cfe55a6a6e506a6c1113e07666e2817f430f5f0cf179abb8b4bf777120bfd641",
+          "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&SRS=EPSG:4326&BBOX=22.9921875,-12.515625,52.013671875,18.80859375&WIDTH=1651&HEIGHT=1782&FORMAT=image/png&TIME=2025-12-01&STYLES=",
+          "checked_utc": "2026-11-27T20:42:30Z"
+        }
+      }
+    },
+    "tiles_for_check_2": {
+      "folder": "downloads/gibs_tiles_check",
+      "files": 60
+    },
+    "map_geometry": {
+      "file": "inputs/geometry.npz",
+      "sha256": "4e1f98362d5d743630cfed3db30c2d9e86b09024d03ffbae2f0d4a5d693a8497",
+      "bytes": 412447,
+      "origin": "../../24_network/Seismic_Network_East_Africa_Package/data/geometry.npz (Natural Earth 1:10m countries, boundary lines, lakes; public domain)"
+    }
+  },
+  "results": {
+    "year": 2025,
+    "colour_steps": {
+      "n": 251,
+      "step_K": 0.6,
+      "from_K": 200.0,
+      "to_K": 350.0
+    },
+    "frame": {
+      "pixels_in_frame": 2938650,
+      "pixels_kept_9_months_or_more": 2163902,
+      "lake_pixels_left_out": 41716,
+      "lake_area_km2_left_out": 158519.0,
+      "pixels_with_a_value_in_some_month_but_fewer_than_9": 225,
+      "pixels_with_all_12_months": 2197621,
+      "land_area_km2_kept": 8142237.0
+    },
+    "hottest_month_c": {
+      "median": 43.5,
+      "p05": 29.8,
+      "p25": 36.3,
+      "p75": 49.5,
+      "p95": 56.2,
+      "min": 11.8,
+      "max": 63.3,
+      "share_of_land_pct": {
+        "30_or_more": 94.99,
+        "40_or_more": 60.51,
+        "45_or_more": 44.17,
+        "50_or_more": 23.61,
+        "55_or_more": 6.56,
+        "60_or_more": 0.27
+      }
+    },
+    "hottest_month_which": {
+      "1": 0.71,
+      "2": 28.63,
+      "3": 22.78,
+      "4": 9.49,
+      "5": 4.06,
+      "6": 10.09,
+      "7": 3.51,
+      "8": 2.84,
+      "9": 8.64,
+      "10": 6.2,
+      "11": 1.94,
+      "12": 1.09
+    },
+    "hottest_pixel": {
+      "c": 63.3,
+      "lat": 13.14,
+      "lon": 41.265,
+      "month": 4
+    },
+    "coolest_pixel": {
+      "c": 11.8,
+      "lat": 0.448,
+      "lon": 29.909,
+      "month": 4
+    },
+    "places": {
+      "Hargeisa": {
+        "hottest_month_c": 41.8,
+        "month": 4,
+        "coolest_month_c": 34.0,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 42.3
+      },
+      "Berbera": {
+        "hottest_month_c": 49.5,
+        "month": 9,
+        "coolest_month_c": 36.3,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 49.5
+      },
+      "Addis Ababa": {
+        "hottest_month_c": 35.2,
+        "month": 2,
+        "coolest_month_c": 18.4,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 34.5
+      },
+      "Nairobi": {
+        "hottest_month_c": 36.3,
+        "month": 2,
+        "coolest_month_c": 26.1,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 35.2
+      },
+      "Mogadishu": {
+        "hottest_month_c": 39.3,
+        "month": 3,
+        "coolest_month_c": 29.8,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 39.3
+      },
+      "Djibouti": {
+        "hottest_month_c": 43.0,
+        "month": 5,
+        "coolest_month_c": 33.3,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 43.0
+      },
+      "Kampala": {
+        "hottest_month_c": 38.8,
+        "month": 2,
+        "coolest_month_c": 31.0,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 36.3
+      }
+    },
+    "months": {
+      "2025-01": {
+        "pixels_with_a_value": 2206251,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 36.11
+      },
+      "2025-02": {
+        "pixels_with_a_value": 2206633,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 38.69
+      },
+      "2025-03": {
+        "pixels_with_a_value": 2206602,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 39.39
+      },
+      "2025-04": {
+        "pixels_with_a_value": 2206842,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 37.67
+      },
+      "2025-05": {
+        "pixels_with_a_value": 2206893,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 36.38
+      },
+      "2025-06": {
+        "pixels_with_a_value": 2206934,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 36.61
+      },
+      "2025-07": {
+        "pixels_with_a_value": 2202563,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 34.6
+      },
+      "2025-08": {
+        "pixels_with_a_value": 2206395,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 34.54
+      },
+      "2025-09": {
+        "pixels_with_a_value": 2206848,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 35.74
+      },
+      "2025-10": {
+        "pixels_with_a_value": 2206478,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 35.3
+      },
+      "2025-11": {
+        "pixels_with_a_value": 2206477,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 34.64
+      },
+      "2025-12": {
+        "pixels_with_a_value": 2206040,
+        "below_200_K": 0,
+        "at_or_above_350_K": 0,
+        "mean_c": 33.96
+      }
+    }
+  },
+  "key_numbers": {
+    "layer": "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day",
+    "product": "MYD11C3 (MODIS/Aqua Land Surface Temperature/Emissivity Monthly L3 Global 0.05Deg CMG), versions 006 and 061 named by the service",
+    "year": 2025,
+    "fetched": "2026-11-27",
+    "frame": {
+      "pixels_in_frame": 2938650,
+      "pixels_kept_9_months_or_more": 2163902,
+      "lake_pixels_left_out": 41716,
+      "lake_area_km2_left_out": 158519.0,
+      "pixels_with_a_value_in_some_month_but_fewer_than_9": 225,
+      "pixels_with_all_12_months": 2197621,
+      "land_area_km2_kept": 8142237.0
+    },
+    "hottest_month_c": {
+      "median": 43.5,
+      "p05": 29.8,
+      "p25": 36.3,
+      "p75": 49.5,
+      "p95": 56.2,
+      "min": 11.8,
+      "max": 63.3,
+      "share_of_land_pct": {
+        "30_or_more": 94.99,
+        "40_or_more": 60.51,
+        "45_or_more": 44.17,
+        "50_or_more": 23.61,
+        "55_or_more": 6.56,
+        "60_or_more": 0.27
+      }
+    },
+    "hottest_month_which": {
+      "1": 0.71,
+      "2": 28.63,
+      "3": 22.78,
+      "4": 9.49,
+      "5": 4.06,
+      "6": 10.09,
+      "7": 3.51,
+      "8": 2.84,
+      "9": 8.64,
+      "10": 6.2,
+      "11": 1.94,
+      "12": 1.09
+    },
+    "hottest_pixel": {
+      "c": 63.3,
+      "lat": 13.14,
+      "lon": 41.265,
+      "month": 4
+    },
+    "coolest_pixel": {
+      "c": 11.8,
+      "lat": 0.448,
+      "lon": 29.909,
+      "month": 4
+    },
+    "places": {
+      "Hargeisa": {
+        "hottest_month_c": 41.8,
+        "month": 4,
+        "coolest_month_c": 34.0,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 42.3
+      },
+      "Berbera": {
+        "hottest_month_c": 49.5,
+        "month": 9,
+        "coolest_month_c": 36.3,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 49.5
+      },
+      "Addis Ababa": {
+        "hottest_month_c": 35.2,
+        "month": 2,
+        "coolest_month_c": 18.4,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 34.5
+      },
+      "Nairobi": {
+        "hottest_month_c": 36.3,
+        "month": 2,
+        "coolest_month_c": 26.1,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 35.2
+      },
+      "Mogadishu": {
+        "hottest_month_c": 39.3,
+        "month": 3,
+        "coolest_month_c": 29.8,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 39.3
+      },
+      "Djibouti": {
+        "hottest_month_c": 43.0,
+        "month": 5,
+        "coolest_month_c": 33.3,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 43.0
+      },
+      "Kampala": {
+        "hottest_month_c": 38.8,
+        "month": 2,
+        "coolest_month_c": 31.0,
+        "months_with_a_value": 12,
+        "median_within_about_8_km_c": 36.3
+      }
+    },
+    "colour_stops": [
+      [
+        20,
+        "#3E7C8A"
+      ],
+      [
+        25,
+        "#8FBDB2"
+      ],
+      [
+        30,
+        "#E6E3BD"
+      ],
+      [
+        35,
+        "#EDCF85"
+      ],
+      [
+        40,
+        "#E6A650"
+      ],
+      [
+        45,
+        "#D7743A"
+      ],
+      [
+        50,
+        "#BB4438"
+      ],
+      [
+        55,
+        "#832B3B"
+      ],
+      [
+        60,
+        "#3F1A2E"
+      ]
+    ],
+    "km_per_inch": 346.26
+  },
+  "validation": {
+    "checks_done": 6,
+    "passed": true,
+    "checks": {
+      "1": {
+        "name": "files, colour map, layer list",
+        "files": 27,
+        "fetched_again_identical": {
+          "colormap.xml": true,
+          "layer.json": true
+        },
+        "layers": {
+          "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day": {
+            "months": [
+              "2002-07-01/2026-10-01/P1M"
+            ],
+            "title": "Land Surface Temperature (L3, Monthly, Day, MODIS, Aqua)"
+          },
+          "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES": {
+            "months": [
+              "2002-07-01/2026-10-01/P1M"
+            ],
+            "title": "Land Surface Temperature (ASTER TES L3, Monthly, Day, MODIS, Aqua)"
+          }
+        }
+      },
+      "2": {
+        "name": "map-service pictures equal the tile service",
+        "tiles_compared": 60,
+        "pixels": 9699470,
+        "pixels_with_a_value": 8018113,
+        "different": 0
+      },
+      "3": {
+        "name": "colours decoded by a second routine",
+        "steps": 250,
+        "step_K": 0.6,
+        "colours_used_per_month": [
+          79,
+          97
+        ],
+        "pixels_in_open_end_steps": 0,
+        "largest_difference_from_prepare": 0.0
+      },
+      "4": {
+        "name": "a second NASA product shows the same pattern; the level differs and is reported",
+        "layer": "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_CMG_Day_TES",
+        "product": "MYD21C3 V061",
+        "pixels_compared": 2196343,
+        "pixels_only_in_the_map_layer": 9275,
+        "pixels_only_in_the_second": 2448,
+        "correlation_hottest_month": 0.95,
+        "second_minus_map_c": {
+          "median": 4.8,
+          "mean": 4.81,
+          "p05": 0.6,
+          "p25": 3.0,
+          "p75": 6.6,
+          "p95": 9.0
+        },
+        "share_where_the_second_is_higher_pct": 95.5,
+        "same_hottest_month_pct": 55.5,
+        "median_hottest_month_c": {
+          "map_layer": 43.0,
+          "second": 48.3
+        },
+        "highest_c": {
+          "map_layer": 63.3,
+          "second": 76.6
+        },
+        "by_month": [
+          {
+            "month": 1,
+            "pixels": 2191870,
+            "correlation": 0.935,
+            "median_difference_c": 3.6,
+            "mean_difference_c": 3.5
+          },
+          {
+            "month": 2,
+            "pixels": 2194845,
+            "correlation": 0.943,
+            "median_difference_c": 4.2,
+            "mean_difference_c": 3.96
+          },
+          {
+            "month": 3,
+            "pixels": 2194985,
+            "correlation": 0.938,
+            "median_difference_c": 4.8,
+            "mean_difference_c": 4.53
+          },
+          {
+            "month": 4,
+            "pixels": 2199382,
+            "correlation": 0.921,
+            "median_difference_c": 4.8,
+            "mean_difference_c": 4.2
+          },
+          {
+            "month": 5,
+            "pixels": 2196524,
+            "correlation": 0.966,
+            "median_difference_c": 4.8,
+            "mean_difference_c": 4.92
+          },
+          {
+            "month": 6,
+            "pixels": 2196214,
+            "correlation": 0.966,
+            "median_difference_c": 4.2,
+            "mean_difference_c": 4.35
+          },
+          {
+            "month": 7,
+            "pixels": 2182479,
+            "correlation": 0.96,
+            "median_difference_c": 4.2,
+            "mean_difference_c": 4.57
+          },
+          {
+            "month": 8,
+            "pixels": 2197069,
+            "correlation": 0.917,
+            "median_difference_c": 4.2,
+            "mean_difference_c": 3.85
+          },
+          {
+            "month": 9,
+            "pixels": 2194108,
+            "correlation": 0.953,
+            "median_difference_c": 4.8,
+            "mean_difference_c": 4.74
+          },
+          {
+            "month": 10,
+            "pixels": 2194715,
+            "correlation": 0.942,
+            "median_difference_c": 4.8,
+            "mean_difference_c": 4.42
+          },
+          {
+            "month": 11,
+            "pixels": 2194183,
+            "correlation": 0.928,
+            "median_difference_c": 4.2,
+            "mean_difference_c": 3.83
+          },
+          {
+            "month": 12,
+            "pixels": 2190541,
+            "correlation": 0.901,
+            "median_difference_c": 4.2,
+            "mean_difference_c": 3.9
+          }
+        ],
+        "places": {
+          "Hargeisa": {
+            "map_layer_c": 41.8,
+            "second_c": 45.3
+          },
+          "Berbera": {
+            "map_layer_c": 49.5,
+            "second_c": 53.2
+          }
+        }
+      },
+      "5": {
+        "name": "the pictures sit on the land and the lakes of Natural Earth (to within one picture pixel, about 2 km)",
+        "inner_land_pixels": 2171702,
+        "inner_land_with_a_value_pct": 100.0,
+        "sea_pixels_more_than_3_pixels_off_the_coast": 727960,
+        "of_them_with_a_value": 2863,
+        "of_them_with_a_value_pct": 0.393,
+        "pixels_with_a_value_outside_natural_earth_land": 15642,
+        "land_pixels_without_a_value": 122,
+        "lake_pixels": 41746,
+        "lake_pixels_that_differ_between_the_two_routines": 3584,
+        "of_them_not_on_a_shoreline_pixel": 78,
+        "lakes_cooler_than_their_shores_by_c": {
+          "unshifted": 5.703,
+          "best": 5.819
+        },
+        "best_shift_rows_columns": [
+          1,
+          -1
+        ]
+      },
+      "6": {
+        "name": "numbers recounted",
+        "land_area_km2": 8142249.0,
+        "percentiles": {
+          "median": 43.55,
+          "p05": 29.75,
+          "p25": 36.35,
+          "p75": 49.55,
+          "p95": 56.15,
+          "min": 11.8,
+          "max": 63.3
+        },
+        "shares": {
+          "30_or_more": 94.99,
+          "40_or_more": 60.51,
+          "45_or_more": 44.17,
+          "50_or_more": 23.61,
+          "55_or_more": 6.56,
+          "60_or_more": 0.27
+        },
+        "hottest_month_which": {
+          "1": 0.71,
+          "2": 28.63,
+          "3": 22.78,
+          "4": 9.49,
+          "5": 4.06,
+          "6": 10.09,
+          "7": 3.51,
+          "8": 2.84,
+          "9": 8.64,
+          "10": 6.2,
+          "11": 1.94,
+          "12": 1.09
+        },
+        "places": {
+          "Hargeisa": [
+            41.8,
+            4
+          ],
+          "Berbera": [
+            49.5,
+            9
+          ],
+          "Addis Ababa": [
+            35.2,
+            2
+          ],
+          "Nairobi": [
+            36.3,
+            2
+          ],
+          "Mogadishu": [
+            39.3,
+            3
+          ],
+          "Djibouti": [
+            43.0,
+            5
+          ],
+          "Kampala": [
+            38.8,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_lst_twice": {
+      "files_compared": 2,
+      "identical": true,
+      "lst_log.json": "e05a9f81429dd37b8acc70538bd93d58bf6860c0a45d325ced5d9d89b6eae44c",
+      "lst.npz(content)": "aa77187499dcbdb83e1d13b761e719e1f2b68e1777c4b64ef6715611511ff048"
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "dd8dee2e7ed85b24523398037f490fb3b4a870519604ec6a931d55098b3d3d0d",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "276aa0f149ffc7368813856da9d7c090aa3fe6318c08170803e34f7158bf737b",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of fetch_lst.py, fetch_tes.py, prepare_lst.py, validate_lst.py and make_map.py",
+  "checks": [
+    "27 files equal their lists; colour map and layer description fetched again identical",
+    "60 tiles of the tile service against the map-service pictures: 0 of 9,699,470 pixels differ",
+    "colours decoded by a second routine: largest difference 0.0",
+    "second NASA product (MYD21C3): correlation 0.95, reads 4.8 C higher at the median, higher on 95.5 per cent of the land",
+    "land: 100.0 per cent of inner land has a value, 0.393 per cent of open sea has one; position by the lakes: best shift [1, -1] pixels",
+    "numbers recounted with exact pixel areas: land 8,142,249 km2",
+    "make_map.py asserts the layout and that no country is named on the page; check_post_numbers.py recomputes the post and checks that it names no country",
+    "two runs of prepare_lst.py and of make_map.py (300 and 600 dpi) gave identical files",
+    "posting copies byte-identical to the package outputs"
+  ],
+  "interpretation_limits": [
+    "surface (skin) temperature, not air temperature",
+    "the cooler of two NASA readings: the second product (MYD21C3) reads 4.8 C higher at the median; NASA states a cold bias of 3 to 5 K for the map's method over dry land (read in a search summary of NASA's MOD21 page)",
+    "clear days only, at the hour of the pass; missed thin cloud reads cold (wet mountains, western forest)",
+    "Aqua's pass is later each year since December 2021 (50 minutes later by January 2025, NASA's A-Train page): no comparison with earlier years",
+    "one year (2025), not an average of years",
+    "the highest of twelve monthly means, not the hottest day",
+    "values over lakes exist in the product; Natural Earth's lakes are drawn over them and 41,716 lake pixels are left out of the numbers; reservoirs Natural Earth lacks count as land",
+    "temperatures are read from picture colours in steps of 0.6 K; the picture grid is finer than the 0.05 degree data cell",
+    "position within one picture pixel (about 2 km)"
+  ],
+  "not_checked": [
+    "the product's own files (Earthdata login) were not read",
+    "no ground measurement compared; which NASA product is right on a cell is not tested",
+    "quality flags and counts of clear days",
+    "LP DAAC citation and licence pages for MYD11C3",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    }
+  },
+  "scripts": {
+    "fetch_lst.py": "354a35518f8e2218502304cfe274a5b6f1174b48e9183525024ffaaf31f6cb7b",
+    "fetch_tes.py": "e53293121bff00df33b45ae78e2b5b182cf32169eb750cc76d339ec4c184fb75",
+    "prepare_lst.py": "e7571cf5ea09a36cd3648c43a705cd0a56b7bc2035bcc681b243e40e2d6086b6",
+    "validate_lst.py": "5b413b6170bff8ef529fcf77db3147bd729f8546bb6efcfa69ddf9bb761a0e60",
+    "make_map.py": "c8bf28746a96a6aba5d9a8c86da79131eb824af084ce6e150d9be7af020e1890",
+    "check_post_numbers.py": "bedf39ef9a2f520a2fbf7f992407bb9787cc1056ed6b23d313eb343326fc6081",
+    "package_outputs.py": "ba942117743562beee9de178dc83b7b2b0895879d7af1fb2e57e0ee89138c4b5",
+    "repro_test.py": "8573bf1ccb4452362cf6f63482fd09f665a3bf97f9c737bbd737c1687192b614",
+    "write_metadata.py": "4039f3f74aa48209e03792bf03389a9c3c56658693b76d06aa71d357646dd8ba"
+  },
+  "data_files": {
+    "lst.npz": {
+      "sha256": "ea0d6a9efcd635e938356330f3030103239122cb315613a8a2d00d3ec083256b",
+      "bytes": 4665492
+    },
+    "lst_log.json": {
+      "sha256": "e05a9f81429dd37b8acc70538bd93d58bf6860c0a45d325ced5d9d89b6eae44c",
+      "bytes": 4246
+    },
+    "repro_log.json": {
+      "sha256": "dc56a04237b3c4acfe51c88e9705b10f846a4ac23ac690b7f55e97c7648df679",
+      "bytes": 522
+    },
+    "validation_log.json": {
+      "sha256": "2ce718334ea84c39fac607cac0e3436653cb84fe567ea2f7cf3b1a77915c64e6",
+      "bytes": 5316
+    }
+  },
+  "post_text": {
+    "Post_Day28_Hot_Ground_LinkedIn.txt": "b4b5f0ad678223146ae1fb1c46143eba2292d969dcee3d7c31f908a8c2d7bfa0"
+  },
+  "outputs": {
+    "Hot_Ground_Day28_Feeling_v1.png": {
+      "sha256": "dd8dee2e7ed85b24523398037f490fb3b4a870519604ec6a931d55098b3d3d0d",
+      "bytes": 1494387
+    },
+    "Hot_Ground_Day28_Feeling_v1_600dpi.png": {
+      "sha256": "276aa0f149ffc7368813856da9d7c090aa3fe6318c08170803e34f7158bf737b",
+      "bytes": 2662931
+    },
+    "Hot_Ground_Day28_Feeling_v1_facebook.jpg": {
+      "sha256": "a946cbf5613e31e5c159d89d28c30b3d1b2fcac37c3492401986ee8817e68839",
+      "bytes": 782301
+    },
+    "Hot_Ground_Key_numbers.json": {
+      "sha256": "2c2b48135692ba509905c9b0fd2371a28acb76ef9ecce7b9d95791f721ba445c",
+      "bytes": 2977
+    }
+  },
+  "posting_copies": {
+    "hot_ground_linkedin maps/Hot_Ground_Day28_Feeling_v1_600dpi.png": {
+      "sha256": "276aa0f149ffc7368813856da9d7c090aa3fe6318c08170803e34f7158bf737b",
+      "bytes": 2662931
+    },
+    "hot_ground_linkedin maps/Post_Day28_Hot_Ground_LinkedIn.txt": {
+      "sha256": "b4b5f0ad678223146ae1fb1c46143eba2292d969dcee3d7c31f908a8c2d7bfa0",
+      "bytes": 889
+    },
+    "hot_ground_facebook maps/Hot_Ground_Day28_Feeling_v1_facebook.jpg": {
+      "sha256": "a946cbf5613e31e5c159d89d28c30b3d1b2fcac37c3492401986ee8817e68839",
+      "bytes": 782301
+    }
+  }
+}

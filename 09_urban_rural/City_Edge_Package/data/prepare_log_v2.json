@@ -1,0 +1,54 @@
+{
+ "tile_sha256": {
+  "3d9": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4"
+ },
+ "half_square_m": 14000.0,
+ "link_m": 150.0,
+ "city": "Burao (shown as Burco on the map)",
+ "seed_from": "vertex mean of the GHSL polygon Burao in ../Built_Land_Package/data/urban_centres_mollweide.geojson, rounded to 10 m",
+ "seed_e_n_m": [
+  559680.0,
+  1052900.0
+ ],
+ "seed_lon_lat": [
+  45.54377,
+  9.52462
+ ],
+ "lonlat_box": [
+  45.3988,
+  9.3846,
+  45.6888,
+  9.6646
+ ],
+ "tiles_covering_box": [
+  "3d9"
+ ],
+ "footprints_in_box": 77879,
+ "footprints_in_square": 76700,
+ "repeated_plus_codes": 3,
+ "city_footprints": 63401,
+ "city_footprints_link_100_m": 61889,
+ "city_footprints_link_250_m": 66394,
+ "next_largest_cluster": 2051,
+ "outside_the_city": 13299,
+ "centre_e_n_m": [
+  559049,
+  1052163
+ ],
+ "centre_lon_lat": [
+  45.53801,
+  9.51796
+ ],
+ "shift_from_seed_m": [
+  -631,
+  -737
+ ],
+ "footprint_extent_e_m": [
+  545710,
+  573678
+ ],
+ "footprint_extent_n_m": [
+  1038929,
+  1066851
+ ]
+}

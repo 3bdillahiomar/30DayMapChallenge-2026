@@ -1,0 +1,4 @@
+city,centre_e_m_epsg32638,centre_n_m_epsg32638,buildings_within_12km,city_buildings,outside_city_pct,p25_km,half_way_p50_km,p75_km,p90_km,city_p50_km,city_edge_p99_km,city_farthest_km,share_within_1km_pct,share_within_2km_pct,share_within_3km_pct,share_within_5km_pct,share_within_8km_pct,share_within_10km_pct,share_at_city_edge_pct
+Hargeisa,397330,1057526,190333,177306,6.8,2.10,3.13,4.56,6.02,2.99,6.76,8.33,5.7,23.0,46.8,81.4,95.6,98.2,93.7
+Borama,300975,1099023,38112,30145,20.9,0.97,1.62,2.49,7.05,1.33,3.05,3.57,26.1,64.0,79.0,85.5,91.9,96.5,79.4
+Berbera,501440,1153760,18131,15185,16.2,0.74,1.15,1.91,3.61,1.02,3.61,4.29,40.9,76.3,85.4,95.8,98.2,99.2,90.0

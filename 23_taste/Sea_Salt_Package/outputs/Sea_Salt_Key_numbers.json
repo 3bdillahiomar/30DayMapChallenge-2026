@@ -1,0 +1,133 @@
+{
+  "world_mean_analysed": 34.601,
+  "colour_scale": [
+    34.0,
+    41.0
+  ],
+  "km_per_inch": 486.79,
+  "squares_drawn": 14197,
+  "squares_hatched": 2397,
+  "frame_stats": {
+    "squares": 13865,
+    "squares_without_a_measurement": 2300,
+    "share_without_a_measurement_pct": 16.6,
+    "share_with_3_or_more_pct": 53.3,
+    "median_observations": 3.0,
+    "mean_analysed": 35.78,
+    "min_analysed": 34.43,
+    "max_analysed": 41.206,
+    "mean_of_measured_squares": 35.651,
+    "observations_total": 48626
+  },
+  "by_salinity_band": {
+    "threshold": 38.0,
+    "at_or_above": {
+      "squares": 711,
+      "squares_without_a_measurement": 643,
+      "share_without_a_measurement_pct": 90.4,
+      "share_with_3_or_more_pct": 1.1,
+      "median_observations": 0.0,
+      "mean_analysed": 39.237,
+      "min_analysed": 38.006,
+      "max_analysed": 41.206,
+      "mean_of_measured_squares": 39.226,
+      "observations_total": 103,
+      "in_red_sea": 415,
+      "in_persian_gulf": 286
+    },
+    "below": {
+      "squares": 13154,
+      "squares_without_a_measurement": 1657,
+      "share_without_a_measurement_pct": 12.6,
+      "share_with_3_or_more_pct": 56.1,
+      "median_observations": 3.0,
+      "mean_analysed": 35.606,
+      "min_analysed": 34.43,
+      "max_analysed": 37.999,
+      "mean_of_measured_squares": 35.632,
+      "observations_total": 48523
+    }
+  },
+  "by_sea": {
+    "Gulf of Aden": {
+      "squares": 322,
+      "squares_without_a_measurement": 19,
+      "share_without_a_measurement_pct": 5.9,
+      "share_with_3_or_more_pct": 78.3,
+      "median_observations": 5.0,
+      "mean_analysed": 36.241,
+      "min_analysed": 35.949,
+      "max_analysed": 36.362,
+      "mean_of_measured_squares": 36.273,
+      "observations_total": 1555
+    },
+    "Gulf of Oman": {
+      "squares": 145,
+      "squares_without_a_measurement": 13,
+      "share_without_a_measurement_pct": 9.0,
+      "share_with_3_or_more_pct": 82.8,
+      "median_observations": 10.0,
+      "mean_analysed": 36.763,
+      "min_analysed": 36.482,
+      "max_analysed": 36.994,
+      "mean_of_measured_squares": 36.765,
+      "observations_total": 1359
+    },
+    "Persian Gulf": {
+      "squares": 302,
+      "squares_without_a_measurement": 271,
+      "share_without_a_measurement_pct": 89.7,
+      "share_with_3_or_more_pct": 0.0,
+      "median_observations": 0.0,
+      "mean_analysed": 39.299,
+      "min_analysed": 36.943,
+      "max_analysed": 40.042,
+      "mean_of_measured_squares": 39.744,
+      "observations_total": 39
+    },
+    "Red Sea": {
+      "squares": 556,
+      "squares_without_a_measurement": 504,
+      "share_without_a_measurement_pct": 90.6,
+      "share_with_3_or_more_pct": 2.2,
+      "median_observations": 0.0,
+      "mean_analysed": 38.662,
+      "min_analysed": 36.201,
+      "max_analysed": 40.396,
+      "mean_of_measured_squares": 38.197,
+      "observations_total": 89
+    },
+    "Arabian Sea": {
+      "squares": 5496,
+      "squares_without_a_measurement": 519,
+      "share_without_a_measurement_pct": 9.4,
+      "share_with_3_or_more_pct": 68.7,
+      "median_observations": 4.0,
+      "mean_analysed": 35.983,
+      "min_analysed": 34.527,
+      "max_analysed": 36.709,
+      "mean_of_measured_squares": 36.033,
+      "observations_total": 26032
+    }
+  },
+  "places": {
+    "Berbera": {
+      "sea": "Gulf of Aden",
+      "sea_square_lat": "10.625",
+      "sea_square_lon": "45.125",
+      "distance_to_square_km": "24.2",
+      "analysed": "36.343",
+      "observations": "1",
+      "measured_mean": "36.178"
+    },
+    "Mogadishu": {
+      "sea": "",
+      "sea_square_lat": "1.875",
+      "sea_square_lon": "45.375",
+      "distance_to_square_km": "21.6",
+      "analysed": "35.336",
+      "observations": "0",
+      "measured_mean": ""
+    }
+  }
+}

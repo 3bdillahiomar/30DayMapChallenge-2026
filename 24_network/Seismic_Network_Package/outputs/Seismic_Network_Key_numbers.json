@@ -1,0 +1,104 @@
+{
+  "as_of_utc": "2026-11-18T12:14:41Z",
+  "sites": 2497,
+  "sites_in_somalia": 0,
+  "sites_listed_as_operating": 31,
+  "station_years_total": 1696.1,
+  "sites_under_1_year": 1883,
+  "share_sites_under_1_year_pct": 75.4,
+  "network_9B": {
+    "sites": 1401,
+    "median_days": 2.36,
+    "countries": [
+      "KEN"
+    ]
+  },
+  "hargeisa_nearest_any": {
+    "id": "ZF.BOBE",
+    "country": "ETH",
+    "km": 187.2,
+    "first_start": "2009-02-22",
+    "last_end": "2009-10-06",
+    "years": 0.62,
+    "centres": [
+      "irisdmc"
+    ]
+  },
+  "hargeisa_nearest_open": {
+    "id": "G.ATD",
+    "country": "DJI",
+    "km": 256.4,
+    "first_start": "1993-07-07",
+    "last_end": "open",
+    "years": 33.37,
+    "centres": [
+      "eposfr",
+      "irisdmc"
+    ]
+  },
+  "mogadishu_nearest_any": {
+    "id": "AM.RE2F2",
+    "country": "ETH",
+    "km": 521.9,
+    "first_start": "2021-02-28",
+    "last_end": "2021-11-10",
+    "years": 0.7,
+    "centres": [
+      "raspishake"
+    ]
+  },
+  "mogadishu_nearest_open": {
+    "id": "GE.KIBK",
+    "country": "KEN",
+    "km": 951.2,
+    "first_start": "2011-09-13",
+    "last_end": "open",
+    "years": 15.18,
+    "centres": [
+      "geofon"
+    ]
+  },
+  "somalia_distance_to_nearest_site": {
+    "grid_degrees": 0.1,
+    "grid_points": 5212,
+    "area_weighted_by": "cos(latitude)",
+    "any": {
+      "min_km": 5.1,
+      "median_km": 345.0,
+      "p90_km": 487.0,
+      "max_km": 627.6,
+      "share_over_200_km_pct": 85.4,
+      "share_over_300_km_pct": 63.0,
+      "share_over_500_km_pct": 7.7
+    },
+    "open": {
+      "min_km": 44.9,
+      "median_km": 643.9,
+      "p90_km": 879.8,
+      "max_km": 1012.6,
+      "share_over_300_km_pct": 94.1,
+      "share_over_500_km_pct": 75.5
+    }
+  },
+  "isc_registry_check": {
+    "rows": 68,
+    "distinct_codes": 65,
+    "inside_somalia": 0,
+    "lon_range": [
+      40.5346,
+      43.2917
+    ],
+    "lat_range": [
+      7.1298,
+      12.4948
+    ],
+    "rectangle": [
+      -2,
+      12.5,
+      40.5,
+      52
+    ],
+    "nearest_to_somalia_km": 4.9
+  },
+  "km_per_inch": 358.11
+}

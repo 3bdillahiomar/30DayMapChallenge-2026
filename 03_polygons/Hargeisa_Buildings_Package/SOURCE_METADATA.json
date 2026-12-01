@@ -1,0 +1,226 @@
+{
+  "built_on": "2026-11-03",
+  "challenge": "#30DayMapChallenge 2026, Day 3: Polygons",
+  "buildings_source": {
+    "publisher": "Google Research, Open Buildings",
+    "identified_from": "field names (full_plus_code, area_in_meters, confidence), confidence floor of 0.65, and the project owner's confirmation",
+    "obtained_as": "local shapefile supplied by the project owner: som_buildings/buildings_hargeisa/Buildingfootprint_Hargeisa.shp",
+    "version_or_vintage": "not recorded in the supplied files",
+    "licence": "not stated in the supplied files; Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0, to be checked on the dataset page before republishing",
+    "dataset_page": "https://sites.research.google/gr/open-buildings/",
+    "sha256_shp": "7100cd3673ef479dca91604110083ed42cff61eb0989d70de9879df524dc0034",
+    "sha256_dbf": "cbee2e299d9da22f14475a6fc222a358d3e0af544a58321e57811f25cf07a2d6",
+    "source_crs": "EPSG:4326",
+    "features": 190035,
+    "fields": ["full_plus_ (full_plus_code, truncated by the shapefile format)", "area_in_me (area_in_meters)", "confidence"]
+  },
+  "derived_buildings": {
+    "file": "data/hargeisa_buildings.geojson.gz",
+    "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+    "command": "ogr2ogr -f GeoJSON hargeisa_buildings.geojson Buildingfootprint_Hargeisa.shp -t_srs EPSG:32638 -lco COORDINATE_PRECISION=1 && gzip -9 -n hargeisa_buildings.geojson",
+    "changes_from_source": "reprojected to EPSG:32638 and coordinates rounded to 0.1 m; no footprint added, removed or edited",
+    "features": 190035,
+    "geometry": "190,034 Polygon + 1 MultiPolygon; 100 interior rings (courtyards)"
+  },
+  "airport_source": {
+    "publisher": "SWALIM (FAO Somalia Water and Land Information Management)",
+    "title": "Somalia Airfields and Airports: Verified Runway Locations and Aviation Codes, 2026",
+    "obtained_as": "01_points/02_runway_reach/Somalia_Runway_Reach_Package/data/swalim_runways.geojson (the Day 1 runway-reach copy of the supplied shapefile)",
+    "record": {"final_id": 62, "air_name": "Egal International", "alt_name": "Hargeisa International", "icao": "HCMH", "iata": "HGA", "rwy_paved": "Yes", "rwy_len_m": 2440, "status": "Open", "latitude": 9.5177, "longitude": 44.08901},
+    "derived_file": "data/hargeisa_airport.geojson",
+    "sha256": "8ffe8a49bf8ee1d9ce90d3166fe883b14065b9d5aa6c444a6bafe8492bfb59f8",
+    "command": "ogr2ogr -f GeoJSON hargeisa_airport.geojson swalim_runways.geojson -t_srs EPSG:32638 -where \"icao = 'HCMH'\" -select final_id,air_name,off_name,alt_name,fac_type,status,icao,iata,rwy_paved,rwy_len_m,latitude,longitude -lco COORDINATE_PRECISION=1",
+    "licence": "not stated in the supplied files; check the SWALIM page before republishing the record",
+    "use_restriction": "Must not be used for aviation navigation, flight planning, aerodrome certification, operational dispatch or safety-critical decisions (SWALIM)."
+  },
+  "basemap_source": {
+    "used_in": "version 3 only",
+    "publisher": "Esri World Imagery (Vantor imagery; Earthstar Geographics TerraColor at small scales)",
+    "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "attribution_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+    "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+    "retrieved_utc": "2026-11-03T16:28:44+00:00",
+    "how": "fetch_esri_imagery.py calls the MapServer export operation in EPSG:32638; data/esri_imagery_log.json holds every request URL, bounding box, size and checksum",
+    "files": "data/esri_world_imagery_map_r{0-2}c{0-2}.jpg (nine tiles of 1200 x 1050 px at 7.5 m per pixel, a 3600 x 3150 px mosaic of the map window; one request of that size timed out at Esri, hence the tiles) and data/esri_world_imagery_inset_{centre,west,east}.jpg (1600 x 1600 px, 0.625 m per pixel)",
+    "total_size_mb": 7.83,
+    "finer_basemap": {
+      "used_by": "make_map_v4.py with MAP_BASEMAP=hires",
+      "script": "fetch_esri_imagery_hires.py",
+      "retrieved_utc": "2026-11-03T17:13:10+00:00",
+      "files": "data/esri_world_imagery_map_hires_r{0-5}c{0-5}.jpg (36 tiles of 1200 x 1050 px at 3.75 m per pixel, a 7200 x 6300 px mosaic of the map window) and data/esri_imagery_log_hires.json (requests, bounding boxes, checksums)",
+      "total_size_mb": 20.8,
+      "inset_images": "not re-fetched; still the three 0.625 m per pixel images listed in esri_imagery_log.json",
+      "vintage": "not queried separately; same service and area as the standard fetch, so the dates are expected to match (not checked)"
+    },
+    "georeferencing": "none in the JPEGs; their EPSG:32638 bounding boxes are in the log",
+    "licence_note": "Esri terms apply to the imagery. Whether the saved JPEGs may be redistributed was not checked; the package bundles them only so the map can be reproduced exactly.",
+    "imagery_vintage": {
+      "method": "Esri metadata layers 4 (Citations) and 10 (60 cm Resolution Metadata) queried under the map window and under each inset square; counts are metadata polygons, not area",
+      "under_map_window": "34 polygons, source dates 2021-05-30 to 2024-04-19, source resolution 0.31-0.5 m; the most frequent source date is 2022-04-06 (26 polygons)",
+      "under_centre_inset": "2023-09-01, 0.31 m",
+      "under_west_inset": "2023-09-01, 0.31 m",
+      "under_east_inset": "2023-05-28 and 2023-09-01, 0.31 m",
+      "footprint_vintage": "unknown (not in the supplied Google Open Buildings file), so imagery and footprints may differ in date"
+    }
+  },
+  "frame": {
+    "crs": "EPSG:32638 (WGS 84 / UTM zone 38N)",
+    "centre_e_n_m": [397000.0, 1055636.2],
+    "width_m": 27000,
+    "height_m": 31500,
+    "page": "3600 x 4200 px at 300 dpi",
+    "title_band_fraction": 0.115,
+    "legend_band_fraction": 0.135,
+    "note": "Identical to the Day 2 (Hargeisa roads) frame so the two maps line up."
+  },
+  "results_in_map_window": {
+    "footprints_supplied": 190035,
+    "footprints_in_view": 189703,
+    "footprints_outside_frame_not_drawn": 332,
+    "in_view_rule": "bounding-box centre of the footprint lies inside the map window between the title and legend bands",
+    "median_footprint_m2": 49.9,
+    "total_footprint_km2": 16.208,
+    "share_under_50_m2_pct": 50.1,
+    "share_500_plus_of_buildings_pct": 0.7,
+    "share_500_plus_of_footprint_area_pct": 6.6,
+    "size_classes_m2": "<25, 25-50, 50-100, 100-200, 200-500, >=500 (lower bound inclusive), from the source field area_in_meters",
+    "per_class_table": "outputs/Hargeisa_Buildings_Stats.csv"
+  },
+  "inset": {
+    "rule": "densest 1 km square, searched on a 250 m grid; footprints counted by bounding-box centre",
+    "origin_e_n_m": [397250, 1057500],
+    "footprints_counted": 4942,
+    "polygons_drawn_including_edge_crossers": 5049
+  },
+  "version_2": {
+    "built_on": "2026-11-03",
+    "change": "two more insets (west and east of the city) beside the central one; nothing else in the map's data, frame, classes or legend changed",
+    "script": "make_map_v2.py (the v1 script make_map.py and all v1 outputs are unchanged and still match the hashes below)",
+    "insets": {
+      "rule": "densest 1 km square on a 250 m grid, footprints counted by bounding-box centre, in-view footprints only",
+      "centre": {"origin_e_n_m": [397250, 1057500], "footprints": 4942, "median_m2": 66.0, "share_200_plus_pct": 6.6, "share_500_plus_pct": 0.2, "note": "same square as v1"},
+      "west": {"origin_e_n_m": [390750, 1059250], "footprints": 1278, "median_m2": 42.2, "share_200_plus_pct": 11.5, "share_500_plus_pct": 1.3, "rule": "densest square wholly west of E 392,000"},
+      "east": {"origin_e_n_m": [402250, 1056750], "footprints": 1579, "median_m2": 49.2, "share_200_plus_pct": 12.7, "share_500_plus_pct": 1.6, "rule": "densest square wholly east of E 402,000"},
+      "table": "outputs/Hargeisa_Buildings_Insets_v2.csv",
+      "why_west_and_east": "the centre inset sits at the centre of the footprint distribution (median footprint centre E 397,304 / N 1,057,558), so west and east give a cross-section along the city's long axis, and each inset can sit in the page corner nearest its square",
+      "other_sides_checked": {
+        "south": {"rule": "densest square wholly south of N 1,053,500", "origin_e_n_m": [397750, 1052000], "footprints": 1889},
+        "north": {"rule": "densest square wholly north of N 1,060,500", "origin_e_n_m": [401500, 1062000], "footprints": 1498, "median_m2": 13.0},
+        "note": "found in a scratch analysis, not drawn; the south square lies about 1.5 km from the airport, which would have crowded the layout"
+      }
+    },
+    "layout_changes": "insets are 2.9 in squares (v1: 3.5 in) with a 0.02 page margin; centre lower left, west upper left, east upper right; the north arrow moved to the top, left of centre, to clear the upper insets",
+    "checks_added": [
+      "class counts and in-view count equal the v1 stats table",
+      "centre inset is exactly the v1 square (origin 397250, 1057500; 4,942 footprints)",
+      "footprints counted per square by mask equal the grid count",
+      "the three squares do not overlap and lie inside the map window"
+    ],
+    "reproducibility": "two consecutive runs of make_map_v2.py produced a byte-identical PNG"
+  },
+  "version_3": {
+    "built_on": "2026-11-03",
+    "change": "Esri World Imagery basemap under the main map and under each of the three insets; footprints, frame, size classes, insets and legend unchanged",
+    "script": "make_map_v3.py reads the saved imagery; fetch_esri_imagery.py (the only script that uses the network) made it. The v1 and v2 scripts and outputs are unchanged and were re-hashed after the v3 build.",
+    "toning": {
+      "main_map": {"desaturation": 0.85, "imagery_strength": 0.34},
+      "insets": {"desaturation": 0.80, "imagery_strength": 0.55, "footprint_opacity": 0.85},
+      "method": "greyscale blend, then a blend toward the page colour (#0B2436); imagery strength 1 would leave the imagery untouched",
+      "choice": "0.42 was tried first for the main map; 0.34 kept because the smallest teal footprints separate better from the land"
+    },
+    "other_changes": [
+      "courtyards are true holes (compound paths; 99 footprints carry the 100 interior rings), so the imagery shows through them; v1 and v2 painted them in the page colour",
+      "the notes band has three lines (basemap credit added) and the legend rows sit about 0.005-0.006 of the page height higher"
+    ],
+    "checks_added": [
+      "the nine map tiles cover the map window exactly (bounding boxes within 0.01 m) and each image has the size the log records",
+      "each inset image covers exactly its v2 square",
+      "the service attribution text is present in the log and printed on the map",
+      "class counts equal the v1 stats table; the three insets equal the v2 insets table"
+    ],
+    "reproducibility": "two consecutive runs of make_map_v3.py produced a byte-identical PNG"
+  },
+  "version_4": {
+    "built_on": "2026-11-03",
+    "change": "neutral charcoal page colour in place of navy; data, footprint colours, frame, insets, imagery toning and wording unchanged",
+    "script": "make_map_v4.py (v1, v2 and v3 scripts and outputs unchanged and re-hashed after the v4 build)",
+    "palette": {
+      "default": "neutral",
+      "neutral": {"bg": "#242424", "band": "#141414", "ink": "#F2F2F2", "muted": "#A0A0A0", "teal": "#7DD8C8", "rule": "#3F3F3F"},
+      "navy_v1_to_v3": {"bg": "#0B2436", "band": "#06141E", "ink": "#F2F5EF", "muted": "#8FA8B8", "teal": "#7DD8C8", "rule": "#2A4557"},
+      "also_tried": {"cool": {"bg": "#262A2E", "band": "#15181B"}, "warm": {"bg": "#2B2927", "band": "#181716"}},
+      "choice": "neutral grey: no hue to take on colour meaning, and the size-class colours stay the only colour on the page; saturated navy reads as water on a land map and tinted the imagery blue"
+    },
+    "text_contrast_on_band": {"title": "16.5:1", "secondary_text": "7.0:1", "teal_accent": "11.0:1", "v3_secondary_text": "7.5:1"},
+    "checks": [
+      "make_map_v4.py with PALETTE = 'navy' reproduces the v3 PNG byte for byte, so the palette is the only difference",
+      "all v3 data checks still run and pass (class counts equal v1, insets equal v2, imagery covers the window exactly)"
+    ],
+    "export_resolution": {
+      "setting": "environment variable MAP_DPI (default 300); the page is 12 x 14 in, so 300 dpi = 3600 x 4200 px and 600 dpi = 7200 x 8400 px",
+      "default_unchanged": "with MAP_DPI unset the script reproduces the reviewed v4 PNG byte for byte (checked when the setting was added; the make_map_v4.py checksum below is the version with the setting)",
+      "file": "outputs/Hargeisa_Buildings_Day03_Polygons_v4_600dpi.png, 7200 x 8400 px, 38 MB, tagged 600 dpi",
+      "what_it_adds": "sharper text, lines and footprint edges; not more imagery detail (inset imagery is 0.625 m per pixel, about native at 600 dpi; main-map imagery is 7.5 m per pixel, enlarged about 2x)",
+      "reproducibility": "two consecutive 600 dpi runs produced a byte-identical PNG"
+    },
+    "finer_basemap_and_pdf": {
+      "options": "MAP_BASEMAP=hires (36 tiles at 3.75 m per pixel) and MAP_PDF=1 (vector PDF); with neither set the script reproduces the reviewed v4 PNGs byte for byte (checked at 300 dpi and at 600 dpi with the standard basemap)",
+      "png": "outputs/Hargeisa_Buildings_Day03_Polygons_v4_600dpi_hires-basemap.png, 7200 x 8400 px, 70 MB; the title and legend bands are pixel-identical to the standard 600 dpi render, only the map-window backdrop differs",
+      "pdf": {
+        "file": "outputs/Hargeisa_Buildings_Day03_Polygons_v4_hires-basemap.pdf",
+        "size_mb": 79.9,
+        "page": "one page, 864 x 1008 pt (12 x 14 in)",
+        "vector_content": "197,850 sub-paths (footprints, lines, boxes) and text as embedded TrueType (DejaVu Sans, 2 font files, no Type 3 fonts)",
+        "raster_content": "4 images: the basemap as one image of 7201 x 6300 px as stored (tiles merged so viewers show no seams) and the three insets at 1740 x 1740 px",
+        "reproducible": "no creation date stored; two consecutive runs were byte-identical",
+        "checked_in": "macOS QuickLook only"
+      },
+      "reproducibility": "two consecutive runs each produced a byte-identical PNG and a byte-identical PDF",
+      "cost": "about 4.9 GB peak memory and 18 s for the 600 dpi run with the finer basemap and the PDF"
+    },
+    "reproducibility": "two consecutive runs of make_map_v4.py produced a byte-identical PNG"
+  },
+  "data_checks": {
+    "run_by_script": [
+      "feature count equals 190,035 (the supplied shapefile)",
+      "GeoJSON CRS is EPSG:32638",
+      "all rings closed",
+      "every footprint has positive area from its geometry",
+      "no null area or confidence",
+      "median of geometry area / source area_in_meters is within 0.98-1.02 (observed 0.9954)",
+      "size-class counts sum to the number of footprints in view",
+      "inset square and airport lie inside the map window"
+    ],
+    "observed_not_asserted": {
+      "duplicate_plus_codes": 11,
+      "confidence_range": [0.65, 0.975],
+      "vertices_per_footprint_median": 5
+    },
+    "not_checked": "self-intersections and overlaps between footprints (no geometry library available); duplicate plus codes and any duplicate geometries were kept, not removed"
+  },
+  "environment": {
+    "python": "3.14",
+    "packages": "matplotlib 3.10.8, numpy 2.3.5 (requirements.txt); Pillow, installed with matplotlib, reads the JPEGs in v3; fetch_esri_imagery.py uses only the standard library",
+    "font": "DejaVu Sans",
+    "reproducibility": "two consecutive runs of make_map.py produced a byte-identical PNG"
+  },
+  "outputs": {
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v1.png": "dcdf5ac78a9240f51169a28914998158f6d8c2b0634361eaf84e9c25c3488e7f",
+    "outputs/Hargeisa_Buildings_Stats.csv": "dc166e1c781a89d9c234a2ca8b808219a60fa2d78737b557caf1a1370d4fabcd",
+    "make_map.py (v1 script)": "ccde412285cd689dec18e0dee47a4fbb3208cdbf58a3a343fab1bae4c90458c5",
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v2.png": "cfa9fb4293233716ed07178c78ed99c8704b060752152f1b2f3156a5cbf6d678",
+    "outputs/Hargeisa_Buildings_Insets_v2.csv": "b53f45db2105e9262188ac70fae02d8bb89bad27cd4f581041153d96d9c4f33e",
+    "make_map_v2.py": "a334c54569c374a1af4f3d0f6bd1cc6d2fcbdd661a06e26f2279039af7d34fca",
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v3.png": "378323a8ac5ee32b4a36319d26abb38450418caa8a73c7414ef664beb09c305a",
+    "make_map_v3.py": "00eb86c8230e80f099ab212f496e3b2a7bdcbb2399586567c10aba69bc2ace24",
+    "fetch_esri_imagery.py": "fe3686aadfdc52bb2d5a2ab300e80f2ac7396050d610b36b7a8d33f3ec3dac57",
+    "data/esri_imagery_log.json": "c8545d6545b3588dff2df0d90af850614bce42f64ef12ac39d4f7f2b6a0a71c9 (checksums of the twelve JPEGs are inside the log)",
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v4.png": "15a91ba267a27bfe656585a13247daa74a653889fe45eb2209adee76407de1c0",
+    "make_map_v4.py": "14819af4d9e990a6186a0b2350b21bc2485775cad900381d7a6b423eb7c9064f",
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v4_600dpi.png": "f7ffb6998916e164ad206f06e9ab5e9e1e16e6d33a8b54314d86ea6168eb2eec",
+    "fetch_esri_imagery_hires.py": "9c7dac5c91a0c67bc5a781bfe2851ae6327d6e509562e131bbdffe5ef58f4a38",
+    "data/esri_imagery_log_hires.json": "3f03cae0c4a651caf265a2991d1f9f7c81ce03acdb7a6409e5f8e9e4cf12cb7e (checksums of the 36 tiles are inside the log)",
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v4_600dpi_hires-basemap.png": "efb5d357c6f8dbd1ff424c5279a360a51073019222bc8cc2ced381af93b97f1f",
+    "outputs/Hargeisa_Buildings_Day03_Polygons_v4_hires-basemap.pdf": "01834161adb034c018e5317b9787e71b30e3a12fb5629fdcd00b633e4f909885"
+  }
+}

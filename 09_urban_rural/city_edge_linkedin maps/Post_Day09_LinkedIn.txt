@@ -1,0 +1,15 @@
+Day 9: Urban-rural | #30DayMapChallenge
+
+Where does a city end?
+
+I put three cities side by side at the same scale: Hargeisa, Burco and Borama. Each circle reaches the same distance from the middle of the city's buildings, and every small square is coloured by how many buildings stand on it, from a few to a lot.
+
+The solid ring holds half of the city's buildings. The dashed ring marks the edge of the city, where nearly all of them are inside. Hargeisa spreads the widest, Borama is the most tightly packed, and Burco sits in between. The buildings don't stop at the dashed ring: they thin out into smaller groups and scattered homes.
+
+"The edge of the city" is a choice, not a fact. I counted the city as the biggest group of buildings that stand close together, so a different rule would move the dashed ring. The centre is the middle of the buildings, not an official centre. Distances are straight lines, and the footprints are machine-detected, not surveyed.
+
+Where would you draw the line?
+
+Data: Google Open Buildings.
+
+#30DayMapChallenge #UrbanRural #Hargeisa #Burco #Borama #Mapping #UrbanPlanning #DataVisualization

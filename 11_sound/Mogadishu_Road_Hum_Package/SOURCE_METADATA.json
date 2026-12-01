@@ -1,0 +1,165 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, Day 11: Senses: Sound (second map; the London noise map is the first)",
+  "title": "The road hum of Mogadishu",
+  "version": "v1",
+  "what_it_is": "an ESTIMATE of how far the hum of the main roads may reach, from distance to the nearest mapped main road; not noise data and not a noise model. No noise survey of Mogadishu was found or used (none was searched for beyond the files on this machine)",
+  "sources": {
+    "roads": {
+      "publisher": "OpenStreetMap contributors, an `oex` export of Somalia dated 2026-06-22 (roads_lines.shp, beside the project folder)",
+      "sha256": "4402dfa6a1d806e26b69971eea50478f65864ff5e6fa825235345f2e4ecbd955",
+      "licence": "ODbL 1.0 (attribution printed on the map)"
+    },
+    "buildings": {
+      "publisher": "Google Open Buildings-style footprints of Mogadishu (536,960), the geojson.gz made by the Day 4 package from Buildingfootprint_Mogadishu.shp and used for Day 3",
+      "file": "03_polygons/Mogadishu_Buildings_Package/data/mogadishu_buildings.geojson.gz",
+      "sha256": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355",
+      "licence": "not confirmed in this session"
+    }
+  },
+  "results": {
+    "buildings_in_frame": 535470,
+    "buildings_in_file": 536960,
+    "share_pct_within_m": {
+      "25": 5.95,
+      "50": 12.71,
+      "100": 25.26,
+      "200": 45.06
+    },
+    "buildings_by_band": {
+      "within 25 m": 31887,
+      "25 to 50 m": 36170,
+      "50 to 100 m": 67204,
+      "100 to 200 m": 106022,
+      "beyond_200_m": 294187
+    },
+    "band_area_km2": {
+      "within 25 m": 13.795,
+      "25 to 50 m": 11.649,
+      "50 to 100 m": 21.653,
+      "100 to 200 m": 36.855
+    },
+    "km_per_inch": 2.11
+  },
+  "frame": {
+    "x_m": [
+      524000.0,
+      548000.0
+    ],
+    "y_m": [
+      218500.0,
+      237500.0
+    ],
+    "cell_m": 5.0,
+    "size": [
+      4800,
+      3800
+    ],
+    "crs": "EPSG:32638"
+  },
+  "main_road_classes_in_frame_plus_2km": {
+    "primary": 4,
+    "primary_link": 7,
+    "secondary": 94,
+    "secondary_link": 22,
+    "tertiary": 183,
+    "tertiary_link": 7,
+    "trunk": 38,
+    "trunk_link": 6
+  },
+  "street_classes_in_frame_plus_2km": {
+    "living_street": 4,
+    "residential": 12589,
+    "service": 1017,
+    "unclassified": 1293
+  },
+  "footprints_outside_frame": 1490,
+  "validation": {
+    "sample": 5000,
+    "bands_agree": 4902,
+    "bands_differ": 98,
+    "agree_pct": 98.04,
+    "max_distance_to_nearest_limit_m_of_those_that_differ": 4.78,
+    "exact_within_m_pct": {
+      "25": 5.72,
+      "50": 12.96,
+      "100": 24.56,
+      "200": 45.5
+    }
+  },
+  "method": "see the docstrings of prepare_data.py, make_map.py and validate_bands.py: OSM trunk/primary/secondary/tertiary (and links) rasterised on a 5 m grid, gdal_proximity.py distances to 250 m, bands within 25, 25-50, 50-100 and 100-200 m; buildings counted at the bounding-box centre of their first outer ring",
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256 compared); two runs of prepare_data.py gave identical arrays; the Facebook JPEG is made by a deterministic resize",
+    "band check: for 5,000 random buildings the exact point-to-segment distance gives the same band as the raster for 98.04% of them; every mismatch lies within 4.78 m of a band limit (less than one 5 m cell)",
+    "the PNG was opened and criticised twice: the first frame (26 x 22.5 km) left the bands thin and the city mass faint, so the frame was tightened to E 524-548 km, N 218.5-237.5 km, the building shading strengthened and the headline moved off the frame edge; a full-resolution crop of the dense centre shows all four bands",
+    "a first run of prepare_data.py gave a wrong distance raster (only the road cells): the newer `gdal raster proximity` of GDAL 3.13.1 wrote its fixed value 0 to every cell in range; the legacy gdal_proximity.py was used instead and its distances were inspected (5, 7.07, 10, 11.18 m ... as expected for 5 m cells)"
+  ],
+  "interpretation_limits": [
+    "distance to a road is not a sound level; the bands show where the hum is likely to be loudest (nearest the road), not decibels",
+    "the 3 dB per doubling of distance behind the band spacing is a textbook rule of thumb for a steady line of traffic and was not checked in this session",
+    "main roads are as tagged by OSM mappers; no traffic counts were used; busy streets tagged residential or unclassified are not counted, so the dense centre is under-counted",
+    "traffic volume, speed, walls and buildings, other sources (generators, markets, aircraft, the sea) and the time of day are not in it",
+    "beyond 200 m is not necessarily quiet, and a building with no mapped main road nearby may still be near a busy road",
+    "building counts use the bounding-box centre of each footprint; shares are of the 535,470 footprints inside the frame (1,490 of the 536,960 are outside it)"
+  ],
+  "not_checked": [
+    "the OSM road classes against the ground",
+    "the 3 dB rule of thumb",
+    "the licence of the building file",
+    "whether a noise survey of Mogadishu exists (none was searched for)",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_data.py": "a740e4e055c19969aa2106152bee7f500f4b550ea72a54b309328b463f3723e0",
+    "make_map.py": "2514767c89a30d9782f33c324999f4cc5a9057a785cfbefe7dd0c89b37ba0439",
+    "validate_bands.py": "956225af41860ab594c3981775f17d76a65c8423b9bd8df96ef1832cae4b7de8",
+    "package_outputs.py": "645374ab8f9595367cc1a8de3bf187f57fdf9f5cd613a0eb57bd6bb91a6fe760",
+    "write_metadata.py": "ee3b804c8c5fb7682456d4aa0f86c0e6abc7ebb3d67a54494bbfd48dc3d47cff"
+  },
+  "outputs": {
+    "Mogadishu_Road_Hum_Bands.csv": {
+      "sha256": "014e6d14da6667e7a681721757ead70edba8ddf4cae0f595974fe0f2dbd29216",
+      "bytes": 255
+    },
+    "Mogadishu_Road_Hum_Day11_Sound_v1.png": {
+      "sha256": "1ace0f7d585c10b2dc8ebc1045583e2d6397638c0b5def2437cd2ee6e34ed938",
+      "bytes": 5389514
+    },
+    "Mogadishu_Road_Hum_Day11_Sound_v1_600dpi.png": {
+      "sha256": "1c481386c51c327489d2c8902358aeb373f2635b549cbcf516eaa6519e5077f3",
+      "bytes": 13295466
+    },
+    "Mogadishu_Road_Hum_Day11_Sound_v1_facebook.jpg": {
+      "sha256": "5ffd56567de03858fca8c7622f765cc393db3560fe17bc06f3ab28e2a9e628e4",
+      "bytes": 824153
+    },
+    "Mogadishu_Road_Hum_Key_numbers.json": {
+      "sha256": "624712ee50d8bb834a1863dd8ac8d06b20023983fdd8110de8af2b48f558606d",
+      "bytes": 527
+    }
+  },
+  "posting_copies": {
+    "mogadishu_road_hum_linkedin maps/Mogadishu_Road_Hum_Day11_Sound_v1_600dpi.png": {
+      "sha256": "1c481386c51c327489d2c8902358aeb373f2635b549cbcf516eaa6519e5077f3",
+      "bytes": 13295466
+    },
+    "mogadishu_road_hum_linkedin maps/Post_Day11_Mogadishu_LinkedIn.txt": {
+      "sha256": "0c01ec7e7a1165601e4ca0b9005f1b99a34f7bd0640929818525f0af8fbd7d25",
+      "bytes": 883
+    },
+    "mogadishu_road_hum_facebook maps/Mogadishu_Road_Hum_Day11_Sound_v1_facebook.jpg": {
+      "sha256": "5ffd56567de03858fca8c7622f765cc393db3560fe17bc06f3ab28e2a9e628e4",
+      "bytes": 824153
+    }
+  }
+}

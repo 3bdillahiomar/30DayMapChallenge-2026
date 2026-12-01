@@ -1,0 +1,19 @@
+{
+  "dpi": 300,
+  "png": "London_Thames_Day07_10MinuteMap_v1.png",
+  "river_km": 70.13,
+  "straight_km": 42.64,
+  "ratio": 1.645,
+  "osm_base_timestamp": "2026-11-07T18:07:06Z",
+  "entry_lon_lat": [
+    -0.37812,
+    51.40789
+  ],
+  "exit_lon_lat": [
+    0.22368,
+    51.48227
+  ],
+  "max_m_outside_polygon": 66,
+  "km_per_inch": 6.3,
+  "crs": "EPSG:27700"
+}

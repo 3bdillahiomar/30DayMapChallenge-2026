@@ -1,0 +1,6 @@
+town,position,land_cells_within_10_km,median_w_m2,p10_w_m2,p90_w_m2,share_at_or_above_300_pct,share_at_or_above_600_pct,point_on_land_cell,distance_to_coast_km
+Zeila,coast,1246,107,105,109,0.0,0.0,False,2.3
+Lughaya,coast,3230,147,116,195,0.0,0.0,True,2.1
+Bulhar,coast,3498,691,463,861,100.0,70.3,True,3.2
+Berbera,coast,2918,943,740,1152,100.0,100.0,True,0.8
+Hargeisa,inland,5033,400,343,481,97.9,0.0,True,

@@ -1,0 +1,40 @@
+{
+  "sea_floor_area_million_km2": 362.754,
+  "measured_share_pct_by_area": 30.778,
+  "null_share_pct_by_area": 69.222,
+  "measured_share_pct_by_cells": 29.919,
+  "share_of_sea_floor_pct_by_class": {
+    "single-beam": 0.642,
+    "multibeam": 26.346,
+    "other direct (12 to 17)": 3.789,
+    "between soundings (44)": 1.403,
+    "predicted from gravity (40)": 56.434,
+    "other indirect (41 to 43, 45 to 48, 70 to 72)": 11.385
+  },
+  "outside_the_ocean": {
+    "sea_coded_area_km2": 13297493.445525885,
+    "share_of_all_sea_coded_area_pct": 3.5360858688336316,
+    "measured_area_km2": 829307.1495132893,
+    "south_of_60S_km2": 12114507.449270494,
+    "caspian_box_km2": 627748.9607442485,
+    "other_lakes_and_basins_km2": 555237.0355111065,
+    "other_share_of_all_sea_coded_area_pct": 0.14764931775803966,
+    "measured_south_of_60S_km2": 783181.4683081136,
+    "measured_caspian_box_km2": 0.0,
+    "measured_other_km2": 46125.68120517221
+  },
+  "latitude_bands_extremes": {
+    "most_measured": [
+      55,
+      60,
+      55.25850884780652
+    ],
+    "least_measured": [
+      80,
+      85,
+      17.513590810523738
+    ]
+  },
+  "pixel_km": 5.859,
+  "projection": "+proj=igh_o +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs"
+}

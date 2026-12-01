@@ -1,0 +1,493 @@
+{
+  "built_on": "2026-11-15",
+  "challenge": "#30DayMapChallenge 2026, Day 17: Light & dark (\"Play with visual effects. What can you map with just light and shadows?\")",
+  "title": "The Horn of Africa at night",
+  "version": "v1",
+  "what_it_is": "the median of six NASA night pictures (VIIRS Day/Night Band, NOAA-20) around the new moon of November 2026, drawn in gold on a dark page with coast, boundaries and 23 town names; recorded data, no estimate of mine, no statistics on the image",
+  "sources": {
+    "night_pictures": {
+      "publisher": "NASA Global Imagery Browse Services (GIBS), layer VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance (\"At Sensor Radiance (Day/Night Band, VIIRS, NOAA-20)\"), fetched 2026-11-15 through WMS on the service's own 500 m grid",
+      "days": [
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12"
+      ],
+      "size_px": [
+        3152,
+        3651
+      ],
+      "bbox_lon_lat": [
+        38.07421875,
+        -2.42138671875,
+        51.92578125,
+        13.623046875
+      ],
+      "files": {
+        "2026-11-07/night.png": {
+          "sha256": "7df7f8882b4f452ee1c2d738694cf6e4eb7f2c51a385802bf6fc4cb637d3a08c",
+          "bytes": 4450537
+        },
+        "2026-11-08/night.png": {
+          "sha256": "a2e45dd919adef5eba4cfeb2244dc8b3a466ea32546368750ac005c465f4c284",
+          "bytes": 2810162
+        },
+        "2026-11-09/night.png": {
+          "sha256": "483ebbd37e380e1a9d75b5046e38ba0390de358e74fcff63020ffa405a30d4b4",
+          "bytes": 2207082
+        },
+        "2026-11-10/night.png": {
+          "sha256": "6fa9bd2ea1e646f93c56b15292388243cb0c75fefab23bbfcfcaeb004c31b9fa",
+          "bytes": 2796597
+        },
+        "2026-11-11/night.png": {
+          "sha256": "699c18656084d3ccbad6cc6f735d2e64cc3bc15ed5194dfb8857668511c8dccf",
+          "bytes": 4356007
+        },
+        "2026-11-12/night.png": {
+          "sha256": "fe19f1a2b1985cf71404f99181980e22245f43dc2cfd606f2f24669f44fbede5",
+          "bytes": 4237180
+        }
+      },
+      "colour_map": {
+        "sha256": "ee7d4269eef5006e2206e12d74b5b00bccefee960e96e4ca4eac88f3fdd08cf0",
+        "bytes": 33957
+      },
+      "check_tile": {
+        "tile_2026-11-09_7_35_99.png": {
+          "sha256": "9244870813026e4c930cf88d89c8607b58329b73b358c8f1147b376be2933916",
+          "bytes": 24636
+        }
+      },
+      "terms_read_2026-11-15_on_the_gibs_documentation_page": "NASA promotes full and open sharing of data; it asks for the acknowledgment \"We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).\" (https://nasa-gibs.github.io/gibs-api-docs/)"
+    },
+    "natural_earth": {
+      "publisher": "Natural Earth 1:10m countries 5.1.1, boundary lines 5.1.0, populated places 5.1.2 (from 12_power/East_Africa_Wind_Package/downloads/natural_earth/) and marine areas 5.1.0 (from 15_inside_out/Sea_Floor_Package/downloads/natural_earth/)",
+      "sha256": {
+        "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+        "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+        "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+        "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+      },
+      "licence": "public domain as its terms are generally known; not re-read in this session"
+    }
+  },
+  "results": {
+    "window_lon_lat": {
+      "west": 38.24121,
+      "south": -2.3,
+      "east": 51.75879,
+      "north": 13.5,
+      "true_scale_latitude": 5.6,
+      "km_per_inch_on_a_12_x_14_inch_page": 124.803,
+      "metres_per_degree_at_that_latitude": {
+        "latitude": 110584.9,
+        "longitude": 110791.7
+      }
+    },
+    "radiance_units": "nW/(cm2 sr)",
+    "top_coded_at": 38.2,
+    "nights": {
+      "2026-11-07": {
+        "pct_in_the_darkest_tone": 30.2,
+        "pixels_in_the_top_tone": 673,
+        "pct_at_1_or_more": 0.304
+      },
+      "2026-11-08": {
+        "pct_in_the_darkest_tone": 61.47,
+        "pixels_in_the_top_tone": 615,
+        "pct_at_1_or_more": 0.193
+      },
+      "2026-11-09": {
+        "pct_in_the_darkest_tone": 72.55,
+        "pixels_in_the_top_tone": 200,
+        "pct_at_1_or_more": 0.205
+      },
+      "2026-11-10": {
+        "pct_in_the_darkest_tone": 62.58,
+        "pixels_in_the_top_tone": 1129,
+        "pct_at_1_or_more": 0.318
+      },
+      "2026-11-11": {
+        "pct_in_the_darkest_tone": 33.25,
+        "pixels_in_the_top_tone": 2254,
+        "pct_at_1_or_more": 0.316
+      },
+      "2026-11-12": {
+        "pct_in_the_darkest_tone": 33.42,
+        "pixels_in_the_top_tone": 406,
+        "pct_at_1_or_more": 0.198
+      }
+    },
+    "combined": {
+      "rule": "median of the six nights (mean of the two middle values) of the radiance at the middle of each tone",
+      "in_the_window": {
+        "pct_of_pixels_at_0_5_or_more": 0.4,
+        "pct_at_1_or_more": 0.206,
+        "pct_at_5_or_more": 0.0599,
+        "pixels_at_the_top": 312,
+        "pct_of_land_pixels_at_0_5_or_more": 0.605,
+        "pct_of_sea_pixels_at_0_5_or_more": 0.079
+      },
+      "dark_places_for_reference": {
+        "open ocean, 47 to 51 E, 2 S to 1 N": {
+          "median": 0.1,
+          "pct_99": 0.2,
+          "pct_99_9": 0.25,
+          "highest": 0.4
+        },
+        "inland, 46.5 to 48.5 E, 5.2 to 6.2 N": {
+          "median": 0.15,
+          "pct_99": 0.25,
+          "pct_99_9": 0.35,
+          "highest": 3.05
+        }
+      }
+    },
+    "display": {
+      "drawn_dark_below": 0.5,
+      "scale": "logarithmic from the dark point to the top of the scale",
+      "widened_by_pixels": 2,
+      "softened_sigma_pixels": 1.0,
+      "glow_sigma_pixels": 7.0,
+      "glow_gain": 0.55,
+      "pixel_km": 0.486
+    },
+    "east_west_scale_error_pct": {
+      "at_the_top": 2.35,
+      "at_the_bottom": -0.4
+    },
+    "names_on_the_map": {
+      "Hargeisa": {
+        "natural_earth_name": "Hargeysa",
+        "light_lon_lat": [
+          44.0598,
+          9.5552
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Berbera": {
+        "natural_earth_name": "Berbera",
+        "light_lon_lat": [
+          44.9958,
+          10.4247
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Burao": {
+        "natural_earth_name": "Burco",
+        "light_lon_lat": [
+          45.5386,
+          9.5206
+        ],
+        "median_within_10_km": 26.58
+      },
+      "Borama": {
+        "natural_earth_name": "Boorama",
+        "light_lon_lat": [
+          43.1846,
+          9.9332
+        ],
+        "median_within_10_km": 28.0
+      },
+      "Erigavo": {
+        "natural_earth_name": "Ceerigaabo",
+        "light_lon_lat": [
+          47.369,
+          10.6117
+        ],
+        "median_within_10_km": 9.02
+      },
+      "Las Anod": {
+        "natural_earth_name": "Laascaanood",
+        "light_lon_lat": [
+          47.3621,
+          8.4737
+        ],
+        "median_within_10_km": 5.85
+      },
+      "Bosaso": {
+        "natural_earth_name": "Boosaaso",
+        "light_lon_lat": [
+          49.1817,
+          11.2768
+        ],
+        "median_within_10_km": 34.68
+      },
+      "Garowe": {
+        "natural_earth_name": "Garoowe",
+        "light_lon_lat": [
+          48.4817,
+          8.4009
+        ],
+        "median_within_10_km": 20.18
+      },
+      "Galkayo": {
+        "natural_earth_name": "Gaalkacyo",
+        "light_lon_lat": [
+          47.4305,
+          6.7627
+        ],
+        "median_within_10_km": 6.15
+      },
+      "Mogadishu": {
+        "natural_earth_name": "Mogadishu",
+        "light_lon_lat": [
+          45.3222,
+          2.0301
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Kismayo": {
+        "natural_earth_name": "Kismaayo",
+        "light_lon_lat": [
+          42.5527,
+          -0.3579
+        ],
+        "median_within_10_km": 12.4
+      },
+      "Baidoa": {
+        "natural_earth_name": "Baydhabo",
+        "light_lon_lat": [
+          43.6537,
+          3.1184
+        ],
+        "median_within_10_km": 5.85
+      },
+      "Beledweyne": {
+        "natural_earth_name": "Beledweyne",
+        "light_lon_lat": [
+          45.2145,
+          4.7396
+        ],
+        "median_within_10_km": 4.8
+      },
+      "Djibouti": {
+        "natural_earth_name": "Djibouti",
+        "light_lon_lat": [
+          43.126,
+          11.5692
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Jijiga": {
+        "natural_earth_name": "Jijiga",
+        "light_lon_lat": [
+          42.8085,
+          9.3486
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Dire Dawa": {
+        "natural_earth_name": "Dire Dawa",
+        "light_lon_lat": [
+          41.8533,
+          9.6007
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Harar": {
+        "natural_earth_name": "Harar",
+        "light_lon_lat": [
+          42.1303,
+          9.306
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Addis Ababa": {
+        "natural_earth_name": "Addis Ababa",
+        "light_lon_lat": [
+          38.7491,
+          9.0118
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Adama": {
+        "natural_earth_name": "Nazret",
+        "light_lon_lat": [
+          39.2715,
+          8.5386
+        ],
+        "median_within_10_km": 19.22
+      },
+      "Hawassa": {
+        "natural_earth_name": "Awasa",
+        "light_lon_lat": [
+          38.4812,
+          7.0562
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Aden": {
+        "natural_earth_name": "Aden",
+        "light_lon_lat": [
+          45.0151,
+          12.8179
+        ],
+        "median_within_10_km": 38.2
+      },
+      "Garissa": {
+        "natural_earth_name": "Garissa",
+        "light_lon_lat": [
+          39.6521,
+          -0.447
+        ],
+        "median_within_10_km": 15.23
+      },
+      "Wajir": {
+        "natural_earth_name": "Wajir",
+        "light_lon_lat": [
+          40.0607,
+          1.7452
+        ],
+        "median_within_10_km": 13.5
+      }
+    }
+  },
+  "validation": {
+    "1_tile_route_against_the_picture": {
+      "tile": "tile_2026-11-09_7_35_99.png",
+      "pixels_compared": 262144,
+      "identical_pct": 100.0,
+      "identical_pct_if_the_picture_were_off_by": {
+        "one pixel south": 88.11,
+        "one pixel east": 88.33
+      },
+      "passed": true
+    },
+    "2_median_by_a_second_calculation": {
+      "pixels_tested": 700,
+      "of_which_lit_5_or_more": 100,
+      "largest_difference": 3e-06,
+      "passed": true
+    },
+    "3_lights_where_towns_are": {
+      "places_tested": [
+        "Addis Ababa",
+        "Mogadishu",
+        "Aden",
+        "Djibouti",
+        "Hargeysa",
+        "Nazret",
+        "Dire Dawa",
+        "Berbera",
+        "Kismaayo",
+        "Jamaame",
+        "Dese",
+        "Ceerigaabo",
+        "Harar",
+        "Awasa",
+        "Baydhabo",
+        "Shashemene",
+        "Jawhar",
+        "Burco",
+        "Assab",
+        "Mekele"
+      ],
+      "with_a_light_within_10_km": {
+        "as it is": 18,
+        "mirrored north-south": 2,
+        "mirrored east-west": 2,
+        "shifted 50 km north": 3,
+        "shifted 50 km south": 5,
+        "shifted 50 km east": 4,
+        "shifted 50 km west": 5
+      },
+      "without_a_light": [
+        "Jamaame",
+        "Assab"
+      ],
+      "km_from_the_natural_earth_point_to_the_brightest_pixel": {
+        "median": 2.11,
+        "largest": 7.05
+      },
+      "passed": true
+    }
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py",
+  "checks": [
+    "every pixel of all six pictures holds one of the 180 tones of the colour map (asserted in prepare_data.py)",
+    "one tile of the same layer fetched through the tile route is identical to the same 262144 pixels of the picture: nothing was resampled or shifted",
+    "median by a second calculation at 700 pixels: largest difference 3e-06",
+    "lights where towns are: 18 of the 20 most populous Natural Earth places have a light within 10 km; mirrored or shifted by 50 km the picture gives 2 to 5",
+    "the title block is asserted to lie over open, dark sea and every name to have a light (make_map.py)",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical night.npz and prepare_log.json; the Facebook JPEG was made twice with identical bytes",
+    "the 300 dpi PNG was looked at whole and in full-size crops, a 600 dpi crop was looked at, and the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "for display the lights are widened (2 pixels, about 1 km, on every side), softened and given a glow, and the brightness is on a logarithmic scale: the map shows where it is lit and roughly how brightly, not amounts",
+    "at-sensor radiance, not corrected for cloud, haze or viewing angle; a town under cloud on three or more of the six nights is drawn dimmer than it is (Garowe: [35.2, 0.65, 8.95, 38.2, 38.2, 0.95] on the six nights, drawn at 20.18)",
+    "the scale is top-coded at 38.2 nW/(cm2 sr): city centres brighter than that all look the same",
+    "the passes are in the small hours, around half past one (from the orbit of the satellite, not checked in the data); many lights are off then, so dark does not mean empty",
+    "lights without a name were not identified; one is about 200 km out at sea near 48.5 E, 3.2 N, bright on five of the six nights (a ship or a platform)",
+    "the 23 names are my choice of the larger lights; names sit beside the light found within 10 km of the Natural Earth point (those points are up to 7 km from the lights)",
+    "boundary lines are Natural Earth's; lines it classes as disputed or indefinite are dashed and nothing is said about them in words on the image",
+    "not reprojected: east-west distances are up to 2.3% too long at the top of the map and 0.4% too short at the bottom"
+  ],
+  "not_checked": [
+    "the pass time, and whether a picture filed under a day is the pass of that local night or the next",
+    "the moon by an ephemeris (the new moon was worked out from the mean lunar month: about 9 November 2026)",
+    "what the unnamed lights are",
+    "NASA's terms beyond the documentation page quoted; the Natural Earth terms",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_night.py": "5d0d52f1c298d58c96eb969d4cc9ecdaa101fc40d04e1429e2a73420130b5921",
+    "prepare_data.py": "a1e15b0f7b2f326796e366d349b0715db34aa88f89146fc465e7525ea7cdb1a2",
+    "validate_night.py": "888657f086273fe9a51b1523973382d956d1461ac6d1b71ddfcf40ea62df9614",
+    "make_map.py": "bc3320d6c90d29298dd310477904f70813372c185743bbced2c5676c3b88bd17",
+    "package_outputs.py": "d844b390944b8f687e27e0a8d40929e0aaa775b3cde38808af08ec6d3cb7d8ac",
+    "write_metadata.py": "00033934f2ca16f2fe54d0d02ab00dba1fac194bea444ec3d239372cf4ef77a5"
+  },
+  "post_text": {
+    "Post_Day17_LinkedIn.txt": "414798fad7e0ea694d3d282b93d72eabfe8db0272f7d3246ee7cfed3f006ee42"
+  },
+  "outputs": {
+    "Night_Lights_Day17_LightDark_v1.png": {
+      "sha256": "e92c12747105bab0b02670f9a52879a864297cf7ff1fb07994f745eab45e08e9",
+      "bytes": 1309438
+    },
+    "Night_Lights_Day17_LightDark_v1_600dpi.png": {
+      "sha256": "f36366d120b0fefa8ecbfbedfb6fc5174f1dbd23547dc6a4ea548bbed873e196",
+      "bytes": 3291653
+    },
+    "Night_Lights_Day17_LightDark_v1_facebook.jpg": {
+      "sha256": "987cf52f4a8b75933984b8438446a93de9d0ecef739ab1afe02f706e1fe14c4b",
+      "bytes": 268151
+    },
+    "Night_Lights_Key_numbers.json": {
+      "sha256": "1e54c937add349bc81c9351cc4592402bcd8c647047f22ac6e8a0c1ad3cd0c59",
+      "bytes": 5436
+    },
+    "Night_Lights_Places.csv": {
+      "sha256": "fdbc4f15f985d556ae6b0a04104ad40004004c6ffe25f700e72c534dc1bb3fa2",
+      "bytes": 6232
+    }
+  },
+  "posting_copies": {
+    "night_lights_linkedin maps/Night_Lights_Day17_LightDark_v1_600dpi.png": {
+      "sha256": "f36366d120b0fefa8ecbfbedfb6fc5174f1dbd23547dc6a4ea548bbed873e196",
+      "bytes": 3291653
+    },
+    "night_lights_linkedin maps/Post_Day17_LinkedIn.txt": {
+      "sha256": "414798fad7e0ea694d3d282b93d72eabfe8db0272f7d3246ee7cfed3f006ee42",
+      "bytes": 849
+    },
+    "night_lights_facebook maps/Night_Lights_Day17_LightDark_v1_facebook.jpg": {
+      "sha256": "987cf52f4a8b75933984b8438446a93de9d0ecef739ab1afe02f706e1fe14c4b",
+      "bytes": 268151
+    }
+  }
+}

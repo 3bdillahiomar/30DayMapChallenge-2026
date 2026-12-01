@@ -1,0 +1,9 @@
+burst burst_1 5 changesets
+burst burst_2 14 changesets
+burst burst_3 14 changesets
+burst burst_4 246 changesets
+burst burst_5 21 changesets
+burst burst_6 5 changesets
+burst burst_7 1 changesets
+burst burst_8 1 changesets
+307 changesets, 15 burst-user pairs

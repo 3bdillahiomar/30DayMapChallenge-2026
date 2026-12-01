@@ -1,0 +1,2 @@
+42 tiles; 0 empty; 1.7 MB
+records with a coordinate in the frame: 14363085 | present, no geospatial issue: 14228257

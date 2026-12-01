@@ -1,0 +1,14 @@
+{
+ "prepare_water_twice": {
+  "files_compared": 4,
+  "identical": true
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "3a36f08e307b1b46dfef87a0f89c41930e251a70d59718183147dda580387fcd",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "a482d24566ece66a3db17ee3a0f330a6664edbf00961234155cd6df26eee73ca",
+  "identical": true
+ }
+}

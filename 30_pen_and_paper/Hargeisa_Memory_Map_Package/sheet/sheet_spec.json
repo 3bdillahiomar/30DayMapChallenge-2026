@@ -1,0 +1,55 @@
+{
+ "page_mm": [
+  297.0,
+  210.0
+ ],
+ "frame_mm": {
+  "x0": 13.5,
+  "y0_from_top": 19.0,
+  "w": 270.0,
+  "h": 174.0
+ },
+ "scale": 60000,
+ "km_on_sheet_mm": 16.6667,
+ "centre_lat_lon": [
+  9.5575,
+  44.06
+ ],
+ "frame_km": [
+  16.2,
+  10.44
+ ],
+ "half_frame_km": [
+  8.1,
+  5.22
+ ],
+ "fiducials_mm": {
+  "size": 8.0,
+  "centres": {
+   "top_left": [
+    13.5,
+    19.0
+   ],
+   "top_right": [
+    283.5,
+    19.0
+   ],
+   "bottom_left": [
+    13.5,
+    193.0
+   ],
+   "bottom_right": [
+    283.5,
+    193.0
+   ]
+  }
+ },
+ "extent_lon_lat_approx": {
+  "west": 43.9862,
+  "east": 44.1338,
+  "south": 9.5103,
+  "north": 9.6047
+ },
+ "projection_for_the_overlay": "+proj=laea +lat_0=9.5575 +lon_0=44.06 +datum=WGS84 +units=m (sheet centre at the origin, 1 km = 16.667 mm)",
+ "grid": "faint lines every 1 km from the centre; numbers are km east/north of the centre"
+}

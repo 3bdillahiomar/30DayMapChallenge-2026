@@ -1,0 +1,498 @@
+{
+  "built_on": "2026-11-05",
+  "challenge": "#30DayMapChallenge 2026, Day 5: Sight (the Hargeisa counterpart of ../Ceerigaabo_Viewshed_Package)",
+  "title": "Hargeisa: what can you see from Naasa Hablood?",
+  "question": "Which land, and which of the city's buildings, can be seen from the Naasa Hablood hill, for an observer standing 2 m, 20 m and 100 m above the ground at the summit?",
+  "design": {
+    "vantage": "the OpenStreetMap node 1401898289 (Buur Naaso Hablood Koonfur-Bari, tagged 1420 m), E 403600.6 N 1060624.8 (UTM 38N), 7.0 km north-east of the city centre; the DEM reads 1414.2 m at that point and 1415.8 m at its highest cell within 500 m, 30 m away",
+    "other_naasa_hablood_nodes": "Buur Naaso Hablood Waqooyi-Galbeed (OSM node 6168739921, no elevation tag, 0.8 km north-west of the vantage, drawn as a marker) and a node named \"Naasa Hablood\" (13396283404, no natural tag, not used)",
+    "observer_heights_m": [
+      2,
+      20,
+      100
+    ],
+    "target_height_m": 3.0,
+    "max_distance_m": 60000,
+    "curvature_refraction_coefficient": 0.85714,
+    "viewshed_tool": "gdal_viewshed (GDAL 3.13.1) on the 30 m UTM 38N DEM, -vv 255 -iv 0 -ov 2 -cc 0.85714 -md 60000, observer at the OSM point; the viewsheds are nested (asserted)",
+    "classes": "each footprint is classed by the lowest observer height at which its bounding-box centre cell is in sight: 2 m, 20 m, 100 m, or never",
+    "city": "the largest cluster of footprint centres linked within 150 m (exact single linkage via Delaunay edges): 177316 of 190,035 footprints (the next largest cluster has 1,549); the other 12719 footprints in the frame are drawn but not counted",
+    "frame": "E 380000.0 to 416000.0, N 1040985.0 to 1071015.0 (UTM 38N), 36 x 30 km, 1 inch = 3,000 m; page 12 x 14 in, 3600 x 4200 px at 300 dpi; every footprint lies inside it",
+    "zoom_inset": "the 4.5 km square (500 m grid) with the most city buildings not seen standing: origin E 393000.0 N 1056985.0, 48295 city buildings of which 23714 not seen standing",
+    "basemap": "hillshade of the Copernicus DEM (Horn, sun from the north-west at 40 degrees, vertical exaggeration 4) with 50 m contours; no satellite imagery is used",
+    "palette": "Day 3 v4 neutral charcoal template; same colours and legend as the Ceerigaabo map",
+    "no_country_name": "no country name appears in any drawn text"
+  },
+  "sources": {
+    "buildings": {
+      "publisher": "Google Research, Open Buildings, from a local shapefile supplied by the project owner (version, date and licence not in the file)",
+      "file": "data/hargeisa_buildings.geojson.gz, a copy of ../../03_polygons/Hargeisa_Buildings_Package/data/hargeisa_buildings.geojson.gz (the file used on Days 3 and 4)",
+      "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+      "footprints": 190035,
+      "provenance": "reprojected to EPSG:32638 and rounded to 0.1 m by the Day 3 package; see its SOURCE_METADATA.json for the commands and the source checksums",
+      "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing",
+      "note": "no footprint was downloaded for this package, so the footprints are identical to Days 3 and 4"
+    },
+    "elevation": {
+      "publisher": "Copernicus DEM GLO-30 (a digital SURFACE model: it includes buildings and tree canopy, at 1 arc-second)",
+      "files": [
+        {
+          "file": "downloads/copernicus_dem_N09_E043/Copernicus_DSM_COG_10_N09_00_E043_00_DEM.tif",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N09_00_E043_00_DEM/Copernicus_DSM_COG_10_N09_00_E043_00_DEM.tif",
+          "sha256": "23f73ba4d7bd7119e42b48a449ab6063067968d2dddccdcc4bb4cef652b581a3",
+          "bytes": 35870757
+        },
+        {
+          "file": "downloads/copernicus_dem_N09_E044/Copernicus_DSM_COG_10_N09_00_E044_00_DEM.tif",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N09_00_E044_00_DEM/Copernicus_DSM_COG_10_N09_00_E044_00_DEM.tif",
+          "sha256": "bb4d5df8db347ac6abb9b81e2231ee9d4c46627b8c017458277b5ec426084726",
+          "bytes": 36246922
+        }
+      ],
+      "retrieved": "2026-11-05",
+      "why_two_tiles": "the frame crosses 44 E, only about 7 km west of the city centre, so tiles N09 E043 and N09 E044 are mosaicked",
+      "derived_files": "data/dem_utm38n_30m.tif and .npz: gdalwarp -t_srs EPSG:32638 -tr 30 30 -r bilinear -te 374000 1036000 420000 1076000 (a 46 x 40 km window) on the two tiles",
+      "attribution_printed_on_the_map": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "attribution_basis": "the wording the Copernicus licence gives for adapted or modified data, as reported by several secondary sources; the full licence PDF was not opened, so check it before publishing: https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf"
+    },
+    "peaks": {
+      "publisher": "OpenStreetMap contributors (ODbL), via the Overpass API (overpass-api.de)",
+      "file": "downloads/osm_overpass/peaks_near_hargeisa.json",
+      "query": "[out:json][timeout:60];(node(around:45000,9.56,44.065)[\"natural\"=\"peak\"];node(around:45000,9.56,44.065)[\"name\"~\"Naas|Naso|Nasa|Hablood\",i];);out body;",
+      "osm_base_timestamp": "2026-11-05T11:39:07Z",
+      "retrieved": "2026-11-05",
+      "sha256": "de6b50ac70dd6c40c556ebbee6a93f4cf279c79484dd01b2b885a0bd48b2bb05",
+      "result": "10 nodes; data/osm_peaks.csv lists them with UTM coordinates",
+      "note": "the query centre (44.065 E, 9.56 N) is an approximate city centre from general knowledge; the map uses the centre of the footprints instead (E 397330 N 1057526)"
+    }
+  },
+  "key_numbers": {
+    "dpi": 300,
+    "png": "Hargeisa_Viewshed_Day05_Sight_v1.png",
+    "scale_m_per_inch": 3000.0,
+    "frame_e_m": [
+      380000.0,
+      416000.0
+    ],
+    "frame_n_m": [
+      1040985.0,
+      1071015.0
+    ],
+    "observer_e_n_m": [
+      403600.6,
+      1060624.8
+    ],
+    "observer_osm_node": 1401898289,
+    "observer_osm_ele_m": 1420.0,
+    "observer_dem_ground_m": 1414.2,
+    "target_height_m": 3.0,
+    "city_footprints": 177316,
+    "other_footprints_in_frame": 12719,
+    "footprints_in_frame": 190035,
+    "city_class_counts": [
+      126372,
+      6923,
+      17455,
+      26566
+    ],
+    "city_class_share_pct": [
+      71.3,
+      3.9,
+      9.8,
+      15.0
+    ],
+    "city_cumulative_in_sight_pct": {
+      "2": 71.3,
+      "20": 75.2,
+      "100": 85.0
+    },
+    "sensitivity_pct": {
+      "main run": [
+        71.3,
+        75.2,
+        85.0
+      ],
+      "target height 0 m": [
+        56.9,
+        61.1,
+        74.1
+      ],
+      "target height 6 m": [
+        78.3,
+        81.6,
+        89.9
+      ],
+      "observer at the highest DEM cell within 500 m": [
+        72.1,
+        75.5,
+        85.2
+      ],
+      "observer -100 m east": [
+        60.6,
+        67.0,
+        81.3
+      ],
+      "observer 100 m east": [
+        0.5,
+        10.8,
+        80.8
+      ],
+      "observer -100 m north": [
+        68.0,
+        72.0,
+        83.4
+      ],
+      "observer 100 m north": [
+        0.7,
+        41.7,
+        79.7
+      ]
+    },
+    "land_in_sight_km2_in_frame": {
+      "2": 604.4,
+      "20": 671.0,
+      "100": 825.6
+    },
+    "frame_km2": 1081.1,
+    "line_of_sight_km": 6.99,
+    "city_centre_dem_m": 1277.5,
+    "city_centre_e_n_m": [
+      397330,
+      1057526
+    ],
+    "zoom_box": {
+      "origin_e_m": 393000.0,
+      "origin_n_m": 1056985.0,
+      "size_m": 4500.0,
+      "city_buildings": 48295,
+      "not_seen_standing": 23714
+    },
+    "profile": {
+      "2": {
+        "blocked": true,
+        "first_block_km": 6.07,
+        "viewshed_at_city_centre_cell": false,
+        "viewshed_any_neighbouring_cell": false
+      },
+      "20": {
+        "blocked": true,
+        "first_block_km": 6.09,
+        "viewshed_at_city_centre_cell": false,
+        "viewshed_any_neighbouring_cell": false
+      },
+      "100": {
+        "blocked": true,
+        "first_block_km": 6.74,
+        "viewshed_at_city_centre_cell": false,
+        "viewshed_any_neighbouring_cell": false
+      }
+    }
+  },
+  "sensitivity": {
+    "table": "data/viewshed_sensitivity.csv",
+    "rows": [
+      {
+        "variant": "main run",
+        "observer_e_m": "403600.6",
+        "observer_n_m": "1060624.8",
+        "target_height_m": "3.0",
+        "city_buildings_visible_pct_observer_2m": "71.3",
+        "city_buildings_visible_pct_observer_20m": "75.2",
+        "city_buildings_visible_pct_observer_100m": "85.0"
+      },
+      {
+        "variant": "target height 0 m",
+        "observer_e_m": "403600.6",
+        "observer_n_m": "1060624.8",
+        "target_height_m": "0.0",
+        "city_buildings_visible_pct_observer_2m": "56.9",
+        "city_buildings_visible_pct_observer_20m": "61.1",
+        "city_buildings_visible_pct_observer_100m": "74.1"
+      },
+      {
+        "variant": "target height 6 m",
+        "observer_e_m": "403600.6",
+        "observer_n_m": "1060624.8",
+        "target_height_m": "6.0",
+        "city_buildings_visible_pct_observer_2m": "78.3",
+        "city_buildings_visible_pct_observer_20m": "81.6",
+        "city_buildings_visible_pct_observer_100m": "89.9"
+      },
+      {
+        "variant": "observer at the highest DEM cell within 500 m",
+        "observer_e_m": "403605.0",
+        "observer_n_m": "1060595.0",
+        "target_height_m": "3.0",
+        "city_buildings_visible_pct_observer_2m": "72.1",
+        "city_buildings_visible_pct_observer_20m": "75.5",
+        "city_buildings_visible_pct_observer_100m": "85.2"
+      },
+      {
+        "variant": "observer -100 m east",
+        "observer_e_m": "403500.6",
+        "observer_n_m": "1060624.8",
+        "target_height_m": "3.0",
+        "city_buildings_visible_pct_observer_2m": "60.6",
+        "city_buildings_visible_pct_observer_20m": "67.0",
+        "city_buildings_visible_pct_observer_100m": "81.3"
+      },
+      {
+        "variant": "observer 100 m east",
+        "observer_e_m": "403700.6",
+        "observer_n_m": "1060624.8",
+        "target_height_m": "3.0",
+        "city_buildings_visible_pct_observer_2m": "0.5",
+        "city_buildings_visible_pct_observer_20m": "10.8",
+        "city_buildings_visible_pct_observer_100m": "80.8"
+      },
+      {
+        "variant": "observer -100 m north",
+        "observer_e_m": "403600.6",
+        "observer_n_m": "1060524.8",
+        "target_height_m": "3.0",
+        "city_buildings_visible_pct_observer_2m": "68.0",
+        "city_buildings_visible_pct_observer_20m": "72.0",
+        "city_buildings_visible_pct_observer_100m": "83.4"
+      },
+      {
+        "variant": "observer 100 m north",
+        "observer_e_m": "403600.6",
+        "observer_n_m": "1060724.8",
+        "target_height_m": "3.0",
+        "city_buildings_visible_pct_observer_2m": "0.7",
+        "city_buildings_visible_pct_observer_20m": "41.7",
+        "city_buildings_visible_pct_observer_100m": "79.7"
+      }
+    ],
+    "reading": "the OSM summit point is 30 m from the DEM's highest cell and the two give 71.3% and 72.1% at 2 m; but 100 m down the far slope (east or north of the summit) the city is almost entirely hidden at 2 m (0.5% and 0.7%) and mostly at 20 m (10.8% and 41.7%), while at 100 m up the share stays at 80 to 85% for every observer position tried; a roof height of 0 m or 6 m shifts each figure by 5 to 14 points but not the ranking"
+  },
+  "validation": {
+    "file": "outputs/Hargeisa_Viewshed_Validation.json",
+    "script": "validate_viewshed.py",
+    "result": {
+      "random_cells": {
+        "2": {
+          "cells": 600,
+          "agreement": 0.99,
+          "gdal_visible_share": 0.475,
+          "own_visible_share": 0.472,
+          "disagreements": 6,
+          "own_visible_gdal_hidden": 2,
+          "own_hidden_gdal_visible": 4
+        },
+        "20": {
+          "cells": 600,
+          "agreement": 0.99,
+          "gdal_visible_share": 0.538,
+          "own_visible_share": 0.538,
+          "disagreements": 6,
+          "own_visible_gdal_hidden": 3,
+          "own_hidden_gdal_visible": 3
+        },
+        "100": {
+          "cells": 600,
+          "agreement": 0.9917,
+          "gdal_visible_share": 0.668,
+          "own_visible_share": 0.667,
+          "disagreements": 5,
+          "own_visible_gdal_hidden": 2,
+          "own_hidden_gdal_visible": 3
+        }
+      },
+      "seed": 20261105,
+      "checks": {
+        "observer_cell_visible": {
+          "2": true,
+          "20": true,
+          "100": true
+        },
+        "nested": true,
+        "dem_at_the_osm_point_m": 1414.2,
+        "highest_dem_cell_within_500_m_m": 1415.8,
+        "highest_cell_distance_from_osm_point_m": 30,
+        "dem_window_highest_m": 1522.4,
+        "dem_window_km": [
+          46,
+          40
+        ]
+      }
+    },
+    "summary": "600 random cells per height: this independent line-of-sight test agrees with gdal_viewshed on 99.0%, 99.0% and 99.2% of them (2, 20, 100 m); the disagreements are boundary cells; the profile on the map reproduces the viewshed at the city centre (blocked at all three heights)"
+  },
+  "data_checks": {
+    "run_by_script": [
+      "footprints equal the Day 3 file (checksum) and number 190,035",
+      "no DEM no-data cells (the two tiles cover the window)",
+      "GeoTIFF and ENVI viewsheds are identical",
+      "viewsheds are nested",
+      "no cell is beyond the maximum distance",
+      "the map frame lies inside the DEM window and holds every footprint",
+      "the class shares equal the main row of the sensitivity table",
+      "the observer point is the OSM node for Buur Naaso Hablood Koonfur-Bari"
+    ],
+    "checked_independently": [
+      "line-of-sight test on random cells (see validation)",
+      "the OSM summit point is within 500 m (30 m) of a local DEM maximum"
+    ],
+    "not_checked": [
+      "building heights (none are in the data; every footprint is treated as a 3 m target)",
+      "how well the 30 m surface model represents small rises, trees and buildings (the DEM includes them, and the hidden pockets in the dense centre follow such features)",
+      "the date of the footprints, and whether the detection is complete",
+      "the Open Buildings licence for the supplied file",
+      "the exact Copernicus licence wording"
+    ]
+  },
+  "environment": {
+    "python": "3.14.6",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "gdal": "GDAL 3.13.1 (gdalwarp, gdal_translate, gdaltransform, gdal_viewshed; used by prepare_data.py only)",
+    "font": "DejaVu Sans",
+    "machine": "macOS (Darwin 25.5.0)"
+  },
+  "reproducibility": "make_map.py run twice in a row gave a byte-identical 300 dpi PNG (same sha256 both times); prepare_data.py reproduced all ten data files byte for byte when run twice",
+  "scripts": {
+    "make_map.py": "28b1e2edbd32170c0d580be0edc3ad7e948e7f1c3bb29009fb0eba59e49aa15f",
+    "package_outputs.py": "30b038c3be634cf5dfa1df99987b3661ac74d9eaf6fa141781fa3f16688c56f2",
+    "prepare_data.py": "c8dd79238a74b868215088904ce40853095cc68f9e494d032b380eff578fd86a",
+    "validate_viewshed.py": "9bdf0d0e40499865a834915f5c504a7ba2a6b2f15a4f4baaac57a049454cc72d",
+    "write_metadata.py": "f0bf1a7a4226f2c30e296886181d7970af901cc4c2b8fba3077d5216f51043cc"
+  },
+  "downloads": {
+    "downloads/copernicus_dem_N09_E043/Copernicus_DSM_COG_10_N09_00_E043_00_DEM.tif": {
+      "sha256": "23f73ba4d7bd7119e42b48a449ab6063067968d2dddccdcc4bb4cef652b581a3",
+      "bytes": 35870757
+    },
+    "downloads/copernicus_dem_N09_E044/Copernicus_DSM_COG_10_N09_00_E044_00_DEM.tif": {
+      "sha256": "bb4d5df8db347ac6abb9b81e2231ee9d4c46627b8c017458277b5ec426084726",
+      "bytes": 36246922
+    },
+    "downloads/osm_overpass/peaks_near_hargeisa.json": {
+      "sha256": "de6b50ac70dd6c40c556ebbee6a93f4cf279c79484dd01b2b885a0bd48b2bb05",
+      "bytes": 3078
+    }
+  },
+  "data_files": {
+    "city.npz": "015d7cf20843a815191f599588a1ac4f1d3a276fad128cc5a419ae96510a8eba",
+    "dem_utm38n_30m.npz": "01a6a9054c018bc87aeb5241594e7e60aff6ad0cb37ae0eb2f7f751839a5d5b3",
+    "dem_utm38n_30m.tif": "127a881e8c0db38418110e9997c2e0263067f50c067064a215e5994b2bfbc7a1",
+    "hargeisa_buildings.geojson.gz": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+    "osm_peaks.csv": "59128e17cb80bbf9d941d2b4ed2bdff095e04ef91b80b5366dc86ae7ce6ef88e",
+    "viewshed.npz": "bf6de0bb619c25a08de9b7e688e2424b7e9009c798945dc7434c859fd3604e14",
+    "viewshed_naasa_hablood_100m.tif": "93fa62c95b22b2e22cf87ee220f64789f782ac51a0df58f8637747ff0a8a190f",
+    "viewshed_naasa_hablood_20m.tif": "75b84b639bbdaf2efff7589629be5ef306d86072d790f28eb81c97cbeddeb4ea",
+    "viewshed_naasa_hablood_2m.tif": "0ce9cdc239b4d5fecb153d3f7666384d590bc8b97b4fefa1cec6377e68a19074",
+    "viewshed_sensitivity.csv": "a0bf0ba83a5ee2e7dd672a9b2974167c84bcb7999eda3bdb8018331152368138"
+  },
+  "outputs": {
+    "Hargeisa_Viewshed_Day05_Sight_v1.png": {
+      "sha256": "c445790425033a362f0dfbfac86c78d4c57d0d71ead219a5dd132b46e8ff38ca",
+      "bytes": 9557615
+    },
+    "Hargeisa_Viewshed_Day05_Sight_v1_600dpi.png": {
+      "sha256": "c6cf0511c927b3d1ed759d007768920a1f6e57f78d3481311c5e7df95177cdf2",
+      "bytes": 24870776
+    },
+    "Hargeisa_Viewshed_Day05_Sight_v1_facebook.jpg": {
+      "sha256": "4017285dd84efae8c058ac8f5686ccba6c6d4868ce1bf107c1ed8c4d550f593e",
+      "bytes": 1043219
+    },
+    "Hargeisa_Viewshed_Key_numbers.json": {
+      "sha256": "cb553d9f46f388c9d548c0701703495c69584a4cecb9ab4a335769c5d788b702",
+      "bytes": 2210
+    },
+    "Hargeisa_Viewshed_Stats.csv": {
+      "sha256": "b6329c422bb17aea480f9d3f0be4ef48baebea40bcac9341c281c5e61a6bf8b0",
+      "bytes": 297
+    },
+    "Hargeisa_Viewshed_Validation.json": {
+      "sha256": "ce5c6002b651cf13748bd2cde37e9f76749942f57c1ba87d5cbd8566d67729bc",
+      "bytes": 1087
+    }
+  },
+  "posting_copies": {
+    "day5_facebook maps/Hargeisa_Viewshed_Day05_Sight_v1_facebook.jpg": {
+      "sha256": "4017285dd84efae8c058ac8f5686ccba6c6d4868ce1bf107c1ed8c4d550f593e",
+      "bytes": 1043219
+    },
+    "day5_linkedin maps/Hargeisa_Viewshed_Day05_Sight_v1.png": {
+      "sha256": "c445790425033a362f0dfbfac86c78d4c57d0d71ead219a5dd132b46e8ff38ca",
+      "bytes": 9557615
+    },
+    "day5_linkedin maps/Hargeisa_Viewshed_Day05_Sight_v1_600dpi.png": {
+      "sha256": "c6cf0511c927b3d1ed759d007768920a1f6e57f78d3481311c5e7df95177cdf2",
+      "bytes": 24870776
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-06",
+    "change": "the simple version: one observer (standing on the summit, 2 m above the ground), land in sight mint and out of sight grey, buildings coral (in sight) or slate (out of sight), one big number; the 20 m and 100 m viewsheds, both insets (zoom and terrain profile) and the extra peak labels of v1 are left out",
+    "same_as_v1": "data, frame, hillshade, vantage point (OSM node 1401898289), 3 m roof target, curvature and refraction, city definition and viewshed raster (viewshed.npz, the 2 m layer); no new download and no new analysis",
+    "script": "make_map_v2.py (make_map.py and every v1 output are untouched; the checksums of all 24 v1 files recorded above were re-verified before this block was written)",
+    "results": {
+      "city_footprints": 177316,
+      "city_in_sight": 126372,
+      "city_in_sight_pct": 71.3,
+      "city_out_of_sight": 50944,
+      "city_out_of_sight_pct": 28.7,
+      "other_footprints_in_frame": 12719,
+      "land_in_sight_km2_in_frame": 604.4,
+      "frame_km2": 1081.1,
+      "land_in_sight_pct_of_frame": 55.9,
+      "highest_dem_cell_variant_pct": 72.1,
+      "far_slope_variants_pct": {
+        "100 m east": 0.5,
+        "100 m north": 0.7
+      }
+    },
+    "out_of_sight_reading": "'out of sight' means not seen when standing on the summit; v1 shows that 3.9% of the city's buildings are added from a 20 m mast, 9.8% more from 100 m up, and 15.0% are never in sight",
+    "checks": [
+      "the share in sight equals the main run of the v1 sensitivity table (asserted in make_map_v2.py) and v1's class share",
+      "the number box covers no footprint centre (counted in make_map_v2.py and printed in the map notes)",
+      "the viewshed is v1's, which was checked against an independent line-of-sight test (99.0% agreement on 600 random cells at 2 m; see 'validation')"
+    ],
+    "reproducibility": "two consecutive runs of make_map_v2.py (300 dpi) and of MAP_DPI=600 make_map_v2.py gave byte-identical PNGs; the key-numbers JSON records the resolution of the last run (300 dpi here)",
+    "scripts": {
+      "make_map_v2.py": "8304ba26d8ae49b58aa6aa199d1faf391c1ea66c08a32c085902250d0d059853",
+      "package_outputs_v2.py": "d9410d97d54b366c677698612da9db9c1dbaaed2d87cfcba37e7091cd6b65ba6",
+      "add_version2_metadata.py": "5f714469209fa54d63d6375304d61a7297094105acd167764c420717938fdfea"
+    },
+    "outputs": {
+      "outputs/Hargeisa_Viewshed_Day05_Sight_v2.png": {
+        "sha256": "7f6357bd1be94ed003a137b17e35b18df1c8062e4897c75b4defabce1b332648",
+        "bytes": 7531940
+      },
+      "outputs/Hargeisa_Viewshed_Day05_Sight_v2_600dpi.png": {
+        "sha256": "b1b31d4288a4bf4901459f752ebd7f39a97aecae5f0ee5d3f66acd7328253a91",
+        "bytes": 20252404
+      },
+      "outputs/Hargeisa_Viewshed_Day05_Sight_v2_facebook.jpg": {
+        "sha256": "5aca45dc04714e669d401e69e41ae01605e6c9c23153ce8f034771cf9e8a1bbe",
+        "bytes": 788564
+      },
+      "outputs/Hargeisa_Viewshed_Stats_v2.csv": {
+        "sha256": "e573d6a6b1f97bc53ddb1e2504b87946a8b1bdc362371ec747cb8540a96f342a",
+        "bytes": 195
+      },
+      "outputs/Hargeisa_Viewshed_Key_numbers_v2.json": {
+        "sha256": "7c310ca7ba6531642e3b05e14eb452223e161fa43858d5b17652433766e7e02d",
+        "bytes": 964
+      }
+    },
+    "posting_copies": {
+      "day5_linkedin maps/Hargeisa_Viewshed_Day05_Sight_v2.png": {
+        "sha256": "7f6357bd1be94ed003a137b17e35b18df1c8062e4897c75b4defabce1b332648",
+        "bytes": 7531940
+      },
+      "day5_linkedin maps/Hargeisa_Viewshed_Day05_Sight_v2_600dpi.png": {
+        "sha256": "b1b31d4288a4bf4901459f752ebd7f39a97aecae5f0ee5d3f66acd7328253a91",
+        "bytes": 20252404
+      },
+      "day5_facebook maps/Hargeisa_Viewshed_Day05_Sight_v2_facebook.jpg": {
+        "sha256": "5aca45dc04714e669d401e69e41ae01605e6c9c23153ce8f034771cf9e8a1bbe",
+        "bytes": 788564
+      }
+    }
+  }
+}

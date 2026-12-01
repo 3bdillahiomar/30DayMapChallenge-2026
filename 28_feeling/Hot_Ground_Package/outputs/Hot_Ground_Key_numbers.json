@@ -1,0 +1,148 @@
+{
+  "layer": "MODIS_Aqua_L3_Land_Surface_Temp_Monthly_Day",
+  "product": "MYD11C3 (MODIS/Aqua Land Surface Temperature/Emissivity Monthly L3 Global 0.05Deg CMG), versions 006 and 061 named by the service",
+  "year": 2025,
+  "fetched": "2026-11-27",
+  "frame": {
+    "pixels_in_frame": 2938650,
+    "pixels_kept_9_months_or_more": 2163902,
+    "lake_pixels_left_out": 41716,
+    "lake_area_km2_left_out": 158519.0,
+    "pixels_with_a_value_in_some_month_but_fewer_than_9": 225,
+    "pixels_with_all_12_months": 2197621,
+    "land_area_km2_kept": 8142237.0
+  },
+  "hottest_month_c": {
+    "median": 43.5,
+    "p05": 29.8,
+    "p25": 36.3,
+    "p75": 49.5,
+    "p95": 56.2,
+    "min": 11.8,
+    "max": 63.3,
+    "share_of_land_pct": {
+      "30_or_more": 94.99,
+      "40_or_more": 60.51,
+      "45_or_more": 44.17,
+      "50_or_more": 23.61,
+      "55_or_more": 6.56,
+      "60_or_more": 0.27
+    }
+  },
+  "hottest_month_which": {
+    "1": 0.71,
+    "2": 28.63,
+    "3": 22.78,
+    "4": 9.49,
+    "5": 4.06,
+    "6": 10.09,
+    "7": 3.51,
+    "8": 2.84,
+    "9": 8.64,
+    "10": 6.2,
+    "11": 1.94,
+    "12": 1.09
+  },
+  "hottest_pixel": {
+    "c": 63.3,
+    "lat": 13.14,
+    "lon": 41.265,
+    "month": 4
+  },
+  "coolest_pixel": {
+    "c": 11.8,
+    "lat": 0.448,
+    "lon": 29.909,
+    "month": 4
+  },
+  "places": {
+    "Hargeisa": {
+      "hottest_month_c": 41.8,
+      "month": 4,
+      "coolest_month_c": 34.0,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 42.3
+    },
+    "Berbera": {
+      "hottest_month_c": 49.5,
+      "month": 9,
+      "coolest_month_c": 36.3,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 49.5
+    },
+    "Addis Ababa": {
+      "hottest_month_c": 35.2,
+      "month": 2,
+      "coolest_month_c": 18.4,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 34.5
+    },
+    "Nairobi": {
+      "hottest_month_c": 36.3,
+      "month": 2,
+      "coolest_month_c": 26.1,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 35.2
+    },
+    "Mogadishu": {
+      "hottest_month_c": 39.3,
+      "month": 3,
+      "coolest_month_c": 29.8,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 39.3
+    },
+    "Djibouti": {
+      "hottest_month_c": 43.0,
+      "month": 5,
+      "coolest_month_c": 33.3,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 43.0
+    },
+    "Kampala": {
+      "hottest_month_c": 38.8,
+      "month": 2,
+      "coolest_month_c": 31.0,
+      "months_with_a_value": 12,
+      "median_within_about_8_km_c": 36.3
+    }
+  },
+  "colour_stops": [
+    [
+      20,
+      "#3E7C8A"
+    ],
+    [
+      25,
+      "#8FBDB2"
+    ],
+    [
+      30,
+      "#E6E3BD"
+    ],
+    [
+      35,
+      "#EDCF85"
+    ],
+    [
+      40,
+      "#E6A650"
+    ],
+    [
+      45,
+      "#D7743A"
+    ],
+    [
+      50,
+      "#BB4438"
+    ],
+    [
+      55,
+      "#832B3B"
+    ],
+    [
+      60,
+      "#3F1A2E"
+    ]
+  ],
+  "km_per_inch": 346.26
+}

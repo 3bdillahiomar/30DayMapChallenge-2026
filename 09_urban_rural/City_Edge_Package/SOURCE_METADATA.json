@@ -1,0 +1,1145 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 9: Urban-rural (second map; the first is ../Built_Land_Package)",
+  "title": "Where does the city end?",
+  "idea": "three cities at one scale: how far from the middle of the city do the buildings reach, and how many stand outside the city altogether? The user chose this idea (option 2) after asking for something other than the built-land map",
+  "sources": {
+    "footprints": {
+      "publisher": "Google Research, Open Buildings v3",
+      "tiles": {
+        "163": {
+          "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/163_buildings.csv.gz",
+          "bytes": 327760975,
+          "sha256": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf"
+        },
+        "3d9": {
+          "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/3d9_buildings.csv.gz",
+          "bytes": 47728534,
+          "sha256": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4"
+        }
+      },
+      "where": "the files downloaded on 2026-11-06 for the Day 6 Berbera package; they are not copied here: prepare_data.py reads them from ../../06_vintage/Berbera_Plan_Package/downloads/ and asserts their SHA-256 (the same checksums are recorded in that package)",
+      "tile_index": "the tile index in the same downloads folder (sha256 asserted) shows that the boxes of Hargeisa and Borama touch only tile 163 and the box of Berbera touches tiles 163 and 3d9",
+      "command": "ogr2ogr -f GeoJSON out.geojson /vsigzip/<tile>.csv.gz -oo GEOM_POSSIBLE_NAMES=geometry -oo KEEP_GEOM_COLUMNS=NO -s_srs EPSG:4326 -t_srs EPSG:32638 -spat <lon_min> <lat_min> <lon_max> <lat_max> -select area_in_meters,confidence,full_plus_code -lco COORDINATE_PRECISION=1 -lco WRITE_BBOX=NO; tile 163 once with the union of the three boxes (lon 43.0396 to 45.1582, lat 9.4256 to 10.5773), tile 3d9 once with the Berbera box",
+      "changes_from_source": "cut to a square of +-14 km around a seed point per city (EPSG:32638); reprojected; coordinates rounded to 0.1 m; the 11 footprints in Hargeisa whose plus code was repeated were dropped after the first; nothing else added, removed or edited",
+      "imagery_date": "not in the file; unknown",
+      "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing (not confirmed by the user)"
+    }
+  },
+  "cities": {
+    "Hargeisa": {
+      "seed_e_n_m": [
+        397330.0,
+        1057526.0
+      ],
+      "seed_lon_lat": [
+        44.06445,
+        9.56562
+      ],
+      "lonlat_box": [
+        43.9194,
+        9.4256,
+        44.2094,
+        9.7056
+      ],
+      "tiles_covering_box": [
+        "163"
+      ],
+      "footprints_in_square": 194484,
+      "from_tile": {
+        "163": 194495
+      },
+      "repeated_plus_codes": 11,
+      "city_footprints": 177306,
+      "city_footprints_link_100_m": 174824,
+      "city_footprints_link_250_m": 181277,
+      "next_largest_cluster": 1549,
+      "outside_the_city": 17178,
+      "centre_e_n_m": [
+        397330,
+        1057526
+      ],
+      "centre_lon_lat": [
+        44.06445,
+        9.56562
+      ],
+      "shift_from_seed_m": [
+        0,
+        0
+      ],
+      "footprint_extent_e_m": [
+        383334,
+        411321
+      ],
+      "footprint_extent_n_m": [
+        1043530,
+        1071524
+      ]
+    },
+    "Borama": {
+      "seed_e_n_m": [
+        300975.0,
+        1099023.0
+      ],
+      "seed_lon_lat": [
+        43.18464,
+        9.93729
+      ],
+      "lonlat_box": [
+        43.0396,
+        9.7973,
+        43.3296,
+        10.0773
+      ],
+      "tiles_covering_box": [
+        "163"
+      ],
+      "footprints_in_square": 40522,
+      "from_tile": {
+        "163": 40522
+      },
+      "repeated_plus_codes": 0,
+      "city_footprints": 30145,
+      "city_footprints_link_100_m": 27961,
+      "city_footprints_link_250_m": 31539,
+      "next_largest_cluster": 274,
+      "outside_the_city": 10377,
+      "centre_e_n_m": [
+        300975,
+        1099023
+      ],
+      "centre_lon_lat": [
+        43.18464,
+        9.93729
+      ],
+      "shift_from_seed_m": [
+        0,
+        0
+      ],
+      "footprint_extent_e_m": [
+        286975,
+        314974
+      ],
+      "footprint_extent_n_m": [
+        1085023,
+        1113018
+      ]
+    },
+    "Berbera": {
+      "seed_e_n_m": [
+        501440.0,
+        1153760.0
+      ],
+      "seed_lon_lat": [
+        45.01316,
+        10.43728
+      ],
+      "lonlat_box": [
+        44.8682,
+        10.2973,
+        45.1582,
+        10.5773
+      ],
+      "tiles_covering_box": [
+        "163",
+        "3d9"
+      ],
+      "footprints_in_square": 18307,
+      "from_tile": {
+        "163": 1923,
+        "3d9": 16384
+      },
+      "repeated_plus_codes": 0,
+      "city_footprints": 15185,
+      "city_footprints_link_100_m": 14215,
+      "city_footprints_link_250_m": 16575,
+      "next_largest_cluster": 946,
+      "outside_the_city": 3122,
+      "centre_e_n_m": [
+        501440,
+        1153760
+      ],
+      "centre_lon_lat": [
+        45.01316,
+        10.43727
+      ],
+      "shift_from_seed_m": [
+        0,
+        0
+      ],
+      "footprint_extent_e_m": [
+        489131,
+        515284
+      ],
+      "footprint_extent_n_m": [
+        1139769,
+        1162094
+      ]
+    }
+  },
+  "method": {
+    "why_not_the_earlier_files": "the Day 3 to 8 files were cut for other purposes: the Berbera cut-out reaches only about 7 km from its centre, and the Hargeisa file (190,035 footprints) has fewer footprints than the same-rule cut (194,484 in the +-14 km square); the reason was not investigated. Cutting all three cities from the raw tiles with one rule makes the comparison fair",
+    "seeds": "the seed points are the centres already found for Days 6, 8 and 8b (the median of each city's building positions); after the new cut the centres came out at the same coordinates (shift 0 m for all three)",
+    "position": "each building is its footprint's bounding-box centre",
+    "city": "the largest group of building positions linked by chains of gaps shorter than 150 m (union-find on a grid); counts 177,306 / 30,145 / 15,185 (Hargeisa, Borama, Berbera); the next-largest groups have 1,549 / 274 / 946. 100 m and 250 m are used only as a sensitivity test",
+    "centre": "the median easting and northing of the city's building positions; it is the middle of the buildings, not an official centre",
+    "distance": "straight line in EPSG:32638 from the centre to each building position; only buildings within 12 km are counted (all three +-14 km squares contain the whole 12 km circle; asserted)",
+    "half_way": "the median distance of those buildings (P50)",
+    "city_edge": "the 99th percentile of the distances of the city's buildings (the largest group): 99 in 100 of them are inside that ring",
+    "outside_the_city": "buildings within 12 km that are not in the largest group: villages, scattered homes and neighbourhoods separated by gaps of 150 m or more",
+    "discs": "each circle is 12 km in radius at 6.8 km per inch (the same for all three); cells are 100 m (one hectare) and show the number of building positions in the cell; classes 1-2, 3-7, 8-19, 20-39, 40+; rings at 2, 5 and 10 km are dotted",
+    "chart": "the share of buildings within a distance of the centre, from 0 to 12 km in 50 m steps; the dot is the half-way distance, the diamond the city edge",
+    "frame": {
+      "crs": "EPSG:32638",
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    }
+  },
+  "results": {
+    "Hargeisa": {
+      "buildings_within_12km": 190333,
+      "city_buildings": 177306,
+      "half_way_km": 3.135,
+      "city_edge_km": 6.765,
+      "outside_city_pct": 6.84,
+      "share_pct": {
+        "1": 5.66,
+        "2": 22.95,
+        "3": 46.84,
+        "5": 81.4,
+        "8": 95.59,
+        "10": 98.17
+      },
+      "densest_square_half_way_km": 3.962
+    },
+    "Borama": {
+      "buildings_within_12km": 38112,
+      "city_buildings": 30145,
+      "half_way_km": 1.619,
+      "city_edge_km": 3.052,
+      "outside_city_pct": 20.9,
+      "share_pct": {
+        "1": 26.1,
+        "2": 64.0,
+        "3": 79.02,
+        "5": 85.49,
+        "8": 91.91,
+        "10": 96.5
+      },
+      "densest_square_half_way_km": 1.722
+    },
+    "Berbera": {
+      "buildings_within_12km": 18131,
+      "city_buildings": 15185,
+      "half_way_km": 1.148,
+      "city_edge_km": 3.614,
+      "outside_city_pct": 16.25,
+      "share_pct": {
+        "1": 40.87,
+        "2": 76.27,
+        "3": 85.4,
+        "5": 95.82,
+        "8": 98.17,
+        "10": 99.16
+      },
+      "densest_square_half_way_km": 1.264
+    }
+  },
+  "sensitivity": {
+    "Hargeisa": {
+      "city": "Hargeisa",
+      "half_way_km_median_centre": "3.13",
+      "half_way_km_densest_500m_square_centre": "3.96",
+      "densest_square_offset_m": "2846",
+      "half_way_km_R8": "3.04",
+      "half_way_km_R10": "3.10",
+      "half_way_km_R12": "3.13",
+      "half_way_km_R14": "3.16",
+      "p90_km_R8": "5.45",
+      "p90_km_R12": "6.02",
+      "city_buildings_link100": "174824",
+      "city_buildings_link150": "177306",
+      "city_buildings_link250": "181277",
+      "city_edge_km_link100": "6.58",
+      "city_edge_km_link150": "6.76",
+      "city_edge_km_link250": "8.79"
+    },
+    "Borama": {
+      "city": "Borama",
+      "half_way_km_median_centre": "1.62",
+      "half_way_km_densest_500m_square_centre": "1.72",
+      "densest_square_offset_m": "354",
+      "half_way_km_R8": "1.50",
+      "half_way_km_R10": "1.56",
+      "half_way_km_R12": "1.62",
+      "half_way_km_R14": "1.67",
+      "p90_km_R8": "4.06",
+      "p90_km_R12": "7.05",
+      "city_buildings_link100": "27961",
+      "city_buildings_link150": "30145",
+      "city_buildings_link250": "31539",
+      "city_edge_km_link100": "2.85",
+      "city_edge_km_link150": "3.05",
+      "city_edge_km_link250": "4.39"
+    },
+    "Berbera": {
+      "city": "Berbera",
+      "half_way_km_median_centre": "1.15",
+      "half_way_km_densest_500m_square_centre": "1.26",
+      "densest_square_offset_m": "502",
+      "half_way_km_R8": "1.13",
+      "half_way_km_R10": "1.14",
+      "half_way_km_R12": "1.15",
+      "half_way_km_R14": "1.15",
+      "p90_km_R8": "3.46",
+      "p90_km_R12": "3.61",
+      "city_buildings_link100": "14215",
+      "city_buildings_link150": "15185",
+      "city_buildings_link250": "16575",
+      "city_edge_km_link100": "2.45",
+      "city_edge_km_link150": "3.61",
+      "city_edge_km_link250": "3.88"
+    }
+  },
+  "checks": [
+    "the tile index lists only the expected tiles for each box (asserted); the +-14 km square of each city lies inside its lon/lat box (asserted); the new centres equal the seeds",
+    "the city counts for Borama (30,145) and Berbera (15,185) equal those of the Day 8 and Day 6 packages, and the Hargeisa count is 10 lower (177,306 against 177,316) only because 11 footprints with repeated plus codes were dropped",
+    "no building of the city lies beyond 12 km from its centre (asserted), so the 12 km circle holds the whole city",
+    "the half-way distance changes by at most 0.17 km when the counting radius is moved between 8 and 14 km (Hargeisa 3.04 to 3.16, Borama 1.50 to 1.67, Berbera 1.13 to 1.15)",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSVs and JSON"
+  ],
+  "interpretation_limits": [
+    "the centre is the middle of the buildings, not downtown: Hargeisa's densest 500 m square is 2.8 km from it, and measured from there the half-way distance would be 4.0 km instead of 3.1 km (Borama 1.7 against 1.6, Berbera 1.3 against 1.15)",
+    "the city edge depends on the 150 m rule: with 250 m it would be 8.8, 4.4 and 3.9 km, with 100 m 6.6, 2.9 and 2.4 km (Hargeisa, Borama, Berbera); the half-way distance does not depend on it",
+    "shares are of buildings within 12 km, so they depend on the counting radius; the half-way distance hardly does, but the distance holding 9 in 10 buildings does (Borama 4.1 km at 8 km, 7.0 km at 12 km), which is why it is not used",
+    "a building is counted once whatever its size or use, so shares are of buildings, not of people, floor space or economic activity",
+    "footprints are machine-detected from imagery of unknown date and may be missed, merged or invented differently in different cities; the 7%, 21% and 16% outside the city may partly reflect that (for example farm structures around Borama)",
+    "Berbera lies on the coast: about half of its circle is sea, which has no buildings; the shares are not affected but the circle looks emptier than a land city would",
+    "distances are straight lines; walls, hills, streets and the coast are ignored"
+  ],
+  "not_checked": [
+    "the footprints against a survey, a second dataset or the ground",
+    "the centres against local views of where each city centre is",
+    "why the Day 3 Hargeisa file has fewer footprints than the same-rule cut",
+    "the Google Open Buildings licence terms",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "ogr2ogr and gdaltransform from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 of all five files compared); prepare_data.py was run three times during the work (the first two before a coordinate-conversion bug in the log was fixed) and its final outputs were not re-run for a byte comparison",
+  "scripts": {
+    "make_map.py": "02a700ef6bd9fbf34bd9f7ccaa086854957126ea06d1b89783a368b0553ed97e",
+    "package_outputs.py": "a86c598203a78bbcec1cde33305fb5053abe92d58d78e4c342fb7b45e1a81065",
+    "prepare_data.py": "ea465451370596cd0c89cc5ab59e8a838a3c51d2874d58366e6d47d6927fa497",
+    "write_metadata.py": "18c3ac34f59ea182f3178f276eff0acf68942db4c7d319d9317b7af676d75e3f"
+  },
+  "data_files": {
+    "berbera.npz": {
+      "sha256": "9af75a3d746d97e81717ed942ac35f9180200816addb8f5ed9d34cca4a8ad45c",
+      "bytes": 226313
+    },
+    "berbera_buildings.geojson.gz": {
+      "sha256": "3c2e0de72cb64b53cd9ef3cc6c155f6988123c58dad633ab9c634c32ccd3141e",
+      "bytes": 905897
+    },
+    "borama.npz": {
+      "sha256": "0c0da1b2846ff0938ed91e6892d28760d55bc5b2e369f203504463e683734556",
+      "bytes": 511024
+    },
+    "borama_buildings.geojson.gz": {
+      "sha256": "1549d280e5ca0fce457ca5ed87736970a1e57d315219d71668007aedf2419e44",
+      "bytes": 2086287
+    },
+    "hargeisa.npz": {
+      "sha256": "3deb425ecf8bef4e74b81aef7021ea6304c713d1ec67dd9a35a6e456ccbd3f84",
+      "bytes": 2401292
+    },
+    "hargeisa_buildings.geojson.gz": {
+      "sha256": "a6d21e5d9ef203dc95faeac030eaf868de90bc2a347e1ee50780f3a06a4a6efa",
+      "bytes": 10212094
+    },
+    "prepare_log.json": {
+      "sha256": "60e5c3bfa9bdfd5c565fc152b81fc1ac155ffcb9590d3b6b0864137c0e920f94",
+      "bytes": 3161
+    }
+  },
+  "outputs": {
+    "City_Edge_Day09_UrbanRural_v1.png": {
+      "sha256": "4da0c49538f20ca5cdf89b405f0ffb2aee88bb6b254a05f1d8e941fd3025000d",
+      "bytes": 1033830
+    },
+    "City_Edge_Day09_UrbanRural_v1_600dpi.png": {
+      "sha256": "8e96a3fd39a8c26103c0ca71d51d2846b4c0060bc264b1182d7375fd63d15ca0",
+      "bytes": 2263221
+    },
+    "City_Edge_Day09_UrbanRural_v1_facebook.jpg": {
+      "sha256": "e369d05b7657dfc5d206c60aa26653cfd461685ab1ed77b0b70dc068e89905dd",
+      "bytes": 565969
+    },
+    "City_Edge_Distances.csv": {
+      "sha256": "b126b360cfc6c7a3d04481eeb6e6ca9447acd2a052c3a1675cf81d19e8793b2b",
+      "bytes": 668
+    },
+    "City_Edge_Key_numbers.json": {
+      "sha256": "b2ddc7cc554bc497c8347f31abfa47f4c1fcacd140156513701c74982d06ad58",
+      "bytes": 1681
+    },
+    "City_Edge_Sensitivity.csv": {
+      "sha256": "dcf5bbf6d505d16faf459de32f80a384c7dffc4e58d9bb4729778474c29d884b",
+      "bytes": 573
+    }
+  },
+  "posting_copies": {},
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "the user asked to change Berbera to Burco: the three cities are now Hargeisa, Burco (Burao) and Borama. Berbera, its data and the version 1 map and posting copies are kept unchanged. The map says 'Burco' as the user wrote it; the GHSL layer and the data files spell it 'Burao'. Each city keeps its colour from version 1 (Burco takes Berbera's lilac); the cities are ordered from the widest to the tightest, so Burco now sits in the middle; the subtitle names all three; the coast note was dropped because Burco is inland",
+    "source": {
+      "tile": "Google Open Buildings v3 tile 3d9 only (the tile index shows that the Burco box touches no other tile): the file already in the Day 6 package's downloads, sha256 a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4, asserted",
+      "seed": "vertex mean of the GHSL polygon Burao in ../Built_Land_Package/data/urban_centres_mollweide.geojson, rounded to 10 m: E 559680.0, N 1052900.0 (EPSG:32638), lon/lat [45.54377, 9.52462]; it only fixes where the +-14 km square is cut",
+      "licence": "as for version 1: Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; not confirmed by the user"
+    },
+    "city": {
+      "half_square_m": 14000.0,
+      "link_m": 150.0,
+      "city": "Burao (shown as Burco on the map)",
+      "seed_from": "vertex mean of the GHSL polygon Burao in ../Built_Land_Package/data/urban_centres_mollweide.geojson, rounded to 10 m",
+      "seed_e_n_m": [
+        559680.0,
+        1052900.0
+      ],
+      "seed_lon_lat": [
+        45.54377,
+        9.52462
+      ],
+      "lonlat_box": [
+        45.3988,
+        9.3846,
+        45.6888,
+        9.6646
+      ],
+      "tiles_covering_box": [
+        "3d9"
+      ],
+      "footprints_in_box": 77879,
+      "footprints_in_square": 76700,
+      "repeated_plus_codes": 3,
+      "city_footprints": 63401,
+      "city_footprints_link_100_m": 61889,
+      "city_footprints_link_250_m": 66394,
+      "next_largest_cluster": 2051,
+      "outside_the_city": 13299,
+      "centre_e_n_m": [
+        559049,
+        1052163
+      ],
+      "centre_lon_lat": [
+        45.53801,
+        9.51796
+      ],
+      "shift_from_seed_m": [
+        -631,
+        -737
+      ],
+      "footprint_extent_e_m": [
+        545710,
+        573678
+      ],
+      "footprint_extent_n_m": [
+        1038929,
+        1066851
+      ]
+    },
+    "results": {
+      "Hargeisa": {
+        "buildings_within_12km": 190333,
+        "city_buildings": 177306,
+        "half_way_km": 3.135,
+        "city_edge_km": 6.765,
+        "outside_city_pct": 6.84,
+        "share_pct": {
+          "1": 5.66,
+          "2": 22.95,
+          "3": 46.84,
+          "5": 81.4,
+          "8": 95.59,
+          "10": 98.17
+        },
+        "densest_square_half_way_km": 3.962
+      },
+      "Burco": {
+        "buildings_within_12km": 75804,
+        "city_buildings": 63401,
+        "half_way_km": 1.945,
+        "city_edge_km": 4.435,
+        "outside_city_pct": 16.36,
+        "share_pct": {
+          "1": 18.63,
+          "2": 52.06,
+          "3": 76.33,
+          "5": 86.64,
+          "8": 93.4,
+          "10": 99.06
+        },
+        "densest_square_half_way_km": 1.941
+      },
+      "Borama": {
+        "buildings_within_12km": 38112,
+        "city_buildings": 30145,
+        "half_way_km": 1.619,
+        "city_edge_km": 3.052,
+        "outside_city_pct": 20.9,
+        "share_pct": {
+          "1": 26.1,
+          "2": 64.0,
+          "3": 79.02,
+          "5": 85.49,
+          "8": 91.91,
+          "10": 96.5
+        },
+        "densest_square_half_way_km": 1.722
+      }
+    },
+    "sensitivity": {
+      "Hargeisa": {
+        "city": "Hargeisa",
+        "half_way_km_median_centre": "3.13",
+        "half_way_km_densest_500m_square_centre": "3.96",
+        "densest_square_offset_m": "2846",
+        "half_way_km_R8": "3.04",
+        "half_way_km_R10": "3.10",
+        "half_way_km_R12": "3.13",
+        "half_way_km_R14": "3.16",
+        "p90_km_R8": "5.45",
+        "p90_km_R12": "6.02",
+        "city_buildings_link100": "174824",
+        "city_buildings_link150": "177306",
+        "city_buildings_link250": "181277",
+        "city_edge_km_link100": "6.58",
+        "city_edge_km_link150": "6.76",
+        "city_edge_km_link250": "8.79"
+      },
+      "Burco": {
+        "city": "Burco",
+        "half_way_km_median_centre": "1.94",
+        "half_way_km_densest_500m_square_centre": "1.94",
+        "densest_square_offset_m": "91",
+        "half_way_km_R8": "1.86",
+        "half_way_km_R10": "1.93",
+        "half_way_km_R12": "1.94",
+        "half_way_km_R14": "1.95",
+        "p90_km_R8": "4.39",
+        "p90_km_R12": "6.73",
+        "city_buildings_link100": "61889",
+        "city_buildings_link150": "63401",
+        "city_buildings_link250": "66394",
+        "city_edge_km_link100": "3.82",
+        "city_edge_km_link150": "4.43",
+        "city_edge_km_link250": "5.08"
+      },
+      "Borama": {
+        "city": "Borama",
+        "half_way_km_median_centre": "1.62",
+        "half_way_km_densest_500m_square_centre": "1.72",
+        "densest_square_offset_m": "354",
+        "half_way_km_R8": "1.50",
+        "half_way_km_R10": "1.56",
+        "half_way_km_R12": "1.62",
+        "half_way_km_R14": "1.67",
+        "p90_km_R8": "4.06",
+        "p90_km_R12": "7.05",
+        "city_buildings_link100": "27961",
+        "city_buildings_link150": "30145",
+        "city_buildings_link250": "31539",
+        "city_edge_km_link100": "2.85",
+        "city_edge_km_link150": "3.05",
+        "city_edge_km_link250": "4.39"
+      }
+    },
+    "checks": [
+      "all 20 checksums recorded for version 1 (scripts, data files, outputs, posting copies) were re-verified unchanged before this block was written",
+      "the numbers of Hargeisa and Borama in the version 2 key-numbers file equal those of version 1 (asserted)",
+      "the tile index lists only tile 3d9 for the Burco box and the +-14 km square lies inside the lon/lat box (asserted); no building of the Burco city lies beyond 12 km (asserted in make_map_v2.py)",
+      "the Burco centre came out 631 m east-west and 737 m north-south from its seed (limit 2,000 m); the densest 500 m square is 91 m from the centre, so the half-way distance does not change with the choice of centre (1.94 and 1.94 km)",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical v2 PNGs, CSVs and JSON; the version 1 outputs were hashed before and after the runs and did not change"
+    ],
+    "interpretation_limits": [
+      "the Burco city edge depends on the 150 m rule: with 250 m it would be 5.08 km and with 100 m 3.82 km (against 4.43 km); the half-way distance does not depend on it",
+      "separate groups of buildings can be seen north and south of Burco, roughly 5 to 8 km from the centre; what they are (villages, camps, farms) was not checked",
+      "the Burco footprints come from a different tile and imagery than Hargeisa and Borama, so the imagery date and detection quality may differ; all version 1 limits apply as well (buildings, not people; machine-detected footprints; the centre is the middle of the buildings; straight-line distances)"
+    ],
+    "not_checked": [
+      "the Burco footprints against a survey or the ground",
+      "the Burco centre against local views of where the centre is",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v2.py and make_map_v2.py gave byte-identical v2 outputs (SHA-256 of all five files compared); prepare_data_v2.py was run once and its outputs were not re-run for a byte comparison",
+    "scripts": {
+      "prepare_data_v2.py": "9a4b3b0564d3cc50d19cddffb629a85e2635c64606a60923be80badab3b0e819",
+      "make_map_v2.py": "a7f5b12a713a17acca305f841dccf85f24fe10fdcc7e7773745569854e3d0ff1",
+      "package_outputs_v2.py": "3b68ff14514725b437c1332f9ec445b98c0a195da546ff88ddfd44e653659932",
+      "add_version2_metadata.py": "1c5adbd9d5a631835780d0f42f5d24ca7e854950993fc942a264a33e3ca465ef"
+    },
+    "data_files": {
+      "burao.npz": {
+        "sha256": "6d87da2861453f786642b68a26230b6df921f1b4f6e5dd8b27c67436caeac3ca",
+        "bytes": 949745
+      },
+      "burao_buildings.geojson.gz": {
+        "sha256": "22d3bbba52cd87ebccd067d7a8e38cfaba544418e310a4aad0b8c019fa3780ad",
+        "bytes": 3896788
+      },
+      "prepare_log_v2.json": {
+        "sha256": "b99101f2804aacb2150faaa6fe431a7b67ea24d84705d366295db7207ddcd235",
+        "bytes": 1000
+      }
+    },
+    "outputs": {
+      "City_Edge_Day09_UrbanRural_v2.png": {
+        "sha256": "864ee861139874e07f9ed893edba0114e4bed8ae66cdbe6ad97de0b90d0f03f8",
+        "bytes": 1047593
+      },
+      "City_Edge_Day09_UrbanRural_v2_600dpi.png": {
+        "sha256": "620246d735662a5d1d7b21a00c2e99f3f322d860d724d59f395b8fba96b3d2a8",
+        "bytes": 2289622
+      },
+      "City_Edge_Day09_UrbanRural_v2_facebook.jpg": {
+        "sha256": "470540d0666f23a7293f266888076be43f85efa1661ae23fe7ded782cd13cab8",
+        "bytes": 580946
+      },
+      "City_Edge_Distances_v2.csv": {
+        "sha256": "afa13e53bebc3e05745b56edd590bf2e4344816f311d8a2e715dd1686eba3a8d",
+        "bytes": 666
+      },
+      "City_Edge_Key_numbers_v2.json": {
+        "sha256": "a06f2ce75735cad486ae407a0221a7d3a2c31d5216168e5c7f2a2819a6fe418a",
+        "bytes": 1677
+      },
+      "City_Edge_Sensitivity_v2.csv": {
+        "sha256": "a2e98bc4529ec52144ae9e8ac1d312e454df10189aea2242ba6bee56c5370e58",
+        "bytes": 570
+      }
+    },
+    "posting_copies": {},
+    "posting_copies_removed": {
+      "day9_linkedin maps/City_Edge_Day09_UrbanRural_v2.png": {
+        "sha256": "864ee861139874e07f9ed893edba0114e4bed8ae66cdbe6ad97de0b90d0f03f8",
+        "bytes": 1047593
+      },
+      "day9_linkedin maps/City_Edge_Day09_UrbanRural_v2_600dpi.png": {
+        "sha256": "620246d735662a5d1d7b21a00c2e99f3f322d860d724d59f395b8fba96b3d2a8",
+        "bytes": 2289622
+      },
+      "day9_facebook maps/City_Edge_Day09_UrbanRural_v2_facebook.jpg": {
+        "sha256": "470540d0666f23a7293f266888076be43f85efa1661ae23fe7ded782cd13cab8",
+        "bytes": 580946
+      }
+    }
+  },
+  "version_3": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 9 version 3 of the city edge map, which is version 2 recoloured: colours only, at the user's request ('can we use same template for the day 9', using the version 2 600 dpi map): the light palette of Day 7 and Day 8 version 2, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data and every number are those of version 2; the sample maps' fonts and layouts were not used. The three cities keep their hue families (Hargeisa ochre, Burco purple, Borama teal). Saved in its own posting folders (city_edge_linkedin maps and city_edge_facebook maps) at the user's request. Versions 1 and 2 (dark) and their files are kept unchanged",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands_and_panels_and_discs": "#FBF8F1",
+        "map_window": "#F0E9DF",
+        "rules": "#D8CFBC",
+        "hargeisa": "#C68A0C (text #9A6400)",
+        "burco": "#5A3696",
+        "borama": "#1E788A",
+        "text_and_cross_and_dotted_rings": "#182A36",
+        "small_notes": "#6A6556",
+        "headings": "#1E788A",
+        "density_ramp_1_2_3_7_8_19_20_39_40_plus_buildings_per_hectare": [
+          "#C6C3B4",
+          "#979992",
+          "#6B7272",
+          "#414C53",
+          "#182A36"
+        ]
+      },
+      "not_from_the_samples": "the small-note grey #6A6556 is the sample's grey-brown (#96907E, only 3.0:1 on the cream page) made darker so it reaches 4.8:1 on the land cream and 5.5:1 on the page cream; the small ochre text #9A6400 is the sample's ochre made darker (4.7:1); the three in-between steps of the density ramp (#979992, #6B7272, #414C53) are evenly spaced in lightness (CIE L*) between the sample's stone (#C6C3B4) and navy (#182A36); the samples have no lilac, so Burco's lilac became the sample's purple",
+      "contrast_ratios": {
+        "navy_ink_on_page_cream": 13.9,
+        "small_notes_#6A6556_on_page_cream": 5.5,
+        "small_notes_#6A6556_on_land_cream": 4.8,
+        "teal_headings_on_page_cream": 4.8,
+        "small_ochre_text_on_page_cream": 4.7,
+        "lightest_density_class_on_cream_disc": 1.7
+      }
+    },
+    "results": {
+      "order": [
+        "Hargeisa",
+        "Burco",
+        "Borama"
+      ],
+      "cities": {
+        "Hargeisa": {
+          "buildings_within_12km": 190333,
+          "city_buildings": 177306,
+          "half_way_km": 3.135,
+          "city_edge_km": 6.765,
+          "outside_city_pct": 6.84,
+          "share_pct": {
+            "1": 5.66,
+            "2": 22.95,
+            "3": 46.84,
+            "5": 81.4,
+            "8": 95.59,
+            "10": 98.17
+          },
+          "densest_square_half_way_km": 3.962
+        },
+        "Burco": {
+          "buildings_within_12km": 75804,
+          "city_buildings": 63401,
+          "half_way_km": 1.945,
+          "city_edge_km": 4.435,
+          "outside_city_pct": 16.36,
+          "share_pct": {
+            "1": 18.63,
+            "2": 52.06,
+            "3": 76.33,
+            "5": 86.64,
+            "8": 93.4,
+            "10": 99.06
+          },
+          "densest_square_half_way_km": 1.941
+        },
+        "Borama": {
+          "buildings_within_12km": 38112,
+          "city_buildings": 30145,
+          "half_way_km": 1.619,
+          "city_edge_km": 3.052,
+          "outside_city_pct": 20.9,
+          "share_pct": {
+            "1": 26.1,
+            "2": 64.0,
+            "3": 79.02,
+            "5": 85.49,
+            "8": 91.91,
+            "10": 96.5
+          },
+          "densest_square_half_way_km": 1.722
+        }
+      }
+    },
+    "checks": [
+      "all 36 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v3.py recomputes the numbers and stops unless the key numbers and the two CSVs (byte for byte) equal those of version 2; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v3.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full: the rings, ring labels, the centre cross and the five density classes can be told apart, and the cream edge around each ring keeps it visible over the darkest cells"
+    ],
+    "interpretation_limits": [
+      "all version 1 and 2 limits apply unchanged (Google Open Buildings footprints are machine-detected; the centre is the middle of the buildings; the city edge depends on the 150 m link rule; straight-line distances; shares are of buildings, not people)",
+      "the density classes are now darker for denser cells (version 2 was lighter for denser cells), so the lightest class (1-2 buildings per hectare) is a pale stone that is only 1.7:1 against the cream disc; the isolated cells in the countryside are fainter than in version 2",
+      "the two darkest classes (20-39 and 40+) are close in colour; the legend and the numbers separate them"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v3.py and make_map_v3.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v3.py": "74c54a443f8ac361fbcd543fb2ba690b06758416f1ba977464ba6f9328129cd0",
+      "package_outputs_v3.py": "bb84a4ae2847327f71e5835cff014f4485daa8b5ba21c8897aaa06f548723532",
+      "add_version3_metadata.py": "f70487912e7073d2c3055adda21a4571086673c7b4167e202275d6a9e30f64fe"
+    },
+    "outputs": {
+      "City_Edge_Day09_UrbanRural_v3.png": {
+        "sha256": "33a60066d738011235848f8ad74a48ce23525936552bf8b5f1687633bd8b5cd2",
+        "bytes": 1111461
+      },
+      "City_Edge_Day09_UrbanRural_v3_600dpi.png": {
+        "sha256": "5b98a4f991807b13796c0ddcfa168897353e47f5c978231cc2f1c6603adfff18",
+        "bytes": 2398200
+      },
+      "City_Edge_Day09_UrbanRural_v3_facebook.jpg": {
+        "sha256": "4b0578acb8da9b86aeb073f5d2f751896a93e6e85448e37dabf5be0a665dfbc7",
+        "bytes": 625555
+      },
+      "City_Edge_Key_numbers_v3.json": {
+        "sha256": "45d69bf58ebab4dfaedd81ccadc57ac3f26958aee1ba12be7c828871e93718ae",
+        "bytes": 2195
+      }
+    },
+    "posting_copies": {},
+    "posting_copies_removed": {
+      "city_edge_linkedin maps/City_Edge_Day09_UrbanRural_v3.png": {
+        "sha256": "33a60066d738011235848f8ad74a48ce23525936552bf8b5f1687633bd8b5cd2",
+        "bytes": 1111461
+      },
+      "city_edge_linkedin maps/City_Edge_Day09_UrbanRural_v3_600dpi.png": {
+        "sha256": "5b98a4f991807b13796c0ddcfa168897353e47f5c978231cc2f1c6603adfff18",
+        "bytes": 2398200
+      },
+      "city_edge_facebook maps/City_Edge_Day09_UrbanRural_v3_facebook.jpg": {
+        "sha256": "4b0578acb8da9b86aeb073f5d2f751896a93e6e85448e37dabf5be0a665dfbc7",
+        "bytes": 625555
+      }
+    }
+  },
+  "version_4": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 9 version 4 of the city edge map: the user looked at version 3 (light colours) and asked to remove the chart ('share of buildings within a distance of the centre') and the table ('share of buildings') from the map. Version 4 is version 3 without those two panels. With them gone the three circles are moved to the middle of the page (centre line 9.45 in from the bottom instead of 10.30) and the two distances under each circle ('half of the buildings within' and 'edge of the city at') are set large, so the page has no empty middle; the words and the numbers are those of version 3. Colours, data, method and every number are those of versions 2 and 3. The shares that the removed table showed (within 1, 2, 5 and 10 km; outside the city) are no longer on the map; they remain in City_Edge_Distances_v2.csv. Saved beside version 3 in the dedicated posting folders (city_edge_linkedin maps and city_edge_facebook maps); versions 1 to 3 and their files are kept unchanged",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands_and_discs": "#FBF8F1",
+        "map_window": "#F0E9DF",
+        "rules": "#D8CFBC",
+        "hargeisa": "#C68A0C (text #9A6400)",
+        "burco": "#5A3696",
+        "borama": "#1E788A",
+        "text_big_numbers_cross_dotted_rings": "#182A36",
+        "small_notes": "#6A6556",
+        "headings": "#1E788A",
+        "density_ramp_1_2_3_7_8_19_20_39_40_plus_buildings_per_hectare": [
+          "#C6C3B4",
+          "#979992",
+          "#6B7272",
+          "#414C53",
+          "#182A36"
+        ]
+      },
+      "not_from_the_samples": "as in version 3: the small-note grey #6A6556 is the sample's grey-brown (#96907E) made darker; the small ochre text #9A6400 is the sample's ochre made darker; the middle steps of the density ramp are blends between the sample's stone and navy; Burco's purple replaces the lilac of the dark versions",
+      "contrast_ratios": {
+        "navy_ink_on_page_cream": 13.9,
+        "small_notes_#6A6556_on_page_cream": 5.5,
+        "small_notes_#6A6556_on_land_cream": 4.8,
+        "teal_headings_on_page_cream": 4.8,
+        "small_ochre_text_on_page_cream": 4.7,
+        "lightest_density_class_on_cream_disc": 1.7
+      }
+    },
+    "results": {
+      "order": [
+        "Hargeisa",
+        "Burco",
+        "Borama"
+      ],
+      "cities": {
+        "Hargeisa": {
+          "buildings_within_12km": 190333,
+          "city_buildings": 177306,
+          "half_way_km": 3.135,
+          "city_edge_km": 6.765,
+          "outside_city_pct": 6.84,
+          "share_pct": {
+            "1": 5.66,
+            "2": 22.95,
+            "3": 46.84,
+            "5": 81.4,
+            "8": 95.59,
+            "10": 98.17
+          },
+          "densest_square_half_way_km": 3.962
+        },
+        "Burco": {
+          "buildings_within_12km": 75804,
+          "city_buildings": 63401,
+          "half_way_km": 1.945,
+          "city_edge_km": 4.435,
+          "outside_city_pct": 16.36,
+          "share_pct": {
+            "1": 18.63,
+            "2": 52.06,
+            "3": 76.33,
+            "5": 86.64,
+            "8": 93.4,
+            "10": 99.06
+          },
+          "densest_square_half_way_km": 1.941
+        },
+        "Borama": {
+          "buildings_within_12km": 38112,
+          "city_buildings": 30145,
+          "half_way_km": 1.619,
+          "city_edge_km": 3.052,
+          "outside_city_pct": 20.9,
+          "share_pct": {
+            "1": 26.1,
+            "2": 64.0,
+            "3": 79.02,
+            "5": 85.49,
+            "8": 91.91,
+            "10": 96.5
+          },
+          "densest_square_half_way_km": 1.722
+        }
+      }
+    },
+    "checks": [
+      "all 46 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v4.py recomputes the numbers and stops unless the key numbers and the two CSVs (byte for byte) equal those of version 2; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v4.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full: the circles, rings, ring labels, the two large distances under each circle and the legend band are legible, and the page has no empty middle"
+    ],
+    "interpretation_limits": [
+      "all limits of versions 1 to 3 apply unchanged (machine-detected footprints; the centre is the middle of the buildings; the city edge depends on the 150 m link rule; straight-line distances; shares are of buildings, not people)",
+      "the removed chart and table showed how the three cities compare at every distance and the share of buildings outside each city; with them gone only the two distances under each circle, the rings, the density cells and the notes remain on the map (the numbers are still in the CSVs)",
+      "the lightest density class is a pale stone only 1.7:1 against the cream disc, so isolated countryside cells are faint (as in version 3)"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v4.py and make_map_v4.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v4.py": "e7a7cc4cb98c53b5603941a654cb653471ffc7b0a23eef8f1d7e398bfc994589",
+      "package_outputs_v4.py": "82303a2fe634ff057fc8d486b0e2acd0dba64a9a2ad7d1f3478fa201424e0d73",
+      "add_version4_metadata.py": "1af26356e1738e3f4ca23fce81682a2571774ec9fb87d3440d41fc96f0641c05"
+    },
+    "outputs": {
+      "City_Edge_Day09_UrbanRural_v4.png": {
+        "sha256": "d8f4707faf84d37d664d341fbafafc242c936abc58882548df9f43425b9c9578",
+        "bytes": 880069
+      },
+      "City_Edge_Day09_UrbanRural_v4_600dpi.png": {
+        "sha256": "ebce845bfd4185e2ed2367e76f1768760b891664963a1e5737ff2a765dbe3b15",
+        "bytes": 1917926
+      },
+      "City_Edge_Day09_UrbanRural_v4_facebook.jpg": {
+        "sha256": "1fe41baef4cdd6400011368050a0873ecf6da08d487e53b9fea906cdf7302003",
+        "bytes": 511852
+      },
+      "City_Edge_Key_numbers_v4.json": {
+        "sha256": "58b1a6c7763ff054290a930083af5d553e4778f80b106574712ef011206a3f4f",
+        "bytes": 2195
+      }
+    },
+    "posting_copies_removed": {
+      "city_edge_linkedin maps/City_Edge_Day09_UrbanRural_v4.png": {
+        "sha256": "d8f4707faf84d37d664d341fbafafc242c936abc58882548df9f43425b9c9578",
+        "bytes": 880069
+      },
+      "city_edge_linkedin maps/City_Edge_Day09_UrbanRural_v4_600dpi.png": {
+        "sha256": "ebce845bfd4185e2ed2367e76f1768760b891664963a1e5737ff2a765dbe3b15",
+        "bytes": 1917926
+      },
+      "city_edge_facebook maps/City_Edge_Day09_UrbanRural_v4_facebook.jpg": {
+        "sha256": "1fe41baef4cdd6400011368050a0873ecf6da08d487e53b9fea906cdf7302003",
+        "bytes": 511852
+      }
+    },
+    "posting_copies": {}
+  },
+  "posting_copies_removed": {
+    "day9_linkedin maps/City_Edge_Day09_UrbanRural_v1.png": {
+      "sha256": "4da0c49538f20ca5cdf89b405f0ffb2aee88bb6b254a05f1d8e941fd3025000d",
+      "bytes": 1033830
+    },
+    "day9_linkedin maps/City_Edge_Day09_UrbanRural_v1_600dpi.png": {
+      "sha256": "8e96a3fd39a8c26103c0ca71d51d2846b4c0060bc264b1182d7375fd63d15ca0",
+      "bytes": 2263221
+    },
+    "day9_facebook maps/City_Edge_Day09_UrbanRural_v1_facebook.jpg": {
+      "sha256": "e369d05b7657dfc5d206c60aa26653cfd461685ab1ed77b0b70dc068e89905dd",
+      "bytes": 565969
+    }
+  },
+  "cleanup_2026_11_07": "On 2026-11-07 the user asked to keep only two Day 9 photos: City_Edge_Day09_UrbanRural_v4_600dpi.png (LinkedIn) and City_Edge_Day09_UrbanRural_v4_facebook.jpg (Facebook). Every other posting copy of the Day 9 maps was deleted from day9_linkedin maps, day9_facebook maps, city_edge_linkedin maps and city_edge_facebook maps (the first two folders, now empty, were removed). Each deleted copy was byte-identical to the original in a package outputs/ folder (checked before deleting) and the originals were kept, so the checksums listed under posting_copies_removed still match the files in outputs/. Running a package_outputs script again would copy files back into the posting folders.",
+  "cleanup_2026_11_09": "On 2026-11-09 version 5 replaced version 4 as the one Day 9 photo pair (the user keeps only two photos): the version 4 posting copies were deleted from city_edge_linkedin maps and city_edge_facebook maps; they were byte-identical to the originals in outputs/ (checked), which remain.",
+  "version_5": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 9 version 5 of the city edge map: the user asked to remove the line under the title ('Half of Hargeisa's buildings are within 3.1 km of the centre; in Burco, 1.9 km; in Borama, 1.6 km.') and to keep just the title. Version 5 is version 4 without that line; the hashtag line and the title stay and are moved slightly down so they are centred in the title band. Everything else, and every number, is as in version 4 (the same distances still stand under each circle). Version 5 replaces version 4 as the Day 9 photo pair in the dedicated posting folders (the user keeps only two Day 9 photos); the version 4 posting copies were deleted and its originals stay in outputs/",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "unchanged_from_version_4": "all colours as in versions 3 and 4"
+      },
+      "not_from_the_samples": "as in versions 3 and 4",
+      "contrast_ratios": "as in version 4"
+    },
+    "results": {
+      "order": [
+        "Hargeisa",
+        "Burco",
+        "Borama"
+      ],
+      "cities": {
+        "Hargeisa": {
+          "buildings_within_12km": 190333,
+          "city_buildings": 177306,
+          "half_way_km": 3.135,
+          "city_edge_km": 6.765,
+          "outside_city_pct": 6.84,
+          "share_pct": {
+            "1": 5.66,
+            "2": 22.95,
+            "3": 46.84,
+            "5": 81.4,
+            "8": 95.59,
+            "10": 98.17
+          },
+          "densest_square_half_way_km": 3.962
+        },
+        "Burco": {
+          "buildings_within_12km": 75804,
+          "city_buildings": 63401,
+          "half_way_km": 1.945,
+          "city_edge_km": 4.435,
+          "outside_city_pct": 16.36,
+          "share_pct": {
+            "1": 18.63,
+            "2": 52.06,
+            "3": 76.33,
+            "5": 86.64,
+            "8": 93.4,
+            "10": 99.06
+          },
+          "densest_square_half_way_km": 1.941
+        },
+        "Borama": {
+          "buildings_within_12km": 38112,
+          "city_buildings": 30145,
+          "half_way_km": 1.619,
+          "city_edge_km": 3.052,
+          "outside_city_pct": 20.9,
+          "share_pct": {
+            "1": 26.1,
+            "2": 64.0,
+            "3": 79.02,
+            "5": 85.49,
+            "8": 91.91,
+            "10": 96.5
+          },
+          "densest_square_half_way_km": 1.722
+        }
+      }
+    },
+    "checks": [
+      "all 44 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v5.py recomputes the numbers and stops unless the key numbers and the two CSVs (byte for byte) equal those of version 2; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v5.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full: the hashtag line and the title sit centred in the title band and nothing else changed"
+    ],
+    "interpretation_limits": [
+      "all limits of versions 1 to 4 apply unchanged",
+      "the distances that the removed line gave (3.1, 1.9 and 1.6 km) are still shown, larger, under each circle"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v5.py and make_map_v5.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v5.py": "63dc0f14da6ceb8601943c894efcd80caa81c8a8ea71a16b1cf079384a231671",
+      "package_outputs_v5.py": "00148817e925a399d053783eb56f5fa4f99286edae1dbdcded7f313286bff1be",
+      "add_version5_metadata.py": "3b958ff0ca9e85f9ad6695ec983e5ad4e7b1f33faccf79bd292fff44b97213eb"
+    },
+    "outputs": {
+      "City_Edge_Day09_UrbanRural_v5.png": {
+        "sha256": "f0b02768860b6faa8bdac0723dee921c7a17463b45ac1350851902e693fbdcf3",
+        "bytes": 842649
+      },
+      "City_Edge_Day09_UrbanRural_v5_600dpi.png": {
+        "sha256": "e2c84f9df5a2f31637f07ca2633fea881fdd3e636b75c42e8991df4ef6d8fc07",
+        "bytes": 1840805
+      },
+      "City_Edge_Day09_UrbanRural_v5_facebook.jpg": {
+        "sha256": "e5275c6db5fbd9252cb99df59c1e46479543e620c209394b1c02f939de474970",
+        "bytes": 492831
+      },
+      "City_Edge_Key_numbers_v5.json": {
+        "sha256": "b50f313203021d7dd90889eae87179ab112931446eb80e2abc04ab875994dcb6",
+        "bytes": 2195
+      }
+    },
+    "posting_copies": {
+      "city_edge_linkedin maps/City_Edge_Day09_UrbanRural_v5_600dpi.png": {
+        "sha256": "e2c84f9df5a2f31637f07ca2633fea881fdd3e636b75c42e8991df4ef6d8fc07",
+        "bytes": 1840805
+      },
+      "city_edge_facebook maps/City_Edge_Day09_UrbanRural_v5_facebook.jpg": {
+        "sha256": "e5275c6db5fbd9252cb99df59c1e46479543e620c209394b1c02f939de474970",
+        "bytes": 492831
+      }
+    }
+  }
+}

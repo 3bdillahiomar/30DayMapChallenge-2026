@@ -1,0 +1,14 @@
+file: Sea_Floor_Day15_InsideOut_zoom_v1.mp4 (1605759 bytes)
+ffmpeg: 9.0
+stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 826 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+frames counted: 372; duration 15.50 s
+last decoded frame vs the frame the script drew: mean absolute difference 1.60, 99.9th percentile 17, maximum 57 (of 255)
+decoded frames [12, 36, 75, 110, 140, 185, 235, 275] saved as Sea_Floor_Day15_InsideOut_zoom_v1_decoded_sheet.png
+
+PASS  codec is H.264
+PASS  pixel format is yuv420p
+PASS  size is 1080x1350
+PASS  24 frames per second
+PASS  372 frames
+PASS  duration 15.5 s
+PASS  last decoded frame close to the drawn frame (mean difference under 5 of 255)

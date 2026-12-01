@@ -1,0 +1,197 @@
+{
+ "frames": 1515,
+ "fps": 30,
+ "seconds": 50.5,
+ "size_px": [
+  1080,
+  1350
+ ],
+ "days_in_film": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "mode": "repo",
+ "days_left_out_because_the_file_is_missing_or_not_allowed": [
+  1,
+  14
+ ],
+ "mp4": {
+  "sha256": "b125e50b53ebbf9df82bec98656ec1a0d02b1a2ea511eda6ff912b53f790c02a",
+  "bytes": 30985844
+ },
+ "gif": {
+  "sha256": "b1155e4be82ba68f110dc57c2f55430c3dafaba9adc503e19dbee0976c81fedc",
+  "bytes": 11817632
+ },
+ "manifest_sha256": "5c4547a246077b5e7fa7b3a3dba44b51fdb6c9308ce8b9668ecd09928f85ca9a",
+ "images": {
+  "2": {
+   "file": "02_lines/day2_facebook maps/Hargeisa_Roads_Day02_Lines_v1_facebook.jpg",
+   "sha256": "7366cd77c589f239ea847e46e05dd129a5519359762c6615c69b8838c452b199",
+   "note": "only version"
+  },
+  "3": {
+   "file": "03_polygons/day3_facebook maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2_facebook.jpg",
+   "sha256": "0a044d774dcd7ad9085fa73c63dd02dc23cf4ce6c84fcc94782e8623aecae299",
+   "note": "substitute without a basemap (the Day 3 map uses an imagery basemap)"
+  },
+  "4": {
+   "file": "04_clusters/day4_facebook maps/Hargeisa_Connect_Day04_Clusters_still_facebook.jpg",
+   "sha256": "94de17f8391f6a679f0f6b0ffb37f3a55b1e435c8b2625809d4dc1ce54b6e319",
+   "note": "still of the Hargeisa version (a Mogadishu version also exists)"
+  },
+  "5": {
+   "file": "05_sight/day5_facebook maps/Hargeisa_Viewshed_Day05_Sight_v2_facebook.jpg",
+   "sha256": "5aca45dc04714e669d401e69e41ae01605e6c9c23153ce8f034771cf9e8a1bbe",
+   "note": "latest Hargeisa version (v1 and a Ceerigaabo map also exist)"
+  },
+  "6": {
+   "file": "06_vintage/day6_facebook maps/Berbera_Plan_Day06_Vintage_v1_facebook.jpg",
+   "sha256": "842fe7d45bdab1a9896b17a7f0be25f81e11207af49b80deaa55c5377d3c33da",
+   "note": "only version"
+  },
+  "7": {
+   "file": "07_10_minute_map/day7_facebook maps/Berbera_Sea_Day07_10MinuteMap_v2_facebook.jpg",
+   "sha256": "c01ac479fbf29b6db8f8fd9998be439dd385f19f2c87089806d471f0c50e71a9",
+   "note": "GUESS: the map the user asked for; Day 7 has five more maps"
+  },
+  "8": {
+   "file": "08_utopia/day8_facebook maps/Hargeisa_Metro_Day08_Utopia_v2_facebook.jpg",
+   "sha256": "380d4d82f38236650623750da2a824e6f4d7d9809de256cf39ca67325d4178a0",
+   "note": "latest version (a Borama map also exists)"
+  },
+  "9": {
+   "file": "09_urban_rural/city_edge_facebook maps/City_Edge_Day09_UrbanRural_v5_facebook.jpg",
+   "sha256": "e5275c6db5fbd9252cb99df59c1e46479543e620c209394b1c02f939de474970",
+   "note": "latest version (a road-villages map also exists)"
+  },
+  "10": {
+   "file": "10_prompting_only/africa_water_facebook maps/Africa_Water_Day10_Prompting_v1_facebook.jpg",
+   "sha256": "0736b79a92151f3c58eeced5b06b7df327cf63e99676d6d347d476f53191115a",
+   "note": "substitute: the series map holds small pictures of maps that use an imagery basemap"
+  },
+  "11": {
+   "file": "11_sound/london_noise_facebook maps/London_Noise_Day11_Sound_v3_facebook.jpg",
+   "sha256": "02ae6d83ebffd31bfa76d682f1bde531acad508a2f994b6fd95664978fd8c128",
+   "note": "the kept Day 11 map (two others were rejected)"
+  },
+  "12": {
+   "file": "12_power/wind_power_facebook maps/Wind_Power_Day12_Power_v4_facebook.jpg",
+   "sha256": "ca189fe4bf936f69f3405fdadc9bc7ab6768ec42556438f4fc18ee4470dfbe9c",
+   "note": "v4 (a wider wind map also exists)"
+  },
+  "13": {
+   "file": "13_interactions/juba_shabelle_facebook maps/Juba_Shabelle_Day13_Interactions_v4_facebook.jpg",
+   "sha256": "60b344b11081cbc1601ab5710a1f5e3f35b295bcf8b0de8ef4b6801f5cad01f8",
+   "note": "v4 dark theme"
+  },
+  "15": {
+   "file": "15_inside_out/sea_floor_facebook maps/Sea_Floor_Day15_InsideOut_v1_facebook.jpg",
+   "sha256": "5aa14e65164693c80f5402daf33d1bf9eabdf3e2a75134b02e1b77b547f3890e",
+   "note": "still (a film also exists)"
+  },
+  "16": {
+   "file": "16_collaborative_map/africa_mappers_facebook maps/Africa_Mappers_Day16_Collaborative_v2_facebook.jpg",
+   "sha256": "52818debc5f2f41374e927b8c2b08848a0a830f029732e63b7de404c778f6434",
+   "note": "v2"
+  },
+  "17": {
+   "file": "17_light_and_dark/night_lights_facebook maps/Night_Lights_Day17_LightDark_v1_facebook.jpg",
+   "sha256": "987cf52f4a8b75933984b8438446a93de9d0ecef739ab1afe02f706e1fe14c4b",
+   "note": "only version"
+  },
+  "18": {
+   "file": "18_null/sea_floor_measured_facebook maps/Sea_Floor_Measured_Day18_Null_v1_facebook.jpg",
+   "sha256": "9201cca6dec6b5145d6eda6bcd4be0d637c5b8b0407308d0fc9525bd226cc3e7",
+   "note": "GUESS: the first Day 18 layout (two more Day 18 maps exist)"
+  },
+  "19": {
+   "file": "19_smell/incense_trees_facebook maps/Incense_Trees_Day19_Smell_v2_facebook.jpg",
+   "sha256": "c89f86a328ed6d5ed2b4f7fdfd6ae59380078b37b8346883df4876501c85ca46",
+   "note": "v2"
+  },
+  "20": {
+   "file": "20_hexagons/quake_hexagons_facebook maps/Quake_Hexagons_Day20_Hexagons_v1_facebook.jpg",
+   "sha256": "6b247134e115c83b54ef70f674f542f5d6c433090a98a240d028c3cfdb936af8",
+   "note": "only version"
+  },
+  "21": {
+   "file": "21_openstreetmap/hargeisa_road_sessions_facebook maps/Hargeisa_Road_Sessions_Day21_OpenStreetMap_v1_facebook.jpg",
+   "sha256": "c8cb11411b89355cc967a86f77a5a309e837d3cd3d457bc93b4603d33e231a79",
+   "note": "the one the user chose to post"
+  },
+  "22": {
+   "file": "22_projections/hargeisa_world_distances_facebook maps/Hargeisa_World_Distances_Day22_Projections_v1_facebook.jpg",
+   "sha256": "b83275876eb4471c0caf2bf3d5b030a63f6786e4c20dc4c3c5ad26531eeb7331",
+   "note": "still (films also exist)"
+  },
+  "23": {
+   "file": "23_taste/sea_salt_facebook maps/Sea_Salt_Day23_Taste_v1_facebook.jpg",
+   "sha256": "bcc4252a00058b42cdaf99557d826aefa6ddbe3cbb79d98217a7a93cb60fa819",
+   "note": "the camel milk map was dropped"
+  },
+  "24": {
+   "file": "24_network/telecom_towers_facebook maps/Telecom_Towers_East_Africa_Day24_Network_v1_facebook.jpg",
+   "sha256": "d7013183740bc9f20c6a5300aaec73e8c4d5f4b1c7b309aa2dd25993c9c6e1a0",
+   "note": "GUESS: second Day 24 map (seismic network also exists)"
+  },
+  "25": {
+   "file": "25_is_this_a_map/wikipedia_dots_facebook maps/Wikipedia_Dots_Day25_IsThisAMap_v1_facebook.jpg",
+   "sha256": "31f56d6fe6b1f301db97d1e66c8235b6d8c82730063641f9e924631456d8447b",
+   "note": "GUESS: one of three Day 25 maps"
+  },
+  "26": {
+   "file": "26_water/water_change_facebook maps/Water_Change_Day26_Water_v1_facebook.jpg",
+   "sha256": "180534d190c216810a9491ff2ba5a11bc9572f49b389a9780219270d00d1ba41",
+   "note": "only version"
+  },
+  "27": {
+   "file": "27_new_tool/relief_rayshader_facebook maps/Relief_Rayshader_Day27_NewTool_v1_facebook.jpg",
+   "sha256": "fec07224a5cd2edc998652d2c5d289dcbe4efc115b17902b9161099d713a0b90",
+   "note": "the one the user approved"
+  },
+  "28": {
+   "file": "28_feeling/hot_ground_facebook maps/Hot_Ground_Day28_Feeling_v1_facebook.jpg",
+   "sha256": "a946cbf5613e31e5c159d89d28c30b3d1b2fcac37c3492401986ee8817e68839",
+   "note": "the user changed Day 28 to this"
+  },
+  "29": {
+   "file": "29_raster/kalqoray_trend_facebook maps/Kalqoray_Dam_Trend_Day29_Raster_v1_facebook.jpg",
+   "sha256": "021892dbe84f3619af68c3092e3dc8edb8a8e9025b2d16a7b5895cae8fcd33b3",
+   "note": "GUESS: one of two Day 29 maps (the other is green after the rains)"
+  },
+  "30": {
+   "file": "30_pen_and_paper/hargeisa_one_pen_facebook maps/Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_facebook.jpg",
+   "sha256": "df0c1cd562bc19eb1c1d134faa7b423d09d6129a09b4dd2421b3da2fd21db603",
+   "note": "only version"
+  }
+ },
+ "ffmpeg": "ffmpeg version 9.0 Copyright (c) 2000-2026 the FFmpeg developers",
+ "pillow": "13.0.0"
+}

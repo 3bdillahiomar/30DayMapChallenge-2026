@@ -1,0 +1,13 @@
+Day 11: Senses: Sound 🔊 | #30DayMapChallenge
+
+The road hum of Mogadishu.
+
+For London there are official modelled noise maps. For Mogadishu I used none, so this is an estimate, not noise data: how far the hum of the main roads may reach, drawn as distance from every mapped main road (25, 50, 100 and 200 m).
+
+One in four buildings (25%) stands within 100 m of a mapped main road, and 45% within 200 m. In the dense centre, almost every block is inside the bands.
+
+Cautions: distance is not decibels, so the bands only show where the hum is likely to be loudest, nearest the road. The main roads are as tagged in OpenStreetMap, so busy streets tagged residential are not counted. Generators, markets, aircraft and the sea are not in it.
+
+Data: roads © OpenStreetMap contributors; buildings from Google Open Buildings.
+
+#30DayMapChallenge #Sound #Mogadishu #OpenStreetMap #DataViz

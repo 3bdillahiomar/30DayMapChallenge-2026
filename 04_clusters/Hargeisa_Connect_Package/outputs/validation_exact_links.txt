@@ -1,0 +1,52 @@
+centre (dense, 3 x 3 km): 29,809 buildings; Delaunay links 89,300; brute-force pairs closer than 200 m 6,759,797
+  link distance  20.00 m: Delaunay  1,441 clusters, largest  3,207 | brute force  1,441 clusters, largest  3,207 | identical
+  link distance  30.00 m: Delaunay    136 clusters, largest 15,513 | brute force    136 clusters, largest 15,513 | identical
+  link distance  34.00 m: Delaunay     69 clusters, largest 15,954 | brute force     69 clusters, largest 15,954 | identical
+  link distance  34.34 m: Delaunay     66 clusters, largest 29,528 | brute force     66 clusters, largest 29,528 | identical
+  link distance  35.00 m: Delaunay     60 clusters, largest 29,561 | brute force     60 clusters, largest 29,561 | identical
+  link distance  40.00 m: Delaunay     34 clusters, largest 29,612 | brute force     34 clusters, largest 29,612 | identical
+  link distance  60.00 m: Delaunay      5 clusters, largest 29,787 | brute force      5 clusters, largest 29,787 | identical
+  link distance 100.00 m: Delaunay      1 clusters, largest 29,809 | brute force      1 clusters, largest 29,809 | identical
+  link distance 200.00 m: Delaunay      1 clusters, largest 29,809 | brute force      1 clusters, largest 29,809 | identical
+south (medium, 3 x 3 km): 1,770 buildings; Delaunay links 5,045; brute-force pairs closer than 200 m 84,740
+  link distance  20.00 m: Delaunay    471 clusters, largest    166 | brute force    471 clusters, largest    166 | identical
+  link distance  30.00 m: Delaunay    298 clusters, largest    301 | brute force    298 clusters, largest    301 | identical
+  link distance  34.00 m: Delaunay    257 clusters, largest    332 | brute force    257 clusters, largest    332 | identical
+  link distance  34.34 m: Delaunay    255 clusters, largest    332 | brute force    255 clusters, largest    332 | identical
+  link distance  35.00 m: Delaunay    250 clusters, largest    332 | brute force    250 clusters, largest    332 | identical
+  link distance  40.00 m: Delaunay    220 clusters, largest    357 | brute force    220 clusters, largest    357 | identical
+  link distance  60.00 m: Delaunay    129 clusters, largest    474 | brute force    129 clusters, largest    474 | identical
+  link distance 100.00 m: Delaunay     54 clusters, largest  1,309 | brute force     54 clusters, largest  1,309 | identical
+  link distance 200.00 m: Delaunay     15 clusters, largest  1,684 | brute force     15 clusters, largest  1,684 | identical
+east (medium to sparse, 3 x 3 km): 3,586 buildings; Delaunay links 10,466; brute-force pairs closer than 200 m 300,297
+  link distance  20.00 m: Delaunay    745 clusters, largest    191 | brute force    745 clusters, largest    191 | identical
+  link distance  30.00 m: Delaunay    294 clusters, largest    557 | brute force    294 clusters, largest    557 | identical
+  link distance  34.00 m: Delaunay    229 clusters, largest  1,194 | brute force    229 clusters, largest  1,194 | identical
+  link distance  34.34 m: Delaunay    223 clusters, largest  1,194 | brute force    223 clusters, largest  1,194 | identical
+  link distance  35.00 m: Delaunay    212 clusters, largest  1,195 | brute force    212 clusters, largest  1,195 | identical
+  link distance  40.00 m: Delaunay    150 clusters, largest  1,736 | brute force    150 clusters, largest  1,736 | identical
+  link distance  60.00 m: Delaunay     71 clusters, largest  2,742 | brute force     71 clusters, largest  2,742 | identical
+  link distance 100.00 m: Delaunay     36 clusters, largest  3,249 | brute force     36 clusters, largest  3,249 | identical
+  link distance 200.00 m: Delaunay     25 clusters, largest  3,250 | brute force     25 clusters, largest  3,250 | identical
+west edge (sparse, 3 x 3 km): 265 buildings; Delaunay links 668; brute-force pairs closer than 200 m 5,581
+  link distance  20.00 m: Delaunay     73 clusters, largest     28 | brute force     73 clusters, largest     28 | identical
+  link distance  30.00 m: Delaunay     48 clusters, largest     37 | brute force     48 clusters, largest     37 | identical
+  link distance  34.00 m: Delaunay     41 clusters, largest     37 | brute force     41 clusters, largest     37 | identical
+  link distance  34.34 m: Delaunay     41 clusters, largest     37 | brute force     41 clusters, largest     37 | identical
+  link distance  35.00 m: Delaunay     41 clusters, largest     37 | brute force     41 clusters, largest     37 | identical
+  link distance  40.00 m: Delaunay     32 clusters, largest     50 | brute force     32 clusters, largest     50 | identical
+  link distance  60.00 m: Delaunay     22 clusters, largest     59 | brute force     22 clusters, largest     59 | identical
+  link distance 100.00 m: Delaunay     18 clusters, largest    103 | brute force     18 clusters, largest    103 | identical
+  link distance 200.00 m: Delaunay     13 clusters, largest    103 | brute force     13 clusters, largest    103 | identical
+whole city (all footprints): 190,035 buildings; Delaunay links 562,744; brute-force pairs closer than 200 m 33,731,747
+  link distance  20.00 m: Delaunay 21,091 clusters, largest 11,187 | brute force 21,091 clusters, largest 11,187 | identical
+  link distance  30.00 m: Delaunay  7,709 clusters, largest 62,167 | brute force  7,709 clusters, largest 62,167 | identical
+  link distance  34.00 m: Delaunay  6,034 clusters, largest 91,863 | brute force  6,034 clusters, largest 91,863 | identical
+  link distance  34.34 m: Delaunay  5,936 clusters, largest 141,743 | brute force  5,936 clusters, largest 141,743 | identical
+  link distance  35.00 m: Delaunay  5,773 clusters, largest 142,335 | brute force  5,773 clusters, largest 142,335 | identical
+  link distance  40.00 m: Delaunay  4,594 clusters, largest 146,516 | brute force  4,594 clusters, largest 146,516 | identical
+  link distance  60.00 m: Delaunay  2,469 clusters, largest 166,380 | brute force  2,469 clusters, largest 166,380 | identical
+  link distance 100.00 m: Delaunay  1,279 clusters, largest 174,834 | brute force  1,279 clusters, largest 174,834 | identical
+  link distance 200.00 m: Delaunay    550 clusters, largest 180,357 | brute force    550 clusters, largest 180,357 | identical
+
+RESULT: the Delaunay clusters are identical to brute force in every window at every distance tested.

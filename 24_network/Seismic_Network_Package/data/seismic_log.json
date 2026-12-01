@@ -1,0 +1,569 @@
+{
+ "as_of_utc": "2026-11-18T12:14:41Z",
+ "box_lon_lat": [
+  30.0,
+  -5.0,
+  62.0,
+  24.0
+ ],
+ "lines_read": {
+  "irisdmc": 2246,
+  "geofon": 164,
+  "eposfr": 99,
+  "raspishake": 105
+ },
+ "synthetic_lines_left_out": 58,
+ "sites": 2497,
+ "sites_by_country": {
+  "UGA": 83,
+  "KEN": 1469,
+  "ETH": 474,
+  "ERI": 15,
+  "OMN": 147,
+  "DJI": 34,
+  "TZA": 146,
+  "RWA": 5,
+  "sea": 2,
+  "SAU": 12,
+  "YEM": 85,
+  "SYC": 25
+ },
+ "by_country": {
+  "UGA": {
+   "sites": 83,
+   "sites_1yr_or_more": 64,
+   "sites_under_1yr": 19,
+   "station_years": 165.1,
+   "open_now": 2,
+   "first_year": 1999
+  },
+  "KEN": {
+   "sites": 1469,
+   "sites_1yr_or_more": 61,
+   "sites_under_1yr": 1408,
+   "station_years": 235.7,
+   "open_now": 8,
+   "first_year": 1995
+  },
+  "ETH": {
+   "sites": 474,
+   "sites_1yr_or_more": 261,
+   "sites_under_1yr": 213,
+   "station_years": 648.1,
+   "open_now": 8,
+   "first_year": 1994
+  },
+  "ERI": {
+   "sites": 15,
+   "sites_1yr_or_more": 13,
+   "sites_under_1yr": 2,
+   "station_years": 16.3,
+   "open_now": 0,
+   "first_year": 2011
+  },
+  "OMN": {
+   "sites": 147,
+   "sites_1yr_or_more": 61,
+   "sites_under_1yr": 86,
+   "station_years": 130.6,
+   "open_now": 2,
+   "first_year": 2003
+  },
+  "DJI": {
+   "sites": 34,
+   "sites_1yr_or_more": 24,
+   "sites_under_1yr": 10,
+   "station_years": 71.0,
+   "open_now": 1,
+   "first_year": 1985
+  },
+  "TZA": {
+   "sites": 146,
+   "sites_1yr_or_more": 89,
+   "sites_under_1yr": 57,
+   "station_years": 195.5,
+   "open_now": 4,
+   "first_year": 1994
+  },
+  "RWA": {
+   "sites": 5,
+   "sites_1yr_or_more": 1,
+   "sites_under_1yr": 4,
+   "station_years": 18.3,
+   "open_now": 1,
+   "first_year": 2008
+  },
+  "sea": {
+   "sites": 2,
+   "sites_1yr_or_more": 0,
+   "sites_under_1yr": 2,
+   "station_years": 0.0,
+   "open_now": 0,
+   "first_year": 2022
+  },
+  "SAU": {
+   "sites": 12,
+   "sites_1yr_or_more": 9,
+   "sites_under_1yr": 3,
+   "station_years": 47.0,
+   "open_now": 2,
+   "first_year": 1995
+  },
+  "YEM": {
+   "sites": 85,
+   "sites_1yr_or_more": 28,
+   "sites_under_1yr": 57,
+   "station_years": 116.7,
+   "open_now": 2,
+   "first_year": 1999
+  },
+  "SYC": {
+   "sites": 25,
+   "sites_1yr_or_more": 3,
+   "sites_under_1yr": 22,
+   "station_years": 51.9,
+   "open_now": 1,
+   "first_year": 1980
+  }
+ },
+ "somalia": {
+  "sites": 0,
+  "names": "Somalia",
+  "polygons": "Natural Earth SOM and SOL together"
+ },
+ "sites_listed_as_operating": 31,
+ "operating_by_country": {
+  "UGA": 2,
+  "KEN": 8,
+  "ETH": 8,
+  "OMN": 2,
+  "DJI": 1,
+  "TZA": 4,
+  "RWA": 1,
+  "SAU": 2,
+  "YEM": 2,
+  "SYC": 1
+ },
+ "station_years_total": 1696.1,
+ "sites_under_1_year": 1883,
+ "share_sites_under_1_year_pct": 75.4,
+ "sites_under_1_week": 1420,
+ "network_9B": {
+  "sites": 1401,
+  "median_days": 2.36,
+  "countries": [
+   "KEN"
+  ]
+ },
+ "raspberry_shake": {
+  "sites": 43,
+  "listed_as_operating": 12
+ },
+ "sites_at_sea": 2,
+ "sites_moved_to_nearest_country": 16,
+ "hargeisa": {
+  "lat": 9.560022,
+  "lon": 44.06531
+ },
+ "mogadishu": {
+  "lat": 2.068627,
+  "lon": 45.364732
+ },
+ "nearest": {
+  "Hargeisa": {
+   "any": [
+    {
+     "id": "ZF.BOBE",
+     "country": "ETH",
+     "km": 187.2,
+     "first_start": "2009-02-22",
+     "last_end": "2009-10-06",
+     "years": 0.62,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "ZF.HYNE",
+     "country": "ETH",
+     "km": 217.7,
+     "first_start": "2007-10-26",
+     "last_end": "2009-10-05",
+     "years": 1.94,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "YR.ALE",
+     "country": "ETH",
+     "km": 223.2,
+     "first_start": "2000-03-24",
+     "last_end": "2002-11-07",
+     "years": 2.63,
+     "centres": [
+      "eposfr"
+     ]
+    },
+    {
+     "id": "7C.ATA2",
+     "country": "DJI",
+     "km": 230.8,
+     "first_start": "2010-11-19",
+     "last_end": "2011-03-27",
+     "years": 0.35,
+     "centres": [
+      "eposfr"
+     ]
+    },
+    {
+     "id": "7C.ARTA",
+     "country": "DJI",
+     "km": 256.0,
+     "first_start": "2010-11-30",
+     "last_end": "2011-03-27",
+     "years": 0.32,
+     "centres": [
+      "eposfr"
+     ]
+    },
+    {
+     "id": "G.ATD",
+     "country": "DJI",
+     "km": 256.4,
+     "first_start": "1993-07-07",
+     "last_end": "open",
+     "years": 33.37,
+     "centres": [
+      "eposfr",
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "G.AGD",
+     "country": "DJI",
+     "km": 257.6,
+     "first_start": "1985-03-09",
+     "last_end": "1990-12-09",
+     "years": 5.75,
+     "centres": [
+      "eposfr",
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "7C.MCH",
+     "country": "DJI",
+     "km": 258.7,
+     "first_start": "2010-11-24",
+     "last_end": "2011-03-25",
+     "years": 0.33,
+     "centres": [
+      "eposfr"
+     ]
+    }
+   ],
+   "open": [
+    {
+     "id": "G.ATD",
+     "country": "DJI",
+     "km": 256.4,
+     "first_start": "1993-07-07",
+     "last_end": "open",
+     "years": 33.37,
+     "centres": [
+      "eposfr",
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "AF.ANKE",
+     "country": "ETH",
+     "km": 474.1,
+     "first_start": "2009-05-07",
+     "last_end": "open",
+     "years": 17.53,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "AF.DESE",
+     "country": "ETH",
+     "km": 514.6,
+     "first_start": "2006-07-27",
+     "last_end": "open",
+     "years": 20.31,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "AM.R6957#2",
+     "country": "ETH",
+     "km": 545.7,
+     "first_start": "2023-03-21",
+     "last_end": "open",
+     "years": 3.66,
+     "centres": [
+      "raspishake"
+     ]
+    },
+    {
+     "id": "GE.DAMY",
+     "country": "YEM",
+     "km": 558.5,
+     "first_start": "2008-09-17",
+     "last_end": "open",
+     "years": 18.17,
+     "centres": [
+      "geofon",
+      "irisdmc"
+     ]
+    }
+   ],
+   "ran_a_year_or_more": [
+    {
+     "id": "ZF.HYNE",
+     "country": "ETH",
+     "km": 217.7,
+     "first_start": "2007-10-26",
+     "last_end": "2009-10-05",
+     "years": 1.94,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "YR.ALE",
+     "country": "ETH",
+     "km": 223.2,
+     "first_start": "2000-03-24",
+     "last_end": "2002-11-07",
+     "years": 2.63,
+     "centres": [
+      "eposfr"
+     ]
+    },
+    {
+     "id": "G.ATD",
+     "country": "DJI",
+     "km": 256.4,
+     "first_start": "1993-07-07",
+     "last_end": "open",
+     "years": 33.37,
+     "centres": [
+      "eposfr",
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "G.AGD",
+     "country": "DJI",
+     "km": 257.6,
+     "first_start": "1985-03-09",
+     "last_end": "1990-12-09",
+     "years": 5.75,
+     "centres": [
+      "eposfr",
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "7C.ASE",
+     "country": "DJI",
+     "km": 268.0,
+     "first_start": "2009-11-05",
+     "last_end": "2010-11-26",
+     "years": 1.06,
+     "centres": [
+      "eposfr"
+     ]
+    }
+   ]
+  },
+  "Mogadishu": {
+   "any": [
+    {
+     "id": "AM.RE2F2",
+     "country": "ETH",
+     "km": 521.9,
+     "first_start": "2021-02-28",
+     "last_end": "2021-11-10",
+     "years": 0.7,
+     "centres": [
+      "raspishake"
+     ]
+    },
+    {
+     "id": "AM.REB73",
+     "country": "sea",
+     "km": 655.9,
+     "first_start": "2022-10-28",
+     "last_end": "2022-11-09",
+     "years": 0.03,
+     "centres": [
+      "raspishake"
+     ]
+    },
+    {
+     "id": "6R.MOYE",
+     "country": "ETH",
+     "km": 720.8,
+     "first_start": "2019-01-23",
+     "last_end": "2019-11-07",
+     "years": 0.79,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "YY.NGLE",
+     "country": "ETH",
+     "km": 737.9,
+     "first_start": "2014-04-22",
+     "last_end": "2016-12-01",
+     "years": 2.61,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "YY.GINR",
+     "country": "ETH",
+     "km": 763.0,
+     "first_start": "2014-04-18",
+     "last_end": "2016-12-01",
+     "years": 2.63,
+     "centres": [
+      "irisdmc"
+     ]
+    }
+   ],
+   "open": [
+    {
+     "id": "GE.KIBK",
+     "country": "KEN",
+     "km": 951.2,
+     "first_start": "2011-09-13",
+     "last_end": "open",
+     "years": 15.18,
+     "centres": [
+      "geofon"
+     ]
+    },
+    {
+     "id": "IU.KMBO",
+     "country": "KEN",
+     "km": 969.4,
+     "first_start": "1995-09-17",
+     "last_end": "open",
+     "years": 31.17,
+     "centres": [
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "GE.KMBO",
+     "country": "KEN",
+     "km": 969.4,
+     "first_start": "1995-09-17",
+     "last_end": "open",
+     "years": 31.17,
+     "centres": [
+      "geofon",
+      "irisdmc"
+     ]
+    },
+    {
+     "id": "AM.R6957#2",
+     "country": "ETH",
+     "km": 981.6,
+     "first_start": "2023-03-21",
+     "last_end": "open",
+     "years": 3.66,
+     "centres": [
+      "raspishake"
+     ]
+    },
+    {
+     "id": "AM.R8A6C",
+     "country": "KEN",
+     "km": 1009.9,
+     "first_start": "2025-03-02",
+     "last_end": "open",
+     "years": 1.71,
+     "centres": [
+      "raspishake"
+     ]
+    }
+   ]
+  }
+ },
+ "somalia_distance_to_nearest_site": {
+  "grid_degrees": 0.1,
+  "grid_points": 5212,
+  "area_weighted_by": "cos(latitude)",
+  "any": {
+   "min_km": 5.1,
+   "median_km": 345.0,
+   "p90_km": 487.0,
+   "max_km": 627.6,
+   "share_over_200_km_pct": 85.4,
+   "share_over_300_km_pct": 63.0,
+   "share_over_500_km_pct": 7.7
+  },
+  "open": {
+   "min_km": 44.9,
+   "median_km": 643.9,
+   "p90_km": 879.8,
+   "max_km": 1012.6,
+   "share_over_300_km_pct": 94.1,
+   "share_over_500_km_pct": 75.5
+  }
+ },
+ "isc_registry_check": {
+  "rows": 68,
+  "distinct_codes": 65,
+  "inside_somalia": 0,
+  "lon_range": [
+   40.5346,
+   43.2917
+  ],
+  "lat_range": [
+   7.1298,
+   12.4948
+  ],
+  "rectangle": [
+   -2,
+   12.5,
+   40.5,
+   52
+  ],
+  "nearest_to_somalia_km": 4.9
+ },
+ "merge_deg": 0.05,
+ "projection": {
+  "name": "equirectangular, true scale at 9.5 N",
+  "radius_km": 6371.0,
+  "lon0": 46.0,
+  "lat0": 9.5
+ },
+ "land_rings": 22,
+ "boundary_lines": 52,
+ "somalia_somaliland_lines_not_drawn": 1,
+ "country_names": {
+  "UGA": "Uganda",
+  "KEN": "Kenya",
+  "ETH": "Ethiopia",
+  "ERI": "Eritrea",
+  "OMN": "Oman",
+  "DJI": "Djibouti",
+  "TZA": "United Republic of Tanzania",
+  "RWA": "Rwanda",
+  "sea": "sea",
+  "SAU": "Saudi Arabia",
+  "YEM": "Yemen",
+  "SYC": "Seychelles"
+ }
+}

@@ -1,0 +1,191 @@
+20 tiles cut to the frame; blocks 3400 x 2900
+  change_20E_30Nv1_4_2021.tif counted (1 s)
+  change_20E_20Nv1_4_2021.tif counted (3 s)
+  change_20E_10Nv1_4_2021.tif counted (3 s)
+  change_20E_0Nv1_4_2021.tif counted (3 s)
+  change_30E_30Nv1_4_2021.tif counted (4 s)
+  change_30E_20Nv1_4_2021.tif counted (9 s)
+  change_30E_10Nv1_4_2021.tif counted (11 s)
+  change_30E_0Nv1_4_2021.tif counted (11 s)
+  change_40E_30Nv1_4_2021.tif counted (11 s)
+  change_40E_20Nv1_4_2021.tif counted (12 s)
+  change_40E_10Nv1_4_2021.tif counted (13 s)
+  change_40E_0Nv1_4_2021.tif counted (13 s)
+  change_50E_30Nv1_4_2021.tif counted (13 s)
+  change_50E_20Nv1_4_2021.tif counted (18 s)
+  change_50E_10Nv1_4_2021.tif counted (19 s)
+  change_50E_0Nv1_4_2021.tif counted (19 s)
+  change_60E_30Nv1_4_2021.tif counted (19 s)
+  change_60E_20Nv1_4_2021.tif counted (19 s)
+  change_60E_10Nv1_4_2021.tif counted (19 s)
+  change_60E_0Nv1_4_2021.tif counted (19 s)
+24 s
+{
+ "frame_lon_lat": [
+  28.0,
+  -5.0,
+  62.0,
+  24.0
+ ],
+ "blocks": [
+  3400,
+  2900
+ ],
+ "block_deg": 0.01,
+ "source": {
+  "dataset": "JRC Global Surface Water v1.4 (2021 edition), layer water occurrence change intensity",
+  "url_pattern": "https://storage.googleapis.com/global-surface-water/downloads2021/change/change_{c}_{r}v1_4_2021.tif",
+  "fetched_utc": "2026-11-21T16:38:37Z",
+  "record": "Landsat 5, 7 and 8, 16 March 1984 to 31 December 2021, 30 m",
+  "epochs": "1984-1999 against 2000-2021",
+  "citation": "Pekel, J.-F., Cottam, A., Gorelick, N., Belward, A. S. (2016) High-resolution mapping of global surface water and its long-term changes. Nature 540, 418-422, doi:10.1038/nature20584",
+  "credit": "Source: EC JRC/Google",
+  "terms": "Produced under the Copernicus Programme, free of charge, without restriction of use (Earth Engine catalogue page of JRC/GSW1_4, read 2026-11-21; the Copernicus Regulation itself was not opened)"
+ },
+ "tiles": {
+  "change_20E_30Nv1_4_2021.tif": {
+   "bytes": 12360954,
+   "sha256": "06c2f7097dea7d073b320d357d5177ecfdb5797544936cd00cdccd8261753d8a",
+   "last_modified": "Thu, 29 Sep 2022 17:28:23 GMT"
+  },
+  "change_20E_20Nv1_4_2021.tif": {
+   "bytes": 12494270,
+   "sha256": "3898fde68a138f8c322acc38425b3d4ecef1f718fa5214e96bd499db31b8bfa5",
+   "last_modified": "Thu, 29 Sep 2022 17:28:52 GMT"
+  },
+  "change_20E_10Nv1_4_2021.tif": {
+   "bytes": 16595256,
+   "sha256": "68a1262c4fea1a1d7fa28b31ce231a9c74ca5e232570b9e0bf8c259578625376",
+   "last_modified": "Thu, 29 Sep 2022 17:29:23 GMT"
+  },
+  "change_20E_0Nv1_4_2021.tif": {
+   "bytes": 29215214,
+   "sha256": "e9d1fd20a4e3d16219cffb1ce4ecb3668e876db7f73b423599e1b18ea6856f33",
+   "last_modified": "Thu, 29 Sep 2022 17:29:57 GMT"
+  },
+  "change_30E_30Nv1_4_2021.tif": {
+   "bytes": 20684832,
+   "sha256": "c72d7f65c267e6bf3f10c0304258fadc2d7fe766927ce7031daf16f4d127eb1a",
+   "last_modified": "Thu, 29 Sep 2022 17:28:24 GMT"
+  },
+  "change_30E_20Nv1_4_2021.tif": {
+   "bytes": 20571980,
+   "sha256": "afc517cdc94a58edae31545c51cbbadc4e54ceafdf2597960394840e2853b166",
+   "last_modified": "Thu, 29 Sep 2022 17:28:53 GMT"
+  },
+  "change_30E_10Nv1_4_2021.tif": {
+   "bytes": 26630192,
+   "sha256": "5f25efbe5acc80a37269cfd59f89073a56a4e7bd22c101ac29ca7c6f37758540",
+   "last_modified": "Thu, 29 Sep 2022 17:29:24 GMT"
+  },
+  "change_30E_0Nv1_4_2021.tif": {
+   "bytes": 52495094,
+   "sha256": "866b00410c332c8ab9094892f3f4658278c908738a78537ed50b44ef058a69d0",
+   "last_modified": "Thu, 29 Sep 2022 17:29:58 GMT"
+  },
+  "change_40E_30Nv1_4_2021.tif": {
+   "bytes": 14856832,
+   "sha256": "09f1a63d9bc5ba5f22e415f26c5620b4921d546e306757e24c1bb65a5a0eff5c",
+   "last_modified": "Thu, 29 Sep 2022 17:28:24 GMT"
+  },
+  "change_40E_20Nv1_4_2021.tif": {
+   "bytes": 17664024,
+   "sha256": "b23774378a17fee6f6f12a72c385254acad6adf90fa66ee4941b30e6b683e102",
+   "last_modified": "Thu, 29 Sep 2022 17:28:54 GMT"
+  },
+  "change_40E_10Nv1_4_2021.tif": {
+   "bytes": 14300260,
+   "sha256": "25d474ced95750c60818b0bc2aae23ec4cb20d5bfea001c09720fb08c216c709",
+   "last_modified": "Thu, 29 Sep 2022 17:29:25 GMT"
+  },
+  "change_40E_0Nv1_4_2021.tif": {
+   "bytes": 13477544,
+   "sha256": "62944ba47d83edbf52abf3d01039e890c662e84a87ae6662e8d2a2599f00529c",
+   "last_modified": "Thu, 29 Sep 2022 17:29:58 GMT"
+  },
+  "change_50E_30Nv1_4_2021.tif": {
+   "bytes": 24721582,
+   "sha256": "cd50bbf5c71a35a083aa1cfcda53375eb1c38bfba7f99b73634a30d24db96c01",
+   "last_modified": "Thu, 29 Sep 2022 17:28:25 GMT"
+  },
+  "change_50E_20Nv1_4_2021.tif": {
+   "bytes": 13002208,
+   "sha256": "2e4fa641b082dd375184416e050c6b3f9f0645a18119dec2e4277bd8c459f3e0",
+   "last_modified": "Thu, 29 Sep 2022 17:28:55 GMT"
+  },
+  "change_50E_10Nv1_4_2021.tif": {
+   "bytes": 12220064,
+   "sha256": "30c1ca7dfb2fb81ef7a63728fdfc02dc13e0d220eec0b22fc8c44c8b31771149",
+   "last_modified": "Thu, 29 Sep 2022 17:29:26 GMT"
+  },
+  "change_50E_0Nv1_4_2021.tif": {
+   "bytes": 13027976,
+   "sha256": "a202fc4ff9e05f091a4da60cb89c4c5a6668b016eb4008552527d6eecd2f387d",
+   "last_modified": "Thu, 29 Sep 2022 17:29:59 GMT"
+  },
+  "change_60E_30Nv1_4_2021.tif": {
+   "bytes": 57651692,
+   "sha256": "027a657ec9b10f1386667c7eb7c3b848dabee88ff03425b486c12c542a79ed94",
+   "last_modified": "Thu, 29 Sep 2022 17:28:26 GMT"
+  },
+  "change_60E_20Nv1_4_2021.tif": {
+   "bytes": 12024218,
+   "sha256": "21dc45bcbdcfd310113428987ac0648a0c73eec46601c933b423b628e9b201ae",
+   "last_modified": "Thu, 29 Sep 2022 17:28:56 GMT"
+  },
+  "change_60E_10Nv1_4_2021.tif": {
+   "bytes": 12097636,
+   "sha256": "523199266c1baa395949aac7c7967baf832b133a0a81beeb6e94351ecca9b0cd",
+   "last_modified": "Thu, 29 Sep 2022 17:29:26 GMT"
+  },
+  "change_60E_0Nv1_4_2021.tif": {
+   "bytes": 12231756,
+   "sha256": "8f60f6cc0bd6a09926c60080eb2fb68dcf10a53e04aeaac5705a62b520c822c7",
+   "last_modified": "Thu, 29 Sep 2022 17:30:00 GMT"
+  }
+ },
+ "land_blocks_touch": 5850315,
+ "land_blocks_centre": 5842358,
+ "inland_blocks": 5801241,
+ "coast_strip_blocks_left_out": 49074,
+ "coast_strip_width_blocks": 3,
+ "totals": {
+  "frame_area_km2": 11850209.81693741,
+  "inland_block_area_km2": 6936126.085980445,
+  "gain_weighted_km2": 21350.784868920087,
+  "loss_weighted_km2": 4034.055435705308,
+  "net_weighted_km2": 17316.72943321478,
+  "no_change_water_km2": 64996.53564898395,
+  "gain_pixels_km2": 52046.827136840526,
+  "loss_pixels_km2": 24369.981115454495,
+  "not_water_km2": 6793225.677407667,
+  "no_value_254_255_km2": 1487.0646714987186,
+  "ever_water_km2": 141413.34390127897,
+  "gain_50_points_or_more_km2": 19087.49103617194,
+  "loss_50_points_or_more_km2": 3553.544425067832,
+  "blocks_with_no_value_pixels": 36284
+ },
+ "map": {
+  "pixel_m": 1000.0,
+  "size": [
+   3788,
+   3260
+  ],
+  "extent_m": [
+   -1894000.0,
+   1894000.0,
+   -1600000.0,
+   1660000.0
+  ],
+  "alpha_mean": 0.9601612687110901
+ },
+ "land": {
+  "features": 7,
+  "rings": 299,
+  "vertices": 12302
+ },
+ "patches": {
+  "gain_patches_5km2_or_more": 298,
+  "loss_patches_5km2_or_more": 49
+ }
+}

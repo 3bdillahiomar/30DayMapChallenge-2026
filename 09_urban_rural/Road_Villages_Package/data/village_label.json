@@ -1,0 +1,94 @@
+{
+ "name": "Dacarbudhug",
+ "alternate_names": "Daarbuduq,Dacarbudhug",
+ "geonameid": "62178",
+ "distance_to_cluster_centre_km": 0.48,
+ "population_in_geonames": "0",
+ "cluster": {
+  "buildings_within_1500m_of_densest_500m_square": 1767,
+  "centre_along_across_corridor_m": [
+   59070,
+   -10913
+  ],
+  "centre_lon_lat": [
+   44.5268,
+   9.8567
+  ]
+ },
+ "geonames_file_sha256": "d08d78c31988e25998a2b5ae041518df89e7c13b3933c916272a8ff6829016cf",
+ "records_within_8_km": [
+  {
+   "km": 0.48,
+   "geonameid": "62178",
+   "name": "Dacarbudhug",
+   "alternate_names": "Daarbuduq,Dacarbudhug",
+   "feature_class": "P",
+   "feature_code": "PPL",
+   "population": "0"
+  },
+  {
+   "km": 3.91,
+   "geonameid": "62116",
+   "name": "Dagahaad",
+   "alternate_names": "Dagahaad",
+   "feature_class": "T",
+   "feature_code": "RDGE",
+   "population": "0"
+  },
+  {
+   "km": 4.85,
+   "geonameid": "61665",
+   "name": "Debbis",
+   "alternate_names": "Debbis",
+   "feature_class": "H",
+   "feature_code": "WAD",
+   "population": "0"
+  },
+  {
+   "km": 5.11,
+   "geonameid": "61548",
+   "name": "Deri Jabiye",
+   "alternate_names": "",
+   "feature_class": "H",
+   "feature_code": "WAD",
+   "population": "0"
+  },
+  {
+   "km": 6.17,
+   "geonameid": "55637",
+   "name": "Kodayare",
+   "alternate_names": "Kodayare",
+   "feature_class": "L",
+   "feature_code": "LCTY",
+   "population": "0"
+  },
+  {
+   "km": 6.83,
+   "geonameid": "55636",
+   "name": "Kodayare",
+   "alternate_names": "Kodayare",
+   "feature_class": "H",
+   "feature_code": "WAD",
+   "population": "0"
+  },
+  {
+   "km": 6.83,
+   "geonameid": "62177",
+   "name": "Dacarbudhug Caloola",
+   "alternate_names": "Dacarbudhug Caloola",
+   "feature_class": "H",
+   "feature_code": "WAD",
+   "population": "0"
+  },
+  {
+   "km": 7.94,
+   "geonameid": "58807",
+   "name": "Ged Libah",
+   "alternate_names": "",
+   "feature_class": "H",
+   "feature_code": "WAD",
+   "population": "0"
+  }
+ ],
+ "note": "matched by position only; not checked against another source or a local spelling"
+}

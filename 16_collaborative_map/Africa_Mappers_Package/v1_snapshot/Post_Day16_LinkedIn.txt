@@ -1,0 +1,13 @@
+Day 16: Collaborative map 🤝 | #30DayMapChallenge
+
+The people who mapped Africa's big cities.
+
+OpenStreetMap is a map made by strangers. Each circle is one of 49 African cities of a million or more, sized by how many different mappers have edited its buildings and roads. The small bars show how many of them were active in each year from 2016 to 2025, and the orange bar is the busiest year.
+
+Some cities were mapped steadily over the years. Others, such as Kampala (2018), Mogadishu (2021) and Durban (2022), were mapped by a burst of people in a single year. The data show when, not why.
+
+Cautions: a mapper is an OpenStreetMap account, not always one person, and imports count. Each count covers a box 40 km across around the city's point, not the official city. Cities less than 40 km apart count as one.
+
+Data: © OpenStreetMap contributors (ODbL), counted with the ohsome API (HeiGIT). Cities, coast and borders: Natural Earth.
+
+#30DayMapChallenge #CollaborativeMap #OpenStreetMap #Africa #DataViz

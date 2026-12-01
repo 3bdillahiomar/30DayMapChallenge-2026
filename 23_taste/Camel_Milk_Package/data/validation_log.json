@@ -1,0 +1,70 @@
+{
+ "checked_at_utc": "2026-11-18T11:29:12Z",
+ "1_projection": {
+  "done": true,
+  "points": 3000,
+  "max_difference_m": 0.0,
+  "equal": true
+ },
+ "2_aggregates": {
+  "done": true,
+  "rows": {
+   "World": {
+    "fao_row_t": 4187669.19,
+    "sum_of_countries_t": 4187669.19
+   },
+   "Africa": {
+    "fao_row_t": 2910949.18,
+    "sum_of_countries_t": 2910949.18
+   },
+   "Eastern Africa": {
+    "fao_row_t": 2346524.66,
+    "sum_of_countries_t": 2346524.66
+   },
+   "Asia": {
+    "fao_row_t": 1276691.68,
+    "sum_of_countries_t": 1276691.68
+   },
+   "Southern Asia": {
+    "fao_row_t": 982793.03,
+    "sum_of_countries_t": 982793.03
+   },
+   "Europe": {
+    "fao_row_t": 28.33,
+    "sum_of_countries_t": 28.33
+   }
+  },
+  "equal": true
+ },
+ "3_circles_inside_country": {
+  "done": true,
+  "drawn": 28,
+  "outside_their_country": [],
+  "equal": true
+ },
+ "4_headline": {
+  "done": true,
+  "two_largest": [
+   "Kenya",
+   "Somalia"
+  ],
+  "two_largest_share_pct": 50.1,
+  "two_largest_flags": [
+   "I",
+   "I"
+  ],
+  "official_share_pct": 33.5,
+  "countries_with_an_official_figure": 6,
+  "equal": true
+ },
+ "5_fao_live_api": {
+  "done": false,
+  "http_status": 401,
+  "note": "needs an authorisation header; not available, so the table has no second source of FAO numbers beyond the internal aggregates in check 2"
+ },
+ "checks_done": 4,
+ "checks_not_done": [
+  "5_fao_live_api"
+ ],
+ "passed": true
+}

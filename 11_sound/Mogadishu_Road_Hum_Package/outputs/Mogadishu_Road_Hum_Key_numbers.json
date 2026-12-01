@@ -1,0 +1,26 @@
+{
+  "buildings_in_frame": 535470,
+  "buildings_in_file": 536960,
+  "share_pct_within_m": {
+    "25": 5.95,
+    "50": 12.71,
+    "100": 25.26,
+    "200": 45.06
+  },
+  "buildings_by_band": {
+    "within 25 m": 31887,
+    "25 to 50 m": 36170,
+    "50 to 100 m": 67204,
+    "100 to 200 m": 106022,
+    "beyond_200_m": 294187
+  },
+  "band_area_km2": {
+    "within 25 m": 13.795,
+    "25 to 50 m": 11.649,
+    "50 to 100 m": 21.653,
+    "100 to 200 m": 36.855
+  },
+  "km_per_inch": 2.11,
+  "crs": "EPSG:32638",
+  "grid_cell_m": 5.0
+}

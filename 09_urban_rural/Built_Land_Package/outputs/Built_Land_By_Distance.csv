@@ -1,0 +1,7 @@
+band,land_km2,land_share_pct,built_km2,built_share_pct,built_pct_of_band_land
+Inside an urban centre,628,0.10,129.4,51.5,20.621
+Within 5 km of one,5572,0.87,17.5,7.0,0.314
+5 to 20 km away,45241,7.06,22.5,9.0,0.050
+20 to 50 km away,173865,27.13,37.8,15.0,0.022
+Over 50 km away,415513,64.84,44.2,17.6,0.011
+All land,640819,100.00,251.4,100.0,0.039

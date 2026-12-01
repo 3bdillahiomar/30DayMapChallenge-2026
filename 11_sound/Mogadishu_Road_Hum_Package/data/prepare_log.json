@@ -1,0 +1,75 @@
+{
+ "inputs_sha256": {
+  "footprints": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355",
+  "roads": "4402dfa6a1d806e26b69971eea50478f65864ff5e6fa825235345f2e4ecbd955"
+ },
+ "frame": {
+  "x_m": [
+   524000.0,
+   548000.0
+  ],
+  "y_m": [
+   218500.0,
+   237500.0
+  ],
+  "cell_m": 5.0,
+  "size": [
+   4800,
+   3800
+  ],
+  "crs": "EPSG:32638"
+ },
+ "main_road_lines_in_frame_plus_2km": 361,
+ "main_road_classes": {
+  "primary": 4,
+  "primary_link": 7,
+  "secondary": 94,
+  "secondary_link": 22,
+  "tertiary": 183,
+  "tertiary_link": 7,
+  "trunk": 38,
+  "trunk_link": 6
+ },
+ "street_lines_in_frame_plus_2km": 14903,
+ "street_classes": {
+  "living_street": 4,
+  "residential": 12589,
+  "service": 1017,
+  "unclassified": 1293
+ },
+ "road_cells_5m": 56373,
+ "band_limits_m": [
+  25.0,
+  50.0,
+  100.0,
+  200.0
+ ],
+ "band_area_km2": [
+  13.795,
+  11.649,
+  21.653,
+  36.855
+ ],
+ "footprints_total": 536960,
+ "footprints_in_frame": 535470,
+ "footprints_outside_frame": 1490,
+ "footprints_by_band_in_frame": {
+  "beyond_200m": 294187,
+  "within_25m_only": 31887,
+  "25_to_50m": 36170,
+  "50_to_100m": 67204,
+  "100_to_200m": 106022
+ },
+ "footprints_within_m": {
+  "25": 31887,
+  "50": 68057,
+  "100": 135261,
+  "200": 241283
+ },
+ "share_of_frame_footprints_within_pct": {
+  "25": 5.95,
+  "50": 12.71,
+  "100": 25.26,
+  "200": 45.06
+ }
+}

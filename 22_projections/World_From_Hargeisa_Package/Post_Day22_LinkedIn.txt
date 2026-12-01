@@ -1,0 +1,11 @@
+Day 22: Projections 🗺️ | #30DayMapChallenge
+
+Every place on this map is at its true distance and direction from Hargeisa. The price is that the far side of the Earth is squeezed into the edge.
+
+It is an azimuthal equidistant projection centred on Hargeisa. A straight line from the centre is the shortest route to a place: Nairobi is 1,400 km away, Cairo 2,600 km, London 6,100 km, Toronto 11,800 km, Sydney 12,200 km and Los Angeles 14,800 km. The shortest route to Los Angeles climbs to 70° N, inside the Arctic Circle. The teal rings are 2,500 km apart.
+
+The rim of the circle, 20,015 km from Hargeisa, is a single point: the opposite side of the Earth, in the Pacific Ocean. Everything near it is stretched around the rim, so the shapes and sizes of faraway places are wrong. Only distances and directions from Hargeisa are true.
+
+Distances are along great circles on a sphere, rounded to 100 km; on the WGS 84 ellipsoid they differ by at most 0.4 per cent. Land and cities: Natural Earth. The 14 cities are my selection.
+
+#30DayMapChallenge #Projections #Hargeisa #DataViz

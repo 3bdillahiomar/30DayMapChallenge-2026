@@ -1,0 +1,16 @@
+{
+ "1_dump": true,
+ "2_parser": true,
+ "3_api": true,
+ "4_dots": true,
+ "5_projection": true,
+ "6_land": true,
+ "7_numbers": true
+}
+1_dump {"local_bytes": 53943268, "dated_address_bytes": 53943268, "dated_address_last_modified": "Sat, 07 Nov 2026 19:29:54 GMT", "local_last_modified": "Sat, 07 Nov 2026 19:29:54 GMT", "pieces_asked_again": 20, "pieces_that_differ": 0, "equal": true}
+2_parser {"primary_rows_in_the_frame_second_parser": 10951, "distinct_pages": 10951, "in_the_log": 10951, "dots_not_found_or_other_position": 0, "dots_plus_excluded": 10951, "equal": true}
+3_api {"batches": 220, "stored_answers_with_another_sha": 0, "pages_in_the_answers": 10951, "batches_asked_again": 12, "pages_asked_again": 600, "pages_with_another_existence_or_namespace": 0, "pages_with_another_coordinate": 0, "equal": true}
+4_dots {"dots_rebuilt": 10795, "dots_in_the_file": 10795, "same_page_ids": true, "excluded_rebuilt": {"no longer there": 19, "namespace 2": 97, "namespace 4": 4, "namespace 6": 12, "namespace 118": 24}, "excluded_in_the_log": {"no longer there": 19, "namespace 2": 97, "namespace 6": 12, "namespace 4": 4, "namespace 118": 24}, "equal": true}
+5_projection {"largest_round_trip_difference_degrees": 1.0302869668521453e-13, "largest_difference_of_the_forward_projection_m": 0.0, "largest_areal_scale_deviation": 3.7862861030912853e-06, "places": 300, "corner_distances_to_the_frame_m": 0.0, "extent_equals_the_frame": true, "equal": true}
+6_land {"dots_on_land_here": 10500, "dots_on_land_in_the_log": 10500, "dots_that_differ": 0, "controls_right": [true, true, true, true, true], "equal": true}
+7_numbers {"squares_with_a_dot": 547, "most_dots_in_one": 558, "distinct_coordinates": 10269, "dots_on_land_pct": 97.26725335803613, "in_the_log": {"squares_with_a_dot": 547, "most_dots_in_one": 558, "distinct_coordinates": 10269, "dots_on_land_pct": 97.26725335803613}, "equal": true}

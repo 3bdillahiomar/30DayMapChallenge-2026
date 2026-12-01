@@ -1,0 +1,455 @@
+{
+  "built_on": "2026-11-03",
+  "challenge": "#30DayMapChallenge 2026, Day 4: Clusters",
+  "title": "Mogadishu: how does the city connect? (animated map and still poster)",
+  "question": "How close must buildings be to their neighbours before the city holds together as one cluster? (the Hargeisa question, asked of Mogadishu)",
+  "buildings_source": {
+    "publisher": "Google Research, Open Buildings",
+    "identified_from": "field names (full_plus_code, area_in_meters, confidence) and a confidence floor of 0.65 (observed range 0.65 to 0.979), as for the Hargeisa file, and the project owner's description",
+    "obtained_as": "local shapefile supplied by the project owner: som_buildings/buildings_mogadishu/Buildingfootprint_Mogadishu.shp (read only; not part of this package)",
+    "sha256_of_source_files": {
+      "Buildingfootprint_Mogadishu.shp": "5e81c0b892b587be257791bf10314593b565b4ea7676a4f129c89d46902fbb1f",
+      "Buildingfootprint_Mogadishu.dbf": "470645294ee50b11873142b9fdc3d41245c5dce8da0f21e9320081c022c284f7"
+    },
+    "source_crs": "EPSG:4326",
+    "source_extent_lon_lat": [
+      45.214816,
+      1.976448,
+      45.490416,
+      2.146425
+    ],
+    "features": 536960,
+    "fields": [
+      "full_plus_ (full_plus_code, truncated by the shapefile format)",
+      "area_in_me (area_in_meters)",
+      "confidence"
+    ],
+    "checks_on_the_source": "GDAL with GEOS (OGR SQLite dialect, ST_IsValid): 0 invalid geometries of 536,960; area_in_meters 2.5 to 12,290.9 (mean 73.7); 536,938 distinct plus codes (22 repeats)",
+    "version_or_vintage": "not recorded in the supplied files; the date of the imagery the footprints were detected from is unknown",
+    "licence": "not stated in the supplied files; Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0, to be checked at https://sites.research.google/gr/open-buildings/ before republishing"
+  },
+  "derived_buildings": {
+    "file": "data/mogadishu_buildings.geojson.gz",
+    "sha256": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355",
+    "command": "ogr2ogr -f GeoJSON mogadishu_buildings.geojson Buildingfootprint_Mogadishu.shp -t_srs EPSG:32638 -lco COORDINATE_PRECISION=1 && gzip -9 -n mogadishu_buildings.geojson",
+    "changes_from_source": "reprojected to EPSG:32638 and coordinates rounded to 0.1 m; no footprint added, removed or edited",
+    "features": 536960,
+    "geometry": "536,957 Polygon + 3 MultiPolygon; 151 interior rings (courtyards)",
+    "extent_e_m": [
+      523895,
+      554533
+    ],
+    "extent_n_m": [
+      218466,
+      237249
+    ],
+    "point_used_for_each_building": "centre of the bounding box of the footprint's outer ring (the first part, for a multipart footprint)",
+    "no_two_footprints_share_a_centre": true
+  },
+  "method": {
+    "clustering": "single linkage on footprint centres: two buildings are linked when their centres are closer than the link distance; a cluster is every set of buildings joined through chains of links",
+    "exactness": "the minimum spanning tree of a point set lies inside its Delaunay triangulation, so the clusters made from Delaunay edges shorter than d are exactly the clusters made from all pairs closer than d; checked against brute force (see 'validation')",
+    "triangulation": "matplotlib.tri.Triangulation (Qhull); every distinct point is asserted to be in the triangulation; footprints sharing a centre would be joined by zero-length links (none do here)",
+    "link_rule": "strictly shorter than d",
+    "largest_link_distance_m": 200,
+    "delaunay_links_up_to_200_m": 1606124,
+    "union_find": "union by size with path halving; links added in order of length",
+    "tipping_point": "the length of the link that first puts half of all buildings (268,480 of 536,960) in one cluster",
+    "colour": "cluster size on a log scale from 1 to 536,960 buildings, the Day 3 v4 teal/amber/coral ramp: #4B545D 0.00, #3A6B83 0.08, #4C93A6 0.22, #5FBDB6 0.40, #9BE0CB 0.58, #F4B860 0.76, #F0836B 0.95",
+    "glow": "a drawing aid, not data: each building is splatted on a 32.5 m grid, blurred with a radius that grows with the link distance, and the brightness is compressed softly while the hue is kept"
+  },
+  "frame": {
+    "crs": "EPSG:32638",
+    "animation_window_e_m": [
+      523000,
+      555500
+    ],
+    "animation_window_n_m": [
+      214700,
+      241000
+    ],
+    "animation_page": "1080 x 1350 px (4:5); map window 32.5 km x 26.3 km",
+    "still_window_e_m": [
+      523000,
+      555500
+    ],
+    "still_window_n_m": [
+      214674,
+      241026
+    ],
+    "still_page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi",
+    "every_footprint_inside_the_windows": true
+  },
+  "results": {
+    "buildings": 536960,
+    "nearest_neighbour_distance_centre_to_centre": {
+      "median_m": 7.6,
+      "p90_m": 12.7,
+      "p99_m": 22.5,
+      "share_under_10m_pct": 74.6,
+      "share_under_30m_pct": 99.6
+    },
+    "table": "outputs/Mogadishu_Connect_Stats.csv",
+    "at_0_m": {
+      "link_distance_m": 0.0,
+      "clusters": 536960,
+      "biggest_cluster_buildings": 1,
+      "biggest_cluster_share_pct": 0.0
+    },
+    "at_10_m": {
+      "link_distance_m": 10.0,
+      "clusters": 215718,
+      "biggest_cluster_buildings": 6035,
+      "biggest_cluster_share_pct": 1.12
+    },
+    "at_20_m": {
+      "link_distance_m": 20.0,
+      "clusters": 21650,
+      "biggest_cluster_buildings": 34740,
+      "biggest_cluster_share_pct": 6.47
+    },
+    "at_25_m": {
+      "link_distance_m": 25.0,
+      "clusters": 10812,
+      "biggest_cluster_buildings": 146942,
+      "biggest_cluster_share_pct": 27.37
+    },
+    "at_30_m": {
+      "link_distance_m": 30.0,
+      "clusters": 6715,
+      "biggest_cluster_buildings": 420021,
+      "biggest_cluster_share_pct": 78.22
+    },
+    "at_35_m": {
+      "link_distance_m": 35.0,
+      "clusters": 4677,
+      "biggest_cluster_buildings": 427626,
+      "biggest_cluster_share_pct": 79.64
+    },
+    "at_60_m": {
+      "link_distance_m": 60.0,
+      "clusters": 1525,
+      "biggest_cluster_buildings": 507674,
+      "biggest_cluster_share_pct": 94.55
+    },
+    "at_100_m": {
+      "link_distance_m": 100.0,
+      "clusters": 657,
+      "biggest_cluster_buildings": 527664,
+      "biggest_cluster_share_pct": 98.27
+    },
+    "at_200_m": {
+      "link_distance_m": 200.0,
+      "clusters": 175,
+      "biggest_cluster_buildings": 530549,
+      "biggest_cluster_share_pct": 98.81
+    },
+    "at_200_m_outside_the_biggest": {
+      "buildings": 6411,
+      "share_pct": 1.19,
+      "clusters_of_100_plus_including_the_biggest": 11
+    },
+    "tipping_point": {
+      "link_m": 25.984,
+      "joins_clusters_of": [
+        215238,
+        151450
+      ],
+      "into": 366688,
+      "share_pct": 68.29,
+      "link_midpoint_e_n_m": [
+        534417,
+        226141
+      ],
+      "the_two_clusters_before": [
+        {
+          "buildings": 151450,
+          "centroid_e_n_m": [
+            539548,
+            227436
+          ],
+          "extent_e_m": [
+            533996,
+            547032
+          ],
+          "extent_n_m": [
+            223410,
+            233187
+          ]
+        },
+        {
+          "buildings": 215238,
+          "centroid_e_n_m": [
+            534189,
+            226815
+          ],
+          "extent_e_m": [
+            528205,
+            541466
+          ],
+          "extent_n_m": [
+            221393,
+            233917
+          ]
+        }
+      ],
+      "biggest_clusters_just_before": [
+        215238,
+        151450,
+        16512,
+        14995,
+        14805,
+        8362
+      ],
+      "pairs_of_buildings_between_the_two_clusters_closer_than": {
+        "27 m": 7,
+        "28 m": 16,
+        "30 m": 42,
+        "40 m": 524,
+        "50 m": 2314,
+        "60 m": 6056
+      },
+      "second_closest_pair_m": 26.38,
+      "five_closest_pairs_between_the_two_clusters_m": [
+        25.98,
+        26.38,
+        26.43,
+        26.47,
+        26.6
+      ]
+    },
+    "tipping_point_reading": "the 50% mark is crossed when the city's two big parts (215,238 and 151,450 buildings; the third biggest cluster at that moment has 16,512) connect at 25.984 m; the next-closest pairs between the parts are 26.38, 26.43, 26.47 and 26.6 m, 7 pairs are closer than 27 m and 42 closer than 30 m, so the parts meet along a long front and the tipping point does not rest on one pair of buildings"
+  },
+  "comparison_with_hargeisa": {
+    "what": "the same method and the same kind of data (Google Open Buildings footprints) for Hargeisa (Day 4 package 'Hargeisa_Connect_Package') and Mogadishu",
+    "median_nearest_neighbour_m": {
+      "Hargeisa": 8.9,
+      "Mogadishu": 7.6
+    },
+    "tipping_point_m": {
+      "Hargeisa": 34.34,
+      "Mogadishu": 25.984
+    },
+    "share_in_the_biggest_cluster_at_200_m_pct": {
+      "Hargeisa": 94.9,
+      "Mogadishu": 98.8
+    },
+    "clusters_at_200_m": {
+      "Hargeisa": 550,
+      "Mogadishu": 175
+    },
+    "caveat": "not a ranking: footprints are machine-detected, the imagery dates and detection quality differ between the two files, and each file covers its own window"
+  },
+  "validation": {
+    "script": "validate_links.py",
+    "what": "clusters from the Delaunay links compared with clusters from brute force (every pair of buildings closer than 200 m, found with a grid of 200 m cells) at link distances 15, 20, 25, 25.98, 26, 30, 35, 40, 50, 60, 100 and 200 m",
+    "windows": [
+      {
+        "window": "centre (dense, 3 x 3 km)",
+        "buildings": 41029,
+        "delaunay_links": 122976,
+        "brute_force_pairs_closer_than_200_m": 14432832
+      },
+      {
+        "window": "north-east (medium, 3 x 3 km)",
+        "buildings": 28381,
+        "delaunay_links": 84991,
+        "brute_force_pairs_closer_than_200_m": 7259151
+      },
+      {
+        "window": "north-west (the separate neighbourhood clusters, 3 x 3 km)",
+        "buildings": 26775,
+        "delaunay_links": 80123,
+        "brute_force_pairs_closer_than_200_m": 8457811
+      },
+      {
+        "window": "outskirts (sparse, 3 x 3 km)",
+        "buildings": 3997,
+        "delaunay_links": 11901,
+        "brute_force_pairs_closer_than_200_m": 704273
+      },
+      {
+        "window": "west edge (very sparse, 3 x 3 km)",
+        "buildings": 1154,
+        "delaunay_links": 3272,
+        "brute_force_pairs_closer_than_200_m": 50303
+      }
+    ],
+    "windows_method": "clusters built twice from the buildings inside each 3 x 3 km window (Delaunay and brute force); number of clusters and size of the biggest cluster compared",
+    "whole_city": {
+      "buildings": 536960,
+      "pairs_of_buildings_closer_than_200_m_all_checked": 155059439,
+      "method": "every pair closer than 200 m was streamed and counted at each link distance if its two buildings lie in different Delaunay clusters; zero such pairs at every distance means the Delaunay clusters equal the brute-force clusters (a brute-force union-find over 155 million pairs would not fit in memory)"
+    },
+    "comparisons_identical": 72,
+    "result": "identical in every window and for the whole city at every distance",
+    "file": "outputs/validation_exact_links.txt",
+    "tipping_link_pairs": "core.pairs_between() counts every pair of buildings, one in each of the two big parts, closer than 60 m by brute force; its closest pair equals the tipping link",
+    "video": {
+      "script": "check_video.py",
+      "file": "outputs/video_check.txt",
+      "result": "H.264 (High), yuv420p, 1080 x 1350, 15 fps; frames counted: 255; duration 17.00 s | last decoded frame vs the frame the script drew: mean absolute difference 2.13, 99.9th percentile 30, maximum 75 (of 255)"
+    },
+    "consistency_between_animation_and_still": "make_still.py asserts that its tipping-point numbers, link midpoint, bridging-pair count and the cluster numbers at the drawn distance equal those in Mogadishu_Connect_Key_numbers.json (written by make_animation.py)"
+  },
+  "animation": {
+    "file": "outputs/Mogadishu_Connect_Day04_Clusters.mp4",
+    "format": "H.264 (libx264, crf 17, preset medium, +faststart), yuv420p, 1080 x 1350 px, 15 fps, 255 frames = 17 s, no audio",
+    "timeline_frames": {
+      "hold_at_0_m": 15,
+      "ramp_0_to_200_m": 180,
+      "hold_at_200_m_with_closing_card": 60
+    },
+    "ramp_frames_per_range": {
+      "0-15 m": 30,
+      "15-45 m": 100,
+      "45-200 m": 50,
+      "note": "slowest around the tipping point; the pace changes gently (2 m smoothing)"
+    },
+    "tipping_frame": 90,
+    "closing_card_fades_in_over_frames": 12,
+    "covered_footprints": {
+      "chart_in_lower_right_corner_over_open_sea": 0,
+      "tipping_caption_in_upper_left_corner_after_the_tipping_frame": 0
+    },
+    "on_screen_text": "English only; no country name; plain-language closing card"
+  },
+  "still": {
+    "files": [
+      "outputs/Mogadishu_Connect_Day04_Clusters_still.png",
+      "outputs/Mogadishu_Connect_Day04_Clusters_still_600dpi.png",
+      "outputs/Mogadishu_Connect_Day04_Clusters_still_facebook.jpg"
+    ],
+    "link_distance_drawn_m": 30,
+    "template": "Day 3 v4 neutral charcoal: page #242424, bands #141414, rules #3F3F3F, text #F2F2F2 / #A0A0A0, teal #7DD8C8, amber #F4B860; DejaVu Sans; top band 0.115 and legend band 0.190 of the page height",
+    "size_bands": [
+      {
+        "link_distance_m": "30",
+        "size_band": "1–9 buildings",
+        "cluster_size_min": "1",
+        "cluster_size_max": "9",
+        "clusters": "5786",
+        "buildings": "15562",
+        "buildings_share_pct": "2.90",
+        "colour": "#3A6C84"
+      },
+      {
+        "link_distance_m": "30",
+        "size_band": "10–99 buildings",
+        "cluster_size_min": "10",
+        "cluster_size_max": "99",
+        "clusters": "849",
+        "buildings": "19535",
+        "buildings_share_pct": "3.64",
+        "colour": "#519DAA"
+      },
+      {
+        "link_distance_m": "30",
+        "size_band": "100–999 buildings",
+        "cluster_size_min": "100",
+        "cluster_size_max": "999",
+        "clusters": "71",
+        "buildings": "17907",
+        "buildings_share_pct": "3.33",
+        "colour": "#6BC4BA"
+      },
+      {
+        "link_distance_m": "30",
+        "size_band": "1,000–9,999 buildings",
+        "cluster_size_min": "1000",
+        "cluster_size_max": "9999",
+        "clusters": "5",
+        "buildings": "16638",
+        "buildings_share_pct": "3.10",
+        "colour": "#AAD9B9"
+      },
+      {
+        "link_distance_m": "30",
+        "size_band": "10,000–99,999 buildings",
+        "cluster_size_min": "10000",
+        "cluster_size_max": "99999",
+        "clusters": "3",
+        "buildings": "47297",
+        "buildings_share_pct": "8.81",
+        "colour": "#F3B161"
+      },
+      {
+        "link_distance_m": "30",
+        "size_band": "100,000 or more buildings",
+        "cluster_size_min": "100000",
+        "cluster_size_max": "",
+        "clusters": "1",
+        "buildings": "420021",
+        "buildings_share_pct": "78.22",
+        "colour": "#F0836B"
+      }
+    ],
+    "drawing": "every footprint outer ring as a polygon, coloured by the band of its cluster, small clusters first and the biggest on top; a dimmed glow under clusters of fewer than 10,000 buildings only, so the small outlying clusters show and the gaps in the city stay clean",
+    "facebook_jpeg": "1755 x 2048 px, quality 90, 4:4:4, resized with Lanczos from the 600 dpi PNG (package_outputs.py)",
+    "covered_footprints": "none: the chart (over open sea) and the caption (over empty ground) cover no footprint centre"
+  },
+  "interpretation_limits": [
+    "distances are between footprint centres, so wall-to-wall gaps are smaller than the link distance by roughly a building width",
+    "footprints are machine-detected from satellite imagery, not a cadastre; small ones may be sheds and dense areas can have buildings merged or split; their date is unknown",
+    "closeness of buildings does not mean shared roads, water or power; single linkage lets one near pair join two big clusters",
+    "the percentages describe the supplied footprint set (536,960 footprints in a window about 31 km by 19 km); where the supply ended is not known, so clusters cut by its edge count smaller than they are, and no administrative boundary is used",
+    "the separate clusters outside the main city are not identified or named; they may be neighbourhoods, camps, villages or detection artefacts, and the data cannot say which",
+    "the glow is a drawing aid and extends beyond the buildings; it is not a measurement",
+    "UTM zone 38N distances: scale error well under 0.1% here"
+  ],
+  "not_checked": [
+    "self-intersections and overlaps between footprints (GEOS found every footprint valid, but overlaps between footprints were not tested)",
+    "whether the supplied footprints were clipped to a boundary or a rectangle",
+    "what the separate clusters are on the ground",
+    "playback on LinkedIn and Facebook (not tested from here); the MP4 was checked only with ffmpeg",
+    "the Google Open Buildings licence (see buildings_source.licence)",
+    "the Somali caption wording (drafted; for the author to check)"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "imageio-ffmpeg": "0.8.1",
+      "pillow": "13.0.0"
+    },
+    "ffmpeg": "ffmpeg-macos-aarch64-v9.0 (bundled by imageio-ffmpeg), version 9.0, encoder libx264",
+    "font": "DejaVu Sans",
+    "requirements_file": "requirements.txt (matplotlib, numpy, imageio-ffmpeg; Pillow comes with matplotlib)",
+    "dependency_change": "none for this package: imageio-ffmpeg was added for the Hargeisa package with the author's approval"
+  },
+  "reproducibility": "two consecutive runs of make_animation.py, make_still.py (300 dpi), make_still.py with MAP_DPI=600, validate_links.py and check_video.py gave byte-identical outputs (SHA-256 and size of all ten files in outputs/ compared) on this machine; the MP4 bytes depend on the bundled ffmpeg build, so on another platform expect the same frames but possibly different bytes",
+  "scripts": {
+    "check_video.py": "88eddfa8dfe2fa53aec8b644b665b35388282b7d50646678b7252cb4cfb0ca68",
+    "clusters_core.py": "8cd4f2e800cb6e24425174990fb783d178d07d6b84dd7a4edb079636bcc94f11",
+    "make_animation.py": "8f0674fba6c23c06430dbbb483cad5ce6f6565701373aa299801f556baf83283",
+    "make_still.py": "ee742b84858bca2d4cb46c4c65166ab1429f5bb7c48c60e8b4d823c0814aba1b",
+    "package_outputs.py": "cfaabb0b84afd8bd755569fc620b5f40502f9dacfff6e40a00390ca7225a3089",
+    "validate_links.py": "15c11ffb778d287941a4ea22cd7842bd5c0c4dbb91768c9caaa1583c83ea1b02",
+    "write_metadata.py": "0a98315a88879f5669dba0942c7a01624193b781235c9cb0e0ee1be0a2555ce3"
+  },
+  "data_file": {
+    "data/mogadishu_buildings.geojson.gz": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355"
+  },
+  "outputs": {
+    "outputs/Mogadishu_Connect_Day04_Clusters.mp4": "2b4cd56c903fd3d2909cbe47543d9dbdd3dbad93771fb77e284bb608d3b7708a",
+    "outputs/Mogadishu_Connect_Day04_Clusters_keyframes.png": "f66a0a63cedb8ae4e187f0130d087c60fba83a29370f35181c1b5137f7ee7b83",
+    "outputs/Mogadishu_Connect_Day04_Clusters_last_frame.png": "386e25aa5a4f06695b6c331631e8b4b352965eac8010f51de46f7a73891ad0ff",
+    "outputs/Mogadishu_Connect_Day04_Clusters_still.png": "e9797b5b2e626599a60d72da4c38863428313a357ecbac716a181d7641dc8f01",
+    "outputs/Mogadishu_Connect_Day04_Clusters_still_600dpi.png": "e0ef90b13ae5ab6c08f465dcdc7c0635f2857c1d50c7a5ef0560164bb170ef0d",
+    "outputs/Mogadishu_Connect_Day04_Clusters_still_facebook.jpg": "970a66f1a2f7344dba931fb59fe30fef260939636d0d3ef797bbd357261fbaed",
+    "outputs/Mogadishu_Connect_Key_numbers.json": "780e2f5b869b48ba028901e2cd543e670988432266a964b24f493b6b78a5aad1",
+    "outputs/Mogadishu_Connect_Stats.csv": "3f8488a142049ba72a2dab14c4b8b82b0f812fd3b5f942daf6a31fab4da47b01",
+    "outputs/Mogadishu_Connect_Still_Size_Bands.csv": "293203678cca5868bbf8167e0bbbdb5d14aed23f453b8a2c1d17b4a0ee6803dd",
+    "outputs/validation_exact_links.txt": "b0fb7a3054562d2765bb15f6946027617a1cbb352ddcaf22860b97a5b4d891cb",
+    "outputs/video_check.txt": "9e7ec87245a88e56ce42dcc1da19c9933ce3e4567412be01d09fb303b7ab393f"
+  },
+  "posting_copies": {
+    "day4_linkedin maps/Mogadishu_Connect_Day04_Clusters.mp4": "2b4cd56c903fd3d2909cbe47543d9dbdd3dbad93771fb77e284bb608d3b7708a",
+    "day4_linkedin maps/Mogadishu_Connect_Day04_Clusters_still.png": "e9797b5b2e626599a60d72da4c38863428313a357ecbac716a181d7641dc8f01",
+    "day4_linkedin maps/Mogadishu_Connect_Day04_Clusters_still_600dpi.png": "e0ef90b13ae5ab6c08f465dcdc7c0635f2857c1d50c7a5ef0560164bb170ef0d",
+    "day4_facebook maps/Mogadishu_Connect_Day04_Clusters.mp4": "2b4cd56c903fd3d2909cbe47543d9dbdd3dbad93771fb77e284bb608d3b7708a",
+    "day4_facebook maps/Mogadishu_Connect_Day04_Clusters_still_facebook.jpg": "970a66f1a2f7344dba931fb59fe30fef260939636d0d3ef797bbd357261fbaed"
+  }
+}

@@ -1,0 +1,1 @@
+Africa drawn only with its rivers and lakes: 819,709 river reaches from HydroRIVERS, thick and bright for the biggest rivers and faint for small streams, plus the HydroLAKES lakes in the brightest colour, with no coastline, borders or land fill, so the shape of the continent emerges from the water alone. Made by prompting only: one written prompt, no manual drawing.

@@ -1,0 +1,402 @@
+{
+  "built_on": "2026-11-03",
+  "challenge": "#30DayMapChallenge 2026, Day 4: Clusters",
+  "title": "Hargeisa: how does the city connect? (animated map and still poster)",
+  "question": "How close must buildings be to their neighbours before the city holds together as one cluster?",
+  "buildings_source": {
+    "publisher": "Google Research, Open Buildings",
+    "obtained_as": "the Day 3 package's data/hargeisa_buildings.geojson.gz, copied unchanged",
+    "copied_from": "03_polygons/Hargeisa_Buildings_Package/data/hargeisa_buildings.geojson.gz",
+    "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+    "full_provenance": "03_polygons/Hargeisa_Buildings_Package/SOURCE_METADATA.json ('buildings_source' and 'derived_buildings': source shapefile, its checksums, the ogr2ogr command)",
+    "licence": "not stated in the supplied files; Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0, to be checked at https://sites.research.google/gr/open-buildings/ before republishing",
+    "version_or_vintage": "not recorded in the supplied files; the date of the imagery the footprints were detected from is unknown",
+    "features": 190035,
+    "crs": "EPSG:32638 (WGS 84 / UTM zone 38N)",
+    "point_used_for_each_building": "centre of the bounding box of the footprint's outer ring (the first part, for the one footprint with two parts)"
+  },
+  "method": {
+    "clustering": "single linkage on footprint centres: two buildings are linked when their centres are closer than the link distance d; a cluster is every set of buildings joined through chains of links",
+    "exactness": "the minimum spanning tree of a point set lies inside its Delaunay triangulation, so the clusters made from Delaunay edges shorter than d are exactly the clusters made from all pairs closer than d; checked against brute force (see 'validation')",
+    "triangulation": "matplotlib.tri.Triangulation (Qhull); every one of the 190,035 points is asserted to be in the triangulation",
+    "link_rule": "strictly shorter than d",
+    "largest_link_distance_m": 200,
+    "delaunay_links_up_to_200_m": 562744,
+    "union_find": "union by size with path halving; links added in order of length",
+    "tipping_point": "the length of the link that first puts half of all buildings (95,018 of 190,035) in one cluster",
+    "colour": "cluster size on a log scale from 1 to 190,035 buildings, the Day 3 v4 teal/amber/coral ramp: #4B545D 0.00, #3A6B83 0.08, #4C93A6 0.22, #5FBDB6 0.40, #9BE0CB 0.58, #F4B860 0.76, #F0836B 0.95",
+    "glow": "a drawing aid, not data: each building is splatted on a 30 m grid, blurred with a radius that grows with the link distance, and the brightness is compressed softly while the hue is kept"
+  },
+  "frame": {
+    "crs": "EPSG:32638",
+    "animation_window_e_m": [
+      381000,
+      411000
+    ],
+    "animation_window_n_m": [
+      1043900,
+      1067300
+    ],
+    "animation_page": "1080 x 1350 px (4:5); map window 30 km x 23.4 km",
+    "still_window_e_m": [
+      381000,
+      411000
+    ],
+    "still_window_n_m": [
+      1043438,
+      1067763
+    ],
+    "still_page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi",
+    "every_footprint_inside_the_windows": true,
+    "footprint_extent_e_m": [
+      381605,
+      410461
+    ],
+    "footprint_extent_n_m": [
+      1044472,
+      1066854
+    ]
+  },
+  "results": {
+    "buildings": 190035,
+    "nearest_neighbour_distance_centre_to_centre": {
+      "median_m": 8.9,
+      "p90_m": 14.8,
+      "p99_m": 35.1,
+      "share_under_10m_pct": 61.6,
+      "share_under_35m_pct": 99.0
+    },
+    "table": "outputs/Hargeisa_Connect_Stats.csv",
+    "at_0_m": {
+      "link_distance_m": 0.0,
+      "clusters": 190035,
+      "biggest_cluster_buildings": 1,
+      "biggest_cluster_share_pct": 0.0
+    },
+    "at_10_m": {
+      "link_distance_m": 10.0,
+      "clusters": 105863,
+      "biggest_cluster_buildings": 2173,
+      "biggest_cluster_share_pct": 1.14
+    },
+    "at_20_m": {
+      "link_distance_m": 20.0,
+      "clusters": 21091,
+      "biggest_cluster_buildings": 11187,
+      "biggest_cluster_share_pct": 5.89
+    },
+    "at_30_m": {
+      "link_distance_m": 30.0,
+      "clusters": 7709,
+      "biggest_cluster_buildings": 62167,
+      "biggest_cluster_share_pct": 32.71
+    },
+    "at_34_m": {
+      "link_distance_m": 34.0,
+      "clusters": 6034,
+      "biggest_cluster_buildings": 91863,
+      "biggest_cluster_share_pct": 48.34
+    },
+    "at_35_m": {
+      "link_distance_m": 35.0,
+      "clusters": 5773,
+      "biggest_cluster_buildings": 142335,
+      "biggest_cluster_share_pct": 74.9
+    },
+    "at_60_m": {
+      "link_distance_m": 60.0,
+      "clusters": 2469,
+      "biggest_cluster_buildings": 166380,
+      "biggest_cluster_share_pct": 87.55
+    },
+    "at_100_m": {
+      "link_distance_m": 100.0,
+      "clusters": 1279,
+      "biggest_cluster_buildings": 174834,
+      "biggest_cluster_share_pct": 92.0
+    },
+    "at_200_m": {
+      "link_distance_m": 200.0,
+      "clusters": 550,
+      "biggest_cluster_buildings": 180357,
+      "biggest_cluster_share_pct": 94.91
+    },
+    "at_200_m_outside_the_biggest": {
+      "buildings": 9678,
+      "share_pct": 5.09,
+      "clusters_of_100_plus_including_the_biggest": 13
+    },
+    "tipping_point": {
+      "link_m": 34.34,
+      "joins_clusters_of": [
+        92297,
+        49446
+      ],
+      "into": 141743,
+      "share_pct": 74.59,
+      "link_midpoint_e_n_m": [
+        398023,
+        1056713
+      ],
+      "the_two_clusters_before": [
+        {
+          "buildings": 92297,
+          "centroid_e_n_m": [
+            396799,
+            1058365
+          ],
+          "extent_e_m": [
+            392146,
+            402863
+          ],
+          "extent_n_m": [
+            1055822,
+            1061318
+          ]
+        },
+        {
+          "buildings": 49446,
+          "centroid_e_n_m": [
+            398270,
+            1054935
+          ],
+          "extent_e_m": [
+            394774,
+            402230
+          ],
+          "extent_n_m": [
+            1051903,
+            1056766
+          ]
+        }
+      ],
+      "pairs_of_buildings_between_the_two_clusters_closer_than": {
+        "35 m": 2,
+        "36 m": 4,
+        "40 m": 4,
+        "50 m": 12,
+        "60 m": 44
+      },
+      "second_closest_pair_m": 34.44,
+      "five_closest_pairs_between_the_two_clusters_m": [
+        34.34,
+        34.44,
+        35.58,
+        35.74,
+        40.06
+      ]
+    },
+    "tipping_point_reading": "the 50% mark is crossed when the city's two big parts connect at 34.34 m; the next-closest pairs between the parts are 34.44, 35.58 and 35.74 m (four pairs closer than 36 m), so the tipping point is robust to the loss of the single closest pair (it would move by 0.1 m), and is best read as 'about 35 m'"
+  },
+  "validation": {
+    "script": "validate_links.py",
+    "what": "clusters from the Delaunay links compared with clusters from brute force (every pair of buildings closer than 200 m, found with a grid of 200 m cells) at link distances 20, 30, 34, 34.34, 35, 40, 60, 100 and 200 m: cluster count and size of the biggest cluster",
+    "windows": [
+      {
+        "window": "centre (dense, 3 x 3 km)",
+        "buildings": 29809,
+        "delaunay_links": 89300,
+        "brute_force_pairs_closer_than_200_m": 6759797
+      },
+      {
+        "window": "south (medium, 3 x 3 km)",
+        "buildings": 1770,
+        "delaunay_links": 5045,
+        "brute_force_pairs_closer_than_200_m": 84740
+      },
+      {
+        "window": "east (medium to sparse, 3 x 3 km)",
+        "buildings": 3586,
+        "delaunay_links": 10466,
+        "brute_force_pairs_closer_than_200_m": 300297
+      },
+      {
+        "window": "west edge (sparse, 3 x 3 km)",
+        "buildings": 265,
+        "delaunay_links": 668,
+        "brute_force_pairs_closer_than_200_m": 5581
+      },
+      {
+        "window": "whole city (all footprints)",
+        "buildings": 190035,
+        "delaunay_links": 562744,
+        "brute_force_pairs_closer_than_200_m": 33731747
+      }
+    ],
+    "comparisons_identical": 45,
+    "result": "identical in every window at every distance, including the whole city (33.7 million brute-force pairs)",
+    "file": "outputs/validation_exact_links.txt",
+    "tipping_link_pairs": "core.pairs_between() counts every pair of buildings, one in each of the two big parts, closer than 60 m by brute force; its closest pair equals the tipping link",
+    "video": {
+      "script": "check_video.py",
+      "file": "outputs/video_check.txt",
+      "result": "H.264 (High), yuv420p, 1080 x 1350, 15 fps, 255 frames, 17.00 s; last decoded frame within 2.14 of 255 (mean) of the drawn frame"
+    },
+    "consistency_between_animation_and_still": "make_still.py asserts its tipping-point numbers, link midpoint, bridging-pair count and the 35 m cluster numbers equal those in Hargeisa_Connect_Key_numbers.json (written by make_animation.py)"
+  },
+  "animation": {
+    "file": "outputs/Hargeisa_Connect_Day04_Clusters.mp4",
+    "format": "H.264 (libx264, crf 17, preset medium, +faststart), yuv420p, 1080 x 1350 px, 15 fps, 255 frames = 17 s, no audio",
+    "timeline_frames": {
+      "hold_at_0_m": 15,
+      "ramp_0_to_200_m": 180,
+      "hold_at_200_m_with_closing_card": 60
+    },
+    "ramp_frames_per_range": {
+      "0-20 m": 30,
+      "20-60 m": 100,
+      "60-200 m": 50,
+      "note": "slowest around the tipping point; the pace changes gently (2 m smoothing)"
+    },
+    "tipping_frame": 89,
+    "closing_card_fades_in_over_frames": 12,
+    "covered_footprints": {
+      "chart_in_lower_left_corner": 2,
+      "tipping_caption_in_upper_left_corner_after_the_tipping_frame": 48
+    },
+    "on_screen_text": "English only; no country name; plain-language closing card"
+  },
+  "still": {
+    "files": [
+      "outputs/Hargeisa_Connect_Day04_Clusters_still.png",
+      "outputs/Hargeisa_Connect_Day04_Clusters_still_600dpi.png",
+      "outputs/Hargeisa_Connect_Day04_Clusters_still_facebook.jpg"
+    ],
+    "link_distance_drawn_m": 35,
+    "template": "Day 3 v4 neutral charcoal: page #242424, bands #141414, rules #3F3F3F, text #F2F2F2 / #A0A0A0, teal #7DD8C8, amber #F4B860; DejaVu Sans; top band 0.115 and legend band 0.190 of the page height",
+    "size_bands": [
+      {
+        "link_distance_m": "35",
+        "size_band": "1 building, standing alone",
+        "cluster_size_min": "1",
+        "cluster_size_max": "1",
+        "clusters": "1906",
+        "buildings": "1906",
+        "buildings_share_pct": "1.00",
+        "colour": "#4B545D"
+      },
+      {
+        "link_distance_m": "35",
+        "size_band": "2–9 buildings",
+        "cluster_size_min": "2",
+        "cluster_size_max": "9",
+        "clusters": "3180",
+        "buildings": "11800",
+        "buildings_share_pct": "6.21",
+        "colour": "#3E758C"
+      },
+      {
+        "link_distance_m": "35",
+        "size_band": "10–99 buildings",
+        "cluster_size_min": "10",
+        "cluster_size_max": "99",
+        "clusters": "639",
+        "buildings": "13910",
+        "buildings_share_pct": "7.32",
+        "colour": "#53A2AC"
+      },
+      {
+        "link_distance_m": "35",
+        "size_band": "100–999 buildings",
+        "cluster_size_min": "100",
+        "cluster_size_max": "999",
+        "clusters": "43",
+        "buildings": "12605",
+        "buildings_share_pct": "6.63",
+        "colour": "#78CBBF"
+      },
+      {
+        "link_distance_m": "35",
+        "size_band": "1,000–9,999 buildings",
+        "cluster_size_min": "1000",
+        "cluster_size_max": "9999",
+        "clusters": "4",
+        "buildings": "7479",
+        "buildings_share_pct": "3.94",
+        "colour": "#C4CE9A"
+      },
+      {
+        "link_distance_m": "35",
+        "size_band": "10,000 or more buildings",
+        "cluster_size_min": "10000",
+        "cluster_size_max": "",
+        "clusters": "1",
+        "buildings": "142335",
+        "buildings_share_pct": "74.90",
+        "colour": "#F0836B"
+      }
+    ],
+    "drawing": "every footprint outer ring as a polygon (190,036 rings), coloured by the band of its cluster, small clusters first and the biggest on top; a dimmed glow under clusters of fewer than 10,000 buildings only, so the small outlying clusters show and the city's gaps stay clean",
+    "facebook_jpeg": "1755 x 2048 px, quality 90, 4:4:4, resized with Lanczos from the 600 dpi PNG (package_outputs.py)",
+    "covered_footprints": "none: the chart and the caption lie over empty ground (0 and 0)"
+  },
+  "earlier_test_render": {
+    "status": "discarded; its files were deleted before this build",
+    "what_was_different": "approximated each building's links with its eight nearest neighbours. A check on the dense centre only showed small differences, but over the whole city the shortcut misses links across larger gaps, so it under-links",
+    "numbers_to_discard": "tipping point quoted as 35 m (exact: 34.34 m); at 200 m: 973 clusters (exact: 550), 91.5% of buildings in the biggest cluster (exact: 94.9%), about 20 sizeable settlements apart from the main city (exact: 12 clusters of 100 or more buildings besides the biggest) and so roughly 1 building in 12 outside the biggest (exact: about 1 in 20); at 59 m: 2,547 clusters (exact at 59.3 m: 2,509)"
+  },
+  "interpretation_limits": [
+    "distances are between footprint centres, so wall-to-wall gaps are smaller than the link distance by roughly a building width",
+    "footprints are machine-detected from satellite imagery, not a cadastre; small ones may be sheds and dense areas can have buildings merged or split; their date is unknown",
+    "closeness of buildings does not mean shared roads, water or power; single linkage lets one near pair join two big clusters",
+    "the percentages describe the supplied footprint set (190,035 footprints in a window about 29 km by 22 km); where the supply ended is not known, so clusters cut by its edge count smaller than they are",
+    "the glow is a drawing aid and extends beyond the buildings; it is not a measurement",
+    "the narrow winding strip with few buildings where the two big parts meet is not identified in the data; it is not named in any text",
+    "UTM zone 38N distances: scale error well under 0.1% here"
+  ],
+  "not_checked": [
+    "self-intersections and overlaps between footprints (no geometry library available); duplicate plus codes (11) and two apparent exact duplicates were kept, as in Day 3",
+    "whether the supplied footprints were clipped to a boundary or a rectangle",
+    "what the narrow strip at the joining point is on the ground",
+    "playback on LinkedIn and Facebook (not tested from here); the MP4 was checked only with ffmpeg",
+    "the Google Open Buildings licence (see buildings_source.licence)",
+    "the Somali caption wording (drafted; for the author to check)"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "imageio-ffmpeg": "0.8.1",
+      "pillow": "13.0.0"
+    },
+    "ffmpeg": "ffmpeg-macos-aarch64-v9.0 (bundled by imageio-ffmpeg), version 9.0, encoder libx264",
+    "font": "DejaVu Sans",
+    "requirements_file": "requirements.txt (matplotlib, numpy, imageio-ffmpeg; Pillow comes with matplotlib)",
+    "dependency_change": "imageio-ffmpeg was added for this day with the author's approval; nothing else was installed"
+  },
+  "reproducibility": "two consecutive runs of make_animation.py, make_still.py (300 dpi) and make_still.py with MAP_DPI=600 gave byte-identical outputs (SHA-256 and size of all eight files compared) on this machine; the MP4 bytes depend on the bundled ffmpeg build, so on another platform expect the same frames but possibly different bytes",
+  "scripts": {
+    "check_video.py": "abf442c225ae3bdd652d21e1cd3ccc7691247b3c4ca97121179d284cc2c26b7a",
+    "clusters_core.py": "233def487b52738d6b10589a945ca2afaa581fda2ffed445a7604274ec762312",
+    "make_animation.py": "6608088b1a92077f6add04b9e48f3e9a77578cf0b2f563971b47971cccd26296",
+    "make_still.py": "f9281c6e9280870b7bb40a5407a383a07e9e908edac4cbb0d8d738d3c65e362b",
+    "package_outputs.py": "ffefeeb4d973ba0a5d2059206142d7b772b57bd4bad132a2aee691881c00ee19",
+    "validate_links.py": "681cafb22f2e992befff777257d974d78de68033be1edeae0f623620d98b7d05",
+    "write_metadata.py": "186ce24505761cac69fffad691505b8f0461d265bc9ad243136cbfaf4ccb5762"
+  },
+  "data_file": {
+    "data/hargeisa_buildings.geojson.gz": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359"
+  },
+  "outputs": {
+    "outputs/Hargeisa_Connect_Day04_Clusters.mp4": "fd09b830f6307648b6291f61d1bb24f8ac3213e9964b1aeb7ae0b8e0fd2cc680",
+    "outputs/Hargeisa_Connect_Day04_Clusters_keyframes.png": "91d84acdc2e61593cf5a105c9c6ae56d1ee0e979f072fe31f830ea806417e9fd",
+    "outputs/Hargeisa_Connect_Day04_Clusters_last_frame.png": "7aa39d8e4195fbddc1ac9a455ed40762ebc1f8f29a9eb8deba1039caeb691e0b",
+    "outputs/Hargeisa_Connect_Day04_Clusters_still.png": "3353f7f5325cd42df68ad2f985bf68e39351ef39db180cb56c004d50293713a5",
+    "outputs/Hargeisa_Connect_Day04_Clusters_still_600dpi.png": "67cf7c2214c640807faf36d738cdffced1544cc717742fc44d442da4269544b9",
+    "outputs/Hargeisa_Connect_Day04_Clusters_still_facebook.jpg": "94de17f8391f6a679f0f6b0ffb37f3a55b1e435c8b2625809d4dc1ce54b6e319",
+    "outputs/Hargeisa_Connect_Key_numbers.json": "c4c0b2f2d6c394e285a53b6f824c2de30c809090c976557baf5fe8206c440c68",
+    "outputs/Hargeisa_Connect_Stats.csv": "900c3544b52d3e423d24052c811bce6666734775e619b5eb471f047576e1b988",
+    "outputs/Hargeisa_Connect_Still_Size_Bands.csv": "0a59fdbf04655a24aec3b2ddb2a27f830f65962377e7e2971aecffcbdd08a9f2",
+    "outputs/validation_exact_links.txt": "58d71277eb515c62d44b6e8119d3f750b9bff739c400338fe223af10190863c1",
+    "outputs/video_check.txt": "a915b069ae0114b34e2c7937c8ace8a6aec974b09b9faa8827a109a35ad7f91f"
+  },
+  "posting_copies": {
+    "day4_linkedin maps/Hargeisa_Connect_Day04_Clusters.mp4": "fd09b830f6307648b6291f61d1bb24f8ac3213e9964b1aeb7ae0b8e0fd2cc680",
+    "day4_linkedin maps/Hargeisa_Connect_Day04_Clusters_still.png": "3353f7f5325cd42df68ad2f985bf68e39351ef39db180cb56c004d50293713a5",
+    "day4_linkedin maps/Hargeisa_Connect_Day04_Clusters_still_600dpi.png": "67cf7c2214c640807faf36d738cdffced1544cc717742fc44d442da4269544b9",
+    "day4_facebook maps/Hargeisa_Connect_Day04_Clusters.mp4": "fd09b830f6307648b6291f61d1bb24f8ac3213e9964b1aeb7ae0b8e0fd2cc680",
+    "day4_facebook maps/Hargeisa_Connect_Day04_Clusters_still_facebook.jpg": "94de17f8391f6a679f0f6b0ffb37f3a55b1e435c8b2625809d4dc1ce54b6e319"
+  }
+}

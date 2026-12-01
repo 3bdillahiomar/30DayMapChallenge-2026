@@ -1,0 +1,81 @@
+{
+  "size_px": [
+    1080,
+    1350
+  ],
+  "fps": 24,
+  "frames": 372,
+  "seconds": 15.5,
+  "timeline_frames": {
+    "ordinary_map_until": 24,
+    "land_empties_and_whole_sea_fills_until": 42,
+    "frames_per_deeper_layer": 13,
+    "all_bands_in": 120,
+    "moving_in_from": 150,
+    "arrived": 258,
+    "finer_bands_fully_in": 288,
+    "end": 372
+  },
+  "km_across_first_and_last": [
+    2560.0,
+    1050.0
+  ],
+  "times_closer": 2.438,
+  "close_up_centre_m": [
+    -284000.0,
+    707083.33
+  ],
+  "close_up_corners_and_centre_lon_lat": [
+    [
+      42.16,
+      7.88
+    ],
+    [
+      51.69,
+      7.93
+    ],
+    [
+      41.94,
+      16.79
+    ],
+    [
+      51.75,
+      16.86
+    ],
+    [
+      46.89,
+      12.39
+    ]
+  ],
+  "key_frames": {
+    "0": {
+      "km_across": 2560.0
+    },
+    "33": {
+      "km_across": 2560.0
+    },
+    "74": {
+      "km_across": 2560.0
+    },
+    "119": {
+      "km_across": 2560.0
+    },
+    "149": {
+      "km_across": 2560.0
+    },
+    "204": {
+      "km_across": 1639.5
+    },
+    "257": {
+      "km_across": 1050.0
+    },
+    "288": {
+      "km_across": 1050.0
+    },
+    "371": {
+      "km_across": 1050.0
+    }
+  },
+  "close_up_same_band_in_both_sources_pct": 83.7,
+  "close_up_same_or_neighbouring_band_pct": 99.83
+}

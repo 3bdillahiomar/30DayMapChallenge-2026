@@ -1,0 +1,13 @@
+Day 24: Network 🗺️ | #30DayMapChallenge
+
+East Africa has 2,362 seismometer sites in open catalogues, and 73 per cent of them listened for under a year.
+
+I merged the station lists of five open data centres (EarthScope, GEOFON, EPOS-France, IPGP and Raspberry Shake) for eleven areas of East Africa, as Natural Earth draws them. Each dot is a site, and bigger dots listened for more years. Ethiopia has 648 station-years of listening, Tanzania 386, Kenya 236, Uganda 187, Rwanda 100, Djibouti 71, Eritrea 16 and Burundi 14. Somalia, Somaliland and South Sudan have none listed.
+
+On the day I downloaded the lists, 33 of the 2,362 sites were listed as operating: 8 in Ethiopia, 8 in Kenya, 7 in Tanzania, 6 in Rwanda, 2 in Uganda, 1 in Djibouti and 1 in Burundi.
+
+Some caution. Most sites are short research deployments: 1,401 of Kenya's 1,469 sites, from one deployment in 2012 and 2013, listened for about two days. "None listed" for Somalia, Somaliland and South Sudan means none in these catalogues or in the International Seismological Centre's registry, which I checked for them. Three sites lie within 5 km of their borders, and Natural Earth places them in Djibouti, Ethiopia and Uganda. Instruments that are not shared would not show up, and a station list says where a station was registered, not whether it recorded.
+
+Data: EarthScope, GEOFON, EPOS-France, IPGP Data Center, Raspberry Shake (data powered by Raspberry Shake, S.A., a citizen-science project, doi 10.7914/SN/AM) and the ISC International Seismograph Station Registry. Land and borders: Natural Earth.
+
+#30DayMapChallenge #Seismology #EastAfrica #DataViz

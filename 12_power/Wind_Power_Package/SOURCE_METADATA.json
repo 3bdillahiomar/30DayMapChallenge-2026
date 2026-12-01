@@ -1,0 +1,231 @@
+{
+  "built_on": "2026-11-12",
+  "challenge": "#30DayMapChallenge 2026, Day 12: Power",
+  "title": "The power in the wind",
+  "version": "v4 (the picture is v3 with the Atlas credit corrected from \"v3\" to \"4.0\"; nothing else changed; v3 = same wind data and classes as v1 and v2; v3 drops the two headline numbers, makes the map window larger and moves the legend into the sea; v1 and v2 files kept in outputs/)",
+  "what_it_is": "a published wind-resource atlas (a model, stated as such on the map) over the land; no estimate of mine. v1 and v2 also showed a survey figure on electricity beside the map; v3 does not",
+  "sources": {
+    "wind_power_density": {
+      "publisher": "Global Wind Atlas 4.0 (DTU Wind and Energy Systems; released 18 June 2025 with funding from the World Bank's ESMAP), country file SOM, power-density at 100 m (W/m2)",
+      "version_evidence": "served from a folder named country_tifs_v4 and dated 12 June 2025 (saved headers); v1 to v3 of the map credited \"v3\", which was wrong; the Atlas's own release notes would not load, so the version is inferred",
+      "file": "downloads/global_wind_atlas/SOM_power-density_100m.tif (56,493,883 bytes)",
+      "sha256": "ca82f6a528b5cf13e7fb53bd93029432ca1e610a68231f0df070efafd7d0962b",
+      "request": "downloads/global_wind_atlas/request.txt",
+      "licence": "not re-read in this session; read the Atlas terms before republishing"
+    },
+    "wind_speed": {
+      "publisher": "the same, wind-speed at 100 m (m/s); used only for the unit check",
+      "file": "downloads/global_wind_atlas/SOM_wind-speed_100m.tif (54,469,571 bytes)",
+      "sha256": "9d2dd6013ab0e2da38d420f861b83ca8b26a34150b86bbb6193c011766fc98de"
+    },
+    "land_mask": {
+      "publisher": "GHS-BUILT-S R2023A, 2025 epoch, 100 m (European Commission JRC), read from 09_urban_rural/Built_Land_Package/inputs/; used only to say which cells are land",
+      "sha256": "be15ec872b7c4a50aff3bbb87599156294548b91d74e9f029a13e9e2827f62e5",
+      "licence": "not confirmed in this session"
+    },
+    "electricity_not_on_v3_map": {
+      "note": "shown on v1 and v2 only; kept here because the post text still quotes it",
+      "publisher": "Somali Health and Demographic Survey 2020, Somalia National Bureau of Statistics, Table 2.7 (SoNADA catalog 50, public-use)",
+      "file": "11_sound/Somali_Radio_Package/downloads/shds_report/SHDS_Report_2020.pdf",
+      "sha256": "8606b0f4b564e883b2f2bac06a54afa0e426bccddb06f5bdc78e0782165a91c7",
+      "values": "households using electricity: total 44.3%, urban 66.2%, rural 17.2%, nomadic 0.1%"
+    }
+  },
+  "results": {
+    "land_km2_with_wind_value": 636102.5,
+    "share_of_land_pct_at_or_above_300_w_m2": 41.0,
+    "class_shares_pct": {
+      "under 100": 1.6,
+      "100 to 200": 28.63,
+      "200 to 300": 28.77,
+      "300 to 400": 14.27,
+      "400 to 600": 14.12,
+      "600 to 800": 7.67,
+      "800 and over": 4.94
+    },
+    "power_density_land_w_m2": {
+      "min": 34.8,
+      "mean": 337.1,
+      "median": 266.9,
+      "p10": 125.7,
+      "p90": 656.6,
+      "max": 7428.4
+    },
+    "wind_speed_land_m_s": {
+      "median": 6.9,
+      "p10": 5.42,
+      "p90": 8.79,
+      "max": 14.75
+    },
+    "share_of_land_above_w_m2_pct": {
+      "100": 98.4,
+      "200": 69.77,
+      "300": 41.0,
+      "400": 26.72,
+      "500": 18.63,
+      "600": 12.6,
+      "800": 4.94,
+      "1000": 1.88
+    },
+    "km_per_inch": 147.78
+  },
+  "grid": {
+    "x_m": [
+      -720000.0,
+      560000.0
+    ],
+    "y_m": [
+      -900000.0,
+      730000.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      2560,
+      3260
+    ]
+  },
+  "land_cells_without_wind_value": 2187,
+  "units_check_median_ratio_reported_power_density_to_half_rho_v_cubed": 1.264,
+  "validation": {
+    "sample": 5000,
+    "native_value_available": 4998,
+    "relative_difference_median": 0.0036,
+    "relative_difference_p90": 0.0341,
+    "share_at_or_above_300_pct_grid_value": 41.44,
+    "share_at_or_above_300_pct_native_value": 41.52,
+    "share_at_or_above_300_pct_map_all_land": 41.0,
+    "equator_seam": {
+      "lat_above": 0.0,
+      "lat_below": -0.0025,
+      "row_mean_above_w_m2": 156.3,
+      "row_mean_below_w_m2": 97.8,
+      "median_row_step_w_m2": 0.1
+    }
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py: Atlas rasters warped to a 500 m Lambert azimuthal equal-area grid (6 N, 47 E) by cell averaging; land by nearest neighbour from the GHS-BUILT-S raster; seven classes by np.digitize; shares of land cells with an Atlas value",
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256 compared); two runs of prepare_data.py gave identical arrays",
+    "grid against the native Atlas raster at 5,000 random land cells: median relative difference 0.36%, 90th percentile 3.4%; share at or above 300 W/m2 41.44% by the grid and 41.52% by the native raster in the sample, 41.0% for all land",
+    "units: the median ratio of reported power density to 0.5 x 1.225 x (mean speed)^3 is 1.264 (it must exceed 1), consistent with W/m2 and m/s",
+    "the PNG was opened and criticised twice: \"100 m\" was split across two lines (fixed with no-break spaces), the lower right was empty (filled with the electricity figure as a second headline) and a faint horizontal line near the south-west was traced to the Atlas data itself and disclosed",
+    "v4: two consecutive runs of make_map.py gave byte-identical PNG at 300 dpi and at 600 dpi, and the class table and key-numbers JSON are byte-identical to v3",
+    "v3: two consecutive runs of make_map.py gave byte-identical PNG at 300 dpi and at 600 dpi; the class table is byte-identical to v1 and v2 (same SHA-256); the key-numbers JSON differs from v1 and v2 in two entries only: the electricity entry, which v3 no longer writes, and km_per_inch (147.78, because the map window is larger; all wind numbers are unchanged); the render was checked for overflow and overlap (legend, scale bar, town labels, source lines)",
+    "Equator seam: in the native raster the mean of the row at latitude 0.0 is 156.3 W/m2 and of the row just south 97.8 W/m2 (median row step 0.1); 3.3% of the land (21,176 km2) lies south of it; left as it is and stated on the map"
+  ],
+  "interpretation_limits": [
+    "a modelled long-term average, not measurements; not checked against measured wind",
+    "power density is not what a wind farm would produce; it ignores grid, roads, ownership, security, cost and protected land",
+    "the Atlas has a seam at the Equator (values drop by about a third just south of it), in the source data",
+    "shares are of land cells that have an Atlas value; 2,187 land cells (0.14%) do not; land area comes from the GHS-BUILT-S mask and was not checked against an official figure",
+    "v1 and v2 showed the survey electricity figure (44.3% of households; the survey left out Lower Shabelle, Middle Juba and the rural and nomadic parts of Bay); it came from a different source and was not related to the wind by this analysis. v3 does not show it",
+    "town positions are approximate (typed from general knowledge)"
+  ],
+  "not_checked": [
+    "the Atlas against measured wind",
+    "the land mask against an official coastline",
+    "the Atlas licence terms",
+    "the GHS-BUILT-S licence terms",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_data.py": "57f224bc99b6b34ca694a5d70b5db4b661e83ccf29fc3da20f1c05f09052e680",
+    "make_map.py": "98d782fb6472904d28cf1d779ce9f6bd966b4de4743e956d6999e54058c77d74",
+    "validate_wind.py": "9f7df03548d8098156c11032dbf2a5e790d23e23a68cfd68d15f37a6576b0ab8",
+    "package_outputs.py": "57c6cc0cdd11e24dc39dc96483c0c0b74fbb1a2893ae3cd76bf44ba1641c56a1",
+    "write_metadata.py": "9eb8e5e3ce4cc1985fd188dac604f79430ac742783588c121364f1ef84ac7c40"
+  },
+  "outputs": {
+    "Wind_Power_Classes.csv": {
+      "sha256": "54329bd0f6d2548fad2e8bdd3798aba2803bc12c1f50c39820fbe8f87690b9ea",
+      "bytes": 295
+    },
+    "Wind_Power_Day12_Power_v1.png": {
+      "sha256": "dec00aa6fcec6e145d3cae2c2a266918b85323ad181be928999a4ffae44063ac",
+      "bytes": 1638469
+    },
+    "Wind_Power_Day12_Power_v1_600dpi.png": {
+      "sha256": "3d9be28bed418b017ac696f6e46f4a67f1683ba7325e9b57710c90f94b074d3d",
+      "bytes": 4057193
+    },
+    "Wind_Power_Day12_Power_v1_facebook.jpg": {
+      "sha256": "2f32028e7971740956df7d5106b5891af7b3215395d295fed407a45735b1c255",
+      "bytes": 517165
+    },
+    "Wind_Power_Day12_Power_v2.png": {
+      "sha256": "f3e029a6faf5209cd7ec34544919d3ce32c9cbfc2e16a171f176adccef418d1b",
+      "bytes": 1545140
+    },
+    "Wind_Power_Day12_Power_v2_600dpi.png": {
+      "sha256": "2f79de4c12c7c2e7d4af85967efcb5b6dca35ec94cb8fa2d5bf6f381c6e7bbb3",
+      "bytes": 3854282
+    },
+    "Wind_Power_Day12_Power_v2_facebook.jpg": {
+      "sha256": "931ab314f8f07f2cffc2fada56fe7d2203d9cf65a2c370322cbbb5cabbd8b6a7",
+      "bytes": 463994
+    },
+    "Wind_Power_Day12_Power_v3.png": {
+      "sha256": "93c91cd0a6611105b0b5f872232150ca3560e77685a8965a97c2a08fb7220cee",
+      "bytes": 1531113
+    },
+    "Wind_Power_Day12_Power_v3_600dpi.png": {
+      "sha256": "a5f79f6668dfdb62c022f40d1a72084eccb7371ee7f28b40c974bedf869aba0a",
+      "bytes": 4176295
+    },
+    "Wind_Power_Day12_Power_v3_facebook.jpg": {
+      "sha256": "5783224f5b98d8460b33b397063c9210486ea66bb188eb1852196520aa0d99d4",
+      "bytes": 430349
+    },
+    "Wind_Power_Day12_Power_v4.png": {
+      "sha256": "46bde44883e9146ddddbdcee629b05ca398be090ec29c981f62b232f76ace642",
+      "bytes": 1533772
+    },
+    "Wind_Power_Day12_Power_v4_600dpi.png": {
+      "sha256": "ebbd108ba493c565811321a758b8ae63834fd1e00acb9c162039ace369ea18de",
+      "bytes": 4175119
+    },
+    "Wind_Power_Day12_Power_v4_facebook.jpg": {
+      "sha256": "ca189fe4bf936f69f3405fdadc9bc7ab6768ec42556438f4fc18ee4470dfbe9c",
+      "bytes": 431087
+    },
+    "Wind_Power_Key_numbers.json": {
+      "sha256": "08e025f29ff0b1d0a47d90d50cb76cd8b4d9711538311fe7e5b238d352b4640e",
+      "bytes": 817
+    },
+    "Wind_Power_Somaliland_Coast_Day12_v1.png": {
+      "sha256": "36de125f674a99cc246ea575bd4ff9f48d5f7d3534419c33f2ff12a82be1dbf9",
+      "bytes": 2550296
+    },
+    "Wind_Power_Somaliland_Coast_Key_numbers.json": {
+      "sha256": "327a53507d1528c080a5034af4d0efcced040c96b7b6631a4bf1fedd70eb2699",
+      "bytes": 352
+    },
+    "Wind_Power_Somaliland_Coast_Towns.csv": {
+      "sha256": "30d25c02b7eb9a00ad4301cfbacd0e952f8a518c1f22fa0c3a9701ddcea01990",
+      "bytes": 412
+    }
+  },
+  "posting_copies": {
+    "wind_power_linkedin maps/Post_Day12_LinkedIn.txt": {
+      "sha256": "a2d4ecba27a3b4eb447af8d5bb28aa22a81ccca35b86a9ae5f59f1ffd9f6c7b6",
+      "bytes": 873
+    },
+    "wind_power_linkedin maps/Wind_Power_Day12_Power_v4_600dpi.png": {
+      "sha256": "ebbd108ba493c565811321a758b8ae63834fd1e00acb9c162039ace369ea18de",
+      "bytes": 4175119
+    },
+    "wind_power_facebook maps/Wind_Power_Day12_Power_v4_facebook.jpg": {
+      "sha256": "ca189fe4bf936f69f3405fdadc9bc7ab6768ec42556438f4fc18ee4470dfbe9c",
+      "bytes": 431087
+    }
+  }
+}

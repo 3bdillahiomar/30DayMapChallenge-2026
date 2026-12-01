@@ -1,0 +1,65 @@
+{
+ "checked_at_utc": "2026-11-18T11:15:19Z",
+ "1_projection": {
+  "done": true,
+  "points": 3016,
+  "max_difference_m": 8e-06,
+  "equal": true
+ },
+ "2_distances": {
+  "done": true,
+  "cities": 14,
+  "max_abs_difference_pct": 0.405,
+  "equal": true,
+  "test": "sphere versus WGS 84 geodesic, below 0.6 per cent",
+  "worst": [
+   "Johannesburg",
+   "ZAF",
+   4334.507,
+   4316.949,
+   -0.405
+  ]
+ },
+ "3_bearings": {
+  "done": true,
+  "max_abs_difference_deg": 0.179,
+  "equal": true,
+  "test": "projection versus WGS 84 forward azimuth, below 0.5 degrees",
+  "worst": [
+   "Nairobi",
+   214.04,
+   214.219,
+   0.179
+  ]
+ },
+ "4_edge_and_poles": {
+  "done": true,
+  "rim_km": 20015.109,
+  "farthest_land_vertex_km": 19703.934,
+  "north_pole_km_above_centre": 8944.528,
+  "south_pole_km_below_centre": 11070.582,
+  "point_0.01_deg_from_antipode_km_inside_rim": 1.097,
+  "equal": true
+ },
+ "5_land": {
+  "done": true,
+  "features_in_the_natural_earth_file": 1420,
+  "polygons": 1421,
+  "shell_rings": 1421,
+  "hole_rings": 1,
+  "every_polygon_has_a_shell": true,
+  "equal": true
+ },
+ "6_antipode_is_ocean": {
+  "done": true,
+  "antipode": {
+   "lat": -9.560022,
+   "lon": -135.93469
+  },
+  "land_features_within_2_degrees": 0,
+  "land_features_within_5_degrees_positive_control": 6,
+  "equal": true
+ },
+ "checks_done": 6,
+ "passed": true
+}

@@ -1,0 +1,92 @@
+{
+  "dpi": 300,
+  "png": "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1.png",
+  "scale_m_per_inch": 4000.0,
+  "panel_m": [
+    32479.999999999996,
+    20400.0
+  ],
+  "cities": {
+    "Hargeisa": {
+      "footprints": 190035,
+      "drawn_in_panel": 189692,
+      "not_drawn": 343,
+      "footprint_km2": 16.217,
+      "median_footprint_m2": 49.8,
+      "share_under_50_m2_pct": 50.2,
+      "share_500_m2_and_over_pct": 0.69,
+      "share_of_footprint_area_in_500_and_over_pct": 6.6,
+      "class_counts": [
+        57329,
+        38007,
+        38267,
+        36962,
+        18152,
+        1318
+      ],
+      "panel_centre_e_n_m": [
+        396000.0,
+        1055750.0
+      ],
+      "panel_xlim_m": [
+        379760.0,
+        412240.0
+      ],
+      "panel_ylim_m": [
+        1045550.0,
+        1065950.0
+      ],
+      "densest_square": {
+        "origin_e_m": 397250.0,
+        "origin_n_m": 1057500.0,
+        "footprints": 4942,
+        "polygons_drawn": 5049
+      },
+      "airport": "Egal International",
+      "computed_over_source_area_ratio_median": 0.9954
+    },
+    "Mogadishu": {
+      "footprints": 536960,
+      "drawn_in_panel": 536960,
+      "not_drawn": 0,
+      "footprint_km2": 39.561,
+      "median_footprint_m2": 40.9,
+      "share_under_50_m2_pct": 54.0,
+      "share_500_m2_and_over_pct": 0.39,
+      "share_of_footprint_area_in_500_and_over_pct": 4.4,
+      "class_counts": [
+        204712,
+        85010,
+        103226,
+        108317,
+        33600,
+        2095
+      ],
+      "panel_centre_e_n_m": [
+        539200.0,
+        227850.0
+      ],
+      "panel_xlim_m": [
+        522960.0,
+        555440.0
+      ],
+      "panel_ylim_m": [
+        217650.0,
+        238050.0
+      ],
+      "densest_square": {
+        "origin_e_m": 531500.0,
+        "origin_n_m": 225750.0,
+        "footprints": 9008,
+        "polygons_drawn": 9124
+      },
+      "airport": "Aden Adde International",
+      "computed_over_source_area_ratio_median": 0.9948
+    }
+  },
+  "ratios_mogadishu_over_hargeisa": {
+    "footprints": 2.83,
+    "footprint_km2": 2.44,
+    "densest_square": 1.82
+  }
+}

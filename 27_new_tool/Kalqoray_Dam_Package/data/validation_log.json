@@ -1,0 +1,65 @@
+{
+ "checks_done": 7,
+ "passed": true,
+ "checks": {
+  "1": {
+   "name": "files and catalogue records",
+   "files": 838,
+   "records_asked_again": [
+    "S2B_38PLR_20260302_0_L2A",
+    "S2A_38PLR_20250910_0_L2A",
+    "S2C_38PLR_20260506_0_L2A",
+    "S2B_38PLR_20250126_0_L2A",
+    "S2C_38PLR_20250210_0_L2A"
+   ]
+  },
+  "2": {
+   "name": "windows equal the archive",
+   "scenes": [
+    "S2A_38PLR_20241013_0_L2A",
+    "S2B_38PLR_20240401_0_L2A",
+    "S2B_38PLR_20240322_0_L2A",
+    "S2A_38PLR_20250101_0_L2A",
+    "S2B_38PLR_20260819_0_L2A",
+    "S2B_38PLR_20251102_0_L2A"
+   ],
+   "bands": 12
+  },
+  "3": {
+   "name": "water counts by integer arithmetic equal the series",
+   "scenes": 237,
+   "largest_difference_px": 0
+  },
+  "4": {
+   "name": "the product's own water pixels are all found",
+   "scene_classification_water_px_in_the_zone": 12420,
+   "found_by_the_rule": 12417
+  },
+  "5": {
+   "name": "sensitivity of the rule",
+   "scenes": 40,
+   "median_area_ratio_to_the_rule": {
+    "ndwi_-0.15": 1.03,
+    "ndwi_0.05": 0.955,
+    "nir_0.25": 1.015
+   }
+  },
+  "6": {
+   "name": "dry before, wet after",
+   "dry_scenes": 70,
+   "first_water": "2025-05-13",
+   "first_km2": 0.2949,
+   "largest_in_may_2025": [
+    "2025-05-16",
+    0.3001
+   ],
+   "agency_date_for_the_full_dam": "2025-05-22"
+  },
+  "7": {
+   "name": "the film plan",
+   "pictures": 289,
+   "film_dates": 124,
+   "seconds_at_15_a_second": 19.27
+  }
+ }
+}

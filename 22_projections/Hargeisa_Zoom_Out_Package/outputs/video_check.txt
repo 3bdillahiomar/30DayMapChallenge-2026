@@ -1,0 +1,15 @@
+file: Hargeisa_Zoom_Out_Day22_Projections.mp4 (7663277 bytes)
+ffmpeg: 9.0
+stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 2354 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+frames counted: 780; duration 26.00 s
+decoded vs drawn key frames (frame, mean abs difference, maximum): 15: 2.30 / 57; 180: 2.30 / 67; 270: 2.16 / 66; 360: 2.21 / 65; 435: 2.15 / 72; 510: 2.19 / 86; 600: 1.93 / 62; 660: 1.93 / 62; 777: 1.91 / 63
+change between neighbouring frames (mean over 270 x 338 grey pixels): largest 2.72 between frames 499 and 500; mean 1.20; frames with no change at all: 102
+
+PASS  codec is H.264
+PASS  pixel format is yuv420p
+PASS  size is 1080x1350
+PASS  30 frames per second
+PASS  780 frames
+PASS  duration 26.00 s
+PASS  nine decoded key frames close to the drawn frames (mean difference under 3 of 255)
+PASS  no jump between two neighbouring frames (mean change under 3 of 255 at 270 x 338 px)

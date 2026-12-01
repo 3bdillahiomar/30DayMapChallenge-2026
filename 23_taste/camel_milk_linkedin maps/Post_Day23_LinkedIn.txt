@@ -1,0 +1,11 @@
+Day 23: Taste 🗺️ | #30DayMapChallenge
+
+By FAO's numbers, two countries make half of the world's camel milk: Kenya and Somalia. In 2024 the world total was 4.19 million tonnes. Kenya made 1.10 million, Somalia 1.00 million, together 50.1 per cent. Pakistan comes third with 0.97 million tonnes, then Mali with 0.30 million.
+
+The catch is in FAO's flags. Only 6 of the 29 countries give FAO an official figure, and together they account for a third of the total. The figures for Kenya and Somalia are marked as imputed, not as official. So the map has solid circles for official figures and hollow ones for estimated or imputed values, and the two biggest circles are hollow.
+
+The area of each circle is the tonnes of raw camel milk in 2024. A circle marks a country, not the place where the milk is produced.
+
+Data: FAO. 2025. FAOSTAT: Crops and livestock products. Licence CC-BY-4.0; FAO has not endorsed this map. Land: Natural Earth.
+
+#30DayMapChallenge #CamelMilk #Somalia #Kenya #DataViz

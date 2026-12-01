@@ -1,0 +1,113 @@
+{
+ "passed": true,
+ "checks_done": 8,
+ "results": {
+  "1_files": {
+   "tiles": 20,
+   "sha256_equal": 20,
+   "server_size_and_date_equal": 20
+  },
+  "2_blocks_recounted": {
+   "blocks_from_the_local_tiles": 60,
+   "blocks_also_from_the_live_server": 12,
+   "live_windows_skipped_after_a_timeout": 0,
+   "with_water": 30,
+   "random": 30,
+   "mismatching_counts": 0
+  },
+  "3_tiles_gdalinfo_hist": {
+   "tiles": {
+    "change_40E_10Nv1_4_2021.tif": {
+     "stable": 34302856,
+     "gain": 1091036,
+     "loss": 858767,
+     "wgain": 75670054,
+     "wloss": 60837980
+    },
+    "change_50E_10Nv1_4_2021.tif": {
+     "stable": 7700834,
+     "gain": 11675,
+     "loss": 9349,
+     "wgain": 447277,
+     "wloss": 275281
+    }
+   },
+   "all_ten_sums_equal": true
+  },
+  "4_area": {
+   "frame_area_km2_from_blocks": 11850209.8,
+   "frame_area_km2_laea_polygon": 11850209.8,
+   "relative_difference": 1.4712344441892724e-09
+  },
+  "5_projection": {
+   "gain": {
+    "blocks_km2": 21350.8,
+    "map_km2": 21364.7,
+    "ratio": 1.00065
+   },
+   "loss": {
+    "blocks_km2": 4034.1,
+    "map_km2": 4038.0,
+    "ratio": 1.00097
+   },
+   "stable": {
+    "blocks_km2": 64996.5,
+    "map_km2": 65015.5,
+    "ratio": 1.00029
+   }
+  },
+  "6b_inland_rule": {
+   "land_blocks_tested": 600,
+   "disagreements_with_ray_casting": 0
+  },
+  "6_sea_mask": {
+   "random_blocks": 4000,
+   "land_by_ray_casting": 2397,
+   "agree_with_gdal_rasterize": 1.0,
+   "lakes_inside_mask": [
+    "Lake Victoria",
+    "Lake Turkana",
+    "Lake Tana",
+    "Lake Nasser",
+    "Lake Abaya",
+    "Lake Albert"
+   ],
+   "sea_points_outside_mask": [
+    "Red Sea",
+    "Gulf of Aden",
+    "Arabian Sea",
+    "off Mombasa"
+   ]
+  },
+  "7_places": {
+   "a reservoir on the Blue Nile, first filled 2020-2021": {
+    "max_gain_share_of_a_1km_block": 1.0
+   },
+   "a reservoir on the Nile filled 2008-2009": {
+    "max_gain_share_of_a_1km_block": 1.0
+   },
+   "a reservoir on the Blue Nile, raised in 2013": {
+    "max_gain_share_of_a_1km_block": 1.0
+   },
+   "lakes in a desert depression, filled from 1998": {
+    "max_gain_share_of_a_1km_block": 1.0
+   },
+   "the largest lake of the region": {
+    "max_unchanged_water_share": 0.997
+   },
+   "a big lake in the rift, always there": {
+    "max_unchanged_water_share": 1.0
+   },
+   "a lake that has dried up (information only, not asserted)": {
+    "max_loss_share": 0.893,
+    "max_gain_share": 0.803,
+    "max_unchanged_share": 0.028
+   }
+  },
+  "8_ranges": {
+   "blocks": 9860000,
+   "classes_add_up_to_1600_everywhere": true,
+   "layer_values_between_0_and_1": true
+  }
+ }
+}

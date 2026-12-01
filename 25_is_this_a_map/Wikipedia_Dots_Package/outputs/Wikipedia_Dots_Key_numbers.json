@@ -1,0 +1,48 @@
+{
+  "dots": 10795,
+  "dump": {
+    "run": "20261101",
+    "file": "enwiki-latest-geo_tags.sql.gz",
+    "bytes": 53943268,
+    "sha256": "f175e9237727654224061541ef67c32f04de22905cddaa74b47b04993ddf7edf",
+    "last_modified": "Sat, 07 Nov 2026 19:29:54 GMT",
+    "fetched_at_utc": "2026-11-19T22:04:46Z",
+    "rows": 2824634,
+    "rows_on_earth": 2810633,
+    "primary_rows_in_the_frame": 10951,
+    "pages_with_two_primary_rows_in_the_frame": 0
+  },
+  "api_first_request_utc": "2026-11-19T22:06:49Z",
+  "frame_lon_lat": [
+    28.0,
+    -5.0,
+    62.0,
+    24.0
+  ],
+  "projection": "+proj=laea +lat_0=9.5 +lon_0=45 +datum=WGS84 +units=m",
+  "frame_extent_km": [
+    3788,
+    3258
+  ],
+  "excluded": {
+    "no longer there": 19,
+    "namespace 2": 97,
+    "namespace 6": 12,
+    "namespace 4": 4,
+    "namespace 118": 24
+  },
+  "distinct_coordinates": 10269,
+  "dots_on_land": 10500,
+  "dots_on_land_pct": 97.267,
+  "squares_of_one_degree": {
+    "total": 986,
+    "with_a_dot": 547,
+    "most_dots_in_one": 558
+  },
+  "live_coordinate": {
+    "same_as_the_dump": 10786,
+    "none_now": 5,
+    "other_now": 4
+  },
+  "km_per_inch": 344.36
+}

@@ -1,0 +1,10 @@
+day,theme,map_title,places,image_path_from_project_root
+1,Points,Hargeisa schools,Hargeisa,01_points/day1_linkedin maps/Hargeisa_Schools_Day01_Points_v4.png
+2,Lines,Hargeisa roads,Hargeisa,02_lines/day2_linkedin maps/Hargeisa_Roads_Day02_Lines_v1.png
+3,Polygons,Hargeisa buildings,Hargeisa,03_polygons/day3_linkedin maps/Hargeisa_Buildings_Day03_Polygons_v4.png
+4,Clusters,Mogadishu clusters,Mogadishu,04_clusters/day4_linkedin maps/Mogadishu_Connect_Day04_Clusters_still.png
+5,Sight,Ceerigaabo viewshed,Ceerigaabo,05_sight/day5_linkedin maps/Ceerigaabo_Viewshed_Day05_Sight_v1.png
+6,Vintage,Berbera old plan,Berbera,06_vintage/day6_linkedin maps/Berbera_Plan_Day06_Vintage_v1.png
+7,10-minute map,The sea of Berbera,Berbera,07_10_minute_map/day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v1.png
+8,Utopia,A metro for Hargeisa,Hargeisa,08_utopia/day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v1.png
+9,Urban-rural,Where does the city end?,Hargeisa;Burco;Borama,09_urban_rural/City_Edge_Package/outputs/City_Edge_Day09_UrbanRural_v2.png

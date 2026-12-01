@@ -1,0 +1,161 @@
+{
+ "place": {
+  "name": "Hargeisa",
+  "lat": 9.560022,
+  "lon": 44.06531,
+  "source": "Natural Earth 1:10m populated places (the same point as Days 22 and 24)"
+ },
+ "moment_utc": "2026-11-25T17:00:00Z",
+ "moment_local": "2026-11-25 20:00 East Africa Time (UTC+3)",
+ "jd_utc": 2461370.2083333335,
+ "jd_tt": 2461370.2091340744,
+ "t_centuries_tt_since_j2000": 0.2689995656146309,
+ "gmst_deg": 319.6513634971343,
+ "lst_deg": 3.716673497134309,
+ "lst_hours": 0.24777823314228725,
+ "precession_zeta_z_theta_deg": [
+  0.17233162825335135,
+  0.1723475648105323,
+  0.14975752068215767
+ ],
+ "obliquity_deg": 23.435792986848835,
+ "stars_in_file": 5044,
+ "stars_above_horizon": 2453,
+ "stars_below_horizon": 2591,
+ "stars_above_horizon_by_magnitude": {
+  "-2..-1": 0,
+  "-1..0": 0,
+  "0..1": 7,
+  "1..2": 11,
+  "2..3": 53,
+  "3..4": 162,
+  "4..5": 548,
+  "5..6": 1652,
+  "6.0": 20
+ },
+ "brightest_above_horizon": [
+  {
+   "hip": 91262,
+   "name": "Vega",
+   "mag": 0.03,
+   "altitude_deg": 10.43,
+   "azimuth_deg": 307.97
+  },
+  {
+   "hip": 24608,
+   "name": "Capella",
+   "mag": 0.08,
+   "altitude_deg": 16.6,
+   "azimuth_deg": 44.66
+  },
+  {
+   "hip": 24436,
+   "name": "Rigel",
+   "mag": 0.18,
+   "altitude_deg": 13.01,
+   "azimuth_deg": 100.77
+  },
+  {
+   "hip": 7588,
+   "name": "Achernar",
+   "mag": 0.45,
+   "altitude_deg": 21.15,
+   "azimuth_deg": 167.98
+  },
+  {
+   "hip": 27989,
+   "name": "Betelgeuse",
+   "mag": 0.45,
+   "altitude_deg": 5.69,
+   "azimuth_deg": 83.42
+  },
+  {
+   "hip": 97649,
+   "name": "Altair",
+   "mag": 0.76,
+   "altitude_deg": 25.26,
+   "azimuth_deg": 275.44
+  },
+  {
+   "hip": 21421,
+   "name": "Aldebaran",
+   "mag": 0.87,
+   "altitude_deg": 25.92,
+   "azimuth_deg": 76.14
+  },
+  {
+   "hip": 113368,
+   "name": "Fomalhaut",
+   "mag": 1.17,
+   "altitude_deg": 46.91,
+   "azimuth_deg": 204.43
+  },
+  {
+   "hip": 102098,
+   "name": "Deneb",
+   "mag": 1.25,
+   "altitude_deg": 32.26,
+   "azimuth_deg": 318.35
+  },
+  {
+   "hip": 25336,
+   "name": "Bellatrix",
+   "mag": 1.64,
+   "altitude_deg": 12.91,
+   "azimuth_deg": 85.59
+  },
+  {
+   "hip": 25428,
+   "name": "Elnath",
+   "mag": 1.65,
+   "altitude_deg": 14.8,
+   "azimuth_deg": 62.74
+  },
+  {
+   "hip": 26311,
+   "name": "Alnilam",
+   "mag": 1.69,
+   "altitude_deg": 8.99,
+   "azimuth_deg": 92.75
+  },
+  {
+   "hip": 109268,
+   "name": "Alnair",
+   "mag": 1.73,
+   "altitude_deg": 27.11,
+   "azimuth_deg": 203.49
+  },
+  {
+   "hip": 26727,
+   "name": "Alnitak",
+   "mag": 1.74,
+   "altitude_deg": 7.74,
+   "azimuth_deg": 93.29
+  }
+ ],
+ "zenith": {
+  "ra_of_date_deg": 3.716673497134309,
+  "dec_of_date_deg": 9.560022,
+  "nearest_star": {
+   "hip": 813,
+   "name": "",
+   "mag": 5.54,
+   "distance_deg": 1.93
+  }
+ },
+ "lines": {
+  "constellations": 89,
+  "segments_in_file": 743,
+  "runs_above_horizon": 83
+ },
+ "bounds": {
+  "polygons": 89,
+  "runs_above_horizon": 72
+ },
+ "constellation_labels_above_horizon": 44,
+ "steps_deg": {
+  "lines": 0.5,
+  "bounds": 1.0
+ },
+ "tt_minus_utc_s": 69.184
+}

@@ -1,0 +1,58 @@
+{
+ "checked_at_utc": "2026-11-18T08:40:03Z",
+ "fetch_time": "2026-11-18T08:31:20Z",
+ "1_totals_against_gbif_facets": {
+  "Boswellia": {
+   "gbif_count": 788,
+   "records_in_table": 788,
+   "country_equal": true,
+   "basis_equal": true,
+   "year_equal": true,
+   "equal": true
+  },
+  "Commiphora": {
+   "gbif_count": 3833,
+   "records_in_table": 3833,
+   "country_equal": true,
+   "basis_equal": true,
+   "year_equal": true,
+   "equal": true
+  }
+ },
+ "2_datasets": {
+  "datasets": 59,
+  "queries": 90,
+  "mismatches": [],
+  "sum_of_table_counts": 4621,
+  "sum_of_gbif_counts": 4621,
+  "records": 4621,
+  "equal": true
+ },
+ "3_spot_check": {
+  "records_checked": 40,
+  "seed": 19,
+  "differences": [],
+  "equal": true
+ },
+ "4_frame": {
+  "area_of_the_box_on_the_ellipsoid_km2": 11850210,
+  "area_of_the_projected_frame_km2": 11850208,
+  "difference_pct": -0.0,
+  "equal": true,
+  "frame_points": 1260
+ },
+ "5_blurred_25_to_50_km": {
+  "records": 360,
+  "by_reason_in_the_raw_record": {
+   "threatened taxon": 309,
+   "observer request": 50,
+   "no reason given": 1
+  },
+  "datasets": {
+   "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 359,
+   "cd6e21c8-9e8a-493a-8a76-fbf7862069e5": 1
+  },
+  "equal_to_records_log": true
+ },
+ "passed": true
+}

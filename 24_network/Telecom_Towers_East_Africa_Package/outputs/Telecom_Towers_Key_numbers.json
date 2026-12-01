@@ -1,0 +1,65 @@
+{
+  "as_of_osm_database_time": [
+    "2026-11-24T09:52:21Z",
+    "2026-11-24T10:07:32Z"
+  ],
+  "frame_lon_lat": [
+    23.0,
+    -12.5,
+    52.0,
+    18.8
+  ],
+  "drawn": 6043,
+  "drawn_by_man_made": {
+    "tower": 3990,
+    "antenna": 432,
+    "mast": 1320,
+    "communications_tower": 301
+  },
+  "drawn_with_operator": 177,
+  "places_25m": 5637,
+  "classes": {
+    "communication": 6043,
+    "tower or mast with no type": 1816,
+    "tower or mast of another kind": 1410,
+    "not a tower (telecom or communication tag only)": 73
+  },
+  "other_kinds": {
+    "minaret": 470,
+    "observation": 304,
+    "lighting": 281,
+    "bell_tower": 146,
+    "watchtower": 83,
+    "defensive": 59,
+    "radar": 14,
+    "oil rig": 12,
+    "floodlight": 4,
+    "cooling": 4,
+    "aircraft_control": 3,
+    "radio": 2,
+    "power": 2,
+    "intake": 2,
+    "clock": 2
+  },
+  "one_degree_squares": {
+    "with_a_tower": 510,
+    "squares_that_hold_half": 63,
+    "most_in_one": 207,
+    "share_in_the_ten_fullest_pct": 19.71
+  },
+  "by_unit": {
+    "other": 2138,
+    "ETH": 1029,
+    "TZA": 728,
+    "KEN": 614,
+    "SOM": 532,
+    "UGA": 381,
+    "SDS": 235,
+    "SOL": 182,
+    "RWA": 119,
+    "DJI": 44,
+    "ERI": 21,
+    "BDI": 20
+  },
+  "km_per_inch": 346.26
+}

@@ -1,0 +1,722 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 21: OpenStreetMap (\"The awesome data source for mapping. You can also use this day to edit OSM.\") (second of three maps made for the day)",
+  "title": "Hargeisa's buildings in OpenStreetMap, May and June 2026",
+  "version": "v1",
+  "what_it_is": "One square for every building that OpenStreetMap held, or held for a time, in the box 43.95 to 44.17 E, 9.45 to 9.66 N between 23 May and 27 July 2026, coloured by what happened to it: 14,470 were already there on 23 May; 82,734 were added on 24 May in 16 changesets between 07:58 and 20:03 UTC; 46,542 of those were deleted (46,494 on 9 and 10 June) and 36,192 were still there at the end of the data. Under the map, the number of buildings in the box from 15 April to 27 July. Nothing is estimated; no editor is named; the data say what and when, not why. No edit was made to OpenStreetMap.",
+  "sources": {
+    "history": {
+      "service": "ohsome API (HeiGIT), https://api.ohsome.org/v1/contributions/centroid, filter building=* and type:way, properties=metadata (open, no login)",
+      "service_version": "1.10.4",
+      "data_until": "2026-07-27T09:00Z",
+      "windows": [
+        {
+          "from": "2007-10-08T00:00:00Z",
+          "to": "2019-01-01T00:00:00Z",
+          "contributions": 13161,
+          "count_before": 13161,
+          "count_after": 13161
+        },
+        {
+          "from": "2019-01-01T00:00:00Z",
+          "to": "2020-01-01T00:00:00Z",
+          "contributions": 48,
+          "count_before": 48,
+          "count_after": 48
+        },
+        {
+          "from": "2020-01-01T00:00:00Z",
+          "to": "2021-01-01T00:00:00Z",
+          "contributions": 6879,
+          "count_before": 6879,
+          "count_after": 6879
+        },
+        {
+          "from": "2021-01-01T00:00:00Z",
+          "to": "2022-01-01T00:00:00Z",
+          "contributions": 5304,
+          "count_before": 5304,
+          "count_after": 5304
+        },
+        {
+          "from": "2022-01-01T00:00:00Z",
+          "to": "2023-01-01T00:00:00Z",
+          "contributions": 1782,
+          "count_before": 1782,
+          "count_after": 1782
+        },
+        {
+          "from": "2023-01-01T00:00:00Z",
+          "to": "2024-01-01T00:00:00Z",
+          "contributions": 19,
+          "count_before": 19,
+          "count_after": 19
+        },
+        {
+          "from": "2024-01-01T00:00:00Z",
+          "to": "2025-01-01T00:00:00Z",
+          "contributions": 342,
+          "count_before": 342,
+          "count_after": 342
+        },
+        {
+          "from": "2025-01-01T00:00:00Z",
+          "to": "2026-01-01T00:00:00Z",
+          "contributions": 134,
+          "count_before": 134,
+          "count_after": 134
+        },
+        {
+          "from": "2026-01-01T00:00:00Z",
+          "to": "2026-05-24T00:00:00Z",
+          "contributions": 196,
+          "count_before": 196,
+          "count_after": 196
+        },
+        {
+          "from": "2026-05-24T00:00:00Z",
+          "to": "2026-05-24T06:00:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-05-24T06:00:00Z",
+          "to": "2026-05-24T07:30:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-05-24T07:30:00Z",
+          "to": "2026-05-24T08:15:00Z",
+          "contributions": 12240,
+          "count_before": 12240,
+          "count_after": 12240
+        },
+        {
+          "from": "2026-05-24T08:15:00Z",
+          "to": "2026-05-24T09:00:00Z",
+          "contributions": 17645,
+          "count_before": 17645,
+          "count_after": 17645
+        },
+        {
+          "from": "2026-05-24T09:00:00Z",
+          "to": "2026-05-24T12:00:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-05-24T12:00:00Z",
+          "to": "2026-05-24T15:00:00Z",
+          "contributions": 89,
+          "count_before": 89,
+          "count_after": 89
+        },
+        {
+          "from": "2026-05-24T15:00:00Z",
+          "to": "2026-05-24T15:22:30Z",
+          "contributions": 10214,
+          "count_before": 10214,
+          "count_after": 10214
+        },
+        {
+          "from": "2026-05-24T15:22:30Z",
+          "to": "2026-05-24T15:45:00Z",
+          "contributions": 17373,
+          "count_before": 17373,
+          "count_after": 17373
+        },
+        {
+          "from": "2026-05-24T15:45:00Z",
+          "to": "2026-05-24T16:30:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-05-24T16:30:00Z",
+          "to": "2026-05-24T18:00:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-05-24T18:00:00Z",
+          "to": "2026-05-24T19:30:00Z",
+          "contributions": 16881,
+          "count_before": 16881,
+          "count_after": 16881
+        },
+        {
+          "from": "2026-05-24T19:30:00Z",
+          "to": "2026-05-24T21:00:00Z",
+          "contributions": 8381,
+          "count_before": 8381,
+          "count_after": 8381
+        },
+        {
+          "from": "2026-05-24T21:00:00Z",
+          "to": "2026-05-25T00:00:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-05-25T00:00:00Z",
+          "to": "2026-06-09T00:00:00Z",
+          "contributions": 1,
+          "count_before": 1,
+          "count_after": 1
+        },
+        {
+          "from": "2026-06-09T00:00:00Z",
+          "to": "2026-06-09T12:00:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-06-09T12:00:00Z",
+          "to": "2026-06-09T18:00:00Z",
+          "contributions": 0,
+          "count_before": 0,
+          "count_after": 0
+        },
+        {
+          "from": "2026-06-09T18:00:00Z",
+          "to": "2026-06-09T19:30:00Z",
+          "contributions": 7209,
+          "count_before": 7209,
+          "count_after": 7209
+        },
+        {
+          "from": "2026-06-09T19:30:00Z",
+          "to": "2026-06-09T21:00:00Z",
+          "contributions": 18181,
+          "count_before": 18181,
+          "count_after": 18181
+        },
+        {
+          "from": "2026-06-09T21:00:00Z",
+          "to": "2026-06-10T00:00:00Z",
+          "contributions": 18434,
+          "count_before": 18434,
+          "count_after": 18434
+        },
+        {
+          "from": "2026-06-10T00:00:00Z",
+          "to": "2026-06-11T00:00:00Z",
+          "contributions": 2670,
+          "count_before": 2670,
+          "count_after": 2670
+        },
+        {
+          "from": "2026-06-11T00:00:00Z",
+          "to": "2026-07-27T09:00:00Z",
+          "contributions": 22,
+          "count_before": 22,
+          "count_after": 22
+        }
+      ],
+      "count_of_the_whole_period": 157205,
+      "sum_of_windows": 157205,
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "what_was_asked_for": "OSM id, version, time, changeset number, creation or deletion flag and centroid of every contribution; no editor name",
+      "note": "a deletion has no position: the position of a building is that of its latest version before deletion"
+    },
+    "osm_api_spot_check": {
+      "service": "OpenStreetMap API 0.6, https://api.openstreetmap.org/api/0.6/way/<id>/history.json, 30 ids, one request every 1.2 s",
+      "answers_kept": "downloads/osm_api/",
+      "api_policy": "the OpenStreetMap API usage policy was not read; 30 read requests were made, with the generic client name"
+    },
+    "raw_files_sha256": {
+      "ohsome/contrib_20071008T000000Z_20190101T000000Z.json": "5e5fe3101d506d28c55c1063acfe804700cc75365b2e95fef23efc975b35387f",
+      "ohsome/contrib_20071008T000000Z_20190101T000000Z.request.json": "f8baef1f0846203df3c29e50304a88f04b6f1e3340f89c94d67580f52ae6b531",
+      "ohsome/contrib_20190101T000000Z_20200101T000000Z.json": "fde0d06fb745a02df3879f593bf6f2f3291c26599233cc7a430625fa0c7617af",
+      "ohsome/contrib_20190101T000000Z_20200101T000000Z.request.json": "0be14c58a4bd304bb2dd22216d952ecf7e0e6ea5e9c02dde3bb7af86b6d84dbf",
+      "ohsome/contrib_20200101T000000Z_20210101T000000Z.json": "f98904c51d4dbba4dce6b2a809ceccc917ccfd723195155fcd99e46b857f75bd",
+      "ohsome/contrib_20200101T000000Z_20210101T000000Z.request.json": "c647e908f35dc8c0980c92f2fde3c28b2867d9c0d2e4adc4a1087a57c61f071b",
+      "ohsome/contrib_20210101T000000Z_20220101T000000Z.json": "44bed8092d9fcf7395ae3295ba527152e032e05aba96f366e04e641431485878",
+      "ohsome/contrib_20210101T000000Z_20220101T000000Z.request.json": "1c638e28606d08aa4021258aedf4ca4e443cac033ad89cdec8d1e98e9a44ae0f",
+      "ohsome/contrib_20220101T000000Z_20230101T000000Z.json": "0643956d3e3d227d320a4d7e8dea800084f82057912601fd3b5244dd34e6021f",
+      "ohsome/contrib_20220101T000000Z_20230101T000000Z.request.json": "2e955328350c230f228da53dc5ec2e5e0360c2d4498dbf5e05ab784c439de068",
+      "ohsome/contrib_20230101T000000Z_20240101T000000Z.json": "2829a5df9bdac0ba120dfcebc98a8452c855585c0bb6348f118da29b668ac10a",
+      "ohsome/contrib_20230101T000000Z_20240101T000000Z.request.json": "995847967895db8d33cb4108c7706d1f3ef0c0545239397adee9b77dfeb3424e",
+      "ohsome/contrib_20240101T000000Z_20250101T000000Z.json": "eaa4f4ee452771e5f570fe1687b490806ddf6dd5df867a8382fe3812bbeb9bef",
+      "ohsome/contrib_20240101T000000Z_20250101T000000Z.request.json": "95594e2dd92655957a589e7996d3f0e4540946284afaf2dd8249cf39a0fdfea5",
+      "ohsome/contrib_20250101T000000Z_20260101T000000Z.json": "94d00fc2784c108db7bf80e4d054b98be23b1439202bcd2b74d3893f588f339f",
+      "ohsome/contrib_20250101T000000Z_20260101T000000Z.request.json": "e6255e9f40c567e410cb958cd5fccc404770a6be5dc01ea30e409f1d8c9c3256",
+      "ohsome/contrib_20260101T000000Z_20260524T000000Z.json": "c0172f8fa4eaf19554e97d114c4a117a916e48ac8fee6821afd37fa8487f580e",
+      "ohsome/contrib_20260101T000000Z_20260524T000000Z.request.json": "09d2b922c52566682c50dfa71dbf9a327c28c92c097cce614a886e3e1c56213a",
+      "ohsome/contrib_20260524T000000Z_20260524T060000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260524T000000Z_20260524T060000Z.request.json": "59e7325cc259cf77e2b49151d0a7d2d8d7115e3d5088c3e5ae53f42836421d8c",
+      "ohsome/contrib_20260524T060000Z_20260524T073000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260524T060000Z_20260524T073000Z.request.json": "9d332856bd409c488f292b523e34960a2d955f45d031abc8bd4be584b86fb346",
+      "ohsome/contrib_20260524T073000Z_20260524T081500Z.json": "91946cb22a22a9e26672611c0a2c36ca532358ff82254bcf0d92dfc6940057ca",
+      "ohsome/contrib_20260524T073000Z_20260524T081500Z.request.json": "3e8d88e56dbddaaf9459d51e9927932d18e78d18073b61fc3d3b1c2ae3c5ac89",
+      "ohsome/contrib_20260524T081500Z_20260524T090000Z.json": "0c679802c82aa026461a8b02a9e98284baa19c07f5c0740488304f8ec55036ff",
+      "ohsome/contrib_20260524T081500Z_20260524T090000Z.request.json": "61df7d83645096d9d03bb4b87a7783cb991744ef40e1a36abc73cd7f855721df",
+      "ohsome/contrib_20260524T090000Z_20260524T120000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260524T090000Z_20260524T120000Z.request.json": "7292d82a2d00cdac1f703fbdf3ff34c72292db322a352a8d89e2a2f8f5d44c38",
+      "ohsome/contrib_20260524T120000Z_20260524T150000Z.json": "e82d0e246020299f4d9cdf1ee1cfdc1a8181eacf7b36f355380ca74c1d463b6b",
+      "ohsome/contrib_20260524T120000Z_20260524T150000Z.request.json": "60d4232a462b4b80b7f18582c56073e675ab95246fb0559bf93cb42263d2a930",
+      "ohsome/contrib_20260524T150000Z_20260524T152230Z.json": "cf405d2763486c1e67a7eaaa2064b5b3eb388085e0ef355054d1cf127d236a9d",
+      "ohsome/contrib_20260524T150000Z_20260524T152230Z.request.json": "1a515c3610d767688e0432e60dd8c184f3b1b427c079ef20970819eac7eada8f",
+      "ohsome/contrib_20260524T152230Z_20260524T154500Z.json": "83dc0e279761fc197dd8f7d48bc256dffa2b784bbeece505a31d59bc9f83aee6",
+      "ohsome/contrib_20260524T152230Z_20260524T154500Z.request.json": "8110febff844e6329c677bc3fc8eadb49b3b248c10a4ba63d516a916f8819cfa",
+      "ohsome/contrib_20260524T154500Z_20260524T163000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260524T154500Z_20260524T163000Z.request.json": "f5a7065609ff4985c61849f9056bb794001989b651b32dae3fc2739c62f0513c",
+      "ohsome/contrib_20260524T163000Z_20260524T180000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260524T163000Z_20260524T180000Z.request.json": "c6dc45cf4fbb7863df7ce2876436b151aa426118393fd3b015cf3350831f127d",
+      "ohsome/contrib_20260524T180000Z_20260524T193000Z.json": "3b39d5e10f00e64a53f1c5db5c10562851f2ad7321cf3237ad2f6506122bb5ca",
+      "ohsome/contrib_20260524T180000Z_20260524T193000Z.request.json": "fad3d633ed6a4058045470a1626069681ea45b44ac6739459d2b91443a5bfb4d",
+      "ohsome/contrib_20260524T193000Z_20260524T210000Z.json": "83739786db17f49fd9a472576eaad6001eadd51f11de0725704095a671bb0908",
+      "ohsome/contrib_20260524T193000Z_20260524T210000Z.request.json": "0614e1aed1fbe60dcb38bd78335718c32952cee56c53df1ac9a218d8b596c99a",
+      "ohsome/contrib_20260524T210000Z_20260525T000000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260524T210000Z_20260525T000000Z.request.json": "64c861c0ad81da923fc07c0d0e78f6a16a06c0d4e6cddbee0c749668ce97b713",
+      "ohsome/contrib_20260525T000000Z_20260609T000000Z.json": "b4df5d41f34b149f51e2f7173f8556669ff102f6b1d3543bafb9f918dfeee8dd",
+      "ohsome/contrib_20260525T000000Z_20260609T000000Z.request.json": "29348df6c244d96f1f6ae177bf84211fbc9d1acc996e1c125ae14f40530f95e5",
+      "ohsome/contrib_20260609T000000Z_20260609T120000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260609T000000Z_20260609T120000Z.request.json": "0fd320359052bdcced04fe52e0fdd0b1bdb03ba962ef85451199daabdecd5e1a",
+      "ohsome/contrib_20260609T120000Z_20260609T180000Z.json": "18296b95daaeee03e3109ea1a3c5cc2d7f15383fe40509714967bae7a2ba3f05",
+      "ohsome/contrib_20260609T120000Z_20260609T180000Z.request.json": "ac9fcf8d691735bb02b1440e148602c6abb6a12690c6cf99a59b219933da33a0",
+      "ohsome/contrib_20260609T180000Z_20260609T193000Z.json": "1d1c7e9271273f8739e067f7e0f4f3503d22049ddbf8fb7dceabba4485ba1bae",
+      "ohsome/contrib_20260609T180000Z_20260609T193000Z.request.json": "4b9da1ca0a174c3c175c16aa221ae05863f0c2ec3bca5d6f972de66241971713",
+      "ohsome/contrib_20260609T193000Z_20260609T210000Z.json": "726a7e6e7b3e9881247fb6dc65f2f09ab79f0a4d5ccd6ca20d36191706b80390",
+      "ohsome/contrib_20260609T193000Z_20260609T210000Z.request.json": "1f96f38358c151a6616c864c41bfaa920dae867614d0cdac73e67903102b09a3",
+      "ohsome/contrib_20260609T210000Z_20260610T000000Z.json": "dc3bd0ac0cb25708072fde92a7dedc3448f9e8a2ba094047fc3f56e448e628de",
+      "ohsome/contrib_20260609T210000Z_20260610T000000Z.request.json": "1503faf1274866fd095f2f23055d0a5d9c4246b643c658c2d962c183f620379e",
+      "ohsome/contrib_20260610T000000Z_20260611T000000Z.json": "69bec2a884cbcb8eaa4e0ef45634037d7c2e1d0c917bb4b9e3d0183e7fa1217b",
+      "ohsome/contrib_20260610T000000Z_20260611T000000Z.request.json": "e14b6383e3f022c5bbb89f4e6d0a9e9c259527fefc9b1167e44b8186e152b8ff",
+      "ohsome/contrib_20260611T000000Z_20260727T090000Z.json": "c24db380da5f4b59a3f7ca05bcd266b08db9a31f427b3c5fd8a1e67dccfadffc",
+      "ohsome/contrib_20260611T000000Z_20260727T090000Z.request.json": "cacad947cbba54791ae7b76ca513d0b86020ab6e7d24cfaf0fa663e4566c5522",
+      "ohsome/fetch_log.json": "edb74ff6033993ad7323995ea747c88ac5d668749c98d6ed4cb2a0b1e32a2c23",
+      "osm_api/way_1003523530_history.json": "2000ec5afacaf6db2ebf2c47ce12cc02e7ed48bb7e67505007dfdef4b77b2148",
+      "osm_api/way_1047229568_history.json": "4cc8249e4d9b3de331177cf0c3847fcb1963d34c65c93dd8c64d015acafbc96a",
+      "osm_api/way_1104467717_history.json": "2c25f1f008ab4d33ae4a4dee641354dd46fb93ef6b84d6728e15fdc5bc8feb06",
+      "osm_api/way_1491324860_history.json": "35e6b0df98b1cfd7425bd81b690eb15f29744a6db8f9c7db362dc19c3f9fae24",
+      "osm_api/way_1520494512_history.json": "cc96459e1776a57309ac4c287afda5065c667daaa5de8b80d89de1cc9fbc5565",
+      "osm_api/way_1520500364_history.json": "606b0bdee7dd23be768659ccb976eae7c7704527af3cc45ba5baf1cb03c6500b",
+      "osm_api/way_1520501085_history.json": "be01fa1e7e05181af16722d8e6f8bf67fe6d17e360404b304fed766827d371d2",
+      "osm_api/way_1520504724_history.json": "dbb50ef5cacf396a7f2cc9ea13133842738eaa28f574fada4cd43da6254e0ce3",
+      "osm_api/way_1520509695_history.json": "c1ebc682773dabffd357eff29985dc2df418bd17e719dd478984e29bb23a320e",
+      "osm_api/way_1520512277_history.json": "6a5a587e3c1135ec67473c5e5e209a21f3240cf6f236a1a7c60238721eb51cab",
+      "osm_api/way_1520515801_history.json": "fba1d9805acec98e415240f990648034f4b260a4ef24d63f291ca35ef99759bf",
+      "osm_api/way_1520726419_history.json": "78167ec8179bef415057614e0a7965789769ed78947cf13ed5328f5f871c6233",
+      "osm_api/way_1520739349_history.json": "144c97952c114794c0286d71707ade64639dffa9ee8b642f75e5c757cac2000a",
+      "osm_api/way_1520743633_history.json": "08173f384f019f830752bdcaffbf59bcf233e8763941ee600c8d3faa8ab9ffc6",
+      "osm_api/way_1520752608_history.json": "2389e3e81cc2ce26fef7bed4d3b3242e242d17ac3efc71ecb27c62f6d2ab6607",
+      "osm_api/way_1520752611_history.json": "2e84b1eb57a3cd9a6ab10832930a07b642bfd22b6ea71f67d5a427cafe180d12",
+      "osm_api/way_1520939876_history.json": "01a3618a732e7b5ad89cb6bdb511ee9535c3678c2f9ecbcf87ab2f5c5216a96d",
+      "osm_api/way_1520940168_history.json": "512cebd170e405526f147b532da7f8b94265aa6fed3b6fcd3a65288c8396a58a",
+      "osm_api/way_1520942360_history.json": "8460bbb3579a226ac8067288451cb6d80a8f401185a949881b5e6cd734e99a34",
+      "osm_api/way_1520950411_history.json": "bf2dde1fcf9b4c9fb30e1332056f9cc6590f9e5c06451b87f93cf7183c9c8a26",
+      "osm_api/way_1520954001_history.json": "e20930b47098f1613bf3754320add5ea028a312d14374c2854b28152568d2947",
+      "osm_api/way_1520966370_history.json": "75c519862b8a841781349fd155f0867c42bf7986013d92be48ec8f3461f8f125",
+      "osm_api/way_1520977410_history.json": "40473baa7d46e7b7b5800907064f6c03fcd91d305817e9c6e1d325dd88e6a52c",
+      "osm_api/way_1520980583_history.json": "57d8f98d0ad7787a8264d5dda7c0d22ef426c1d54ba5de8945f1cdc4c37f3daa",
+      "osm_api/way_836098898_history.json": "7a91d57369cc4d4126b55ff27bd521dce073446c3aab3bb810ddbd6935d23a1a",
+      "osm_api/way_844948111_history.json": "aecb78911ccb18cebcc76133a7b345b2e6e7fe1dfcf7c7d97edc8af1bc33cef9",
+      "osm_api/way_844948118_history.json": "0f994e8f7bde9992cc0e37b4da7b6fabd00d7471528a8b9a3c82263cbc101450",
+      "osm_api/way_881909841_history.json": "cfa6bf7abe0c9211832ccba2c80913310b1879c2f409d851d12aee7ad55e4234",
+      "osm_api/way_965056810_history.json": "602f31a4e30c376c0a302b558e46e9f9b0144e2925df42a254b0382443f44c77",
+      "osm_api/way_996244925_history.json": "6e6724e3d8d83a35b062c5b928554fa3abd41046b5524969cb9a4a9bb5c39c65"
+    },
+    "licence_and_credit": "OpenStreetMap copyright page (https://www.openstreetmap.org/copyright) read 2026-11-18: open data under the ODbL; credit OpenStreetMap and its contributors and make clear the data are under the ODbL; a work that alters or builds upon the data may be distributed only under the same licence. The image carries \"(c) OpenStreetMap contributors\" and the ODbL statement with the address. Whether the image counts as a produced work under the ODbL was not examined."
+  },
+  "results": {
+    "contributions": 157205,
+    "by_type": {
+      "creation": 103148,
+      "deletion": 52529,
+      "change": 1528
+    },
+    "building_ids": 102991,
+    "classes": {
+      "earlier_gone": 5786,
+      "earlier_present": 14470,
+      "added_deleted": 46542,
+      "added_kept": 36192,
+      "other": 1
+    },
+    "buildings_present_at": {
+      "2026-05-01T00:00:00": 14468,
+      "2026-05-23T23:59:59": 14470,
+      "2026-05-24T00:00:00": 14470,
+      "2026-05-25T00:00:00": 97115,
+      "2026-06-01T00:00:00": 97115,
+      "2026-06-09T00:00:00": 97115,
+      "2026-06-10T00:00:00": 53291,
+      "2026-06-11T00:00:00": 50621,
+      "2026-07-01T00:00:00": 50618,
+      "2026-07-27T09:00:00": 50619
+    },
+    "creations_on_24_May": {
+      "first": "2026-05-24T07:58:44Z",
+      "last": "2026-05-24T20:03:52Z",
+      "by_hour_utc": {
+        "2026-05-24T07": 1654,
+        "2026-05-24T08": 28231,
+        "2026-05-24T15": 27587,
+        "2026-05-24T19": 16881,
+        "2026-05-24T20": 8381
+      }
+    },
+    "deletions_from_24_May": {
+      "first": "2026-05-24T14:59:24Z",
+      "last": "2026-06-14T16:54:40Z",
+      "by_hour_utc": {
+        "2026-05-24T14": 89,
+        "2026-06-09T19": 12604,
+        "2026-06-09T20": 12786,
+        "2026-06-09T21": 2207,
+        "2026-06-09T22": 10725,
+        "2026-06-09T23": 5502,
+        "2026-06-10T00": 2670,
+        "2026-06-14T16": 3
+      }
+    },
+    "earlier_buildings_deleted_after_24_May": 44,
+    "ids_restored_after_a_deletion_historical": 157,
+    "creation_changesets_of_the_added": {
+      "count": 16,
+      "largest": [
+        {
+          "changeset": 183096585,
+          "created": 10000,
+          "deleted": 26,
+          "first": "2026-05-24T08:35:17Z",
+          "last": "2026-05-24T08:35:46Z"
+        },
+        {
+          "changeset": 183113753,
+          "created": 10000,
+          "deleted": 10000,
+          "first": "2026-05-24T15:31:20Z",
+          "last": "2026-05-24T15:31:42Z"
+        },
+        {
+          "changeset": 183123855,
+          "created": 10000,
+          "deleted": 10000,
+          "first": "2026-05-24T19:24:22Z",
+          "last": "2026-05-24T19:24:45Z"
+        },
+        {
+          "changeset": 183113774,
+          "created": 6968,
+          "deleted": 6968,
+          "first": "2026-05-24T15:31:46Z",
+          "last": "2026-05-24T15:32:02Z"
+        },
+        {
+          "changeset": 183095349,
+          "created": 6690,
+          "deleted": 6690,
+          "first": "2026-05-24T08:00:13Z",
+          "last": "2026-05-24T08:03:52Z"
+        },
+        {
+          "changeset": 183112403,
+          "created": 5209,
+          "deleted": 0,
+          "first": "2026-05-24T15:02:21Z",
+          "last": "2026-05-24T15:02:34Z"
+        },
+        {
+          "changeset": 183112422,
+          "created": 5005,
+          "deleted": 0,
+          "first": "2026-05-24T15:02:39Z",
+          "last": "2026-05-24T15:02:56Z"
+        },
+        {
+          "changeset": 183125417,
+          "created": 4511,
+          "deleted": 0,
+          "first": "2026-05-24T20:03:08Z",
+          "last": "2026-05-24T20:03:29Z"
+        },
+        {
+          "changeset": 183096609,
+          "created": 4441,
+          "deleted": 10,
+          "first": "2026-05-24T08:35:51Z",
+          "last": "2026-05-24T08:36:04Z"
+        },
+        {
+          "changeset": 183123871,
+          "created": 3945,
+          "deleted": 3945,
+          "first": "2026-05-24T19:24:50Z",
+          "last": "2026-05-24T19:24:57Z"
+        },
+        {
+          "changeset": 183095474,
+          "created": 3896,
+          "deleted": 3896,
+          "first": "2026-05-24T08:04:50Z",
+          "last": "2026-05-24T08:06:47Z"
+        },
+        {
+          "changeset": 183125427,
+          "created": 3870,
+          "deleted": 0,
+          "first": "2026-05-24T20:03:34Z",
+          "last": "2026-05-24T20:03:52Z"
+        }
+      ]
+    },
+    "deletion_changesets": {
+      "count": 408,
+      "buildings_per_changeset_median": 115.0,
+      "largest": [
+        [
+          183891185,
+          148
+        ],
+        [
+          183894439,
+          144
+        ],
+        [
+          183891411,
+          144
+        ]
+      ],
+      "smallest": 3
+    },
+    "overlap_within_5m": {
+      "added_deleted": {
+        "n": 46542,
+        "within_5m_of_an_earlier_building_centre": 6,
+        "within_5m_of_another_building_added_on_24_May": 311,
+        "within_5m_of_an_added_and_kept_building_centre": 0
+      },
+      "added_kept": {
+        "n": 36192,
+        "within_5m_of_an_earlier_building_centre": 21,
+        "within_5m_of_another_building_added_on_24_May": 159
+      }
+    },
+    "not_drawn_outside_the_frame": 146,
+    "other_class_creations": [
+      {
+        "osm_id": 1544987456,
+        "created": "2026-07-27T04:27:45Z",
+        "deleted": ""
+      }
+    ],
+    "km_per_inch": 1.6203703703703702,
+    "projection": "+proj=laea +lat_0=9.56 +lon_0=44.06 +datum=WGS84 +units=m"
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T10:33:55Z",
+    "1_snapshots": {
+      "done": true,
+      "dates": {
+        "2026-05-01T00:00:00": {
+          "replay": 14468,
+          "ohsome": 14468
+        },
+        "2026-05-23T23:59:59": {
+          "replay": 14470,
+          "ohsome": 14470
+        },
+        "2026-05-24T00:00:00": {
+          "replay": 14470,
+          "ohsome": 14470
+        },
+        "2026-05-25T00:00:00": {
+          "replay": 97115,
+          "ohsome": 97115
+        },
+        "2026-06-01T00:00:00": {
+          "replay": 97115,
+          "ohsome": 97115
+        },
+        "2026-06-09T00:00:00": {
+          "replay": 97115,
+          "ohsome": 97115
+        },
+        "2026-06-10T00:00:00": {
+          "replay": 53291,
+          "ohsome": 53291
+        },
+        "2026-06-11T00:00:00": {
+          "replay": 50621,
+          "ohsome": 50621
+        },
+        "2026-07-01T00:00:00": {
+          "replay": 50618,
+          "ohsome": 50618
+        },
+        "2026-07-27T09:00:00": {
+          "replay": 50619,
+          "ohsome": 50619
+        }
+      },
+      "equal": true
+    },
+    "2_database_history": {
+      "done": true,
+      "ids_asked": 30,
+      "answered": 30,
+      "seed": 21,
+      "by_class": {
+        "added_deleted": 10,
+        "added_kept": 10,
+        "earlier_present": 10
+      },
+      "not_answered": [],
+      "differences": [],
+      "equal": true
+    },
+    "3_contribution_counts": {
+      "done": true,
+      "2026-05-24": {
+        "ohsome": 82823,
+        "replay_creations_plus_deletions": 82823
+      },
+      "2026-06-09_to_06-10": {
+        "ohsome": 46494,
+        "replay_deletions": 46494
+      },
+      "equal": true
+    },
+    "4_overlap_within_5m_of_an_earlier_building": {
+      "done": true,
+      "added_deleted": {
+        "brute_force": 6,
+        "spatial_hash": 6
+      },
+      "added_kept": {
+        "brute_force": 21,
+        "spatial_hash": 21
+      },
+      "equal": true
+    },
+    "5_sums": {
+      "earlier_present_on_23_May": 14470,
+      "added_kept": 36192,
+      "earlier_deleted_after_24_May": 44,
+      "created_after_24_May_and_present": 1,
+      "present_at_the_end": 50619,
+      "equal": true
+    },
+    "checks_done": 5,
+    "checks_not_done": [],
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_buildings.py, prepare_data.py and make_map.py",
+  "checks": [
+    "the windows add up to the service's count of the whole period (157,205 contributions); each window's rows equal its count before and after the download (asserted in fetch_buildings.py and prepare_data.py)",
+    "no contribution is repeated; every id begins with a creation; every non-deletion has a position (asserted in prepare_data.py)",
+    "the building layer rebuilt from the edits equals ohsome's own count of buildings (a different question, which does not use the contributions) at ten dates, exactly: 2026-05-01 14,468, 2026-05-23 14,470, 2026-05-24 14,470, 2026-05-25 97,115, 2026-06-01 97,115, 2026-06-09 97,115, 2026-06-10 53,291, 2026-06-11 50,621, 2026-07-01 50,618, 2026-07-27 50,619",
+    "30 building ids drawn at random (seed 21; {'added_deleted': 10, 'added_kept': 10, 'earlier_present': 10}) were asked for again from the OpenStreetMap API's own history: creation time and changeset, deletion time and changeset, visibility and number of versions all equal the table's",
+    "the service's count of contributions on 24 May (82,823) equals the replay's creations plus deletions on that day, and its count for 9 to 10 June (46,494) equals the replay's deletions",
+    "the count of added buildings whose centre lies within 5 m of an earlier building's centre, done by brute force over every pair, equals the spatial-hash count (deleted: 6, kept: 21); earlier present + added and kept + created later - earlier deleted = buildings present at the end",
+    "make_map.py asserts that the titles fit the page and that no legend text overlaps another",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at, the 600 dpi PNG at full size in two crops (the middle of the city; the timeline, legend and sources), and the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "the data say what was added and deleted and when; they do not say who or why, and nothing in this package examines the cause (an import, an automated upload, duplicates, a clean-up are all possible readings and none is claimed)",
+    "a building is an OpenStreetMap way tagged building=*; its id is its identity: a building deleted and re-uploaded with a new id counts as one deleted and one added",
+    "the squares are the centres of the buildings, drawn about 19 m wide whatever the building's size; 146 buildings outside the frame are not drawn; the box 43.95 to 44.17 E, 9.45 to 9.66 N is a box, not the city's boundary",
+    "the deleted and the kept additions do not lie on top of each other or on the earlier buildings: only a handful of centres lie within 5 m of another (a plain measure of overlap, not a test for duplicates)",
+    "the history ends on 2026-07-27 09:00 UTC, the end of the service's data; later changes are not in the picture",
+    "157 building ids from 2013 to 2020 were deleted and later restored; their first creation sets their class, which is 'earlier' for all of them; they do not touch May to July 2026",
+    "a local equal-area projection centred on Hargeisa (distances true at the centre, error below 0.01 per cent across the box); 5 km bar is true at the centre"
+  ],
+  "not_checked": [
+    "why the buildings were added and deleted",
+    "whether the deleted or the kept buildings match real buildings on the ground",
+    "the OpenStreetMap API usage policy beyond the volume (30 requests)",
+    "whether the image is a produced work under the ODbL",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdaltransform": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_buildings.py": "5acbea235b9d5f25f59d35f09cd5e03bd070c504d158cad04dd36e7d50e6cc07",
+    "prepare_data.py": "0dbf91a0417eda61d463465f326a26dc357b352b5b02dbfbe2a221228e89e86d",
+    "validate_buildings.py": "2d41733c42d2af4ce8b59e8aee652afceef59b18adbeb19b2dda55b73fdd14a4",
+    "make_map.py": "f9b33bb715f201b876aff96b80e36d10faa859b2c076825b97e50092813b30de",
+    "package_outputs.py": "95ec78e2b02a54c04f6eca91f790fbde4b9e3a7cce320957605647599cfa5d39",
+    "write_metadata.py": "7cc2a6a68271b65e75d4f7b3e4aa5d7b590d4711818811a5739cc56c0d384ea1"
+  },
+  "data_files": {
+    "buildings.csv": {
+      "sha256": "b81e60865beda0748cdab3170789768bd4a8f57c09bdb2279cd07055051cab22",
+      "bytes": 11280862
+    },
+    "buildings_log.json": {
+      "sha256": "f25d8d70eee6ef480aa8d19576a5b9a8a7a15910a53a570769293421056ac42f",
+      "bytes": 4134
+    },
+    "daily_counts.csv": {
+      "sha256": "89acf3f5260eeefc76ddd6ef9ff3bf050f498bd6834e7ccfa7f78ce82cac565c",
+      "bytes": 1917
+    },
+    "timeline.csv": {
+      "sha256": "3a92a8bcf64d6dfbb06253a0c8a50c5764f2e8987dff988987b163e00b1513b8",
+      "bytes": 1944
+    },
+    "validation_log.json": {
+      "sha256": "382d4309fbc4f28684d759b74fd7cb9d8189aa5666ff5f51dd0b9cac25eecc61",
+      "bytes": 1829
+    }
+  },
+  "post_text": {
+    "Post_Day21_Buildings_LinkedIn.txt": "9869dcd64d258f1bf358700858d984cca222b47a0ba62f69b1f92dbca81ed41e"
+  },
+  "outputs": {
+    "Hargeisa_Building_Changesets.csv": {
+      "sha256": "310d496d3abdd046836f3b37518f17f635c16e4e575029b1f6b768d4a5c6bd98",
+      "bytes": 1168
+    },
+    "Hargeisa_Building_Surge_Day21_OpenStreetMap_v1.png": {
+      "sha256": "d5587e97365bdef73e829c0eb80bf96d79ac6f0851819f590c54fe49376ea171",
+      "bytes": 879716
+    },
+    "Hargeisa_Building_Surge_Day21_OpenStreetMap_v1_600dpi.png": {
+      "sha256": "c3ae56b36eece6b5185b945604ccf6581f61ce24db2d54af34e923459f214336",
+      "bytes": 1653894
+    },
+    "Hargeisa_Building_Surge_Day21_OpenStreetMap_v1_facebook.jpg": {
+      "sha256": "475a49b9a30fb32b76e42aa50971d0aa53da31eb92f82091a147168fc3e762c4",
+      "bytes": 938233
+    },
+    "Hargeisa_Building_Surge_Key_numbers.json": {
+      "sha256": "32830a7d90649d7048002a4b9b7324a37dfe203095c33438ee5d491ace9eb47d",
+      "bytes": 614
+    }
+  },
+  "posting_copies": {
+    "hargeisa_building_surge_linkedin maps/Hargeisa_Building_Surge_Day21_OpenStreetMap_v1_600dpi.png": {
+      "sha256": "c3ae56b36eece6b5185b945604ccf6581f61ce24db2d54af34e923459f214336",
+      "bytes": 1653894
+    },
+    "hargeisa_building_surge_linkedin maps/Post_Day21_Buildings_LinkedIn.txt": {
+      "sha256": "9869dcd64d258f1bf358700858d984cca222b47a0ba62f69b1f92dbca81ed41e",
+      "bytes": 1159
+    },
+    "hargeisa_building_surge_facebook maps/Hargeisa_Building_Surge_Day21_OpenStreetMap_v1_facebook.jpg": {
+      "sha256": "475a49b9a30fb32b76e42aa50971d0aa53da31eb92f82091a147168fc3e762c4",
+      "bytes": 938233
+    }
+  }
+}

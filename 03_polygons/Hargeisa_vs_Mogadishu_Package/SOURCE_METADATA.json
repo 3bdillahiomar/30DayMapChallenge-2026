@@ -1,0 +1,339 @@
+{
+  "built_on": "2026-11-05",
+  "challenge": "#30DayMapChallenge 2026, Day 3: Polygons (comparison map; the single-city maps are in ../Hargeisa_Buildings_Package and ../Mogadishu_Buildings_Package)",
+  "title": "Hargeisa vs Mogadishu: building footprints at one scale",
+  "versions": {
+    "v1": "make_map.py: footprint counts, four statistics under each densest square, per-class shares in the legend. Writes the stats CSV and the key-numbers JSON.",
+    "v2": "make_map_v2.py: v1 with every data number taken off the page (no counts, percentages, areas or medians; no building count on the insets; the caveat about footprints beyond the Hargeisa panel says \"a few hundred\" and no longer gives the count). Scale labels (5 km, 200 m, 1 km x 1 km), size-class thresholds and the projection name stay. The city name now sits just above its square. Frame, scale, colours, insets and data are unchanged. v2 does not rewrite the CSV or JSON: the key numbers below are v1's and still describe the data in both versions. v1 files are untouched.",
+    "v3": "make_map_v3.py: v2 on an Esri World Imagery basemap (toned down) under both map panels and both densest-square insets, in the look of the Hargeisa Day 3 v4 map; courtyards in the insets are true holes; the notes carry the Esri credit and the imagery dates under each city's footprints. Frame, scale, colours, squares and data are unchanged; make_map_v3.py asserts that its panels equal those recorded by v1. v1 and v2 files are untouched."
+  },
+  "design": {
+    "scale": "1 inch of page = 4,000 m for both cities, so the 5 km bars are the same length; each map panel is 8.12 x 5.10 in (32,480 x 20,400 m) on a 12 x 14 in page (3600 x 4200 px at 300 dpi)",
+    "basemap": "v1 and v2: none (flat charcoal page colour), so the panels carry no imagery of different dates; v3: Esri World Imagery under both panels and both insets (see basemap_source)",
+    "right_column": "per city: name, footprint count, the densest 1 km x 1 km square drawn at one scale for both (1 km = 3.08 in), and four numbers",
+    "colours": "Day 3 v4 neutral charcoal template; the same six size-class colours as both single-city maps",
+    "statistics_basis": "ALL footprints supplied for each city (190,035 and 536,960), not only those inside a panel; the Hargeisa package reports its in-view 189,703 and therefore shows 49.9 m2 median and 50.1% under 50 m2 where this map shows 49.8 m2 and 50.2%"
+  },
+  "sources": {
+    "buildings": "Google Open Buildings footprints, EPSG:32638, from the two Day 3 packages; checksums and provenance in their SOURCE_METADATA.json",
+    "data_checksums_verified_against_the_sibling_packages": {
+      "hargeisa_buildings.geojson.gz": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+      "mogadishu_buildings.geojson.gz": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355",
+      "hargeisa_airport.geojson": "8ffe8a49bf8ee1d9ce90d3166fe883b14065b9d5aa6c444a6bafe8492bfb59f8",
+      "mogadishu_airport.geojson": "553d0194d12b5fa46cd1ea40d0ba2c569173d41936347a5c52188c8363c7d7a3"
+    },
+    "airports": "SWALIM (FAO Somalia Water and Land Information Management); the licence is not stated in the supplied files, and SWALIM says the layer must not be used for aviation navigation or safety-critical decisions; the map is cartographic only",
+    "footprint_licence": "not stated in the supplied files; Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check before republishing",
+    "footprint_dates": "not in the files; the two cities may have been detected from imagery of different dates"
+  },
+  "basemap_source": {
+    "used_in": "v3 only",
+    "publisher": "Esri World Imagery (Vantor imagery; Earthstar Geographics TerraColor at small scales)",
+    "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "attribution_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+    "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+    "retrieved_utc_of_the_panel_tiles": "2026-11-05T10:56:11+00:00",
+    "how": "fetch_esri_imagery.py calls the MapServer export operation in EPSG:32638; data/esri_imagery_log.json holds every request URL, bounding box, size and checksum",
+    "files": "data/esri_world_imagery_{hargeisa,mogadishu}_r{0-2}c{0-3}.jpg (24 tiles of 1200 x 1005 px at about 6.77 m per pixel; each panel is a 4800 x 3015 px mosaic) and data/esri_world_imagery_inset_{hargeisa,mogadishu}.jpg (1600 x 1600 px, 0.625 m per pixel, 1 km squares). The two insets were NOT fetched again: they are copies of the images in the single-city packages, checked against those packages' logs (checksums and bounding boxes).",
+    "total_size_mb": 14.5,
+    "tone": "main panels: 85% desaturated, 34% imagery strength; insets: 80% and 55%, footprints 85% opaque (as Hargeisa v4)",
+    "georeferencing": "none in the JPEGs; their EPSG:32638 bounding boxes are in the log",
+    "licence_note": "Esri terms apply to the imagery. Whether the saved JPEGs may be redistributed was not checked; the package bundles them only so the map can be reproduced exactly.",
+    "imagery_vintage": {
+      "method": "imagery_dates.py: Esri metadata layers 13 (4.8 m) and 14 (9.6 m Resolution Metadata, the layers for the panels' scale; they list the same polygons in both cities) queried with geometry over each panel; drawn footprints counted by centre inside each polygon",
+      "summary": {
+        "Hargeisa": {
+          "layer": 14,
+          "polygons": 33,
+          "polygons_with_footprints": 6,
+          "footprints_drawn": 189692,
+          "footprints_under_no_polygon": 0,
+          "footprints_under_a_polygon_of_year": {
+            "2021": 0,
+            "2022": 1933,
+            "2023": 186676,
+            "2024": 1083
+          },
+          "first_source_date_under_footprints": 20220212,
+          "last_source_date_under_footprints": 20240419,
+          "first_year": "2022",
+          "last_year": "2024",
+          "layers_13_and_14_list_the_same_polygons": true
+        },
+        "Mogadishu": {
+          "layer": 14,
+          "polygons": 39,
+          "polygons_with_footprints": 12,
+          "footprints_drawn": 536960,
+          "footprints_under_no_polygon": 0,
+          "footprints_under_a_polygon_of_year": {
+            "2010": 0,
+            "2023": 2928,
+            "2024": 532902,
+            "2025": 0,
+            "2026": 1192
+          },
+          "first_source_date_under_footprints": 20230324,
+          "last_source_date_under_footprints": 20260110,
+          "first_year": "2023",
+          "last_year": "2026",
+          "layers_13_and_14_list_the_same_polygons": true
+        }
+      },
+      "polygons_csv": "data/esri_imagery_dates_under_footprints.csv",
+      "note": "source-footprint metadata, not a statement of which source Esri draws where polygons overlap; the footprint files have no date of their own",
+      "insets_in_the_source_logs": "Hargeisa square: 1 September 2023 (per the Hargeisa package); Mogadishu square: 15 January and 6 February 2024"
+    },
+    "why_the_hargeisa_range_differs_from_the_Hargeisa_v4_map": "that map printed 2021-2024 from the 60 cm metadata layer (10) over its map window; this one measures the dates under the footprints with layers 13 and 14 and gets 2022-2024"
+  },
+  "key_numbers": {
+    "dpi": 300,
+    "png": "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1.png",
+    "scale_m_per_inch": 4000.0,
+    "panel_m": [
+      32479.999999999996,
+      20400.0
+    ],
+    "cities": {
+      "Hargeisa": {
+        "footprints": 190035,
+        "drawn_in_panel": 189692,
+        "not_drawn": 343,
+        "footprint_km2": 16.217,
+        "median_footprint_m2": 49.8,
+        "share_under_50_m2_pct": 50.2,
+        "share_500_m2_and_over_pct": 0.69,
+        "share_of_footprint_area_in_500_and_over_pct": 6.6,
+        "class_counts": [
+          57329,
+          38007,
+          38267,
+          36962,
+          18152,
+          1318
+        ],
+        "panel_centre_e_n_m": [
+          396000.0,
+          1055750.0
+        ],
+        "panel_xlim_m": [
+          379760.0,
+          412240.0
+        ],
+        "panel_ylim_m": [
+          1045550.0,
+          1065950.0
+        ],
+        "densest_square": {
+          "origin_e_m": 397250.0,
+          "origin_n_m": 1057500.0,
+          "footprints": 4942,
+          "polygons_drawn": 5049
+        },
+        "airport": "Egal International",
+        "computed_over_source_area_ratio_median": 0.9954
+      },
+      "Mogadishu": {
+        "footprints": 536960,
+        "drawn_in_panel": 536960,
+        "not_drawn": 0,
+        "footprint_km2": 39.561,
+        "median_footprint_m2": 40.9,
+        "share_under_50_m2_pct": 54.0,
+        "share_500_m2_and_over_pct": 0.39,
+        "share_of_footprint_area_in_500_and_over_pct": 4.4,
+        "class_counts": [
+          204712,
+          85010,
+          103226,
+          108317,
+          33600,
+          2095
+        ],
+        "panel_centre_e_n_m": [
+          539200.0,
+          227850.0
+        ],
+        "panel_xlim_m": [
+          522960.0,
+          555440.0
+        ],
+        "panel_ylim_m": [
+          217650.0,
+          238050.0
+        ],
+        "densest_square": {
+          "origin_e_m": 531500.0,
+          "origin_n_m": 225750.0,
+          "footprints": 9008,
+          "polygons_drawn": 9124
+        },
+        "airport": "Aden Adde International",
+        "computed_over_source_area_ratio_median": 0.9948
+      }
+    },
+    "ratios_mogadishu_over_hargeisa": {
+      "footprints": 2.83,
+      "footprint_km2": 2.44,
+      "densest_square": 1.82
+    }
+  },
+  "data_checks": {
+    "run_by_script": [
+      "feature counts equal 190,035 and 536,960",
+      "GeoJSON CRS is EPSG:32638 for both",
+      "all rings closed",
+      "every footprint has positive area from its geometry",
+      "no null area",
+      "median of geometry area / source area_in_meters is within 0.98-1.02 for both",
+      "total footprint area equals the area in each city's own package (16.217 and 39.561 km2)",
+      "the densest square of each city equals the one on its Day 3 map (4,942 at 397,250 E / 1,057,500 N; 9,008 at 531,500 E / 225,750 N)",
+      "footprints inside each panel: Hargeisa 189,692, Mogadishu 536,960",
+      "each densest square and airport lie inside their panel"
+    ],
+    "scale_distortion": "both cities are in UTM zone 38N; the UTM scale factor differs between them by about 0.01% (Hargeisa is about 0.9 degrees from the central meridian, Mogadishu about 0.3), so the common scale is exact for this purpose",
+    "not_checked": [
+      "overlaps and duplicates between footprints (see the Mogadishu package for its counts)",
+      "the footprints' own dates",
+      "whether the two cities' detections are equally complete"
+    ]
+  },
+  "environment": {
+    "python": "3.14.6",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "font": "DejaVu Sans",
+    "machine": "macOS (Darwin 25.5.0)"
+  },
+  "reproducibility": "make_map.py, make_map_v2.py and make_map_v3.py were each run twice in a row and gave a byte-identical 300 dpi PNG (same sha256 both times)",
+  "scripts": {
+    "common.py": "1f30c131385a7ebfe9d14af66ad31e8361197bde0a9793f3667cfdea1b7aec0d",
+    "fetch_esri_imagery.py": "d2b1af1dfad84fb4023816957b58ada287adde993112672413e2df0ec887e974",
+    "imagery_dates.py": "8b3b579d050793f14932332d3f45be77dc12df865aa0f97b6d86d4752fd2293a",
+    "make_map.py": "dc318a9b797d167360398e048be135fd2967aa0e308936c61d8ac31609bfeb90",
+    "make_map_v2.py": "4775fc86e21e112cdb343680070ea36cd173345d528f1992e1b78bb63c982119",
+    "make_map_v3.py": "791e5255b5f861c91410fff493671867e1bac7e8293380f1bc9167039d79a60d",
+    "package_outputs.py": "f40a82eec24c149e97a65c20242d1f3797cc853bdffdb6addaee28cc6ea3d310",
+    "write_metadata.py": "31024b83b143a35d3f0c3376d83253c1a367f77ac2b8dc44d900005f5aa7b578"
+  },
+  "data_files": {
+    "esri_imagery_dates_summary.json": "9fc2a6ec8ab06cafde332986a9801f22a5c442de9c2a1c44a284aa6a54b59f88",
+    "esri_imagery_dates_under_footprints.csv": "c21a4527297f35b3268daa4c138ad1928fbeddd9bc11940b39df084f12c5ae73",
+    "esri_imagery_log.json": "ade645bcf3ebc180dd40eb94a58b15923910764e05eee403971c347c3a5b9de2",
+    "esri_world_imagery_hargeisa_r0c0.jpg": "437ab3ab0406845afdc7b66967ed6b748f8bcfbbfa1d2a2cb3d83000a93257c5",
+    "esri_world_imagery_hargeisa_r0c1.jpg": "ae27ed0141f3c962c159ff7dc1134da783ba60cd5291e45d0f89f9c6993ffe92",
+    "esri_world_imagery_hargeisa_r0c2.jpg": "3ccb37c36076e5ae143020884c8d91d797bb7f54de6981e8a2474b73acb78c37",
+    "esri_world_imagery_hargeisa_r0c3.jpg": "a896272797507a20601a5bf54ceb059d05afb99ddc8aa087033214f931af9b5e",
+    "esri_world_imagery_hargeisa_r1c0.jpg": "001ea8d15feb3134888d92c49dbccf2470f9acf74609e53e37dd43c27035792d",
+    "esri_world_imagery_hargeisa_r1c1.jpg": "ab8655b08b9d16758fe3e78a0ef079c220e88c1eae52de8801dbbe90ec4c1979",
+    "esri_world_imagery_hargeisa_r1c2.jpg": "b2a40e5000ceefc0ad96a077fb1e6810b72618ec3b17379dfbfda47d62b16870",
+    "esri_world_imagery_hargeisa_r1c3.jpg": "357afaeaf9e148b876e2330367d79ac996d0bb4ff961b222eaabc533e575cfaa",
+    "esri_world_imagery_hargeisa_r2c0.jpg": "2a9f055d015f3b53186e413e44beae2d188b8564bca22477e4dc7017e47950ac",
+    "esri_world_imagery_hargeisa_r2c1.jpg": "3b67954d54fef30983626229030bc8a4f3faacf2798bedf3756615464a46992d",
+    "esri_world_imagery_hargeisa_r2c2.jpg": "a6e452bc59fef08545eb8a96ccd3a40f9e1ea456db0ce180ac4f0ddd9cf7fff7",
+    "esri_world_imagery_hargeisa_r2c3.jpg": "1a4c41dfd9ba6759e1aa1a379338b582dc0319aca304be5d29022664f7732142",
+    "esri_world_imagery_inset_hargeisa.jpg": "126ae5612455ea56b9519b7099014dca6c5ab6c6122c99f6262f9c1614fc08ab",
+    "esri_world_imagery_inset_mogadishu.jpg": "1182a1dabd62cade6111ef8bae331be0845ecd1c05eb2e152118d88ce0f3fc82",
+    "esri_world_imagery_mogadishu_r0c0.jpg": "cde0d30258db716587aba809a40873fa5707051cc158954f95dc6517208014dd",
+    "esri_world_imagery_mogadishu_r0c1.jpg": "fb776c9e13cd1e8a6e53a9ad4002bdfb371ef40bfa520129cfa27955e331136f",
+    "esri_world_imagery_mogadishu_r0c2.jpg": "e35b9057ecc4e9393065d2a3463ed5633aa629eec1a959e5427143af6e47bf9c",
+    "esri_world_imagery_mogadishu_r0c3.jpg": "51edd21219bb975b5227cc659075e0051f367d09189ffd6a1c6d81909db4d280",
+    "esri_world_imagery_mogadishu_r1c0.jpg": "5ac6902db14d7c75c3aaa2f6ed6dcdd7f9239ebc68b913a1479254e94e630861",
+    "esri_world_imagery_mogadishu_r1c1.jpg": "0981396800288adf6bd9673b36085cbb6db31991272d02ab4562b003ad48c3ec",
+    "esri_world_imagery_mogadishu_r1c2.jpg": "1da52534fa35dff57e072cd0b4ba5f1a5611ddb70fc03ea4dd32df0dbd04282f",
+    "esri_world_imagery_mogadishu_r1c3.jpg": "4609e5e645b63299f3bc6d549131a1cf86de85136c30b4d89e98dc0a08e3669a",
+    "esri_world_imagery_mogadishu_r2c0.jpg": "d26d81c78fe345c6d615edc4a7a2d995af70cefe71ec2c1747f26da77b20c10f",
+    "esri_world_imagery_mogadishu_r2c1.jpg": "be8426938e9708ff1d6e20571e08745b47d4eaef6c7eeb24047ef6c3eb605f52",
+    "esri_world_imagery_mogadishu_r2c2.jpg": "737b421910a85bc23b90042dab9dc6dde33c890d9c313a45d4a54837e0bbb8cd",
+    "esri_world_imagery_mogadishu_r2c3.jpg": "a8ece0113afa9a69861d71344bcaf162e6254245b67a96bc2984cda277574a95",
+    "hargeisa_airport.geojson": "8ffe8a49bf8ee1d9ce90d3166fe883b14065b9d5aa6c444a6bafe8492bfb59f8",
+    "hargeisa_buildings.geojson.gz": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+    "mogadishu_airport.geojson": "553d0194d12b5fa46cd1ea40d0ba2c569173d41936347a5c52188c8363c7d7a3",
+    "mogadishu_buildings.geojson.gz": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355"
+  },
+  "outputs": {
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1.png": {
+      "sha256": "4bdedebfdb9ae315f8e17b0a651b4106b064fb6470ec85e6f3f7bb909576b729",
+      "bytes": 6097094
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1_600dpi.png": {
+      "sha256": "f02b62615264abe2e8ed0601bb2655e31ddba17e261919d592d24734d3d3e6cb",
+      "bytes": 15506232
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1_facebook.jpg": {
+      "sha256": "e607700f4e952a1b9641e8d05c04b2a13c61e197430c6d11652cf5b154f1d581",
+      "bytes": 1128604
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2.png": {
+      "sha256": "4e2ae16e421ba7d7536ef5758e0b4ea21b67b92f0d5e1f01cffdaa4ea80c049d",
+      "bytes": 5957952
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2_600dpi.png": {
+      "sha256": "6115a467774eeabe8e7bdd7f0e3594395d026f233fddfc61ad9e04313dffeb01",
+      "bytes": 15248269
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2_facebook.jpg": {
+      "sha256": "0a044d774dcd7ad9085fa73c63dd02dc23cf4ce6c84fcc94782e8623aecae299",
+      "bytes": 1071420
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v3.png": {
+      "sha256": "0e1b955a195e69525d2583f2c64d746b94cf75e97a8e60339686636a59c29718",
+      "bytes": 15852355
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v3_600dpi.png": {
+      "sha256": "a641e56d25f406221660bbdf87a80e796db2456ef14f319020a112b549e58215",
+      "bytes": 56299889
+    },
+    "Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v3_facebook.jpg": {
+      "sha256": "e0baed1fcbeaeb5db87c8c7c135441669ed5613e18e74c097da1b7dbf1299884",
+      "bytes": 1233023
+    },
+    "Hargeisa_vs_Mogadishu_Key_numbers.json": {
+      "sha256": "62625eca2d16841a9b56f4f15e4a4cda8ed66e3f67e80a0011677289354f65b2",
+      "bytes": 2106
+    },
+    "Hargeisa_vs_Mogadishu_Stats.csv": {
+      "sha256": "119c84ddd115ae2c673772b29e0c00ec2b49562d5d38909f9a3f31cc409d8cdc",
+      "bytes": 819
+    }
+  },
+  "posting_copies": {
+    "day3_facebook maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1_facebook.jpg": {
+      "sha256": "e607700f4e952a1b9641e8d05c04b2a13c61e197430c6d11652cf5b154f1d581",
+      "bytes": 1128604
+    },
+    "day3_facebook maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2_facebook.jpg": {
+      "sha256": "0a044d774dcd7ad9085fa73c63dd02dc23cf4ce6c84fcc94782e8623aecae299",
+      "bytes": 1071420
+    },
+    "day3_facebook maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v3_facebook.jpg": {
+      "sha256": "e0baed1fcbeaeb5db87c8c7c135441669ed5613e18e74c097da1b7dbf1299884",
+      "bytes": 1233023
+    },
+    "day3_linkedin maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1.png": {
+      "sha256": "4bdedebfdb9ae315f8e17b0a651b4106b064fb6470ec85e6f3f7bb909576b729",
+      "bytes": 6097094
+    },
+    "day3_linkedin maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v1_600dpi.png": {
+      "sha256": "f02b62615264abe2e8ed0601bb2655e31ddba17e261919d592d24734d3d3e6cb",
+      "bytes": 15506232
+    },
+    "day3_linkedin maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2.png": {
+      "sha256": "4e2ae16e421ba7d7536ef5758e0b4ea21b67b92f0d5e1f01cffdaa4ea80c049d",
+      "bytes": 5957952
+    },
+    "day3_linkedin maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v2_600dpi.png": {
+      "sha256": "6115a467774eeabe8e7bdd7f0e3594395d026f233fddfc61ad9e04313dffeb01",
+      "bytes": 15248269
+    },
+    "day3_linkedin maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v3.png": {
+      "sha256": "0e1b955a195e69525d2583f2c64d746b94cf75e97a8e60339686636a59c29718",
+      "bytes": 15852355
+    },
+    "day3_linkedin maps/Hargeisa_vs_Mogadishu_Buildings_Day03_Polygons_v3_600dpi.png": {
+      "sha256": "a641e56d25f406221660bbdf87a80e796db2456ef14f319020a112b549e58215",
+      "bytes": 56299889
+    }
+  }
+}

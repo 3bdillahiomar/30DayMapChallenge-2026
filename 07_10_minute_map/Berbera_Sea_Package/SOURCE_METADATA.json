@@ -1,0 +1,285 @@
+{
+  "built_on": "2026-11-06",
+  "challenge": "#30DayMapChallenge 2026, Day 7: 10-minute map",
+  "title": "The sea of Berbera: how fast does the sea floor fall away from the shore?",
+  "why": "Days 3 to 6 were about buildings, and the user did not like the first Day 7 map (place names, ../Place_Names_Package, kept untouched) and asked for something about the sea of Berbera. One data layer, one script, no basemap.",
+  "sources": {
+    "bathymetry": {
+      "dataset": "ETOPO1 Global Relief Model, 1 arc-minute, 'Ice Surface' version (ERDDAP dataset etopo180); WGS 84, vertical datum mean sea level",
+      "citation": "Amante, C. and B. W. Eakins, ETOPO1 1 Arc-Minute Global Relief Model: Procedures, Data Sources and Analysis. NOAA Technical Memorandum NESDIS NGDC-24, 19 pp, March 2009",
+      "server": "https://upwell.pfeg.noaa.gov/erddap/griddap/etopo180 (the same dataset on coastwatch.pfeg.noaa.gov returned HTTP 503 at the time; the finer ETOPO 2022 tiles could not be reached)",
+      "request": "https://upwell.pfeg.noaa.gov/erddap/griddap/etopo180.csv?altitude%5B(9.9):(11.7)%5D%5B(44.2):(45.8)%5D",
+      "retrieved": "2026-11-06",
+      "window": "latitude 9.9 to 11.7, longitude 44.2 to 45.8; 109 x 97 cells of 1.853 km",
+      "licence": "the dataset's own licence text (downloads/erddap_info/info.csv): the data may be used and redistributed for free but is not intended for legal use, since it may contain inaccuracies, and no warranty is given; the credit is printed on the map"
+    },
+    "piers": {
+      "publisher": "OpenStreetMap contributors",
+      "licence": "ODbL 1.0 (credit printed on the map)",
+      "file": "downloads/osm_overpass/berbera_osm.json: a copy of the Day 6 package's Overpass result (queried 2026-11-06; checksum equal to the original); only the pier nodes are used, to place the point called Berbera",
+      "berbera_point": "the mean of 52 OSM pier nodes: 10.42546 N, 44.96943 E"
+    }
+  },
+  "method": {
+    "map": "depth shaded light to dark with the Day 3 teal ramp darkened toward deep water (stops at 0, 100, 300, 700, 1,200 and 2,000 m); land grey by height with relief shading (vertical exaggeration 3); contours of depth at 100, 200, 500, 1,000 and 1,500 m (there is no 2,000 m contour: the deepest cell is 1,937 m); the coast is the model zero line",
+    "distances": "great-circle (haversine) distances from the Berbera point to every grid cell; \"nearest water at least this deep\" is the smallest distance to any cell at least that deep, in any direction",
+    "profile": "bilinear interpolation of the grid along the meridian through the Berbera point, from the point to 80 km north",
+    "projection": "plate carree scaled by cos 10.8 degrees",
+    "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template; map on the right, text panel on the left"
+  },
+  "results": {
+    "nearest_water_at_least_this_deep_km": {
+      "100": 10.1,
+      "200": 12.0,
+      "500": 21.3,
+      "1000": 33.3,
+      "1500": 75.3
+    },
+    "due_north_first_reaches_depth_km": {
+      "100": 8.6,
+      "200": 11.0,
+      "500": 21.7,
+      "1000": 34.7,
+      "1500": null
+    },
+    "depth_at_80_km_north_m": 1422,
+    "model_value_at_piers_m": 0.6,
+    "highest_cell_m": 1913.0,
+    "highest_cell_lat_lon": [
+      9.966667,
+      45.016667
+    ],
+    "highest_cell_km_from_berbera": 51.3,
+    "deepest_cell_m": 1937.0,
+    "deepest_cell_lat_lon": [
+      11.416667,
+      45.633333
+    ],
+    "deepest_cell_km_from_berbera": 131.9,
+    "sea_share_of_window_pct": 64.6
+  },
+  "checks": [
+    "the download is a complete grid: 10,573 cells, no gaps (asserted in make_map.py)",
+    "the headline (33 km to the first 1,000 m of water) and the profile (1,000 m at 35 km due north) agree within the grid size of 1.85 km",
+    "two consecutive runs gave byte-identical PNGs, CSV and JSON"
+  ],
+  "interpretation_limits": [
+    "the grid is 1 arc-minute (about 1.85 km), a global model blended from many sources: near the shore, in the harbour and over small features it is rough, and every distance has an error of about two grid cells",
+    "this is not a nautical chart and must not be used for navigation; the dataset itself says it may contain inaccuracies",
+    "the coast is the model zero line, coarser than the real shoreline, so the point called Berbera (the centre of its piers) sits on the edge of the model coast",
+    "the highest land cell (1,913 m) lies at the southern edge of the map, so the land may be higher further inland",
+    "'Gulf of Aden' is typed by hand and is not from the data; no other place name is drawn except Berbera"
+  ],
+  "not_checked": [
+    "the depths against a chart or a more detailed bathymetry (the finer ETOPO 2022 grid and GEBCO could not be reached or used quickly)",
+    "whether the depth values near the coast are reliable for the harbour area",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSV and JSON (SHA-256 and size of all four compared)",
+  "scripts": {
+    "make_map.py": "5e5437f91d3d70942276876cc490d9ed688a128f7c5b74229e89ba171f32105e",
+    "package_outputs.py": "99b6ab78335c78c91d1c9ebbf5422894ce7678503ac97765c6d9cf4dd6bc359f",
+    "write_metadata.py": "4f69f9e7499ed5b168726d29e623bb48e22b2cbd077d98359c88929f99a511b4"
+  },
+  "downloads": {
+    "downloads/erddap_info/info.csv": {
+      "sha256": "8059a8c4710d36b78333cd2784c3e086588830d07bd5b07471e64a4da69f9678",
+      "bytes": 5273
+    },
+    "downloads/etopo1_erddap/etopo1_berbera.csv": {
+      "sha256": "83e6ea21dfab5f07560a52cfd776bb18dac903531dd76216aed7f1552ccb1595",
+      "bytes": 425907
+    },
+    "downloads/etopo1_erddap/request_url.txt": {
+      "sha256": "1935bcbc925cabde4ad3838cf33df56743dd98a46ea08645c4752f9292ead061",
+      "bytes": 103
+    },
+    "downloads/osm_overpass/berbera_osm.json": {
+      "sha256": "6c8dc1ce5b482e8d928c59080404ea1958c737c947a4ee624fac3ba21395db76",
+      "bytes": 978521
+    }
+  },
+  "outputs": {
+    "Berbera_Sea_Day07_10MinuteMap_v1.png": {
+      "sha256": "5a41dd2962a17b31a044e2627a1b502a4cf68f2f793efca7854de0cbc53184dc",
+      "bytes": 1825185
+    },
+    "Berbera_Sea_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "75c3a4ae631f76bd95a42ece53a5fa7d8d2d15d8a21ec81a3b1d999d4688e2c9",
+      "bytes": 4371810
+    },
+    "Berbera_Sea_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "a40ffd198aea82947558deffbaf9cdd800ed87a0e64a156ab3f764ae8169ad61",
+      "bytes": 414383
+    },
+    "Berbera_Sea_Key_numbers.json": {
+      "sha256": "50f609d1cbdc20316b538b1fe89fd469cef6dbe3736af9df8573eca00b9777b7",
+      "bytes": 918
+    },
+    "Berbera_Sea_Stats.csv": {
+      "sha256": "227f216678211b0dc447b9bb01576cb57d50ecb51bb34398bfc76a576687081e",
+      "bytes": 146
+    }
+  },
+  "posting_copies": {
+    "day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v1.png": {
+      "sha256": "5a41dd2962a17b31a044e2627a1b502a4cf68f2f793efca7854de0cbc53184dc",
+      "bytes": 1825185
+    },
+    "day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "75c3a4ae631f76bd95a42ece53a5fa7d8d2d15d8a21ec81a3b1d999d4688e2c9",
+      "bytes": 4371810
+    },
+    "day7_facebook maps/Berbera_Sea_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "a40ffd198aea82947558deffbaf9cdd800ed87a0e64a156ab3f764ae8169ad61",
+      "bytes": 414383
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 7 version 2 of the Berbera sea map: colours only, at the user's request ('can we do same for Day 7 and use such color palette?', after the Day 8 recolour): the light palette of Day 8 version 2, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data and every number are those of version 1; the sample maps' fonts and layouts were not used. Version 1 (dark) and its files are kept unchanged. The depth ramp now runs from a pale sea colour through teal to navy and the land ramp from cream to grey-brown; the relief shading, contours, rings and profile are unchanged",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands_and_cards": "#FBF8F1",
+        "sea_depth_ramp_0_100_300_700_1200_2000_m": [
+          "#DCE8EA",
+          "#B9D3D8",
+          "#8DB9C3",
+          "#4F94A6",
+          "#1E788A",
+          "#182A36"
+        ],
+        "land_height_ramp_0_300_1000_1800_2600_m": [
+          "#EFE9DA",
+          "#E4DCC9",
+          "#D0C8B3",
+          "#B8B09B",
+          "#96907E"
+        ],
+        "contours_100_to_500_m": "#182A36 at 50% opacity",
+        "contours_1000_and_1500_m_and_gulf_label_and_north_arrow": "#FBF8F1 (cream, because they lie on the deep water)",
+        "coast": "#182A36",
+        "distance_rings": "#182A36 dashed with a cream edge",
+        "profile_line": "#182A36",
+        "profile_fill": "#8DB9C3",
+        "line_due_north_and_profile_markers": "#C68A0C",
+        "big_number": "#AE7200",
+        "small_ochre_text": "#9A6400"
+      },
+      "not_from_the_samples": "the small-note grey #6F6A5B is the sample's grey-brown (#96907E, only 3.0:1 on the cream page) made darker so it reaches 5.1:1; the big-number ochre #AE7200 is the sample's darker ochre; the small ochre text #9A6400 is the sample's ochre made darker (4.7:1); the in-between stops of the two ramps are blends of the sample's sea, teal, navy, cream and grey-brown",
+      "contrast_on_page_cream": {
+        "navy_ink": 13.9,
+        "small_notes": 5.1,
+        "teal_headings": 4.8,
+        "big_number": 3.8,
+        "small_ochre_text": 4.7
+      }
+    },
+    "results": {
+      "nearest_water_at_least_this_deep_km": {
+        "100": 10.1,
+        "200": 12.0,
+        "500": 21.3,
+        "1000": 33.3,
+        "1500": 75.3
+      },
+      "due_north_first_reaches_depth_km": {
+        "100": 8.6,
+        "200": 11.0,
+        "500": 21.7,
+        "1000": 34.7,
+        "1500": null
+      },
+      "depth_at_80_km_north_m": 1422,
+      "highest_cell_m": 1913.0,
+      "deepest_cell_m": 1937.0
+    },
+    "checks": [
+      "all 15 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v2.py recomputes the numbers and stops unless the key numbers and the stats table equal those of version 1; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full: contours, rings, labels and the profile can be read on the pale shallows, the teal and the deep navy"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply unchanged (global relief model with a 1.85 km grid, not a nautical chart; straight-line distances)",
+      "the deepest water is now very dark navy, so the 1,000 m and 1,500 m contours and the rings there are drawn in cream; the contour colour therefore changes between 500 m and 1,000 m",
+      "the pale shallows and the cream land are close in lightness near the coast; the navy coast line separates them"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v2.py and make_map_v2.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v2.py": "ea2e9e95338a5866d184035202cdbb258d4941fc64451fc70210eac37a2f52d5",
+      "package_outputs_v2.py": "06f70cfc843bd857a44e9714a1b751d7a5e2f190ca760e42af6f5e3b2a1b4ac8",
+      "add_version2_metadata.py": "ff89275fce28cd9a7ebe57f612d101c973f792dc2d0c50644095a7a9429851b6"
+    },
+    "outputs": {
+      "Berbera_Sea_Day07_10MinuteMap_v2.png": {
+        "sha256": "b283948b1cda43736bbab3729c50a77fda143ef07631f7a4e858a8a8913de52b",
+        "bytes": 2523610
+      },
+      "Berbera_Sea_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "6953397f5d83e5dcfc991affa4678fc0a99043562605c2d0c35742c05e0b4c77",
+        "bytes": 6127462
+      },
+      "Berbera_Sea_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "c01ac479fbf29b6db8f8fd9998be439dd385f19f2c87089806d471f0c50e71a9",
+        "bytes": 474772
+      },
+      "Berbera_Sea_Key_numbers_v2.json": {
+        "sha256": "673b21ea8787ac6faea990da0f216f9aa3c4d6f56af858c2bdb36d5b8c639ae8",
+        "bytes": 1752
+      }
+    },
+    "posting_copies": {
+      "day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v2.png": {
+        "sha256": "b283948b1cda43736bbab3729c50a77fda143ef07631f7a4e858a8a8913de52b",
+        "bytes": 2523610
+      },
+      "day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "6953397f5d83e5dcfc991affa4678fc0a99043562605c2d0c35742c05e0b4c77",
+        "bytes": 6127462
+      },
+      "day7_facebook maps/Berbera_Sea_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "c01ac479fbf29b6db8f8fd9998be439dd385f19f2c87089806d471f0c50e71a9",
+        "bytes": 474772
+      }
+    }
+  }
+}

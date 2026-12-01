@@ -1,0 +1,60 @@
+{
+ "1_tile_route_against_the_picture": {
+  "tile": "tile_2026-11-09_7_35_99.png",
+  "pixels_compared": 262144,
+  "identical_pct": 100.0,
+  "identical_pct_if_the_picture_were_off_by": {
+   "one pixel south": 88.11,
+   "one pixel east": 88.33
+  },
+  "passed": true
+ },
+ "2_median_by_a_second_calculation": {
+  "pixels_tested": 700,
+  "of_which_lit_5_or_more": 100,
+  "largest_difference": 3e-06,
+  "passed": true
+ },
+ "3_lights_where_towns_are": {
+  "places_tested": [
+   "Addis Ababa",
+   "Mogadishu",
+   "Aden",
+   "Djibouti",
+   "Hargeysa",
+   "Nazret",
+   "Dire Dawa",
+   "Berbera",
+   "Kismaayo",
+   "Jamaame",
+   "Dese",
+   "Ceerigaabo",
+   "Harar",
+   "Awasa",
+   "Baydhabo",
+   "Shashemene",
+   "Jawhar",
+   "Burco",
+   "Assab",
+   "Mekele"
+  ],
+  "with_a_light_within_10_km": {
+   "as it is": 18,
+   "mirrored north-south": 2,
+   "mirrored east-west": 2,
+   "shifted 50 km north": 3,
+   "shifted 50 km south": 5,
+   "shifted 50 km east": 4,
+   "shifted 50 km west": 5
+  },
+  "without_a_light": [
+   "Jamaame",
+   "Assab"
+  ],
+  "km_from_the_natural_earth_point_to_the_brightest_pixel": {
+   "median": 2.11,
+   "largest": 7.05
+  },
+  "passed": true
+ }
+}

@@ -1,0 +1,90 @@
+{
+  "window_km2": 6155520.0,
+  "sea_km2": 4013899.8,
+  "not_sea_km2": 2141620.2,
+  "classes": {
+    "0 to 200": {
+      "km2": 215562.5,
+      "share_of_sea_pct": 5.37
+    },
+    "200 to 1,000": {
+      "km2": 190283.8,
+      "share_of_sea_pct": 4.74
+    },
+    "1,000 to 2,000": {
+      "km2": 239500.5,
+      "share_of_sea_pct": 5.97
+    },
+    "2,000 to 3,000": {
+      "km2": 458457.2,
+      "share_of_sea_pct": 11.42
+    },
+    "3,000 to 4,000": {
+      "km2": 806257.0,
+      "share_of_sea_pct": 20.09
+    },
+    "4,000 to 5,000": {
+      "km2": 1627113.0,
+      "share_of_sea_pct": 40.54
+    },
+    "5,000 and deeper": {
+      "km2": 476725.8,
+      "share_of_sea_pct": 11.88
+    }
+  },
+  "km_per_inch": 213.33,
+  "projection": "+proj=laea +lat_0=6 +lon_0=49.5 +datum=WGS84 +units=m",
+  "grid": {
+    "x_m": [
+      -1280000.0,
+      1280000.0
+    ],
+    "y_m": [
+      -1202250.0,
+      1202250.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      5120,
+      4809
+    ]
+  },
+  "names": {
+    "Gulf of Aden": {
+      "typed_lon_lat": [
+        47.6,
+        12.7
+      ],
+      "x_m": -206714.5,
+      "y_m": 741074.9,
+      "inside_the_natural_earth_area_of_that_name": true,
+      "depth_class_under_the_point": 4
+    },
+    "Arabian Sea": {
+      "typed_lon_lat": [
+        58.2,
+        13.2
+      ],
+      "x_m": 943965.0,
+      "y_m": 805522.8,
+      "inside_the_natural_earth_area_of_that_name": true,
+      "depth_class_under_the_point": 5
+    },
+    "INDIAN OCEAN": {
+      "typed_lon_lat": [
+        55.5,
+        -0.8
+      ],
+      "x_m": 668703.9,
+      "y_m": -748888.8,
+      "inside_the_natural_earth_area_of_that_name": true,
+      "depth_class_under_the_point": 6
+    }
+  },
+  "coast_check_cells": {
+    "sea_in_depth_layers_and_land_in_countries": 389,
+    "neither_sea_nor_land": 295,
+    "km2_both": 97.2,
+    "km2_neither": 73.8
+  }
+}

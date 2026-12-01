@@ -1,0 +1,38 @@
+{
+ "selection": {
+  "juba_reaches": 9869,
+  "shabelle_reaches": 13182,
+  "shared_lower_reaches": 14,
+  "lagh_dera_reaches_left_out": 9889,
+  "same_sets_by_separate_code": true
+ },
+ "areas_km2": {
+  "juba_sum_of_catchments": 214441.1,
+  "juba_upstream_at_foot": 214441.4,
+  "shabelle_sum_of_catchments": 298250.7,
+  "shabelle_upstream_at_foot": 298252.8
+ },
+ "country_share_of_both_basins_pct": {
+  "by_middle_vertex_as_used": {
+   "Ethiopia": 65.45,
+   "Somalia": 32.59,
+   "Kenya": 1.96
+  },
+  "by_first_vertex": {
+   "Ethiopia": 65.41,
+   "Somalia": 32.7,
+   "Kenya": 1.89
+  },
+  "by_last_vertex": {
+   "other (0)": 0.0,
+   "Ethiopia": 65.51,
+   "Somalia": 32.56,
+   "Kenya": 1.93
+  },
+  "in_prepare_log": {
+   "Ethiopia": 65.45,
+   "Somalia": 32.59,
+   "Kenya": 1.96
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{
+  "built_on": "2026-12-01",
+  "challenge": "#30DayMapChallenge 2026, Day 30: Pen and paper",
+  "title": "How many times must the pen leave the paper?",
+  "version": "v1",
+  "request": "the user said \"now its for day 30\"; the Kalqoray idea was dropped at once; a code-drawn imitation of a pen chart was rejected as \"clear AI\"; a blank sheet to draw by hand was offered and declined (\"you make it for me\"). This map does not imitate a hand: it uses pen and paper as the method (draw every street without lifting the pen)",
+  "what_it_is": "every OpenStreetMap way tagged highway that touches a 24.2 x 23.2 km box round Hargeisa (10,342 ways, 3,079.3 km) drawn in ink, with the 10,992 points where an odd number of streets meet in red: a pen that never retraces a line can only start or stop there, so at least 5,496 strokes are needed. A plan with exactly that many strokes was built and replayed.",
+  "sources": {
+    "openstreetmap_ways": {
+      "file": "21_openstreetmap/Hargeisa_Street_Names_Package/data/ways.npz",
+      "sha256": "f1209d6e51bdc835840bf59b3e65826125d2b3d2be294616cbdd3a4d2fad071d",
+      "database_time": "2026-11-18T09:41:26Z",
+      "credit": "© OpenStreetMap contributors, ODbL",
+      "note": "read in place; fetched for Day 21 by Overpass; the Day 21 checks passed"
+    }
+  },
+  "results": {
+    "graph": {
+      "points": 68423,
+      "edges": 78841,
+      "zero_length_pairs_skipped": 0,
+      "connected_pieces": 5,
+      "total_length_km": 3079.3
+    },
+    "degrees": {
+      "dead_ends_1": 1468,
+      "degree_3": 9509,
+      "other_odd": 15,
+      "odd_points": 10992,
+      "even_points": 57431
+    },
+    "odd_points_outside_the_box": 85,
+    "fewest_strokes": 5496,
+    "plan": {
+      "strokes": 5496,
+      "length_m": {
+        "mean": 560.3,
+        "median": 199.6,
+        "longest": 47005.0,
+        "shortest": 2.53,
+        "strokes_under_100_m": 1590,
+        "strokes_over_5_km": 71
+      }
+    }
+  },
+  "key_numbers_file": "outputs/Hargeisa_One_Pen_Key_numbers.json",
+  "validation": {
+    "checks_done": 6,
+    "passed": true,
+    "checks": {
+      "1": {
+        "name": "source",
+        "ways": 10342,
+        "points": 89183,
+        "day21_checks": 5,
+        "database_time": "2026-11-18T09:41:26Z"
+      },
+      "2": {
+        "name": "odd points recounted by sorting",
+        "points": 68423,
+        "edges": 78841,
+        "odd": 10992,
+        "dead_ends": 1468,
+        "t_junctions": 9509,
+        "other": 15
+      },
+      "3": {
+        "name": "pieces by search; fewest strokes",
+        "pieces": [
+          [
+            67922,
+            10968
+          ],
+          [
+            125,
+            4
+          ],
+          [
+            209,
+            16
+          ],
+          [
+            87,
+            2
+          ],
+          [
+            80,
+            2
+          ]
+        ],
+        "fewest_strokes": 5496
+      },
+      "4": {
+        "name": "the plan replayed",
+        "strokes": 5496,
+        "pieces_of_line": 78841,
+        "each_drawn_once": true,
+        "strokes_start_and_end_at_the_odd_points": "each odd point once",
+        "length_km": 3079.287
+      },
+      "5": {
+        "name": "length against ways.csv",
+        "network_km": 3079.29,
+        "sum_of_way_lengths_km": 3079.29,
+        "difference_pct": -0.0
+      },
+      "6": {
+        "name": "projection",
+        "largest_difference_of_the_box_m": 0.0,
+        "box_km": [
+          24.16,
+          23.23
+        ]
+      }
+    },
+    "data_sha256": {
+      "pen_plan.npz": "85bb2649243875cae45f90204afa1d5a902fe104852f542651c94f21cc94e849",
+      "pen_log.json": "19b897efe4a5134372b9b62d3a842ac4ddaba432bde219334d508a3651b5d014"
+    },
+    "validated_utc": "2026-12-01T13:44:47Z"
+  },
+  "reproducibility": {
+    "prepare_pen_twice": {
+      "files_compared": 3,
+      "identical": true,
+      "pen_log.json": "19b897efe4a5134372b9b62d3a842ac4ddaba432bde219334d508a3651b5d014",
+      "pen_plan.npz(content)": "9cc88ee142861d8b2894309fd988596028dc37c7cd2813cbe9765f8f492b304a",
+      "Hargeisa_One_Pen_Plan.svg": "30077c0296a12d3f2118819bf4a8d2c8129d0114f0ceb5fc918723dd15acb608"
+    },
+    "validate_pen_after_rerun": {
+      "checks_done": 6,
+      "passed": true
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "ad3b09987f3dd00aff27c6efe39bacb83baa9191cb61d3677f93df02ee92fd5d",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "ef966ede5e59dbc6e9ea6b0aba86747a27ac94e66a49d28c0ed7d38afa41da63",
+      "identical": true
+    },
+    "make_map_twice_1200dpi": {
+      "png_sha256": "8bc8fb0b9737c06165f4373a09e9fc9d2e0888006ff8de75217d076ae3f0ff49",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of prepare_pen.py, validate_pen.py and make_map.py; Euler trail theory: the fewest strokes of a connected network is (odd points) / 2; the plan joins all odd points to one extra point, walks an Euler circuit (Hierholzer) and cuts it at the extra point",
+  "checks": [
+    "6 checks of validate_pen.py, all passed (odd points recounted by sorting, pieces by search, the plan replayed edge by edge, length against ways.csv, projection against PROJ)",
+    "make_map.py asserts the layout and that no country is named, and refuses to run unless the checks passed on the data it reads",
+    "check_post_numbers.py recomputes every number of the post",
+    "two runs of prepare_pen.py and of make_map.py (300, 600 and 1200 dpi) gave identical files",
+    "posting copies byte-identical to the package outputs",
+    "the draft, the whole page and crops of the dense centre and the key numbers looked at by eye"
+  ],
+  "interpretation_limits": [
+    "the count is for the OpenStreetMap network as mapped on 18 November 2026: roads not joined where they should be, unmapped roads and ways that are cut at the edge of the box (85 odd points lie outside the box) change it",
+    "streets and tracks of every kind are counted (service roads, tracks, footways tagged highway)",
+    "the number of strokes is a minimum for a pen that never retraces a line; the plan is one of many; its stroke lengths (mean, median, longest) belong to this plan only, the count and the odd points do not",
+    "the red points inside the box are drawn 10907 of 10992",
+    "drawn by code, not by hand; the earlier code-drawn pen chart was rejected and nothing of it is used"
+  ],
+  "not_checked": [
+    "the network against the ground or against another map",
+    "whether all odd points are real T-junctions and dead ends (data errors add some)",
+    "display on LinkedIn and Facebook; whether they accept the 600 dpi PNG (7 MB) or the 1200 dpi one (17 MB)"
+  ],
+  "process_note": "Gulf_Of_Aden_Chart_Package (a wobbled-ink chart by code) and Hargeisa_Memory_Map_Package (a blank sheet to draw on) in the same folder are parked, not part of this deliverable",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "other": "GDAL/PROJ command-line tool gdaltransform (validation only)"
+  },
+  "scripts": {
+    "prepare_pen.py": "b5234590c521250e3b34bb8e0f7b8a1cf9f0d887190bb0f9161bf0ce3d74b3bd",
+    "validate_pen.py": "30ad44b78c72cb2ed28ae99421d7f60b71ded15537a06c30af4449ff65045a07",
+    "make_map.py": "4fd4712602bb45033552ffbbcf1f40339cd4b0716fd70020a42ab0c6df8b1d7c",
+    "check_post_numbers.py": "782df51b31c40d95cc3ca0973e9f5243941c1808f27c82a628bd4d18f53fc25b",
+    "package_outputs.py": "40851c9c8ebc89f05d5e5d3977c3f37616cf3274dafccc42df585da580e8521f",
+    "repro_test.py": "2728a0de3a546e11dd85c72f1cbca486a2015edaa56fddfae457856ef81d2785",
+    "write_metadata.py": "e9e6db7dac738bf140ca7de4b8c8762b51abbb664060e3713e5f57567491d746"
+  },
+  "data_files": {
+    "pen_log.json": {
+      "sha256": "19b897efe4a5134372b9b62d3a842ac4ddaba432bde219334d508a3651b5d014",
+      "bytes": 773
+    },
+    "pen_plan.npz": {
+      "sha256": "85bb2649243875cae45f90204afa1d5a902fe104852f542651c94f21cc94e849",
+      "bytes": 1431168
+    },
+    "repro_log.json": {
+      "sha256": "3c1a27713765dc17cfc4c3a141484a112520e111965a8b93db64cbf9f316c66e",
+      "bytes": 835
+    },
+    "validation_log.json": {
+      "sha256": "509012b0f8e0ad0fe109b361e739679b3d529cc120b032ae00636b5427155037",
+      "bytes": 1347
+    }
+  },
+  "post_text": {
+    "Post_Day30_One_Pen_LinkedIn.txt": "8ff05ed59e0e6a683e3c80146c43d2342c77849d363bc65616035759438aef6b"
+  },
+  "outputs": {
+    "Hargeisa_One_Pen_Day30_Pen_And_Paper_v1.png": {
+      "sha256": "ad3b09987f3dd00aff27c6efe39bacb83baa9191cb61d3677f93df02ee92fd5d",
+      "bytes": 3168741
+    },
+    "Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_1200dpi.png": {
+      "sha256": "8bc8fb0b9737c06165f4373a09e9fc9d2e0888006ff8de75217d076ae3f0ff49",
+      "bytes": 17629952
+    },
+    "Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_600dpi.png": {
+      "sha256": "ef966ede5e59dbc6e9ea6b0aba86747a27ac94e66a49d28c0ed7d38afa41da63",
+      "bytes": 7273869
+    },
+    "Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_facebook.jpg": {
+      "sha256": "df0c1cd562bc19eb1c1d134faa7b423d09d6129a09b4dd2421b3da2fd21db603",
+      "bytes": 884845
+    },
+    "Hargeisa_One_Pen_Key_numbers.json": {
+      "sha256": "d5193808a2a3ec40e5284a3970f7804123bd3b1be0f8d8e565986183336fca3a",
+      "bytes": 469
+    },
+    "Hargeisa_One_Pen_Plan.svg": {
+      "sha256": "30077c0296a12d3f2118819bf4a8d2c8129d0114f0ceb5fc918723dd15acb608",
+      "bytes": 1329700
+    }
+  },
+  "posting_copies": {
+    "hargeisa_one_pen_linkedin maps/Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_600dpi.png": {
+      "sha256": "ef966ede5e59dbc6e9ea6b0aba86747a27ac94e66a49d28c0ed7d38afa41da63",
+      "bytes": 7273869
+    },
+    "hargeisa_one_pen_linkedin maps/Post_Day30_One_Pen_LinkedIn.txt": {
+      "sha256": "8ff05ed59e0e6a683e3c80146c43d2342c77849d363bc65616035759438aef6b",
+      "bytes": 804
+    },
+    "hargeisa_one_pen_facebook maps/Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_facebook.jpg": {
+      "sha256": "df0c1cd562bc19eb1c1d134faa7b423d09d6129a09b4dd2421b3da2fd21db603",
+      "bytes": 884845
+    },
+    "hargeisa_one_pen_highres maps/Hargeisa_One_Pen_Day30_Pen_And_Paper_v1_1200dpi.png": {
+      "sha256": "8bc8fb0b9737c06165f4373a09e9fc9d2e0888006ff8de75217d076ae3f0ff49",
+      "bytes": 17629952
+    },
+    "hargeisa_one_pen_highres maps/Hargeisa_One_Pen_Plan.svg": {
+      "sha256": "30077c0296a12d3f2118819bf4a8d2c8129d0114f0ceb5fc918723dd15acb608",
+      "bytes": 1329700
+    }
+  }
+}

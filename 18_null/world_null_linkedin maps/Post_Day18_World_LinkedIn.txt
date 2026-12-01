@@ -1,0 +1,13 @@
+Day 18: NULL 🌊 | #30DayMapChallenge
+
+Where the world's sea floor has been measured, and where it is blank.
+
+GEBCO's grid gives a depth for every one of its 15 arc-second (about 460 m) cells in the ocean, but its Type Identifier layer says what each depth rests on. Counted by area, 30.8% of the sea floor rests on a direct measurement: echo-sounders, seismic surveys, soundings, lidar or optical sensors. The other 69.2% is predicted from satellite gravity (56.4%), comes from other indirect methods (11.4%) or is interpolated between soundings (1.4%). On the map only the measured part is inked, and the rest is left blank.
+
+Most of the ink is multibeam: 86% of everything measured. The lines are mostly ship tracks and the dark patches are surveys. About half of the sea floor between 25°N and 65°N is measured, and about a fifth between 40°S and 60°S.
+
+Some caution. Measured here means measured and shared with GEBCO, so private soundings are blank. Blank means no measurement in this grid, not that nobody has ever looked. The layer says what a cell rests on, not how good or how old it is. It is not the same measure as the coverage figure that Seabed 2030 publishes.
+
+Data: GEBCO_2026 Type Identifier Grid. GEBCO Bathymetric Compilation Group 2026 (2026). The GEBCO_2026 Grid - a continuous terrain model for oceans and land at 15 arc-second intervals. doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa. Ocean outline: Natural Earth. Not a GEBCO product, and GEBCO does not endorse it. Not for navigation.
+
+#30DayMapChallenge #NULL #Bathymetry #Seabed2030 #DataViz

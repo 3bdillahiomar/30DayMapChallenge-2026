@@ -1,0 +1,13 @@
+Day 23: Taste 🗺️ | #30DayMapChallenge
+
+Salt is a taste, so I mapped how salty the sea is around the Horn of Africa and Arabia. The saltiest water, in the Red Sea and the Persian Gulf, is also the least measured.
+
+The colours are surface salinity from NOAA's World Ocean Atlas, an average of measurements from 1991 to 2020 in squares of about 25 km. The Red Sea averages 38.7 and the Persian Gulf 39.3, against 36.2 in the Gulf of Aden, 36.0 in the Arabian Sea and 34.6 across the world's seas.
+
+A hatched square has no measurement in the atlas, and NOAA's analysis estimates its value from measurements nearby. Of the 711 squares at 38 or above, 90 per cent are hatched, with 103 observations between them. Of the other 13,154 squares, 13 per cent are. Only 9 per cent of Red Sea squares hold a measurement, against 94 per cent in the Gulf of Aden.
+
+"No measurement" means none in this atlas for 1991 to 2020, not that nobody has ever measured the water there.
+
+Data: NOAA NCEI, World Ocean Atlas 2023, Volume 2: Salinity (Reagan et al. 2023). Land and seas: Natural Earth.
+
+#30DayMapChallenge #Oceans #RedSea #DataViz

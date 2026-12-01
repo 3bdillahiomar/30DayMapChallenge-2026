@@ -1,0 +1,127 @@
+{
+  "roads": 10342,
+  "roads_in_bursts": 6727,
+  "share_in_bursts_pct": 65.0,
+  "km_in_bursts": 1400.4,
+  "other_days": 3284,
+  "after_the_history": 331,
+  "km_after_the_history": 92.9,
+  "not_drawn_outside_the_frame": 752,
+  "km_per_inch": 1.667,
+  "frame_local_metres": {
+    "x": [
+      -9000.0,
+      9000.0
+    ],
+    "y": [
+      -4900.0,
+      5900.0
+    ]
+  },
+  "bursts": [
+    {
+      "burst": "1",
+      "first_busy_day": "2011-08-22",
+      "last_busy_day": "2011-08-22",
+      "busy_days": "1",
+      "roads_today": "1656",
+      "km_in_box": "273.7",
+      "main_roads": "19",
+      "changesets": "5",
+      "largest_changeset": "9098907",
+      "roads_in_the_largest_changeset": "1505",
+      "colour": "#C68A0C"
+    },
+    {
+      "burst": "2",
+      "first_busy_day": "2015-11-30",
+      "last_busy_day": "2015-11-30",
+      "busy_days": "1",
+      "roads_today": "297",
+      "km_in_box": "121.0",
+      "main_roads": "1",
+      "changesets": "14",
+      "largest_changeset": "35671730",
+      "roads_in_the_largest_changeset": "97",
+      "colour": "#7B5EA7"
+    },
+    {
+      "burst": "3",
+      "first_busy_day": "2016-04-21",
+      "last_busy_day": "2016-04-21",
+      "busy_days": "1",
+      "roads_today": "370",
+      "km_in_box": "135.8",
+      "main_roads": "35",
+      "changesets": "14",
+      "largest_changeset": "38770400",
+      "roads_in_the_largest_changeset": "76",
+      "colour": "#2E8B6B"
+    },
+    {
+      "burst": "4",
+      "first_busy_day": "2018-05-08",
+      "last_busy_day": "2018-05-28",
+      "busy_days": "14",
+      "roads_today": "3162",
+      "km_in_box": "586.4",
+      "main_roads": "24",
+      "changesets": "246",
+      "largest_changeset": "58969825",
+      "roads_in_the_largest_changeset": "46",
+      "colour": "#1E788A"
+    },
+    {
+      "burst": "5",
+      "first_busy_day": "2021-12-27",
+      "last_busy_day": "2022-01-01",
+      "busy_days": "2",
+      "roads_today": "602",
+      "km_in_box": "96.1",
+      "main_roads": "0",
+      "changesets": "21",
+      "largest_changeset": "115627587",
+      "roads_in_the_largest_changeset": "50",
+      "colour": "#C05436"
+    },
+    {
+      "burst": "6",
+      "first_busy_day": "2024-04-23",
+      "last_busy_day": "2024-05-01",
+      "busy_days": "2",
+      "roads_today": "252",
+      "km_in_box": "68.4",
+      "main_roads": "0",
+      "changesets": "5",
+      "largest_changeset": "150747324",
+      "roads_in_the_largest_changeset": "126",
+      "colour": "#8C5A3C"
+    },
+    {
+      "burst": "7",
+      "first_busy_day": "2025-12-22",
+      "last_busy_day": "2025-12-22",
+      "busy_days": "1",
+      "roads_today": "222",
+      "km_in_box": "67.3",
+      "main_roads": "0",
+      "changesets": "1",
+      "largest_changeset": "176285148",
+      "roads_in_the_largest_changeset": "222",
+      "colour": "#3A5FA0"
+    },
+    {
+      "burst": "8",
+      "first_busy_day": "2026-04-12",
+      "last_busy_day": "2026-04-12",
+      "busy_days": "1",
+      "roads_today": "166",
+      "km_in_box": "51.8",
+      "main_roads": "0",
+      "changesets": "1",
+      "largest_changeset": "181244069",
+      "roads_in_the_largest_changeset": "166",
+      "colour": "#182A36"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+strip 0/180, 0 s
+strip 30/180, 6 s
+strip 60/180, 12 s
+strip 90/180, 18 s
+strip 120/180, 24 s
+strip 150/180, 30 s
+domain test: 14,953,183 pixels with a warp, 14,882,222 in the domain, 70,961 removed (58 s)
+{
+ "sea_floor_area_km2": 362753709.46013284,
+ "measured_area_km2": 111647190.28598358,
+ "measured_share_pct_by_area": 30.777683969694532,
+ "measured_share_pct_by_cells": 29.91935685509047,
+ "null_share_pct_by_area": 69.22231603030546,
+ "share_of_sea_floor_pct_by_area": {
+  "single-beam": 0.6420084367650345,
+  "multibeam": 26.346226117894787,
+  "other direct (12 to 17)": 3.789449415034708,
+  "between soundings (44)": 1.4027732958920962,
+  "predicted from gravity (40)": 56.434486219394174,
+  "other indirect (41 to 43, 45 to 48, 70 to 72)": 11.385056515019212
+ },
+ "outside_the_ocean": {
+  "sea_coded_area_km2": 13297493.445525885,
+  "share_of_all_sea_coded_area_pct": 3.5360858688336316,
+  "measured_area_km2": 829307.1495132893,
+  "south_of_60S_km2": 12114507.449270494,
+  "caspian_box_km2": 627748.9607442485,
+  "other_lakes_and_basins_km2": 555237.0355111065,
+  "other_share_of_all_sea_coded_area_pct": 0.14764931775803966,
+  "measured_south_of_60S_km2": 783181.4683081136,
+  "measured_caspian_box_km2": 0.0,
+  "measured_other_km2": 46125.68120517221
+ },
+ "latitude_bands_extremes": {
+  "most_measured": [
+   55,
+   60,
+   55.25850884780652
+  ],
+  "least_measured": [
+   80,
+   85,
+   17.513590810523738
+  ]
+ }
+}
+projection {'proj': '+proj=igh_o +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs', 'extent_m': [-20037508.3427892, 20037508.3427892, -8683259.71625878, 8688439.768059928], 'pixel_m': 5858.9205680670175, 'size': [6840, 2965], 'resampling': 'average', 'warped_sea_area_km2': 363337676.9144867, 'domain_pixels': 14882222, 'removed_by_the_domain_test_pixels': 70961, 'domain_area_km2': 510861293.8004263, 'sphere_radius_of_igh_o_km': 6378.137}

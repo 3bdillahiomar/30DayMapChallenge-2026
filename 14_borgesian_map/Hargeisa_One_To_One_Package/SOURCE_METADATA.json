@@ -1,0 +1,685 @@
+{
+  "built_on": "2026-11-13",
+  "challenge": "#30DayMapChallenge 2026, Day 14: Borgesian map (\"A map so detailed it becomes the territory. Inspired by Borges' On Exactitude in Science.\")",
+  "title": "Hargeisa down to one to one",
+  "version": "v6 (v5 without the Esri credit line on the image, removed at the user's request, drawn by make_map_v6.py; the video is zoom_v5 by make_animation_v5.py, also without that line; the Esri credit is in Post_Day14_LinkedIn.txt, which must accompany both). v5 = (v4 with Esri World Imagery behind the five closest views, drawn by make_map_v5.py; its video is zoom_v4 by make_animation_v4.py). v4 = (v3 centred on a topologically clean building chosen by prepare_data_v2.py, drawn by make_map_v4.py; its video is zoom_v3 by make_animation_v3.py). v3 = (v2 with the buildings drawn as outlines only, no fill, by make_map_v3.py; its video is zoom_v2 by make_animation_v2.py). v2 = (v1 with a faint Sentinel-2 image of 2 November 2026 behind the outlines, drawn by make_map_v2.py; the outlines, the spot and the tables are those of v1, whose files are kept)",
+  "what_it_is": "one spot in Hargeisa at seven scales from 1:1,000,000 to 1:1, drawn only from building outlines; no estimate of mine",
+  "sources": {
+    "buildings": {
+      "publisher": "Google Open Buildings, Hargeisa footprints, the Day 3 file read from 03_polygons/Hargeisa_Buildings_Package/data/hargeisa_buildings.geojson.gz",
+      "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+      "licence": "not in the file; see the Day 3 README"
+    },
+    "background": {
+      "publisher": "Copernicus Sentinel-2C, L2A true colour (TCI), 2 November 2026, tiles 38PLR, 38PMR, 38PLS and 38PMS, read as windows from the public sentinel-cogs bucket on AWS through the Earth Search catalogue by fetch_sentinel.py on 2026-11-13",
+      "files": {
+        "downloads/sentinel2/S2C_38PLR_20261102_window10m/TCI_window_10m.tif": "0a267af60e392951782fa10672d55575f4905299cccf29cd7b5467a0f8121772",
+        "downloads/sentinel2/S2C_20261102_mosaic40m/TCI_40m.tif": "8b77709daef671fa2296d5b818d6eb009841bdb633067814506e21c2d31b1e41"
+      },
+      "scenes": {
+        "S2C_38PLR_20261102_0_L2A": {
+          "datetime": "2026-11-02T07:37:12.161000Z",
+          "platform": "sentinel-2c",
+          "grid_code": "MGRS-38PLR",
+          "cloud_cover_pct": 0.000109,
+          "nodata_pixel_pct": 11.586587,
+          "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PLR_20261102T112106.SAFE"
+        },
+        "S2C_38PLS_20261102_0_L2A": {
+          "datetime": "2026-11-02T07:36:57.502000Z",
+          "platform": "sentinel-2c",
+          "grid_code": "MGRS-38PLS",
+          "cloud_cover_pct": 0.091437,
+          "nodata_pixel_pct": 31.75768,
+          "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PLS_20261102T112106.SAFE"
+        },
+        "S2C_38PMR_20261102_0_L2A": {
+          "datetime": "2026-11-02T07:37:08.883000Z",
+          "platform": "sentinel-2c",
+          "grid_code": "MGRS-38PMR",
+          "cloud_cover_pct": 0.097846,
+          "nodata_pixel_pct": 0,
+          "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PMR_20261102T112106.SAFE"
+        },
+        "S2C_38PMS_20261102_0_L2A": {
+          "datetime": "2026-11-02T07:36:54.442000Z",
+          "platform": "sentinel-2c",
+          "grid_code": "MGRS-38PMS",
+          "cloud_cover_pct": 1.113752,
+          "nodata_pixel_pct": 0,
+          "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PMS_20261102T112106.SAFE"
+        }
+      },
+      "licence": "Copernicus Sentinel data are free to use with the credit printed on the map (\"contains modified Copernicus Sentinel data 2026\"); the legal notice itself was not re-read in this session"
+    },
+    "esri_background_v5": {
+      "publisher": "Esri World Imagery (map service https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer), two pictures fetched by fetch_esri.py on 2026-11-15T17:46:21+00:00 through the export operation: 1,008 m square at 0.60 m a pixel and 5,040 m square at 3.00 m a pixel, centred on the corner",
+      "credit_line_from_the_service": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+      "source_under_the_spot": [
+        {
+          "name": "Vivid",
+          "provider": "Vantor",
+          "source_date": 20230901,
+          "source_res_m": 0.31
+        }
+      ],
+      "files": {
+        "downloads/esri_world_imagery/spot_504m_60cm/world_imagery.jpg": "caa823b0c580e7dcafcee3a2e48cde221f3f8a5a4d4400e491696b48b8292d01",
+        "downloads/esri_world_imagery/spot_2520m_3m/world_imagery.jpg": "385d6e4f4e1351e5d66eefcf459d1971e721fbe4a0d89b3f976dea3d4871ba4d"
+      },
+      "resolution_note": "0.60 m is the finest the service gave here: real tiles down to level 18 (0.589 m), empty placeholders at levels 19 and 20, and a server error from the export operation for anything finer",
+      "licence": "Esri static-map terms (https://doc.esri.com/en/arcgis-online/latest/reference/static-maps.html, read 2026-11-15) list personal use with attribution on or near the image; commercial monetisation and resale need permission; social media is not named. The pictures are Esri's and its licensors': do not pass on the saved JPEGs"
+    },
+    "quotation": "Lewis Carroll, Sylvie and Bruno Concluded (1893), and the dates, as given in the English Wikipedia article \"On Exactitude in Science\" pasted by the project owner; the Borges story itself was not read"
+  },
+  "spot": {
+    "rule": {
+      "rectangle": "four corners, angles 85 to 95 degrees, sides of 5 m or more, area 40 to 400 m2",
+      "confidence_at_least": 0.8,
+      "clear_of_other_outlines_m": 1.0,
+      "outlines_in_the_1_to_100_view_apart_by_at_least_m": 0.2,
+      "then": "nearest to the middle of all outline centres"
+    },
+    "selection": {
+      "outlines_looked_at_before_one_passed": 64,
+      "rejected": {
+        "not a plain rectangle": 40,
+        "confidence under 0.80": 6,
+        "within 1 m of another outline": 16,
+        "neighbours in the 1:100 view cross or touch": 1
+      }
+    },
+    "shift_from_the_first_spot_m": [
+      -37.0,
+      -33.5
+    ],
+    "first_spot_v1_to_v3": {
+      "building": {
+        "outline_index": 166454,
+        "feature_index": 166454,
+        "parts_of_this_feature": 1,
+        "plus_code": "6HX6H387+9MQV",
+        "area_m2": 26.1,
+        "confidence": 0.7666,
+        "corners": 4,
+        "centre_to_middle_m": 8.11,
+        "outline_from_the_corner_m": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.2,
+            5.0
+          ],
+          [
+            5.3,
+            4.9
+          ],
+          [
+            5.1,
+            -0.2
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "corner": {
+        "utm_e_n": [
+          397303.5,
+          1057562.3
+        ],
+        "corner_number": 0,
+        "angle_between_its_two_sides_deg": 90.0,
+        "side_lengths_m": [
+          5.1,
+          5.0
+        ]
+      }
+    },
+    "middle_of_buildings_utm": [
+      397298.5,
+      1057562.1
+    ],
+    "building": {
+      "outline_index": 64061,
+      "feature_index": 64061,
+      "plus_code": "6HX6H387+6GQ7",
+      "area_m2": 100.9,
+      "area_from_outline_m2": 100.5,
+      "confidence": 0.8346,
+      "corners": 4,
+      "angles_deg": [
+        89.9,
+        89.6,
+        90.7,
+        89.8
+      ],
+      "sides_m": [
+        8.8,
+        11.4,
+        8.7,
+        11.5
+      ],
+      "centre_to_middle_m": 52.4,
+      "gap_to_the_nearest_other_outlines_m": [
+        1.78,
+        3.04,
+        3.09
+      ],
+      "outline_from_the_corner_m": [
+        [
+          -7.9,
+          -3.9
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          -10.3
+        ],
+        [
+          -2.8,
+          -14.2
+        ],
+        [
+          -7.9,
+          -3.9
+        ]
+      ]
+    },
+    "corner": {
+      "utm_e_n": [
+        397266.5,
+        1057528.8
+      ],
+      "corner_number": 1,
+      "angle_between_its_two_sides_deg": 89.6
+    }
+  },
+  "results": {
+    "footprints": 190035,
+    "outlines": 190036,
+    "outlines_per_view": {
+      "1:1,000,000": 190036,
+      "1:100,000": 154037,
+      "1:10,000": 3033,
+      "1:1,000": 73,
+      "1:100": 1,
+      "1:10": 1,
+      "1:1": 1
+    },
+    "panels": {
+      "1:1,000,000": {
+        "ground_width_m": 88900.0,
+        "footprints_touching_the_panel": 190036
+      },
+      "1:100,000": {
+        "ground_width_m": 8890.0,
+        "footprints_touching_the_panel": 154037
+      },
+      "1:10,000": {
+        "ground_width_m": 889.0,
+        "footprints_touching_the_panel": 3033
+      },
+      "1:1,000": {
+        "ground_width_m": 88.9,
+        "footprints_touching_the_panel": 73
+      },
+      "1:100": {
+        "ground_width_m": 8.89,
+        "footprints_touching_the_panel": 1
+      },
+      "1:10": {
+        "ground_width_m": 0.889,
+        "footprints_touching_the_panel": 1
+      },
+      "1:1": {
+        "ground_width_m": 0.2819,
+        "ground_height_m": 0.0584,
+        "footprints_touching_the_panel": 1
+      }
+    }
+  },
+  "validation": {
+    "clean_building_v4": {
+      "corner_turns_deg": [
+        90.4,
+        89.3,
+        90.2,
+        90.1
+      ],
+      "sides_m": [
+        8.8,
+        11.4,
+        8.7,
+        11.5
+      ],
+      "other_outlines_within_40_m": 39,
+      "smallest_distance_to_another_outline_m_by_points_2_cm_apart": 1.78,
+      "points_of_one_outline_inside_another": 0,
+      "outlines_reaching_into_the_view_exact_test": {
+        "1:100": 1,
+        "1:10": 1,
+        "1:1": 1
+      },
+      "outlines_drawn": {
+        "1:100": 1,
+        "1:10": 1,
+        "1:1": 1
+      }
+    },
+    "first_spot_and_file": {
+      "spot_same_by_separate_code": true,
+      "coordinates_tested": 1049217,
+      "coordinates_not_a_whole_number_of_decimetres": 0,
+      "true_size": {
+        "1:1,000,000": {
+          "ground_width_m": 88900.0,
+          "ground_per_cm_of_page_m": 10000.0
+        },
+        "1:100,000": {
+          "ground_width_m": 8890.0,
+          "ground_per_cm_of_page_m": 1000.0
+        },
+        "1:10,000": {
+          "ground_width_m": 889.0,
+          "ground_per_cm_of_page_m": 100.0
+        },
+        "1:1,000": {
+          "ground_width_m": 88.9,
+          "ground_per_cm_of_page_m": 10.0
+        },
+        "1:100": {
+          "ground_width_m": 8.89,
+          "ground_per_cm_of_page_m": 1.0
+        },
+        "1:10": {
+          "ground_width_m": 0.889,
+          "ground_per_cm_of_page_m": 0.1
+        },
+        "1:1": {
+          "ground_width_m": 0.2819,
+          "ground_per_cm_of_page_m": 0.01
+        }
+      },
+      "outlines_reaching_into_the_view_exact_test": {
+        "1:100": 3,
+        "1:10": 2,
+        "1:1": 1
+      },
+      "outlines_by_bounding_box_as_drawn": {
+        "1:100": 3,
+        "1:10": 2,
+        "1:1": 1
+      }
+    }
+  },
+  "animation": {
+    "size_px": [
+      1080,
+      1350
+    ],
+    "fps": 24,
+    "frames": 582,
+    "seconds": 24.25,
+    "hold_start_frames": 30,
+    "zoom_frames": 432,
+    "hold_end_frames": 120,
+    "metres_across_first_and_last": [
+      88900.0,
+      0.2819
+    ],
+    "tenfolds": 5.499,
+    "seconds_per_tenfold": 3.27,
+    "image_switch_metres_across": {
+      "sentinel_10_m": [
+        9800.0,
+        8000.0
+      ],
+      "esri_3_m": [
+        4900.0,
+        4000.0
+      ],
+      "esri_60_cm": [
+        980.0,
+        800.0
+      ]
+    },
+    "esri_source": [
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20230901,
+        "source_res_m": 0.31
+      }
+    ],
+    "key_frames": {
+      "0": {
+        "metres_across": 88900.0,
+        "outlines_in_view": 190036
+      },
+      "120": {
+        "metres_across": 8765.2887,
+        "outlines_in_view": 150829
+      },
+      "192": {
+        "metres_across": 884.3635,
+        "outlines_in_view": 2877
+      },
+      "264": {
+        "metres_across": 89.2268,
+        "outlines_in_view": 71
+      },
+      "336": {
+        "metres_across": 9.0024,
+        "outlines_in_view": 1
+      },
+      "409": {
+        "metres_across": 0.8798,
+        "outlines_in_view": 1
+      },
+      "462": {
+        "metres_across": 0.2819,
+        "outlines_in_view": 1
+      },
+      "581": {
+        "metres_across": 0.2819,
+        "outlines_in_view": 1
+      }
+    },
+    "sentinel_scenes": [
+      "S2C_38PLR_20261102_0_L2A",
+      "S2C_38PLS_20261102_0_L2A",
+      "S2C_38PMR_20261102_0_L2A",
+      "S2C_38PMS_20261102_0_L2A"
+    ]
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py: outlines stored in metres from the corner; six 3.5 inch views and one 11.1 by 2.3 inch strip, each centred on the corner at its ratio; a 1 cm bar beside each ratio",
+  "checks": [
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave an identical footprints.npz; the Facebook JPEG was made twice with identical bytes",
+    "the middle, the building and the corner were found again with separate code: the same",
+    "all 1,049,217 coordinates in the raw file are whole numbers of decimetres (0 are not)",
+    "outlines reaching into the three closest views, tested edge by edge: {'1:100': 3, '1:10': 2, '1:1': 1}; drawn: {'1:100': 3, '1:10': 2, '1:1': 1}",
+    "v2: two consecutive runs of make_map_v2.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; prepare_sentinel.py run twice gave an identical sentinel.npz; both saved image windows have no empty pixels; the render was opened: the image is faint, its 10 m pixels show as squares from 1:10,000 on, and the three source lines fit",
+    "v6: two consecutive runs of make_map_v6.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; the source band of the still and the lower band of the video were opened: no Esri line, the Copernicus credit still there, and the post text still carries the Esri credit",
+    "v5: two consecutive runs of make_map_v5.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; prepare_esri.py run twice gave an identical esri.npz; the render was opened at full size: in the 1:1,000 view the outlines sit on the roofs of the Esri picture (looked at, not measured), the source band was made taller for the two-line credit and the attribution under the quotation was changed from grey to ink",
+    "v4: clean building checked by a second method (points 2 cm apart): smallest distance to another outline 1.78 m, 0 points inside another outline, corner turns [90.4, 89.3, 90.2, 90.1]; two consecutive runs of make_map_v4.py gave byte-identical PNG, CSV and JSON at 300 dpi and an identical PNG at 600 dpi; prepare_data_v2.py run twice gave an identical footprints_clean.npz",
+    "v3 still: two consecutive runs of make_map_v3.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; the render was opened and the far outline was thinned and a wrapped source line shortened",
+    "animation (zoom_v5, as zoom_v4 without the Esri credit line; the four earlier videos are kept): stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 12479 kb/s, 24 fps, 24 tbr, 12288 tbn (default) | frames counted: 582; duration 24.25 s | last decoded frame vs the frame the script drew: mean absolute difference 1.82, 99.9th percentile 22, maximum 57 (of 255) | PASS  codec is H.264 | PASS  pixel format is yuv420p | PASS  size is 1080x1350 | PASS  24 frames per second | PASS  582 frames | PASS  duration 24.25 s | PASS  last decoded frame close to the drawn frame (mean difference under 5 of 255) | key frames and six decoded frames were looked at",
+    "the PNG was opened and criticised: the Carroll sentence had lost its first word and was corrected; full-size crops of the 1:1 strip and the first view were looked at; the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "the ratios are true only when the page is printed 12 inches (30.48 cm) wide",
+    "outlines are a model's tracing from satellite images, rounded to 10 cm in the copy used; the closest views show the precision of the file, not the wall",
+    "the 10 cm rounding belongs to this copy, not to Google's original files",
+    "UTM grid metres differ from ground distance by about 0.05% at Hargeisa",
+    "the building is chosen by a rule (the clean rectangle nearest the median centre), not because it is a landmark; \"clean\" describes the outlines in the data, not the real walls",
+    "v6: the image and the video no longer carry Esri's credit; Esri's terms ask for it on or near the image, so it must be posted with the post text (or another caption) that has it. Shared on their own, the image and the video would be without the credit Esri requires",
+    "v5: the Esri picture is a 2023 satellite image (source date 1 September 2023 in the service's metadata) served at 0.6 m; the Sentinel-2 image is from 2 November 2026 and the outlines have no date, so the three do not show the same moment",
+    "v2: the background is one satellite pass of one morning, lightened and partly desaturated, so its colours are not the colours of the ground; the outlines and the image come from different years and were not lined up against each other",
+    "v2: fetch_sentinel.py reads whatever the public bucket serves on the day it is run; the files used are fixed by their SHA-256"
+  ],
+  "not_checked": [
+    "how far the outlines are from the real walls",
+    "the version, date and licence of the footprint file",
+    "the Borges story and the Carroll book at source (Wikipedia only)",
+    "display on LinkedIn and Facebook, and the true size of a print",
+    "how well the Sentinel-2 image, the Esri picture and the outlines line up (only looked at)",
+    "whether a post on LinkedIn or Facebook counts as personal use under Esri's terms (my reading; the terms do not name social media)",
+    "the Copernicus legal notice"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    }
+  },
+  "scripts": {
+    "prepare_data.py": "315add01f7f1d7d79ab8cd03fd66b163e65a259c1dc99596c84489cd94379814",
+    "validate_spot.py": "1a4c53b13e1668484a7fa91476bcf3f834bda348ee292b17c65e9ef1e4ea84fd",
+    "make_map.py": "b10e4c03841eb9a8c2747f01ba43c34302acaeb6785120476c3cb86341f14af3",
+    "fetch_sentinel.py": "d208afa313ae47a9f5ee2851647db304c43d6c67ec66b6fffca4c9f551fdf7fc",
+    "prepare_sentinel.py": "fa40307140eaf51cd5f3360db88df14efd2b6e3711243e2ce743e88705743354",
+    "make_map_v2.py": "39912187472aa5d27d7d581e1a265f3926e4afcb2c449ec2c1dbea985851652e",
+    "make_map_v3.py": "ffe27703f88a4246e7f2e4684acab6bd5caf4685bec9cd6ef6125bfda9ef837b",
+    "prepare_data_v2.py": "f3b108b0bb30f8bce27f41b504c1a514730c70c4040812d2593d4137605fd1a5",
+    "validate_spot_v2.py": "e456d7e5193479ba023397c31ae1a01468d42b8427be3f72dcf804c34597a0af",
+    "make_map_v4.py": "d902d23ba48241435c3c1b7eeb188b038fe1c1ef7f3357f5ce44eac194e79452",
+    "fetch_esri.py": "5e76fe0107ac8c4f91fdf3083d9fbaf882b820cf9de27428d4e85cb9f90d1abf",
+    "prepare_esri.py": "43dba5cc5b15e129b142613b510887c3913dc1f0a6e99e6dfb6fc2cc1b0957ad",
+    "make_map_v5.py": "8a1f9b8fb364e0429da04f57f75bf568b02eb0b567e1db6c27c62cc1810eb7d1",
+    "make_map_v6.py": "1551304c1172c6d86da53a60086128928a409282816c7ba6cec70e0dd3d4c2af",
+    "make_animation.py": "45651ea11c48e5967649e074f2732f5259f02b00be44ecdf073081c3ec6c5647",
+    "make_animation_v2.py": "8b28eab4aee0eb280d0fa98279495f8cffb0910ea230c39632e971777bdcab0e",
+    "make_animation_v3.py": "42ddf9510a0160895c1b57ef55f1dba273350bd7527dbcc3aeb64cb5dc43067f",
+    "make_animation_v4.py": "ff829fdc573b912c357f3464380ff2abc876fc06b6aff6eb5bf8d336a6eeb37e",
+    "make_animation_v5.py": "72103e36bf78ea053853f21d6c827bc0a2b7f1b6e0dcc0f80fe7fd26dd083e25",
+    "check_video.py": "61b5e56a7f0232abaeb6cd19cef3c2ba382ba5ba43a8c8059e14ab376f2689f4",
+    "package_outputs.py": "e5ad93042698300d63a0d8b6347411d1a6e87492f72165ee1f2de59cff933646",
+    "write_metadata.py": "b7ad4dcdfd1bb3c8687fe2d8b6eedf3a40f6c95d4b026dbc9348aadeb0894250"
+  },
+  "outputs": {
+    "Hargeisa_One_To_One_Day14_Borgesian_v1.png": {
+      "sha256": "98596b361e9efffdc4dac817d05df81c77b41a8591c98dbcf7ee2cd480bdeb20",
+      "bytes": 2413593
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v1_600dpi.png": {
+      "sha256": "12a01d6c420bd669b0cb4ceaffbaeffb7184b746cdfa29ee6414c2bcc6d46af3",
+      "bytes": 6260120
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v1_facebook.jpg": {
+      "sha256": "77b1db7b7792f1fe0df6b25f8b6fd0e049fec66d59710d886f0347dd6dba4556",
+      "bytes": 613175
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v2.png": {
+      "sha256": "daf9d50fe8d5b477e6c0e13426ab111e754f4b918a1a73d35e62bb7db787598b",
+      "bytes": 6216286
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v2_600dpi.png": {
+      "sha256": "6023c690d65da6c5c4e43b5a6e6ee2ccfe6d79c82449ccced56a2dc4fbd46de1",
+      "bytes": 17962943
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v2_facebook.jpg": {
+      "sha256": "93cec6aa48a3d6b72e04c672f346811f54fe64bcc9d9dbbf067191e3ff893c57",
+      "bytes": 759003
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v3.png": {
+      "sha256": "32acfc22b081f52f1d0717d4935679a13f75f8d217c2a94fa378727fa94d3fa6",
+      "bytes": 6573728
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v3_600dpi.png": {
+      "sha256": "5787ad47edc24bfbf8c408a674e9f84eda901fe159b25294160411441ff047b9",
+      "bytes": 19069792
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v3_facebook.jpg": {
+      "sha256": "e32072b24288d9eb2c688ce31eb9b1ea78e53e2524e2e77def59c9418be53a48",
+      "bytes": 810835
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v4.png": {
+      "sha256": "14b4e94d0c95c7814e38da5cc1108b80232ad7c74337b3e0c45043dc9ef02d74",
+      "bytes": 6664588
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v4_600dpi.png": {
+      "sha256": "e1fda6b6cfbaa6a95a017d3838367d36946b8c44b7c679439710ac20d874c9fe",
+      "bytes": 19260882
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v4_facebook.jpg": {
+      "sha256": "139b46eb2794a267e5e4f146abb5d7977f1dbc4258f4a4b4d27b5ccb8a6043c4",
+      "bytes": 827402
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v5.png": {
+      "sha256": "8d8a31c20063483468fb5768afefbf61ac677717482451705e61ce4f2644c2ac",
+      "bytes": 8137075
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v5_600dpi.png": {
+      "sha256": "c650cb51d9366274296dc6c82cccaa7f73b65eaa5c5af542df827d590acd491c",
+      "bytes": 24329848
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v5_facebook.jpg": {
+      "sha256": "8a7ff3b455f0af2592b7379b37aeca811686628d92bdede8a7be7961ce98cde4",
+      "bytes": 863372
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v6.png": {
+      "sha256": "ed889be54fa2f2a435b8f033b2ead8babd281535caa3052de2ba397a4a56db9b",
+      "bytes": 8110733
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v6_600dpi.png": {
+      "sha256": "5c870d479109be40fd579164c505dffe7bbbe9dcdb45b62247acf1c14d58e763",
+      "bytes": 24274943
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_v6_facebook.jpg": {
+      "sha256": "3c77b9227bf21f2bb92525d6d38cee1b5967dcd0ffa7e4a662646b23cd04ef2e",
+      "bytes": 859033
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom.mp4": {
+      "sha256": "e618ada00227ad4948665811ec1b93581787dbd9bd72aa28337792b7661e3d96",
+      "bytes": 31873983
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_Key_numbers.json": {
+      "sha256": "93b9f21a269675d1afe4c62700ed3335218d83cd0ef1bfba2693ce36334e981e",
+      "bytes": 1174
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_decoded_sheet.png": {
+      "sha256": "fd684b50dcba9ba6205869a90cba01ed8e612b1b4bec2c6784386f412502a1c7",
+      "bytes": 982901
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_keyframes.png": {
+      "sha256": "e3428ebd70c3ef429b1da19770dc3115beb94a8c27070ef7bc17a7a2cbdec67a",
+      "bytes": 963168
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_last_frame.png": {
+      "sha256": "2f0beb7d7a5c82af22ab3dde83c6640143f917f4a8feb6a49ce1d01126070529",
+      "bytes": 83366
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v2.mp4": {
+      "sha256": "3605ea64086faa06fbb29b1d0c8ead30c406c673286cce5c4471453712d88a81",
+      "bytes": 36637728
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v2_Key_numbers.json": {
+      "sha256": "93b9f21a269675d1afe4c62700ed3335218d83cd0ef1bfba2693ce36334e981e",
+      "bytes": 1174
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v2_decoded_sheet.png": {
+      "sha256": "1e80f5e8b6b418d22a8f300895d9f43791c031d3d78bea7257cb145eec9e7e81",
+      "bytes": 1006201
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v2_keyframes.png": {
+      "sha256": "fc121d7473262e68d5e1b0af1e023314e4cbcda8f4cbf64b6a974456d63059ee",
+      "bytes": 1002871
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v2_last_frame.png": {
+      "sha256": "eb1f238c9099b214cbfb2e2be9351f10d0bbd77481cb52c545b3b430aaebf7ab",
+      "bytes": 83340
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v3.mp4": {
+      "sha256": "1cc07745135ce28e022f37b846c838941e2425bf55568c318cc50ad16c4f6638",
+      "bytes": 36466013
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v3_Key_numbers.json": {
+      "sha256": "8b124f0fc82793eedb6eec983cc33246eacb4958a4564cb2b9a9884321e7353d",
+      "bytes": 1174
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v3_decoded_sheet.png": {
+      "sha256": "dd89d98319e475cc02b8a63b09153c2043b2e77ab6f38787be485a6b47773b48",
+      "bytes": 1025776
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v3_keyframes.png": {
+      "sha256": "350adfe04035caa0db55ed2d827f31d1fa11753862f6a1488a31775bd7dceaa7",
+      "bytes": 1020386
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v3_last_frame.png": {
+      "sha256": "3805f260684db12d567c2226d3f73c83269b8e403a2a7b29efa61c277584cea2",
+      "bytes": 96697
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v4.mp4": {
+      "sha256": "304f790eca50c651af2d38387ef74f2e67c96584723e17768470093d051ec393",
+      "bytes": 37849788
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v4_Key_numbers.json": {
+      "sha256": "e5199c050b4b840be6553b46567bd4aa54eb3b5745219a37e9f40b826059095b",
+      "bytes": 1456
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v4_decoded_sheet.png": {
+      "sha256": "d2d01a4ad3b319a296d66fa49ba7490143423186114671fd2006d64730092592",
+      "bytes": 1186177
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v4_keyframes.png": {
+      "sha256": "c79324be96578770dee80b6477e1cd46b5a1f6ad7e8c00d49c1c0a1056760f95",
+      "bytes": 1148712
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v4_last_frame.png": {
+      "sha256": "85b88209aa26a0bcdc1ad2342034f028194710de652815acff6e3d413631826c",
+      "bytes": 100996
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v5.mp4": {
+      "sha256": "0a497efcab043d285fddeedf86f5f3c9357186e0ba51136bbac301919bf914bb",
+      "bytes": 37834193
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v5_Key_numbers.json": {
+      "sha256": "e5199c050b4b840be6553b46567bd4aa54eb3b5745219a37e9f40b826059095b",
+      "bytes": 1456
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v5_decoded_sheet.png": {
+      "sha256": "add29774f132fb0f6d843aae0585578f746d26d7f25052d1dd0c22d80d921706",
+      "bytes": 1181053
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v5_keyframes.png": {
+      "sha256": "554efd90d58b6e85d154a7486884bbbc2bc8efec626b4ae8aa08eccb2a6268cc",
+      "bytes": 1146212
+    },
+    "Hargeisa_One_To_One_Day14_Borgesian_zoom_v5_last_frame.png": {
+      "sha256": "637fc4b87eab81d2cd1c4aeaf4b9d75ea368aa804decb4c1bd6182dca4573f86",
+      "bytes": 93501
+    },
+    "Hargeisa_One_To_One_Key_numbers.json": {
+      "sha256": "37f1d90673d3c2df89ffefa53d06df8cf327b87e798fd88e011af7ade3baeffb",
+      "bytes": 1052
+    },
+    "Hargeisa_One_To_One_Key_numbers_v4.json": {
+      "sha256": "b07f54d1d3bf5c11e33b98aa651eff11f803f615dbdceeb0309a353836a2ceca",
+      "bytes": 1869
+    },
+    "Hargeisa_One_To_One_Panels.csv": {
+      "sha256": "f7c892a1f0f900bf3f2777a6a87cb30cdd8ff786570d094ba662e8c538482b2b",
+      "bytes": 245
+    },
+    "Hargeisa_One_To_One_Panels_v4.csv": {
+      "sha256": "f18616d4183e8337a10a1e0796884d028e29f71893572bcd52c8337245044316",
+      "bytes": 245
+    },
+    "video_check.txt": {
+      "sha256": "dd4f27c351ae56a60803888065d8f75b5bd11fca3977585e4fa3c4f234f7098a",
+      "bytes": 737
+    }
+  },
+  "posting_copies": {
+    "hargeisa_one_to_one_linkedin maps/Hargeisa_One_To_One_Day14_Borgesian_v6_600dpi.png": {
+      "sha256": "5c870d479109be40fd579164c505dffe7bbbe9dcdb45b62247acf1c14d58e763",
+      "bytes": 24274943
+    },
+    "hargeisa_one_to_one_linkedin maps/Hargeisa_One_To_One_Day14_Borgesian_zoom_v5.mp4": {
+      "sha256": "0a497efcab043d285fddeedf86f5f3c9357186e0ba51136bbac301919bf914bb",
+      "bytes": 37834193
+    },
+    "hargeisa_one_to_one_linkedin maps/Post_Day14_LinkedIn.txt": {
+      "sha256": "0f3f76ffbfb97b4d4ff9fabfd4831e05d403d6b4f184f45a2cfa2378ccd983a4",
+      "bytes": 705
+    },
+    "hargeisa_one_to_one_facebook maps/Hargeisa_One_To_One_Day14_Borgesian_v6_facebook.jpg": {
+      "sha256": "3c77b9227bf21f2bb92525d6d38cee1b5967dcd0ffa7e4a662646b23cd04ef2e",
+      "bytes": 859033
+    },
+    "hargeisa_one_to_one_facebook maps/Hargeisa_One_To_One_Day14_Borgesian_zoom_v5.mp4": {
+      "sha256": "0a497efcab043d285fddeedf86f5f3c9357186e0ba51136bbac301919bf914bb",
+      "bytes": 37834193
+    }
+  }
+}

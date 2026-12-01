@@ -1,0 +1,5 @@
+289 pictures; 19.26667 s at 15 a second
+baked shadows 3.7 s; mesh 450 x 450
+frame 1 date 2024-09-13 
+frame 2 date 2024-09-13 
+done 289 frames

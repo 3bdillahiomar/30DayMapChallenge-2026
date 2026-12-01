@@ -1,0 +1,285 @@
+usgs_location,latitude,longitude,answers,events,strongest_cdi,first_year,last_year
+Addis Ababa::Addis Abeba::Ethiopia,9.03,38.74,821,91,4.6,2011,2026
+Nairobi::Nairobi::Kenya,-1.29,36.82,447,33,4.8,2005,2026
+Kampala::Central::Uganda,0.32,32.58,305,39,4.0,2005,2026
+Kigali::Ville de Kigali::Rwanda,-1.94,30.06,294,61,4.7,2005,2026
+Arusha::Arusha::Tanzania,-3.36,36.67,191,41,4.5,2005,2026
+Jībūtī::Jībūtī::Djibouti,11.56,43.15,130,17,4.7,2010,2025
+Bujumbura::Bujumbura::Burundi,-3.37,29.35,67,14,4.9,2005,2025
+Mwanza::Mwanza::Tanzania,-2.52,32.89,57,20,5.6,2005,2026
+Mombasa::Coast::Kenya,-4.04,39.66,47,12,4.0,2007,2025
+Moshi::Kilimanjaro::Tanzania,-3.34,37.34,42,13,4.7,2007,2024
+Kiambu::Central::Kenya,-1.18,36.82,38,5,3.8,2019,2025
+Kireka::Central::Uganda,0.33,32.63,34,15,4.1,2005,2026
+Mekʿelē::Tigray::Ethiopia,13.5,39.47,33,9,4.5,2011,2026
+Kikuyu::Central::Kenya,-1.23,36.67,28,5,4.2,2007,2024
+Goma::Nord-Kivu::Congo (Dem. Rep.),-1.69,29.22,26,14,6.4,2015,2025
+Fort Portal::Western::Uganda,0.67,30.27,26,17,5.0,2007,2023
+Muscat::Maskat::Oman,23.61,58.54,26,6,3.8,2009,2021
+Mbarara::Western::Uganda,-0.6,30.65,25,14,4.9,2007,2026
+Bukavu::Sud-Kivu::Congo (Dem. Rep.),-2.51,28.84,24,14,6.4,2005,2025
+Entebbe::Central::Uganda,0.06,32.46,22,11,3.6,2007,2026
+Cyangugu::Cyangugu::Rwanda,-2.48,28.9,21,10,4.5,2015,2023
+Ngong::Rift Valley::Kenya,-1.36,36.65,21,3,3.5,2007,2024
+Gulu::Northern::Uganda,2.78,32.28,21,9,4.3,2007,2026
+Arua::Northern::Uganda,3.02,30.9,19,7,5.0,2007,2023
+Wundanyi::Coast::Kenya,-3.4,38.37,18,2,4.2,2019,2020
+Āwash::Afar::Ethiopia,8.98,40.17,18,14,7.6,2024,2025
+Sebeta::Oromia::Ethiopia,8.92,38.62,17,10,4.9,2024,2025
+Kajansi::Central::Uganda,0.2,32.55,16,12,4.2,2007,2026
+Ruhengeri::Ruhengeri::Rwanda,-1.5,29.63,15,10,4.1,2008,2025
+Bawšar::Maskat::Oman,23.53,58.39,15,4,3.3,2011,2023
+Mavoko::Eastern::Kenya,-1.45,37.0,14,2,3.9,2019,2024
+Kigoma::Kigoma::Tanzania,-4.88,29.61,13,7,3.7,2005,2024
+Jūbā::Bah̨r-al-Jabal::Sudan,4.85,31.6,13,6,3.4,2019,2023
+Āsmara::Maekel::Eritrea,15.33,38.94,13,10,3.8,2011,2025
+Masaka::Central::Uganda,-0.33,31.73,12,8,4.9,2013,2022
+Kisumu::Nyanza::Kenya,-0.09,34.75,12,4,4.2,2007,2021
+Amibara::Afar::Ethiopia,9.35,40.18,12,4,8.1,2025,2025
+Aden::Aden::Yemen,12.79,45.03,12,8,4.8,2010,2025
+Usa River::Arusha::Tanzania,-3.37,36.85,11,5,4.8,2007,2019
+Mukono::Central::Uganda,0.36,32.76,11,8,3.3,2007,2026
+Jinja::Eastern::Uganda,0.44,33.2,11,8,3.8,2007,2026
+Butare::Butare::Rwanda,-2.59,29.73,10,6,3.9,2008,2016
+Kanungu::Western::Uganda,-0.9,29.78,10,8,3.8,2010,2025
+Bweyogerere::Central::Uganda,0.37,32.67,10,6,3.4,2012,2026
+Bunia::Haut-Congo::Congo (Dem. Rep.),1.56,30.24,10,8,4.4,2010,2019
+Debre Zeyit::Oromia::Ethiopia,8.75,38.99,10,8,4.3,2024,2025
+Āsbe Teferi::Oromia::Ethiopia,9.09,40.86,10,7,4.8,2024,2025
+Nazrēt::Oromia::Ethiopia,8.55,39.27,9,4,4.7,2024,2025
+Tajūrah::Tajūrah::Djibouti,11.79,42.89,9,7,4.3,2012,2025
+Gisenyi::Gisenyi::Rwanda,-1.69,29.26,8,6,6.6,2015,2023
+Kisoro::Western::Uganda,-1.28,29.68,8,7,3.4,2015,2025
+Narok::Rift Valley::Kenya,-1.07,35.85,8,4,3.8,2007,2024
+Kangema::Central::Kenya,-0.68,36.96,8,1,3.2,2019,2019
+Mbale::Eastern::Uganda,1.09,34.17,8,4,3.8,2007,2021
+Debre Birhan::Amhara::Ethiopia,9.68,39.53,8,5,6.1,2024,2025
+Āddīgrat::Tigray::Ethiopia,14.28,39.47,8,5,5.3,2023,2025
+as-Sīb::Maskat::Oman,23.67,58.19,8,4,3.4,2013,2023
+Shinyanga::Shinyanga::Tanzania,-3.66,33.42,7,4,5.6,2007,2021
+Kasamwa::Mwanza::Tanzania,-2.85,32.43,7,5,3.8,2016,2026
+Kabare::Sud-Kivu::Congo (Dem. Rep.),-2.46,28.81,7,6,5.0,2011,2021
+Kibuye::Kibuye::Rwanda,-2.06,29.36,7,7,5.4,2015,2023
+Kabale::Western::Uganda,-1.25,29.98,7,6,4.1,2008,2023
+Limuru::Central::Kenya,-1.1,36.65,7,3,4.2,2007,2024
+Wakiso::Central::Uganda,0.42,32.46,7,5,3.9,2011,2017
+Lodwar::Rift Valley::Kenya,3.13,35.57,7,2,4.2,2012,2020
+Metehara::Oromia::Ethiopia,8.9,39.92,7,3,8.6,2024,2025
+Dirē Dawa::Diredawa::Ethiopia,9.59,41.86,7,4,3.9,2021,2025
+Singida::Singida::Tanzania,-4.82,34.74,6,6,4.8,2018,2026
+Gitega::Gitega::Burundi,-3.43,29.93,6,6,4.2,2016,2026
+Taveta::Coast::Kenya,-3.4,37.68,6,2,4.2,2019,2020
+Ngorongoro::Arusha::Tanzania,-3.25,35.52,6,4,3.4,2019,2026
+Ruiru::Central::Kenya,-1.14,36.96,6,2,2.9,2019,2024
+Kijabe::Central::Kenya,-0.92,36.57,6,3,3.7,2007,2024
+Katwe::Western::Uganda,-0.13,29.92,6,3,4.1,2017,2025
+Kitale::Rift Valley::Kenya,1.03,34.99,6,3,4.9,2010,2021
+Masindi::Western::Uganda,1.69,31.7,6,3,4.3,2011,2023
+Lushoto::Tanga::Tanzania,-4.78,38.28,5,4,4.1,2007,2020
+Haidom::Manyara::Tanzania,-4.15,35.02,5,3,3.9,2009,2010
+Embu::Eastern::Kenya,-0.52,37.45,5,4,3.4,2007,2024
+Butembo::Nord-Kivu::Congo (Dem. Rep.),0.13,29.28,5,4,7.0,2010,2019
+Hoima::Western::Uganda,1.44,31.34,5,5,5.0,2007,2021
+Mojo::Oromia::Ethiopia,8.6,39.12,5,3,3.9,2024,2025
+Sendafa::Oromia::Ethiopia,9.15,39.02,5,4,3.8,2025,2025
+Harer::Harar::Ethiopia,9.31,42.13,5,4,5.0,2021,2025
+Dhofar::Z̨ufār::Oman,17.02,54.09,5,4,5.3,2020,2023
+Şūr::aš-Šarqīyah::Oman,22.57,59.55,5,1,3.5,2023,2023
+Soni::Tanga::Tanzania,-4.85,38.37,4,1,4.5,2020,2020
+Kahama::Shinyanga::Tanzania,-3.82,32.58,4,4,4.8,2018,2026
+Karatu::Arusha::Tanzania,-3.33,35.67,4,3,3.8,2007,2023
+Monduli::Arusha::Tanzania,-3.3,36.45,4,4,4.2,2007,2024
+Malindi::Coast::Kenya,-3.21,40.1,4,2,2.7,2020,2024
+Namanga::Rift Valley::Kenya,-2.54,36.8,4,3,4.3,2007,2024
+Ngara::Kagera::Tanzania,-2.47,30.65,4,3,2.7,2007,2016
+Nyanza::Butare::Rwanda,-2.35,29.74,4,3,4.2,2019,2023
+Gitarama::Gitarama::Rwanda,-2.07,29.76,4,4,3.4,2010,2021
+Rwamagana::Kibungo::Rwanda,-1.98,30.49,4,3,3.1,2019,2025
+Bukoba::Kagera::Tanzania,-1.32,31.8,4,3,3.8,2009,2017
+Bushenyi::Western::Uganda,-0.54,30.18,4,4,4.3,2012,2025
+Nakuru::Rift Valley::Kenya,-0.28,36.07,4,4,3.4,2010,2024
+Lukaya::Central::Uganda,-0.13,31.88,4,4,4.1,2012,2017
+Jinja-Kawempe::Central::Uganda,0.39,32.55,4,4,5.0,2013,2026
+Beni::Nord-Kivu::Congo (Dem. Rep.),0.49,29.45,4,4,2.7,2011,2022
+Bombo::Central::Uganda,0.59,32.53,4,3,4.9,2009,2013
+Bundibugyo::Western::Uganda,0.72,30.05,4,3,3.9,2007,2022
+Soroti::Eastern::Uganda,1.71,33.6,4,2,3.8,2007,2016
+Lira::Northern::Uganda,2.26,32.89,4,3,3.4,2007,2017
+Hargeisa::Woqooyi Galbeed::Somalia,9.56,44.06,4,1,3.4,2011,2011
+Debre Sīna::Amhara::Ethiopia,9.85,39.76,4,1,7.3,2025,2025
+Dorra::Tajūrah::Djibouti,12.15,42.48,4,3,3.9,2023,2023
+Kondoa::Dodoma::Tanzania,-4.9,35.77,3,3,4.8,2010,2023
+Ushirombo::Shinyanga::Tanzania,-3.49,31.96,3,2,5.3,2017,2026
+Nkoaranga::Arusha::Tanzania,-3.36,36.8,3,3,3.4,2016,2025
+Kingori::Arusha::Tanzania,-3.28,36.98,3,3,5.6,2007,2019
+Mitoto-Andei::Eastern::Kenya,-2.68,38.17,3,2,6.6,2019,2023
+Namanga::Arusha::Tanzania,-2.55,36.77,3,2,3.6,2009,2010
+Makueni::Eastern::Kenya,-1.8,37.61,3,2,2.0,2018,2018
+Konza::Rift Valley::Kenya,-1.75,37.12,3,1,5.7,2024,2024
+Machakos::Eastern::Kenya,-1.51,37.26,3,2,3.4,2024,2025
+Musoma::Mara::Tanzania,-1.49,33.8,3,2,4.3,2016,2021
+Bomet::Rift Valley::Kenya,-0.79,35.35,3,2,3.6,2016,2021
+Naivasha::Rift Valley::Kenya,-0.71,36.43,3,1,3.6,2007,2007
+Homa Bay::Nyanza::Kenya,-0.52,34.45,3,2,4.1,2009,2021
+Molo::Rift Valley::Kenya,-0.24,35.73,3,2,3.4,2005,2007
+Kasese::Western::Uganda,0.22,30.01,3,3,3.8,2012,2019
+Mpigi::Central::Uganda,0.22,32.33,3,3,2.0,2009,2011
+Kibaale::Western::Uganda,0.81,31.05,3,2,4.6,2007,2019
+Āwassa::Southern::Ethiopia,7.06,38.47,3,2,3.3,2011,2017
+Gelemso::Oromia::Ethiopia,8.82,40.52,3,3,4.3,2024,2025
+BÅ?ramÄ?::AwdÄ?l::Somalia,9.92,43.19,3,1,6.7,2011,2011
+Desē::Amhara::Ethiopia,11.13,39.63,3,3,3.8,2025,2025
+Korem::Tigray::Ethiopia,12.5,39.53,3,1,3.4,2011,2011
+Āsseb::Debub-Keih-Bahri::Eritrea,13.01,42.74,3,2,5.5,2010,2011
+Endasilasie::Tigray::Ethiopia,14.1,38.28,3,2,3.6,2023,2025
+al-MukallÄ?::Hadramaut::Yemen,14.54,49.13,3,3,4.7,2018,2021
+al-H̨udaydah::al-H̨udaydah::Yemen,14.8,42.95,3,2,4.2,2011,2011
+al-Ġayd̨ah::al-Mahrah::Yemen,16.22,52.15,3,2,2.9,2021,2024
+Mwandiga::Kigoma::Tanzania,-4.83,29.66,2,1,2.9,2024,2024
+Kasulu::Kigoma::Tanzania,-4.58,30.1,2,2,3.4,2014,2023
+Babati::Manyara::Tanzania,-4.22,35.75,2,2,3.4,2011,2026
+Magugu::Manyara::Tanzania,-4.02,35.77,2,2,2.2,2018,2023
+Uvira::Sud-Kivu::Congo (Dem. Rep.),-3.37,29.14,2,1,3.1,2021,2021
+Voi::Coast::Kenya,-3.37,38.57,2,2,2.7,2019,2026
+Rulenge::Kagera::Tanzania,-2.72,30.63,2,2,2.0,2008,2020
+Usagara::Mwanza::Tanzania,-2.68,33.0,2,2,2.5,2020,2021
+Chato::Kagera::Tanzania,-2.64,31.77,2,2,3.8,2009,2020
+Kabanga::Kagera::Tanzania,-2.63,30.48,2,2,3.4,2007,2008
+Kirundo::Kirundo::Burundi,-2.58,30.1,2,2,3.4,2005,2008
+Kibungo::Kibungo::Rwanda,-2.16,30.55,2,2,3.8,2016,2023
+Mugumu::Mara::Tanzania,-1.85,34.7,2,2,4.1,2016,2021
+Byumba::Byumba::Rwanda,-1.58,30.06,2,2,6.6,2008,2023
+Migori::Nyanza::Kenya,-1.07,34.47,2,2,3.4,2021,2021
+Ntungamo::Western::Uganda,-0.89,29.64,2,2,3.8,2012,2020
+Suneka::Nyanza::Kenya,-0.66,34.74,2,1,4.6,2021,2021
+Othaya::Central::Kenya,-0.57,36.95,2,1,2.7,2024,2024
+Gilgil::Central::Kenya,-0.48,36.31,2,1,2.2,2009,2009
+Nyeri::Central::Kenya,-0.41,36.95,2,2,3.4,2019,2024
+Nanyuki::Rift Valley::Kenya,0.02,37.06,2,1,3.8,2019,2019
+Isiolo::Eastern::Kenya,0.37,37.57,2,2,4.3,2016,2020
+Busia::Eastern::Uganda,0.46,34.01,2,2,3.4,2013,2026
+Eldoret::Rift Valley::Kenya,0.52,35.27,2,2,2.7,2009,2016
+Iganga::Eastern::Uganda,0.62,33.47,2,2,3.4,2011,2021
+Namasuba::Central::Uganda,0.7,32.43,2,1,3.9,2011,2011
+Tororo::Eastern::Uganda,0.71,34.17,2,2,3.4,2009,2011
+Luwero::Central::Uganda,0.85,32.48,2,2,3.1,2011,2013
+Kiboga::Central::Uganda,0.91,31.77,2,2,3.1,2016,2017
+Kigorobya::Western::Uganda,1.62,31.3,2,2,4.3,2013,2019
+Pakwach::Northern::Uganda,2.47,31.48,2,2,3.4,2007,2023
+Kitgum::Northern::Uganda,3.3,32.87,2,1,3.4,2007,2007
+Yumbe::Northern::Uganda,3.46,31.24,2,1,4.2,2023,2023
+Torit::Šarq-al-Istiwā'īyah::Sudan,4.41,32.57,2,2,3.1,2020,2023
+Dilla::Southern::Ethiopia,6.41,38.31,2,2,5.4,2011,2024
+Batī::Amhara::Ethiopia,11.18,40.02,2,2,2.2,2025,2025
+Alaili Dadda::Awbūk::Djibouti,12.42,42.9,2,1,4.3,2012,2012
+Ibb::Ibb::Yemen,13.97,44.18,2,2,4.1,2010,2010
+Ādwa::Tigray::Ethiopia,14.19,38.88,2,2,2.7,2011,2023
+Mitsiwa::Semien-Keih-Bahri::Eritrea,15.61,39.44,2,2,6.7,2023,2023
+Konde::Zanzibar and Pemba::Tanzania,-4.95,39.75,1,1,1.0,2016,2016
+Ilongero::Singida::Tanzania,-4.67,34.87,1,1,3.8,2018,2018
+Iguguno::Singida::Tanzania,-4.57,34.63,1,1,4.3,2025,2025
+Katesh::Manyara::Tanzania,-4.52,35.38,1,1,3.8,2025,2025
+Igunga::Tabora::Tanzania,-4.28,33.88,1,1,3.4,2017,2017
+Naberera::Manyara::Tanzania,-4.2,36.93,1,1,3.4,2020,2020
+Kwale::Coast::Kenya,-4.18,39.45,1,1,2.0,2017,2017
+Same::Kilimanjaro::Tanzania,-4.07,37.72,1,1,2.0,2009,2009
+Rumonge::Bururi::Burundi,-3.98,29.43,1,1,2.7,2017,2017
+Mariakani::Coast::Kenya,-3.87,39.47,1,1,2.2,2019,2019
+Masumbwe::Shinyanga::Tanzania,-3.63,32.18,1,1,3.1,2005,2005
+Kibondo::Kigoma::Tanzania,-3.59,30.7,1,1,2.7,2016,2016
+Mwaro::Gitega::Burundi,-3.52,29.7,1,1,3.4,2021,2021
+Mto wa Mbu::Arusha::Tanzania,-3.35,35.85,1,1,2.0,2014,2014
+Poli::Arusha::Tanzania,-3.33,36.8,1,1,3.8,2024,2024
+Bwanga::Kagera::Tanzania,-3.03,31.7,1,1,5.2,2020,2020
+Katoro::Mwanza::Tanzania,-3.02,31.9,1,1,4.1,2020,2020
+Kayanza::Kayanza::Burundi,-2.92,29.62,1,1,3.4,2021,2021
+Ngozi::Ngozi::Burundi,-2.91,29.82,1,1,3.8,2014,2014
+Cibitoke::Cibitoke::Burundi,-2.9,29.12,1,1,4.7,2025,2025
+Bugarama::Shinyanga::Tanzania,-2.87,30.53,1,1,3.1,2007,2007
+Longido::Arusha::Tanzania,-2.73,36.68,1,1,4.6,2007,2007
+Kagera::Mwanza::Tanzania,-2.62,32.97,1,1,2.0,2018,2018
+Magu::Mwanza::Tanzania,-2.58,33.35,1,1,2.0,2026,2026
+Matongo::Mara::Tanzania,-2.38,34.08,1,1,2.0,2016,2016
+Bunda::Mara::Tanzania,-2.05,33.87,1,1,2.2,2021,2021
+Issenye::Mara::Tanzania,-2.0,34.33,1,1,3.8,2016,2016
+Magadi::Rift Valley::Kenya,-1.89,36.3,1,1,2.0,2009,2009
+Kajiado::Rift Valley::Kenya,-1.84,36.79,1,1,4.6,2024,2024
+Wote::Eastern::Kenya,-1.78,37.63,1,1,2.5,2025,2025
+Tana River::Coast::Kenya,-1.5,39.5,1,1,4.3,2019,2019
+Katerero::Kagera::Tanzania,-1.4,31.73,1,1,2.0,2016,2016
+Kitui::Eastern::Kenya,-1.36,38.01,1,1,2.5,2019,2019
+Tarime::Mara::Tanzania,-1.35,34.37,1,1,3.8,2021,2021
+Kangundo::Eastern::Kenya,-1.3,37.34,1,1,2.9,2019,2019
+Thika::Central::Kenya,-1.04,37.09,1,1,5.0,2024,2024
+Awendo::Nyanza::Kenya,-1.0,34.48,1,1,4.6,2021,2021
+Ogembo::Nyanza::Kenya,-0.8,34.72,1,1,3.1,2021,2021
+Maragua::Central::Kenya,-0.78,37.13,1,1,3.8,2024,2024
+Murangʿa::Central::Kenya,-0.71,37.15,1,1,2.0,2007,2007
+Kyotera::Central::Uganda,-0.63,31.53,1,1,2.0,2009,2009
+Nyamira::Nyanza::Kenya,-0.55,34.9,1,1,2.7,2021,2021
+Mbita Point::Nyanza::Kenya,-0.42,34.2,1,1,2.2,2016,2016
+Lyantonde::Central::Uganda,-0.4,31.15,1,1,3.4,2017,2017
+Nyahururu::Rift Valley::Kenya,0.04,36.36,1,1,3.1,2024,2024
+Siaya::Nyanza::Kenya,0.06,34.29,1,1,3.1,2021,2021
+Yala::Nyanza::Kenya,0.1,34.53,1,1,4.1,2010,2010
+Nkonkonjeru::Central::Uganda,0.23,32.92,1,1,2.0,2016,2016
+Maua::Eastern::Kenya,0.23,37.93,1,1,3.4,2024,2024
+Bondo::Nyanza::Kenya,0.24,34.27,1,1,4.6,2021,2021
+Kakamega::Western::Kenya,0.29,34.73,1,1,3.8,2020,2020
+Mumias::Western::Kenya,0.33,34.49,1,1,2.2,2021,2021
+Lugazi::Central::Uganda,0.38,32.93,1,1,3.4,2016,2016
+Busia::Western::Kenya,0.39,34.31,1,1,2.7,2010,2010
+Mityana::Central::Uganda,0.4,32.05,1,1,4.1,2016,2016
+Bungoma::Western::Kenya,0.57,34.56,1,1,3.1,2016,2016
+Mubende::Central::Uganda,0.59,31.37,1,1,3.8,2011,2011
+Kyenjojo::Western::Uganda,0.6,30.6,1,1,5.0,2013,2013
+Lugari::Western::Kenya,0.65,34.85,1,1,3.1,2016,2016
+Malakisi::Western::Kenya,0.68,34.42,1,1,3.1,2021,2021
+Rukungiri::Western::Uganda,0.79,29.92,1,1,3.3,2016,2016
+Kamuli::Eastern::Uganda,0.95,33.11,1,1,2.7,2010,2010
+Kapenguria::Rift Valley::Kenya,1.26,35.08,1,1,3.8,2020,2020
+Nakasongola::Central::Uganda,1.33,32.45,1,1,3.4,2019,2019
+Kaberamaido::Eastern::Uganda,1.81,33.15,1,1,2.0,2016,2016
+Mogadischu::Banaadir::Somalia,2.05,45.33,1,1,1.0,2021,2021
+Watsa::Haut-Congo::Congo (Dem. Rep.),3.04,29.53,1,1,2.2,2013,2013
+Koboko::Northern::Uganda,3.44,30.94,1,1,5.5,2023,2023
+Moyo::Northern::Uganda,3.65,31.72,1,1,4.1,2023,2023
+Kibre Mengist::Oromia::Ethiopia,5.88,38.98,1,1,2.2,2021,2021
+Hossaʿina::Southern::Ethiopia,7.55,37.85,1,1,3.1,2024,2024
+Ziway::Oromia::Ethiopia,7.93,38.71,1,1,5.1,2017,2017
+Welenchʿītī::Oromia::Ethiopia,8.67,39.43,1,1,3.1,2024,2024
+Bedēsa::Oromia::Ethiopia,8.9,40.77,1,1,2.7,2025,2025
+Nekʿemtē::Oromia::Ethiopia,9.09,36.53,1,1,4.8,2025,2025
+Jijiga::Somali::Ethiopia,9.35,42.79,1,1,3.4,2021,2021
+Fichē::Oromia::Ethiopia,9.8,38.73,1,1,3.1,2025,2025
+Debre Markʿos::Amhara::Ethiopia,10.34,37.72,1,1,4.0,2025,2025
+Holhol::ʿAli Sabīh̨::Djibouti,11.31,42.93,1,1,1.0,2025,2025
+Arta::Jībūtī::Djibouti,11.52,42.84,1,1,4.8,2023,2023
+Bahir Dar::Amhara::Ethiopia,11.56,37.37,1,1,2.7,2025,2025
+Asayita::Afar::Ethiopia,11.56,41.44,1,1,1.0,2025,2025
+Galafi::Diẖil::Djibouti,11.72,41.84,1,1,2.0,2023,2023
+Awbuk::Awbūk::Djibouti,11.97,43.29,1,1,3.4,2012,2012
+Maychʿew::Tigray::Ethiopia,12.78,39.54,1,1,3.3,2023,2023
+Lahij::Lahij::Yemen,13.06,44.88,1,1,1.0,2010,2010
+Taʿizz::Taʿizz::Yemen,13.6,44.04,1,1,6.0,2023,2023
+Aksum::Tigray::Ethiopia,14.13,38.72,1,1,3.4,2026,2026
+HÌ¨abbÄ?n::Šabwah::Yemen,14.35,47.08,1,1,2.0,2018,2018
+ʿAtaq::Šabwah::Yemen,14.55,46.88,1,1,5.0,2016,2016
+SanÊ¿Ä?::AmÄ?nah al-Ê¿ÄÅmah::Yemen,15.38,44.21,1,1,3.4,2016,2016
+Khartoum::Khartum::Sudan,15.58,32.52,1,1,2.5,2023,2023
+al-Jarādīyah::Jīzān::Saudi Arabia,16.58,42.91,1,1,2.0,2014,2014
+Jisan::Jīzān::Saudi Arabia,16.9,42.55,1,1,3.3,2014,2014
+al-Badi' wal-Qurfi::Jīzān::Saudi Arabia,16.99,42.77,1,1,2.7,2014,2014
+Mirbaţ::Z̨ufār::Oman,16.99,54.69,1,1,3.4,2023,2023
+az̨-Z̨abyah::Jīzān::Saudi Arabia,17.12,42.67,1,1,3.8,2014,2014
+al-H̨usaynī::Jīzān::Saudi Arabia,17.15,42.68,1,1,3.8,2014,2014
+al-Mat'an::Jīzān::Saudi Arabia,17.44,42.55,1,1,4.6,2014,2014
+Aba as-Suud::Najrān::Saudi Arabia,17.5,44.13,1,1,2.0,2014,2014
+Ah̨ad Rafīdah::ʿAsīr::Saudi Arabia,18.2,42.8,1,1,3.1,2014,2014
+Bah̨r Abū Sukaynah::ʿAsīr::Saudi Arabia,18.34,41.91,1,1,4.1,2014,2014
+Muh̨aʿil::ʿAsīr::Saudi Arabia,18.55,42.05,1,1,3.8,2014,2014
+Jiddah::Makkah::Saudi Arabia,21.5,39.17,1,1,3.8,2014,2014
+Rostak::al-Bāţinah::Oman,23.4,57.43,1,1,4.6,2011,2011
+Matruh::Maskat::Oman,23.41,58.49,1,1,2.0,2011,2011
+Badr::al-Madīnah::Saudi Arabia,23.78,38.79,1,1,1.0,2024,2024
+Al Musanaah::al-Bāţinah::Oman,23.78,57.63,1,1,3.3,2013,2013

@@ -1,0 +1,27 @@
+{
+ "ways": 10342,
+ "main_road_ways": 248,
+ "other_ways": 10094,
+ "odd_points": 10992,
+ "odd_points_drawn_inside_the_box": 10907,
+ "dead_ends": 1468,
+ "degree_3": 9509,
+ "other_odd": 15,
+ "fewest_strokes": 5496,
+ "plan": {
+  "strokes": 5496,
+  "length_m": {
+   "mean": 560.3,
+   "median": 199.6,
+   "longest": 47005.0,
+   "shortest": 2.53,
+   "strokes_under_100_m": 1590,
+   "strokes_over_5_km": 71
+  }
+ },
+ "total_length_km": 3079.3,
+ "box_km": [
+  24.16,
+  23.23
+ ]
+}

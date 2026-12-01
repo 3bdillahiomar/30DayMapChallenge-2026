@@ -1,0 +1,15 @@
+Day 21: OpenStreetMap 🗺️ | #30DayMapChallenge
+
+65 per cent of the roads that OpenStreetMap holds for Hargeisa were created within 41 days.
+
+I looked up the day on which each road was created and coloured the map by it. Eight bursts stand out, each with at least 100 of today's roads created on a single day. Together they cover 41 days. Roads that are still there were created on 388 different days. The share depends on that limit of 100: at 50 roads a day it is 73 per cent, at 200 it is 53.
+
+The largest burst ran from 8 to 28 May 2018: 3,162 roads, 586 km. On 22 August 2011, 1,656 roads were created, 1,505 of them in a single changeset, which is OpenStreetMap's name for one upload of edits. Two later bursts, on 22 December 2025 and 12 April 2026, are one changeset each: 222 and 166 roads.
+
+Another 3,284 roads were created on other days. 331 are newer than the history I could replay: they were created after 27 July 2026.
+
+"Created" means the way was created. When a road is split, the pieces carry the date of the split. The data do not say who made the edits or why the work came in bursts.
+
+Data: © OpenStreetMap contributors, available under the ODbL. History from the ohsome API (HeiGIT), to 27 July 2026. The road layer rebuilt from the history matches ohsome's own counts at 17 dates.
+
+#30DayMapChallenge #OpenStreetMap #Hargeisa #DataViz

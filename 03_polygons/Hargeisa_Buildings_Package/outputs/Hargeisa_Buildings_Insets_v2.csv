@@ -1,0 +1,4 @@
+inset,square_origin_e_m,square_origin_n_m,size_m,footprints_counted,median_footprint_m2,share_200_m2_and_over_pct,share_500_m2_and_over_pct,polygons_drawn_incl_edge_crossers,rule
+Centre,397250,1057500,1000,4942,66.0,6.6,0.2,5049,"densest square overall; 250 m grid, footprints counted by bounding-box centre"
+West,390750,1059250,1000,1278,42.2,11.5,1.3,1295,"densest square wholly west of E 392,000; 250 m grid, footprints counted by bounding-box centre"
+East,402250,1056750,1000,1579,49.2,12.7,1.6,1596,"densest square wholly east of E 402,000; 250 m grid, footprints counted by bounding-box centre"

@@ -1,0 +1,38 @@
+{
+  "centre": {
+    "name": "Hargeisa",
+    "lat": 9.560022,
+    "lon": 44.06531
+  },
+  "sphere_radius_km": 6371.007181,
+  "rim_km": 20015.109,
+  "km_per_inch": 3776.436,
+  "ring_step_km": 2500.0,
+  "rings": 7,
+  "antipode": {
+    "lat": -9.560022,
+    "lon": -135.93469
+  },
+  "north_pole_km": 8944.5,
+  "south_pole_km": 11070.6,
+  "land_polygons_drawn": 1421,
+  "land_holes_drawn": 1,
+  "cities": 14,
+  "max_abs_difference_to_wgs84_pct": 0.405,
+  "highest_latitude_of_the_shortest_route_deg": {
+    "Nairobi": 9.6,
+    "Cairo": 30.1,
+    "Dubai": 25.2,
+    "Mumbai": 19.0,
+    "Johannesburg": 9.6,
+    "Lagos": 9.6,
+    "London": 51.5,
+    "Moscow": 55.8,
+    "Beijing": 39.9,
+    "Tokyo": 37.1,
+    "Sydney": 9.6,
+    "São Paulo": 9.6,
+    "Toronto": 51.8,
+    "Los Angeles": 70.0
+  }
+}

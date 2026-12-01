@@ -1,0 +1,15 @@
+enwiki-latest-geo_tags.sql.gz 53943268 bytes, SHA-256 f175e9237727654224061541ef67c32f04de22905cddaa74b47b04993ddf7edf
+Server: nginx/1.22.1
+Date: Thu, 19 Nov 2026 22:04:47 GMT
+Content-Type: application/octet-stream
+Content-Length: 53943268
+Last-Modified: Sat, 07 Nov 2026 19:29:54 GMT
+Connection: close
+ETag: "6aef7c32-3371be4"
+Strict-Transport-Security: max-age=106384710; includeSubDomains; preload
+Server: clouddumps1002.wikimedia.org
+Accept-Ranges: bytes
+
+10951 page ids with a primary coordinate in the frame
+220 batches
+python3 -I   3.21s user 0.67s system 0% cpu 21:30.08 total

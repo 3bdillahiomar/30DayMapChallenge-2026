@@ -1,0 +1,72 @@
+{
+  "config": {
+    "name": "daalo",
+    "title": "FROM THE COAST UP THE DAALLO ESCARPMENT",
+    "a": {
+      "name": "start over the Gulf of Aden",
+      "lon": 47.3,
+      "lat": 11.22
+    },
+    "b": {
+      "name": "Ceerigaabo",
+      "lon": 47.333305,
+      "lat": 10.583298,
+      "note": "Natural Earth populated place"
+    },
+    "before_m": 8000,
+    "after_m": 10000,
+    "half_width_m": 25000,
+    "cell_m": 100,
+    "tiles": ["N10_E047", "N11_E047"],
+    "exaggeration": 3,
+    "marks": [
+      {
+        "name": "Daallo (the point Wikipedia gives)",
+        "lon": 47.35,
+        "lat": 10.8
+      }
+    ]
+  },
+  "tiles": ["N10_E047", "N11_E047"],
+  "strip_cells": [885, 500],
+  "strip_km": [88.5, 50],
+  "line_length_km": 70.5499683285302,
+  "sea_share_pct": 21.53,
+  "highest_m": 2442.5,
+  "coast_along_km": 9.65,
+  "marks": [
+    {
+      "name": "start over the Gulf of Aden",
+      "lon": 47.3,
+      "lat": 11.22,
+      "along_m": 0,
+      "across_m": 0,
+      "height_30m": 0,
+      "in_strip": true
+    },
+    {
+      "name": "Ceerigaabo",
+      "lon": 47.333305,
+      "lat": 10.583298,
+      "along_m": 70549.9683285302,
+      "across_m": 6.97743420841789e-14,
+      "height_30m": 1793.21938050803,
+      "in_strip": true
+    },
+    {
+      "name": "Daallo (the point Wikipedia gives)",
+      "lon": 47.35,
+      "lat": 10.8,
+      "along_m": 46696.6575368292,
+      "across_m": -3064.32340081842,
+      "height_30m": 1545.31811523455,
+      "in_strip": true
+    }
+  ],
+  "versions": {
+    "R": "4.5.3",
+    "terra": "1.9.50",
+    "gdal": "3.13.3",
+    "proj": {}
+  }
+}

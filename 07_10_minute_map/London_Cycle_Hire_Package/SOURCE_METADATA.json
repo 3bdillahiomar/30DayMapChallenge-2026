@@ -1,0 +1,295 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 7: 10-minute map (a second Day 7 map for London, made after the Thames map; the user picked this idea from the London list)",
+  "title": "Where cycle hire stops",
+  "idea": "the docking stations of London's public cycle hire as dots, how much of Greater London lies within a 10-minute walk (800 m) of one, and a ring that holds every station",
+  "sources": {
+    "docking_stations": {
+      "publisher": "OpenStreetMap contributors via the Overpass API",
+      "licence": "ODbL 1.0 (credit printed on the map)",
+      "file": "downloads/osm_overpass/bikes.json",
+      "sha256": "bc28faf950c729cdeb184cf8a189717a353b91bc6a527695b5b0e165cb4f9d5e",
+      "request": "downloads/osm_overpass/request.txt and query.txt: nodes and ways with amenity=bicycle_rental in a box around London (south 51.259, west -0.536, north 51.718, east 0.361); server overpass-api.de",
+      "result": "1341 bike-rental elements of all schemes; OSM base timestamp 2026-11-07T18:13:08Z",
+      "selection": "the 805 elements tagged network=tfl_cycle_hire (operator Serco, brand Santander Cycles in the tags; all bicycle_rental=docking_station): 783 nodes and 22 ways placed at their centre. Left out: {'untagged': 406, 'Beryl - Watford': 59, 'Beryl': 22, 'Brompton Bike Hire': 21, 'Lime': 5, 'Beryl;Freebike': 4, 'Brompton': 4, 'Brompton Dock': 2, 'Mobike': 2, 'Lime Micromobility': 2, 'Swapfiets': 1, 'City of London': 1, 'Donkey Republic': 1, 'Hackney': 1, 'Go Stratford': 1, 'Transport for London': 1, 'Beryl - London Cargo Bike': 1, 'Lime Bikes': 1, 'TfL': 1}"
+    },
+    "outline": {
+      "publisher": "Greater London Authority",
+      "files": "inputs/London_GLA_Boundary.(shp|shx|dbf|prj), a copy of Downloads/London GIS (not changed); the same file as in ../London_Thames_Package",
+      "sha256": {
+        "London_GLA_Boundary.shp": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+        "London_GLA_Boundary.shx": "40986fff03e794c0dd6c6b6e82a5b821ee354b114bd99bf896320d1a67b2e676",
+        "London_GLA_Boundary.dbf": "9face085fbb13de0acd8a052004846a42444555a9f39b120508a3306cf7730a0",
+        "London_GLA_Boundary.prj": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89"
+      },
+      "origin": "the file metadata names Ordnance Survey Boundary-Line, October 2019; the credit printed on the map is the usual one for that product but was not read from the file",
+      "licence": "not stated in the file; Ordnance Survey Boundary-Line is published under the Open Government Licence, to be checked before reuse"
+    }
+  },
+  "method": {
+    "projection": "positions converted from lon/lat to British National Grid (EPSG:27700) with gdaltransform",
+    "coverage": "a 100 m grid over the outline; each cell centre inside the outline takes its straight-line distance to the nearest station; the share is of cells (area 1594.8 km2); 800 m = 10 minutes at 80 m a minute",
+    "middle_and_ring": "the middle of the scheme is the median easting and northing of the stations; the dashed ring is drawn at the distance of the farthest station from it",
+    "frame": {
+      "crs": "EPSG:27700",
+      "km_per_inch": 6.3,
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    }
+  },
+  "results": {
+    "docking_stations": 805,
+    "share_of_outline_area_within_m_pct": {
+      "300": 6.18,
+      "500": 7.64,
+      "800": 8.97,
+      "1000": 9.75,
+      "2000": 13.53,
+      "5000": 26.47
+    },
+    "middle_e_n_m": [
+      529935,
+      180540
+    ],
+    "radius_from_middle_km": {
+      "p50": 3.66,
+      "p90": 7.02,
+      "p95": 7.74,
+      "max": 9.36
+    },
+    "share_of_docks_within_5km_of_middle_pct": 70.4,
+    "outline_reaches_km_from_middle": 32.3,
+    "capacity_tag": {
+      "stations_with_capacity": 689,
+      "of": 805,
+      "sum": 17306,
+      "min": 4,
+      "median": 24,
+      "max": 64
+    }
+  },
+  "checks": [
+    "all 805 stations lie inside the outline (0 outside); the ring radius equals the farthest station from the middle (asserted in make_map.py)",
+    "only one pair of stations shares a position within 10 m; kept as in the data",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs and JSON, and equal the posting copies; prepare_data.py reproduced its three data files byte for byte"
+  ],
+  "interpretation_limits": [
+    "the walk is a straight line: streets, the river and barriers are ignored, so real walks are longer and the 9% is an upper bound",
+    "the share is of the outline's whole area, parks, water and industrial land included; it is not a share of people or homes",
+    "the station list is what OpenStreetMap holds on the query date, not the operator's list; it can lag changes (new, moved or closed docks)",
+    "other hire schemes (Beryl, Brompton, Lime and dockless bays) are left out on purpose; two points tagged TfL or Transport for London under other network values were also left out",
+    "capacity is tagged on only 689 of 805 stations (sum 17,306), so docking-point totals are not given",
+    "the ring is centred on the median of the stations; another definition of the middle would move it"
+  ],
+  "not_checked": [
+    "the station count against the operator's or Transport for London's own list",
+    "the licence of the outline file",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "gdaltransform and ogr2ogr from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 compared); prepare_data.py reproduced its data files byte for byte",
+  "scripts": {
+    "make_map.py": "519f6600f25c5a1f32349cb8ef647f0c1078fe05742787a1ad7093d35bf21fcd",
+    "package_outputs.py": "729a84dc614942708c84b9af74544a8584b535e81d505b4b287eaf64d0ef3997",
+    "prepare_data.py": "b7b3584a57c5880ae028bbe935ef83c1e215d7eb615b08988db68328b055c1ba",
+    "write_metadata.py": "2f47acb6e6145354a6aeb31fb207828f4725dbf7334d1f35d15d3bffde45997d"
+  },
+  "inputs": {
+    "London_GLA_Boundary.dbf": {
+      "sha256": "9face085fbb13de0acd8a052004846a42444555a9f39b120508a3306cf7730a0",
+      "bytes": 222
+    },
+    "London_GLA_Boundary.prj": {
+      "sha256": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89",
+      "bytes": 417
+    },
+    "London_GLA_Boundary.shp": {
+      "sha256": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+      "bytes": 174892
+    },
+    "London_GLA_Boundary.shx": {
+      "sha256": "40986fff03e794c0dd6c6b6e82a5b821ee354b114bd99bf896320d1a67b2e676",
+      "bytes": 108
+    }
+  },
+  "downloads": {
+    "osm_overpass/bikes.json": {
+      "sha256": "bc28faf950c729cdeb184cf8a189717a353b91bc6a527695b5b0e165cb4f9d5e",
+      "bytes": 592637
+    },
+    "osm_overpass/query.txt": {
+      "sha256": "e327bb3903f2aa8820b33dd15a5b4a1266bdcaa9b3db8d3e7bb76bad5d0214b9",
+      "bytes": 165
+    },
+    "osm_overpass/request.txt": {
+      "sha256": "6a0efc120c30b934da95882d14f79d5ddd0713394c1bf563ce0333e997eaa9ce",
+      "bytes": 663
+    },
+    "osm_overpass/source_server.txt": {
+      "sha256": "c9cf74afbca4b3a1af4af8147050992cd0c5666e3536859ec3765f4adc392e3f",
+      "bytes": 40
+    }
+  },
+  "data_files": {
+    "docks.npz": {
+      "sha256": "3fc9a422ee4d446fc8831edc1b84a958688adf7e438102d98d5484ce6a129cf7",
+      "bytes": 76185
+    },
+    "docks_epsg27700.geojson": {
+      "sha256": "c22a4236a5d061febcd8720388ddda6455691deea97ff2661cc3dd05f8803f4a",
+      "bytes": 140637
+    },
+    "prepare_log.json": {
+      "sha256": "d4d07f4d697cd88666e22085a29d989112fad940fe2687aa3649c11db9631919",
+      "bytes": 1766
+    }
+  },
+  "outputs": {
+    "London_Cycle_Hire_Day07_10MinuteMap_v1.png": {
+      "sha256": "607331605a7c24da5502d04c3438d5c0892fad636e19dff4ff260d648967db1b",
+      "bytes": 765541
+    },
+    "London_Cycle_Hire_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "93b4153b2f82b32d612d8f96870c51075aafb744eccb6a20095e995c826f4924",
+      "bytes": 1935849
+    },
+    "London_Cycle_Hire_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "c8667deac699273c67baf19210ce505fc169ff027e04fe266113dddf051073f3",
+      "bytes": 359998
+    },
+    "London_Cycle_Hire_Key_numbers.json": {
+      "sha256": "c049eb63704739647d980cfca980f51ff9602492830198e51d87d1c47d8dbb78",
+      "bytes": 457
+    }
+  },
+  "posting_copies": {
+    "day7_linkedin maps/London_Cycle_Hire_Day07_10MinuteMap_v1.png": {
+      "sha256": "607331605a7c24da5502d04c3438d5c0892fad636e19dff4ff260d648967db1b",
+      "bytes": 765541
+    },
+    "day7_linkedin maps/London_Cycle_Hire_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "93b4153b2f82b32d612d8f96870c51075aafb744eccb6a20095e995c826f4924",
+      "bytes": 1935849
+    },
+    "day7_facebook maps/London_Cycle_Hire_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "c8667deac699273c67baf19210ce505fc169ff027e04fe266113dddf051073f3",
+      "bytes": 359998
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 7 version 2 of the cycle hire map: colours only, at the user's request ('can we do same for Day 7 and use such color palette?', after the Day 8 recolour): the light palette of Day 8 version 2, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data and every number are those of version 1; the sample maps' fonts and layouts were not used. Version 1 (dark) and its files are kept unchanged",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands_and_number_box": "#FBF8F1",
+        "london_outline_fill": "#F0E9DF",
+        "london_outline_edge": "#96907E",
+        "docking_stations": "#C68A0C with a cream edge",
+        "ten_minute_reach": "#1E788A at 40% opacity",
+        "ring_text_scale": "#182A36",
+        "small_notes": "#6F6A5B",
+        "big_number": "#AE7200",
+        "headings": "#1E788A",
+        "rules": "#D8CFBC"
+      },
+      "not_from_the_samples": "the small-note grey #6F6A5B is the sample's grey-brown (#96907E, only 3.0:1 on the cream page) made darker so it reaches 5.1:1; the big-number ochre #AE7200 is the sample's darker ochre",
+      "contrast_on_page_cream": {
+        "navy_ink": 13.9,
+        "small_notes": 5.1,
+        "teal_headings": 4.8,
+        "big_number": 3.8
+      }
+    },
+    "results": {
+      "docking_stations": 805,
+      "share_of_area_within_800m_pct": 8.97,
+      "max_radius_km": 9.36,
+      "outline_reaches_km": 32.3
+    },
+    "checks": [
+      "all 22 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v2.py recomputes the numbers and stops unless the key numbers equal those of version 1; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full and in a close crop of the docks: the ochre dots with their cream edges can be told apart on the teal reach and on the cream outline"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply unchanged (OpenStreetMap points only; other hire schemes not shown; straight-line 800 m)",
+      "ochre dots on the teal reach have a lower contrast than version 1's amber dots on a dark page; the cream edge of each dot keeps them separate where they are dense"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v2.py and make_map_v2.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v2.py": "3f5f1ceb2ae455ff3f4482bc6ddde6267b5bcc23a26e04e471dd24d0edef5aed",
+      "package_outputs_v2.py": "c53a655de293e692d70b1dd4a4b7bcc3678f0059c845bf451b4ccf6b737c09a5",
+      "add_version2_metadata.py": "f356ef32622aa54b3c6141d8e20de8cb32ba68ba6431ff8aedc838553227e869"
+    },
+    "outputs": {
+      "London_Cycle_Hire_Day07_10MinuteMap_v2.png": {
+        "sha256": "e1299189c60beec44f17d3c2a935e20a48b302b91fa5cf68f7b8053504673c5e",
+        "bytes": 898899
+      },
+      "London_Cycle_Hire_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "55910507076618afeff3028d4b3303ca5f85c528e11ca89acdd72444ae2ece60",
+        "bytes": 2318859
+      },
+      "London_Cycle_Hire_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "7704c1c209afb33aafe59c362b78ca8682fc08329f2b97270f73ea59602b556a",
+        "bytes": 388184
+      },
+      "London_Cycle_Hire_Key_numbers_v2.json": {
+        "sha256": "77bbd53be687cad5437f9993eacff05cfdc21827c5ba3575a767c82d3e31a1c7",
+        "bytes": 727
+      }
+    },
+    "posting_copies": {
+      "day7_linkedin maps/London_Cycle_Hire_Day07_10MinuteMap_v2.png": {
+        "sha256": "e1299189c60beec44f17d3c2a935e20a48b302b91fa5cf68f7b8053504673c5e",
+        "bytes": 898899
+      },
+      "day7_linkedin maps/London_Cycle_Hire_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "55910507076618afeff3028d4b3303ca5f85c528e11ca89acdd72444ae2ece60",
+        "bytes": 2318859
+      },
+      "day7_facebook maps/London_Cycle_Hire_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "7704c1c209afb33aafe59c362b78ca8682fc08329f2b97270f73ea59602b556a",
+        "bytes": 388184
+      }
+    }
+  }
+}

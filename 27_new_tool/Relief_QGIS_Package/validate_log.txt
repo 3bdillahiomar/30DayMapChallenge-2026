@@ -1,0 +1,8 @@
+1 ok
+2 ok {'points': 3000, 'median_difference_m': 0.183, 'p99_difference_m': 11.107, 'largest_difference_m': 19.3}
+3 ok {'cells_compared_to_the_formula': 56000000, 'cells_that_differ': 0, 'random_cells_vs_natural_earth_land': 6000, 'agreement': 0.9937, 'land_share_of_frame': 0.8124}
+4 ok {'flat_cells': 23432407, 'steep_cells': 624935, 'mean_shade_flat': 180.2, 'mean_shade_steeper_than_30_degrees': 134.8, 'mean_shade_all': 177.7}
+5 ok {'contour_heights_m': [100.0, 2000.0], 'steps_of_100': True, 'vertices_checked': 1585, 'median_difference_m': 0.0, 'p95_difference_m': 0.0}
+6 ok {'projection_difference_m': 0.0623, 'distance_hargeisa_berbera_km_wgs84': 142.31, 'height_at_the_points_m': {'Burco': 1036.5, 'Berbera': 13.6, 'Hargeisa': 1258.3}, 'labels': {'Burco': '1,040 m', 'Berbera': 'near sea level', 'Hargeisa': '1,260 m'}}
+7 ok {'features': 172, 'ogr2ogr_count_in_the_lon_lat_box_of_the_frame': 172, 'only_trunk_and_primary': True}
+passed 7 of 7

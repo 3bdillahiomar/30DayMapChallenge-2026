@@ -1,0 +1,89 @@
+{
+ "frame_lon_lat": [
+  23.0,
+  -12.5,
+  52.0,
+  18.8
+ ],
+ "projection": {
+  "name": "equirectangular, true scale at 3 N",
+  "radius_km": 6371.0,
+  "lon0": 37.5,
+  "lat0": 3.0
+ },
+ "osm_base_times": [
+  "2026-11-24T09:52:21Z",
+  "2026-11-24T09:53:18Z",
+  "2026-11-24T09:54:21Z",
+  "2026-11-24T09:57:24Z",
+  "2026-11-24T10:00:34Z",
+  "2026-11-24T10:01:34Z",
+  "2026-11-24T10:02:35Z",
+  "2026-11-24T10:05:32Z",
+  "2026-11-24T10:07:32Z"
+ ],
+ "osm_base_first": "2026-11-24T09:52:21Z",
+ "osm_base_last": "2026-11-24T10:07:32Z",
+ "objects_returned": 9342,
+ "distinct_objects": 9342,
+ "distinct_objects_in_frame": 9342,
+ "classes": {
+  "communication": 6043,
+  "tower or mast with no type": 1816,
+  "tower or mast of another kind": 1410,
+  "not a tower (telecom or communication tag only)": 73
+ },
+ "other_kinds": {
+  "minaret": 470,
+  "observation": 304,
+  "lighting": 281,
+  "bell_tower": 146,
+  "watchtower": 83,
+  "defensive": 59,
+  "radar": 14,
+  "oil rig": 12,
+  "floodlight": 4,
+  "cooling": 4,
+  "aircraft_control": 3,
+  "radio": 2,
+  "power": 2,
+  "intake": 2,
+  "clock": 2
+ },
+ "drawn": 6043,
+ "drawn_by_man_made": {
+  "tower": 3990,
+  "antenna": 432,
+  "mast": 1320,
+  "communications_tower": 301
+ },
+ "drawn_by_osm_type": {
+  "node": 5883,
+  "way": 160
+ },
+ "drawn_with_operator": 177,
+ "drawn_with_height": 172,
+ "drawn_with_name": 287,
+ "places_25m": 5637,
+ "objects_sharing_a_place": 406,
+ "by_unit": {
+  "other": 2138,
+  "ETH": 1029,
+  "TZA": 728,
+  "KEN": 614,
+  "SOM": 532,
+  "UGA": 381,
+  "SDS": 235,
+  "SOL": 182,
+  "RWA": 119,
+  "DJI": 44,
+  "ERI": 21,
+  "BDI": 20
+ },
+ "one_degree_squares": {
+  "with_a_tower": 510,
+  "squares_that_hold_half": 63,
+  "most_in_one": 207,
+  "share_in_the_ten_fullest_pct": 19.71
+ }
+}

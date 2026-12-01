@@ -1,0 +1,21 @@
+Day 19: Smell 👃 | #30DayMapChallenge
+
+I grew up with frankincense, so I was really glad to see this data and to test it.
+
+You cannot map a smell, but you can map where it comes from. This map shows every GBIF record with coordinates of two groups of trees: Boswellia, the frankincense trees (amber dots), and Commiphora, the genus that includes the myrrh trees (red dots). That is 4,621 records at 2,643 places in the Horn of Africa and southern Arabia, from herbarium sheets, surveys and observers' photos.
+
+Two things stood out.
+
+Socotra: 346 of Yemen's 396 frankincense records are on that one island.
+
+Hargeisa: the closest record to the city is a herbarium sheet of Boswellia from 1980, about 9 km to the west, identified only to the genus. The University of Hargeisa Herbarium has since added 21 records of its own, dated 2017 to 2026, from 27 to 382 km from the city. Six are Boswellia (B. sacra, B. frereana and B. globosa among them), and seven of the 21 are dated this year. It is good to see a Hargeisa institution in this data, and still adding to it.
+
+In Somali, frankincense is foox, myrrh is malmal and the myrrh tree is didin. These words come from a Somaliland plant-name list, a plant database and Wikipedia, and spellings vary.
+
+What the map cannot tell you: a dot is where someone collected or saw a tree, not where it grows. Collectors went where they could go. Some places are blurred on purpose, by up to 31 km, to protect threatened trees. A blank is a place nobody recorded, not a place without trees.
+
+If you know where these trees grow, tell me what this map misses.
+
+Data: GBIF.org (18 November 2026), 59 datasets under CC0, CC BY and CC BY-NC, credited in the README, including the University of Hargeisa Herbarium (https://doi.org/10.15468/qvbvdp). The counts match GBIF's own totals. Coast, borders and seas: Natural Earth. Somali names: somalilandbiodiversity.org, ICRAF, Wikipedia.
+
+#30DayMapChallenge #Smell #Frankincense #Myrrh #HornOfAfrica #DataViz

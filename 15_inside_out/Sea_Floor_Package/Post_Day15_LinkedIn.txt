@@ -1,0 +1,11 @@
+Day 15: Inside out 🌊 | #30DayMapChallenge
+
+The sea floor off the Horn of Africa.
+
+Maps usually colour the land and leave the sea empty. This one is inside out: the land is blank and the sea carries the colour, darker where it is deeper. East of the coast the floor falls away to the deepest water on the map, and the Gulf of Aden is shallower.
+
+Caution: these are drawn depth bands from a global sea-floor model, not soundings, and not for navigation.
+
+Data: Natural Earth.
+
+#30DayMapChallenge #InsideOut #Bathymetry #HornOfAfrica #DataViz

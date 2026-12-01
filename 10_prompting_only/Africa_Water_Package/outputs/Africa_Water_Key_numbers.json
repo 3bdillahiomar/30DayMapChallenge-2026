@@ -1,0 +1,90 @@
+{
+  "png": "Africa_Water_Day10_Prompting_v1.png",
+  "dpi": 300,
+  "rivers_sha256": "63cc615134d8812b73f27ee9dfd9d790c520af96bc609dfc97bcd47811fec125",
+  "lakes_sha256": "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9",
+  "counts": {
+    "river_reaches_drawn": 819709,
+    "reaches_order_3_plus": 388733,
+    "reaches_below_order_3_in_arid_boxes": 430976,
+    "lake_polygons_drawn": 530,
+    "lake_min_km2": 10.0,
+    "reaches_by_order": {
+      "1": 292762,
+      "2": 138214,
+      "3": 191012,
+      "4": 103078,
+      "5": 53864,
+      "6": 27232,
+      "7": 8917,
+      "8": 4088,
+      "9": 542
+    },
+    "max_discharge_cms": 39636.8
+  },
+  "projection": "+proj=laea +lat_0=5 +lon_0=20 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+  "km_per_inch": 701.6,
+  "river_labels": {
+    "Nile": {
+      "x": 1171092.6335172367,
+      "y": 2170713.194297329,
+      "angle": 316.1956634400966,
+      "reach_discharge_cms": 2587.842
+    },
+    "Congo": {
+      "x": 478601.06002953363,
+      "y": -290642.25768908975,
+      "angle": 296.8655418389102,
+      "reach_discharge_cms": 11609.905
+    },
+    "Niger": {
+      "x": -1707947.984401173,
+      "y": 908001.2790272123,
+      "angle": -48.46809380788888,
+      "reach_discharge_cms": 1217.838
+    },
+    "Zambezi": {
+      "x": 853674.5592659246,
+      "y": -2248925.8504211856,
+      "angle": 26.317847892689795,
+      "reach_discharge_cms": 1220.972
+    },
+    "Orange": {
+      "x": -158155.75259105372,
+      "y": -3573922.4331230684,
+      "angle": -325.14331791562984,
+      "reach_discharge_cms": 436.634
+    }
+  },
+  "lake_labels": {
+    "Victoria": {
+      "x": 1449835,
+      "y": -668071,
+      "area_km2": 67166.22
+    },
+    "Tanganyika": {
+      "x": 1102114,
+      "y": -1235610,
+      "area_km2": 32826.65
+    },
+    "Chad": {
+      "x": -640413,
+      "y": 929693,
+      "area_km2": 18751.52
+    }
+  },
+  "arid_boxes": {
+    "Sahara": [
+      -18.0,
+      14.0,
+      37.0,
+      34.0
+    ],
+    "south-west": [
+      11.0,
+      -33.0,
+      28.0,
+      -17.0
+    ]
+  }
+}

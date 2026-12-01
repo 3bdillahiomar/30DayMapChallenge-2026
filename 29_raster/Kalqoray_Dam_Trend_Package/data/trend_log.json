@@ -1,0 +1,342 @@
+{
+ "crop": {
+  "columns": [
+   306,
+   505
+  ],
+  "rows": [
+   300,
+   499
+  ],
+  "corner_E_N_epsg32638": [
+   390460,
+   1081800
+  ],
+  "size_m": 2000
+ },
+ "zone_px": [
+  330,
+  330,
+  150
+ ],
+ "rule": {
+  "nir_below_x10000": 1500,
+  "ndwi_above": -0.05
+ },
+ "months": [
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "pictures_since_first_water": {
+  "count": 117,
+  "first": "2025-05-13",
+  "last": "2026-11-27"
+ },
+ "pictures_with_pixels_without_value": [
+  {
+   "scene": "S2A_38PLR_20250930_0_L2A",
+   "date": "2025-09-30",
+   "pixels_without_value_in_the_square": 4
+  },
+  {
+   "scene": "S2B_38PLR_20251023_0_L2A",
+   "date": "2025-10-23",
+   "pixels_without_value_in_the_square": 3
+  },
+  {
+   "scene": "S2A_38PLR_20260418_0_L2A",
+   "date": "2026-04-18",
+   "pixels_without_value_in_the_square": 3
+  }
+ ],
+ "frequency": {
+  "pixels_ever_water": 3308,
+  "km2_ever_water": 0.3308,
+  "pixels_always_water": 1679,
+  "km2_always_water": 0.1679,
+  "km2_at_least_95_pct": 0.1907,
+  "km2_at_least_50_pct": 0.2454,
+  "km2_between_1_and_94_pct": 0.1401,
+  "max_share": 1.0
+ },
+ "pictures": [
+  {
+   "panel": 1,
+   "month": "2025-04",
+   "scene": "S2A_38PLR_20250423_0_L2A",
+   "date": "2025-04-23",
+   "time_utc": "07:37:29",
+   "platform": "sentinel-2a",
+   "used_scenes_that_month": 5,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 0,
+   "water_km2_zone": 0.0
+  },
+  {
+   "panel": 2,
+   "month": "2025-05",
+   "scene": "S2B_38PLR_20250516_0_L2A",
+   "date": "2025-05-16",
+   "time_utc": "07:37:16",
+   "platform": "sentinel-2b",
+   "used_scenes_that_month": 5,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 3001,
+   "water_km2_zone": 0.3001
+  },
+  {
+   "panel": 3,
+   "month": "2025-06",
+   "scene": "S2C_38PLR_20250610_0_L2A",
+   "date": "2025-06-10",
+   "time_utc": "07:37:36",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 7,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2692,
+   "water_km2_zone": 0.2692
+  },
+  {
+   "panel": 4,
+   "month": "2025-07",
+   "scene": "S2B_38PLR_20250715_0_L2A",
+   "date": "2025-07-15",
+   "time_utc": "07:37:19",
+   "platform": "sentinel-2b",
+   "used_scenes_that_month": 9,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2378,
+   "water_km2_zone": 0.2378
+  },
+  {
+   "panel": 5,
+   "month": "2025-08",
+   "scene": "S2A_38PLR_20250811_0_L2A",
+   "date": "2025-08-11",
+   "time_utc": "07:37:29",
+   "platform": "sentinel-2a",
+   "used_scenes_that_month": 4,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2032,
+   "water_km2_zone": 0.2032
+  },
+  {
+   "panel": 6,
+   "month": "2025-09",
+   "scene": "S2C_38PLR_20250918_0_L2A",
+   "date": "2025-09-18",
+   "time_utc": "07:37:28",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 5,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2535,
+   "water_km2_zone": 0.2535
+  },
+  {
+   "panel": 7,
+   "month": "2025-10",
+   "scene": "S2B_38PLR_20251013_0_L2A",
+   "date": "2025-10-13",
+   "time_utc": "07:37:15",
+   "platform": "sentinel-2b",
+   "used_scenes_that_month": 7,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2910,
+   "water_km2_zone": 0.291
+  },
+  {
+   "panel": 8,
+   "month": "2025-11",
+   "scene": "S2C_38PLR_20251117_0_L2A",
+   "date": "2025-11-17",
+   "time_utc": "07:37:25",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 8,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2627,
+   "water_km2_zone": 0.2627
+  },
+  {
+   "panel": 9,
+   "month": "2025-12",
+   "scene": "S2C_38PLR_20251217_0_L2A",
+   "date": "2025-12-17",
+   "time_utc": "07:37:23",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 7,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2432,
+   "water_km2_zone": 0.2432
+  },
+  {
+   "panel": 10,
+   "month": "2026-01",
+   "scene": "S2C_38PLR_20260116_0_L2A",
+   "date": "2026-01-16",
+   "time_utc": "07:37:16",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 6,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2236,
+   "water_km2_zone": 0.2236
+  },
+  {
+   "panel": 11,
+   "month": "2026-02",
+   "scene": "S2C_38PLR_20260215_0_L2A",
+   "date": "2026-02-15",
+   "time_utc": "07:37:17",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 5,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 1961,
+   "water_km2_zone": 0.1961
+  },
+  {
+   "panel": 12,
+   "month": "2026-03",
+   "scene": "S2C_38PLR_20260317_0_L2A",
+   "date": "2026-03-17",
+   "time_utc": "07:37:18",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 2,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 1765,
+   "water_km2_zone": 0.1765
+  },
+  {
+   "panel": 13,
+   "month": "2026-04",
+   "scene": "S2C_38PLR_20260416_0_L2A",
+   "date": "2026-04-16",
+   "time_utc": "07:37:14",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 3,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2940,
+   "water_km2_zone": 0.294
+  },
+  {
+   "panel": 14,
+   "month": "2026-05",
+   "scene": "S2C_38PLR_20260516_0_L2A",
+   "date": "2026-05-16",
+   "time_utc": "07:37:15",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 7,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2853,
+   "water_km2_zone": 0.2853
+  },
+  {
+   "panel": 15,
+   "month": "2026-06",
+   "scene": "S2C_38PLR_20260615_0_L2A",
+   "date": "2026-06-15",
+   "time_utc": "07:37:15",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 8,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2666,
+   "water_km2_zone": 0.2666
+  },
+  {
+   "panel": 16,
+   "month": "2026-07",
+   "scene": "S2C_38PLR_20260715_0_L2A",
+   "date": "2026-07-15",
+   "time_utc": "07:37:16",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 9,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2287,
+   "water_km2_zone": 0.2287
+  },
+  {
+   "panel": 17,
+   "month": "2026-08",
+   "scene": "S2A_38PLR_20260816_0_L2A",
+   "date": "2026-08-16",
+   "time_utc": "07:37:31",
+   "platform": "sentinel-2a",
+   "used_scenes_that_month": 8,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2417,
+   "water_km2_zone": 0.2417
+  },
+  {
+   "panel": 18,
+   "month": "2026-09",
+   "scene": "S2C_38PLR_20260913_0_L2A",
+   "date": "2026-09-13",
+   "time_utc": "07:37:14",
+   "platform": "sentinel-2c",
+   "used_scenes_that_month": 6,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2419,
+   "water_km2_zone": 0.2419
+  },
+  {
+   "panel": 19,
+   "month": "2026-10",
+   "scene": "S2A_38PLR_20261015_0_L2A",
+   "date": "2026-10-15",
+   "time_utc": "07:37:26",
+   "platform": "sentinel-2a",
+   "used_scenes_that_month": 4,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2350,
+   "water_km2_zone": 0.235
+  },
+  {
+   "panel": 20,
+   "month": "2026-11",
+   "scene": "S2A_38PLR_20261114_0_L2A",
+   "date": "2026-11-14",
+   "time_utc": "07:37:21",
+   "platform": "sentinel-2a",
+   "used_scenes_that_month": 7,
+   "cloud_share_in_the_2km_square": 0.0,
+   "cloud_share_in_the_zone": "0.0",
+   "water_px_zone": 2278,
+   "water_km2_zone": 0.2278
+  }
+ ]
+}

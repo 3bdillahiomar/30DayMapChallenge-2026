@@ -1,0 +1,15 @@
+Day 20: Hexagons ⬢ | #30DayMapChallenge
+
+Where the ground has shaken in the Horn of Africa and Arabia.
+
+Each hexagon (6,495 km²) is coloured by the number of earthquakes of magnitude 4.5 or more centred in it, 1973 to 2025. Rings mark magnitude 6.5 and above. The dark belts follow the places where plates pull apart: the Red Sea, the Gulf of Aden, the Ethiopian rift.
+
+1. The darkest hexagon in the rift holds 126 earthquakes, 125 of them from 2024 and 2025.
+2. The two biggest, magnitude 7.2 and 7.1, were near Juba in May 1990, four days apart.
+3. Hargeisa is quiet: one earthquake within 100 km since 1973 (in 1980), 11 within 200 km.
+
+Caution: instruments improved (308 earthquakes in 1973 to 1979, 749 in 2010 to 2019), so the colours show where earthquakes were recorded, not how hazardous a place is.
+
+Data: USGS ComCat (18 November 2026), 3,152 earthquakes, 2,425 inside the frame. Coast, borders and seas: Natural Earth.
+
+#30DayMapChallenge #Hexagons #Earthquakes #HornOfAfrica #DataViz

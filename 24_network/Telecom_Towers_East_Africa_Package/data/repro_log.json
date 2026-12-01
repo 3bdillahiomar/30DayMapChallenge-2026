@@ -1,0 +1,14 @@
+{
+ "prepare_towers_twice": {
+  "files_compared": 3,
+  "identical": true
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "ec20d2ee07098c04f0b1ef79412de0b765bb6b9695099f0ea923f2bf4b086a81",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "2ff962a5e9232267b5566300b70cc5d094aca7adf0ef120979a150551db5c953",
+  "identical": true
+ }
+}

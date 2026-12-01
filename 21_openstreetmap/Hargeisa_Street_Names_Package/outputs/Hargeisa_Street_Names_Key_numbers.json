@@ -1,0 +1,105 @@
+{
+  "ways": 10342,
+  "ways_with_a_name": 273,
+  "share_named_pct": 2.64,
+  "main_roads": 248,
+  "main_roads_named": 114,
+  "other_streets": 10094,
+  "other_streets_named": 159,
+  "unnamed_main_roads": 134,
+  "distinct_name_strings": 146,
+  "km_per_inch": 2.4,
+  "labels_drawn": [
+    {
+      "name_tag": "Road NO.1",
+      "text": "Road NO.1"
+    },
+    {
+      "name_tag": "Hargeisa ByPass",
+      "text": "Hargeisa ByPass"
+    },
+    {
+      "name_tag": "Wadada 150 Ka",
+      "text": "Wadada 150 Ka"
+    },
+    {
+      "name_tag": "Hargeisa-Ina Guuxaa Highway",
+      "text": "Hargeisa-Ina Guuxaa Highway"
+    },
+    {
+      "name_tag": "Hargeisa-Burao Highway",
+      "text": "Hargeisa-Burao Highway"
+    },
+    {
+      "name_tag": "Jidka 150ka",
+      "text": "Jidka 150ka"
+    },
+    {
+      "name_tag": "Hargeisa-Baligubadle Highway",
+      "text": "Hargeisa-Baligubadle Highway"
+    },
+    {
+      "name_tag": "طريق المطار",
+      "text": "Airport Road"
+    },
+    {
+      "name_tag": "Road No 2",
+      "text": "Road No 2"
+    },
+    {
+      "name_tag": "M.Mooge Road",
+      "text": "M.Mooge Road"
+    },
+    {
+      "name_tag": "Hero Awr Road",
+      "text": "Hero Awr Road"
+    },
+    {
+      "name_tag": "East Hraf Road",
+      "text": "East Hraf Road"
+    },
+    {
+      "name_tag": "Jigjiga Yar Road",
+      "text": "Jigjiga Yar Road"
+    },
+    {
+      "name_tag": "Masalaha Road",
+      "text": "Masalaha Road"
+    },
+    {
+      "name_tag": "Ina Naxar street",
+      "text": "Ina Naxar street"
+    },
+    {
+      "name_tag": "If Iyo Aakhiro Road",
+      "text": "If Iyo Aakhiro Road"
+    },
+    {
+      "name_tag": "Colonel A.Rush Road",
+      "text": "Colonel A.Rush Road"
+    },
+    {
+      "name_tag": "Wd Tallowga Xaraf- Tallowga Hraf Rd",
+      "text": "Wd Tallowga Xaraf- Tallowga Hraf Rd"
+    },
+    {
+      "name_tag": "Qamar Road",
+      "text": "Qamar Road"
+    },
+    {
+      "name_tag": "Lake Assale Road",
+      "text": "Lake Assale Road"
+    },
+    {
+      "name_tag": "Cigaal Drive",
+      "text": "Cigaal Drive"
+    }
+  ],
+  "line_widths_pt": {
+    "main_named": 1.9,
+    "main_none": 1.25,
+    "oth_named": 1.0,
+    "oth_none": 0.28
+  },
+  "database_time": "2026-11-18T09:41:26Z"
+}

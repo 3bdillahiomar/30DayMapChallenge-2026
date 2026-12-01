@@ -1,0 +1,7 @@
+1 container ok: H.264 1080x1350, 1515 frames, AAC stereo 44.1 kHz, 50.5 s
+2 video packets equal those of the silent film (same MD5)
+3 loudness -16.0 LUFS, true peak -2.3 dBTP (decoded file)
+4 first sample 0.0001, last 0.3 s at -59 dBFS, quietest half second before 47 s at -24 dBFS (no dropout)
+5 notes: 59 of 60 notes of the score found at their fundamental in the audio
+6 score: 195 notes, all in C major, chords C Am F G repeated, then a rolled C chord (see music/piano_log.json)
+7 a second run of make_music.py gave the same WAV and the same note table

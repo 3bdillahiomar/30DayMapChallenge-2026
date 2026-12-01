@@ -1,0 +1,56 @@
+{
+ "inputs_sha256": {
+  "wikidata_musicians_raw.csv": "46427ece0dc740de4b08665d70a7334466eba14e78da5a84f7e5d67b9205bf3b",
+  "query.rq": "8ea9e7efc264a2731c2edf258286580c144808b90121ff9a333aec0e2711fa61",
+  "somalia-261109.osm.pbf": "e95a125a7b7f207ba41524a6722b89d5c783e738ac13866cb244c1c8a8ad0142"
+ },
+ "projection": "+proj=laea +lat_0=6 +lon_0=47 +datum=WGS84 +units=m",
+ "rows_in_csv": 575,
+ "people_with_birthplace": 62,
+ "people_mapped": 36,
+ "unnamed_on_wikidata": 1,
+ "not_mapped_by_reason": {
+  "Bannaanka Dabagorayaale (a plain)": 1,
+  "Gobalka Gabiley (region, point is not the town)": 2,
+  "Mudug (region only)": 1,
+  "Puntland (state only)": 1,
+  "Sahil (region only)": 1,
+  "Somalia (country only)": 11,
+  "Somaliland (state only)": 1,
+  "abroad: Abu Dhabi": 1,
+  "abroad: Djibouti": 2,
+  "abroad: London": 1,
+  "abroad: Nairobi": 1,
+  "abroad: Rome": 1,
+  "abroad: Verona": 1
+ },
+ "classes": {
+  "sound": 19,
+  "poet": 17
+ },
+ "mapped_by_place": {
+  "Mogadishu": 9,
+  "Hargeisa": 7,
+  "Barawa": 4,
+  "Berbera": 2,
+  "Kismayo": 2,
+  "Burao": 2,
+  "Buuhoodle": 2,
+  "Zeila": 1,
+  "Dinsoor": 1,
+  "Baidoa": 1,
+  "Beledweyne": 1,
+  "Jarahorato": 1,
+  "Dusmareb": 1,
+  "Garowe": 1,
+  "El Hur": 1
+ },
+ "coast_ways": 693,
+ "coast_vertices": 73027,
+ "coast_extent_m": [
+  -608061.334583378,
+  483640.020800017,
+  -846426.715368908,
+  663768.990650716
+ ]
+}

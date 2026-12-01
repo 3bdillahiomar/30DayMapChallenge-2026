@@ -1,0 +1,106 @@
+{
+ "frame": {
+  "pixels_in_frame": 2938650,
+  "pixels_kept_9_months_or_more": 2163902,
+  "lake_pixels_left_out": 41716,
+  "lake_area_km2_left_out": 158519.0,
+  "pixels_with_a_value_in_some_month_but_fewer_than_9": 225,
+  "pixels_with_all_12_months": 2197621,
+  "land_area_km2_kept": 8142237.0
+ },
+ "hottest_month_c": {
+  "median": 43.5,
+  "p05": 29.8,
+  "p25": 36.3,
+  "p75": 49.5,
+  "p95": 56.2,
+  "min": 11.8,
+  "max": 63.3,
+  "share_of_land_pct": {
+   "30_or_more": 94.99,
+   "40_or_more": 60.51,
+   "45_or_more": 44.17,
+   "50_or_more": 23.61,
+   "55_or_more": 6.56,
+   "60_or_more": 0.27
+  }
+ },
+ "hottest_month_which": {
+  "1": 0.71,
+  "2": 28.63,
+  "3": 22.78,
+  "4": 9.49,
+  "5": 4.06,
+  "6": 10.09,
+  "7": 3.51,
+  "8": 2.84,
+  "9": 8.64,
+  "10": 6.2,
+  "11": 1.94,
+  "12": 1.09
+ },
+ "hottest_pixel": {
+  "c": 63.3,
+  "lat": 13.14,
+  "lon": 41.265,
+  "month": 4
+ },
+ "coolest_pixel": {
+  "c": 11.8,
+  "lat": 0.448,
+  "lon": 29.909,
+  "month": 4
+ },
+ "places": {
+  "Hargeisa": {
+   "hottest_month_c": 41.8,
+   "month": 4,
+   "coolest_month_c": 34.0,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 42.3
+  },
+  "Berbera": {
+   "hottest_month_c": 49.5,
+   "month": 9,
+   "coolest_month_c": 36.3,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 49.5
+  },
+  "Addis Ababa": {
+   "hottest_month_c": 35.2,
+   "month": 2,
+   "coolest_month_c": 18.4,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 34.5
+  },
+  "Nairobi": {
+   "hottest_month_c": 36.3,
+   "month": 2,
+   "coolest_month_c": 26.1,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 35.2
+  },
+  "Mogadishu": {
+   "hottest_month_c": 39.3,
+   "month": 3,
+   "coolest_month_c": 29.8,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 39.3
+  },
+  "Djibouti": {
+   "hottest_month_c": 43.0,
+   "month": 5,
+   "coolest_month_c": 33.3,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 43.0
+  },
+  "Kampala": {
+   "hottest_month_c": 38.8,
+   "month": 2,
+   "coolest_month_c": 31.0,
+   "months_with_a_value": 12,
+   "median_within_about_8_km_c": 36.3
+  }
+ }
+}
+{'2025-01': (2206251, 36.11), '2025-02': (2206633, 38.69), '2025-03': (2206602, 39.39), '2025-04': (2206842, 37.67), '2025-05': (2206893, 36.38), '2025-06': (2206934, 36.61), '2025-07': (2202563, 34.6), '2025-08': (2206395, 34.54), '2025-09': (2206848, 35.74), '2025-10': (2206478, 35.3), '2025-11': (2206477, 34.64), '2025-12': (2206040, 33.96)}

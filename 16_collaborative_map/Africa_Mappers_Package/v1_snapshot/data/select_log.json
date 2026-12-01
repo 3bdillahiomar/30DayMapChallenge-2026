@@ -1,0 +1,32 @@
+{
+ "rule": {
+  "min_pop_max": 1000000,
+  "merge_if_closer_than_km": 40.0,
+  "box_km": 40.0
+ },
+ "african_units_in_natural_earth": 55,
+ "places_of_a_million_or_more_in_africa": 53,
+ "cities_kept": 49,
+ "merged": [
+  [
+   "Benoni",
+   "Johannesburg"
+  ],
+  [
+   "El Giza",
+   "Cairo"
+  ],
+  [
+   "Omdurman",
+   "Khartoum"
+  ],
+  [
+   "Brazzaville",
+   "Kinshasa"
+  ]
+ ],
+ "inputs_sha256": {
+  "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+ }
+}

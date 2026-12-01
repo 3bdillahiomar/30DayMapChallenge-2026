@@ -1,0 +1,159 @@
+{
+ "nc_file": {
+  "bytes": 3733523740,
+  "sha256": "1a7f083ca2e7520720247aa3c5afa37a6407cb011bacb8c4cfebc4abdd9af9a4",
+  "header": {
+   "crs": {
+    "dims": [],
+    "type": 2,
+    "vsize": 4,
+    "begin": 6936
+   },
+   "lat": {
+    "dims": [
+     "lat"
+    ],
+    "type": 6,
+    "vsize": 345600,
+    "begin": 6940
+   },
+   "lon": {
+    "dims": [
+     "lon"
+    ],
+    "type": 6,
+    "vsize": 691200,
+    "begin": 352540
+   },
+   "tid": {
+    "dims": [
+     "lat",
+     "lon"
+    ],
+    "type": 1,
+    "vsize": 3732480000,
+    "begin": 1043740
+   }
+  },
+  "dims": {
+   "lon": 86400,
+   "lat": 43200
+  }
+ },
+ "ocean_mask": {
+  "blocks": 17465130,
+  "land_touch_blocks": 8709864
+ },
+ "sphere_radius_km": 6371.0,
+ "total_area_km2": 510064471.9097883,
+ "cells_total": 3732480000,
+ "codes_present": [
+  0,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  70,
+  71,
+  72
+ ],
+ "classes": [
+  "land",
+  "single-beam",
+  "multibeam",
+  "other direct (12 to 17)",
+  "between soundings (44)",
+  "predicted from gravity (40)",
+  "other indirect (41 to 43, 45 to 48, 70 to 72)"
+ ],
+ "sea_floor_cells_in_ocean": 2494128549.0,
+ "sea_floor_area_km2": 362753709.46013284,
+ "measured_area_km2": 111647190.28598358,
+ "measured_share_pct_by_area": 30.777683969694532,
+ "measured_share_pct_by_cells": 29.91935685509047,
+ "null_area_km2": 251106519.17414927,
+ "null_share_pct_by_area": 69.22231603030546,
+ "share_of_sea_floor_pct_by_area": {
+  "single-beam": 0.6420084367650345,
+  "multibeam": 26.346226117894787,
+  "other direct (12 to 17)": 3.789449415034708,
+  "between soundings (44)": 1.4027732958920962,
+  "predicted from gravity (40)": 56.434486219394174,
+  "other indirect (41 to 43, 45 to 48, 70 to 72)": 11.385056515019212
+ },
+ "ellipsoid_check": {
+  "ellipsoid_area_km2": 510065621.7240884,
+  "authalic_radius_km": 6371.007180918473,
+  "sea_floor_area_km2": 362647626.8556601,
+  "measured_area_km2": 111619623.06513232,
+  "measured_share_pct_by_area": 30.779085481113274,
+  "difference_from_the_sphere_in_share_points": 0.0014015114187415634
+ },
+ "outside_the_ocean": {
+  "sea_coded_area_km2": 13297493.445525885,
+  "share_of_all_sea_coded_area_pct": 3.5360858688336316,
+  "measured_area_km2": 829307.1495132893,
+  "south_of_60S_km2": 12114507.449270494,
+  "caspian_box_km2": 627748.9607442485,
+  "other_lakes_and_basins_km2": 555237.0355111065,
+  "other_share_of_all_sea_coded_area_pct": 0.14764931775803966,
+  "measured_south_of_60S_km2": 783181.4683081136,
+  "measured_caspian_box_km2": 0.0,
+  "measured_other_km2": 46125.68120517221
+ },
+ "measured_area_by_type_km2": {
+  "single-beam": 2328909.419412174,
+  "multibeam": 95571912.5454177,
+  "seismic": 551798.7574264985,
+  "isolated sounding": 27630.62156696943,
+  "sounding from an electronic chart": 80299.16854930038,
+  "lidar": 141771.5984184581,
+  "optical": 1885954.53064442,
+  "combination of direct methods": 11058913.644548062
+ },
+ "projection": {
+  "proj": "+proj=igh_o +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+  "extent_m": [
+   -20037508.3427892,
+   20037508.3427892,
+   -8683259.71625878,
+   8688439.768059928
+  ],
+  "pixel_m": 5858.9205680670175,
+  "size": [
+   6840,
+   2965
+  ],
+  "resampling": "average",
+  "warped_sea_area_km2": 363337676.9144867,
+  "domain_pixels": 14882222,
+  "removed_by_the_domain_test_pixels": 70961,
+  "domain_area_km2": 510861293.8004263,
+  "sphere_radius_of_igh_o_km": 6378.137
+ },
+ "latitude_bands_extremes": {
+  "most_measured": [
+   55,
+   60,
+   55.25850884780652
+  ],
+  "least_measured": [
+   80,
+   85,
+   17.513590810523738
+  ]
+ }
+}

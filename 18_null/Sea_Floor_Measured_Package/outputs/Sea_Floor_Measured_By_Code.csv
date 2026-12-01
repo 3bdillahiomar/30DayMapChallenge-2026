@@ -1,0 +1,15 @@
+gebco_code,map_class,gebco_definition,area_km2,share_of_the_sea_in_the_window_pct
+0,land,Land,2141233.2,
+10,measured,Singlebeam - depth value collected by a single beam echo-sounder,2050.8,0.051
+11,measured,Multibeam - depth value collected by a multibeam echo-sounder,648060.2,16.144
+14,measured,ENC sounding - depth value extracted from an Electronic Navigation Chart (ENC),53.8,0.001
+15,measured,Lidar - depth derived from a bathymetric lidar sensor,402.5,0.01
+16,measured,Optical - Depth measured by optical light sensor,48944.5,1.219
+17,measured,Combination of direct measurement methods,33001.0,0.822
+40,no measurement,Predicted based on satellite-derived gravity data - depth value is an interpolated value guided by satellite-derived gravity data,3216116.5,80.117
+44,between soundings,Bathymetric sounding - depth value at this location is constrained by bathymetric sounding(s) within a gridded data set where interpolation between sounding points is guided by satellite-derived gravity data,65657.5,1.636
+,measured (codes 10 to 17),sum of the codes of the class,732512.8,18.25
+,"between soundings, in a compiled grid (code 44)",sum of the codes of the class,65657.5,1.64
+,NULL: no measurement; estimated from satellite gravity (code 40),sum of the codes of the class,3216116.5,80.12
+,all sea in the window,,4014286.8,100.0
+,land,GEBCO's own land cells (code 0),2141233.2,

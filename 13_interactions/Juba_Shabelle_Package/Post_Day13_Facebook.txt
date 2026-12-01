@@ -1,0 +1,11 @@
+Day 13: Interactions 🌊 | #30DayMapChallenge
+
+Ever wondered where the Juba and Shabelle begin?
+
+Both rivers start far away in the Ethiopian highlands. Every line on this map is a stream that feeds them: blue while it runs through Ethiopia, gold after it crosses the border. Most of the land that drains into them lies in Ethiopia.
+
+Worth knowing: the lines are traced from elevation data, so they show where water would run, not that it runs all year. In most years the Shabelle dries up before it reaches the Juba.
+
+Data: HydroRIVERS (HydroSHEDS). Map: Natural Earth.
+
+#30DayMapChallenge #Rivers #Juba #Shabelle

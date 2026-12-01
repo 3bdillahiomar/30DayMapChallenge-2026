@@ -1,0 +1,50 @@
+{
+  "records": 4621,
+  "places": 2643,
+  "datasets": 59,
+  "years": [
+    1824,
+    2026
+  ],
+  "km_per_inch": 345.0,
+  "frame_km": [
+    3788,
+    3258
+  ],
+  "dot_diameter_in": {
+    "Boswellia": 0.078,
+    "Commiphora": 0.052
+  },
+  "places_inside_the_frame": 2642,
+  "places_on_natural_earth_land": 2515,
+  "places_not_on_land": {
+    "Boswellia": 81,
+    "Commiphora": 47,
+    "of_which_with_a_blurred_record": 87
+  },
+  "places_with_a_blurred_record": 360,
+  "genera": {
+    "Boswellia": {
+      "records": 788,
+      "places": 596
+    },
+    "Commiphora": {
+      "records": 3833,
+      "places": 2047
+    }
+  },
+  "names_drawn": [
+    "RED SEA",
+    "GULF OF ADEN",
+    "ARABIAN SEA",
+    "INDIAN OCEAN",
+    "Socotra",
+    "Hargeisa",
+    "Addis Ababa",
+    "Mogadishu",
+    "Nairobi",
+    "Khartoum",
+    "Sanaa",
+    "Salalah"
+  ]
+}

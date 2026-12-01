@@ -1,0 +1,983 @@
+{
+  "built_on": "2026-11-17",
+  "challenge": "#30DayMapChallenge 2026, Day 16: Collaborative map",
+  "title": "The people who mapped Africa's big cities",
+  "version": "v2",
+  "what_changed_since_v1": "Hargeisa added by choice as city number 50 (Natural Earth's own population figure for it, 477,876, is below the one-million cutoff); marked on the map in the subtitle and the source line. The 49 cities of v1, their ids, boxes and counts are unchanged; four label blocks were re-placed near the Horn. v1's files are kept: outputs/*_v1*, outputs/Africa_Mappers_By_City.csv, outputs/Africa_Mappers_Key_numbers.json and v1_snapshot/ (scripts, data, README, metadata, post text).",
+  "what_it_is": "49 African cities of a million or more (Natural Earth's own population figure, after merging places closer than 40 km), and Hargeisa: a circle sized by the number of OpenStreetMap accounts that ever edited a building or a road within 20 km of the city's point, and ten bars for the accounts active in each year 2016 to 2025. Counts come from the ohsome API (HeiGIT); nothing is estimated; no mapper is named.",
+  "sources": {
+    "counts": {
+      "service": "ohsome API (HeiGIT), https://api.ohsome.org/v1/ (users/count and elements/count, POST, no login)",
+      "api_version": "1.10.4",
+      "data_until": "2026-07-27T09:00Z",
+      "metadata_fetched": "2026-11-17T17:20:00Z",
+      "data_date_and_api_version_rechecked_after_the_second_run": "unchanged (2007-10-08 to 2026-07-27T09:00Z, version 1.10.4)",
+      "queries_per_city": {
+        "ever": "users/count, time 2007-10-08,2026-01-01, filter building=* or highway=*",
+        "yearly": "users/count, time 2016-01-01/2026-01-01/P1Y, same filter (ten calendar years; accounts active in each year, not new accounts)",
+        "buildings": "elements/count, time 2026-01-01, filter building=* and type:way"
+      },
+      "fetch_runs": {
+        "fetch_log.json": {
+          "finished": "2026-11-17T17:58:23Z",
+          "queries": 147,
+          "seconds": 2303,
+          "failed": 0,
+          "sha256": "1919182309ffddd9158445feaaf7b150504e8b0f7c69432672f26b2fa8e22246"
+        },
+        "fetch_log_20261117T184252Z.json": {
+          "finished": "2026-11-17T18:42:52Z",
+          "queries": 3,
+          "seconds": 11,
+          "failed": 0,
+          "sha256": "0c86045b3d40809ce76678a2630a6cccdc13fe382517fa4a71f0db6a77ce39a5"
+        }
+      },
+      "queries": 150,
+      "failed": 0,
+      "workers": 3,
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "raw_answers_sha256": {
+        "c01_Cairo/buildings.json": "a0926ff6bfc0208d65881b016d390cf67b4273b79facc221869d172ca850c460",
+        "c01_Cairo/ever.json": "a2f8b44d02da737ea593d685133fc6e863ed068bdaa7e16b39e50507c299721f",
+        "c01_Cairo/yearly.json": "40814b3e90ea206878f5e0ba744880a82bbcb41c3e626d142dc9ea917e5847c1",
+        "c02_Lagos/buildings.json": "80abdeb4ae4f0e30d3f2386370d51ceb9923ae2cbdaab9c610b53b4c3661a7cb",
+        "c02_Lagos/ever.json": "4fe4d665c7ccf7d07540d518bbb656ad64856199436cc68cbc19284c8238a74e",
+        "c02_Lagos/yearly.json": "b7b59ed5812f9ade3bc14693fe461dd90ebe695671c1ece35c5749a026517717",
+        "c03_Kinshasa/buildings.json": "8a2a7e726b3b8409b1aca724c842d3a532849129ab0e63e4cd92b42cf1e72959",
+        "c03_Kinshasa/ever.json": "3ad4f071b4bbf8e09451d945a4522bc6fe4a60d238e587d30fe65a859774617e",
+        "c03_Kinshasa/yearly.json": "3e8e70dedb52ab130627e0a62da6a0ff3808dbeb1c6978941ab069810fa9a92d",
+        "c04_Luanda/buildings.json": "f16e611ce03cd14355c03c8d13129ac0fb901277aded0fa5cb4dcc1efeaa52e0",
+        "c04_Luanda/ever.json": "37514124b817ebfdc6e24f366611b741254a805cb864ee3780497cfabcd819a4",
+        "c04_Luanda/yearly.json": "02ddeb95bd2b85cf7bda527359a49b5df1dd0bcac6d21acf9f4a00fb13ea1fb1",
+        "c05_Khartoum/buildings.json": "e352881e43eab7b891690dcf396fb08261fb482d665123649b3040b316e3df72",
+        "c05_Khartoum/ever.json": "13e31f70254868cbfaa6089d01e3be28c87dc60c4b680553ac06bcfb638757ff",
+        "c05_Khartoum/yearly.json": "2554494c4f567e148a6ee7a3a521cc0d6a0c92a138b78d0d60ed08c012d246ae",
+        "c06_Alexandria/buildings.json": "0a52e74a37c41ba8a3abfdb193882f14ae0a20079e49ffbd4b77a0de4ba566be",
+        "c06_Alexandria/ever.json": "9c1c6a55ce67c497844474c9583acf445892c37b0fcc865cceaaa3ff00d8f68b",
+        "c06_Alexandria/yearly.json": "9b4693396d567fda09f7f5d18e5f17acadbb95c5ab5b48e0c41362ca371efdb8",
+        "c07_Abidjan/buildings.json": "cb40b7235b8c0946827ed317239f63e0752ab04278fd33231c25d4f7bc262180",
+        "c07_Abidjan/ever.json": "833d4c60cf80e16c96439d196cf4260c4a5a291dd60da8c28ff0af52105f5815",
+        "c07_Abidjan/yearly.json": "0058f0eef5723d6fc9e178b65e0811b2c4c00581ad77710079ffaffec03025aa",
+        "c08_Johannesburg/buildings.json": "1aff216a0e0e6e1c565a9333a8a9c9c871d2c93aef61b67d3d9510fe28b67d23",
+        "c08_Johannesburg/ever.json": "fd975c0380863d9364e8af45ccdc0e71848b168a41edc203c1bb92f69137270a",
+        "c08_Johannesburg/yearly.json": "e32b8678ccc499717d3ac28916be41c572d8352de585fc750332124ee2e509b9",
+        "c09_Algiers/buildings.json": "7866954249c41a355a7e6dc2fd64d46bd8486b86ac75c8332815a0c3d65eadb0",
+        "c09_Algiers/ever.json": "b9bbffd19caf78ccc71f6ccd41ad28b2ccc5f3996de62ee701c1d862d1d2d92e",
+        "c09_Algiers/yearly.json": "dacf0932bf4e1e3433b644a9c3acaab393db1261e51adda8369e6755a9e2db2c",
+        "c10_Cape_Town/buildings.json": "6aea175dbf773da22cd23021e67502da18fa29ca0805e64f9dd20d2a04d2a50d",
+        "c10_Cape_Town/ever.json": "3996cde609177e328bdb8def5f8229d5c1dbd09e5e97aee316af889249e3e58d",
+        "c10_Cape_Town/yearly.json": "e2b507c2c961968e1e2cb8c3ac7880f3481a7b87a8cca61411d93d8b948c4b68",
+        "c11_Casablanca/buildings.json": "4b6dea2de8a6ddd7f0e34cc0c21e13f50b27fd9b773a8002d251ecc1b95d2a04",
+        "c11_Casablanca/ever.json": "e86e0636c879035d44eb08dd44fd79e65aabe09939cbc01133a99b5acfa73d42",
+        "c11_Casablanca/yearly.json": "84d5a662c7826343ea3a7e958b31ad6ab63614e8d1851110b6140b027da2f459",
+        "c12_Kano/buildings.json": "cddffb070233464393085c95480f5e95d1563ea9db5f02ff1498622f42a921fc",
+        "c12_Kano/ever.json": "b759ddc09c82c8481a2bcd6fc5d893b6f88e2092bdb36402b867ff281b450063",
+        "c12_Kano/yearly.json": "7b3cc6a2057e93c3b7722edde3190544640ebaa731a2073a80f73fd7726bcbed",
+        "c13_Addis_Ababa/buildings.json": "0b99c312506164fcc1005bb124c4c778a4cc4ba70094e4258db83275496f6b61",
+        "c13_Addis_Ababa/ever.json": "1cf546b4a5dc5fbce9a89d590efab8c90e3de116faf59bf1b697642ed8d69ad1",
+        "c13_Addis_Ababa/yearly.json": "e296de1fb00c41346cfdfeaabe451f06abac7a28f0879da9e4532e0710a8b6c1",
+        "c14_Nairobi/buildings.json": "e5dc4e2aacffb0982ff2a03e0e76c6a011068486aca176eb3d44d2720b0f59ad",
+        "c14_Nairobi/ever.json": "bdbb479da94c8e909c533672faca34e330d799b65754d9adbcbac141af13d9b8",
+        "c14_Nairobi/yearly.json": "266ece71c60f857697817c9b2de14ef61d59a1a8f613926061b4e0c8275f85e2",
+        "c15_Dar_es_Salaam/buildings.json": "393f8bf6825164c187953c9d07f4546d189ae395b2a7b7a1b83478e907c78720",
+        "c15_Dar_es_Salaam/ever.json": "8a560486293764909aaf2fec3d7b210b90adad801ed998eeb9b6a856aaae8744",
+        "c15_Dar_es_Salaam/yearly.json": "7b3cd6481f97a55104fc12552df4dd569dbf0f09cdbdb5d3b8a14f871610ee0d",
+        "c16_Durban/buildings.json": "65fd0fa586a5c92d0009411b7127d0e4ed70e868841b7044562b8f6f821962df",
+        "c16_Durban/ever.json": "21c5c904726a788b0faa9c2bcb20be12221ff2a3359ffae22bc4249b2dc19e83",
+        "c16_Durban/yearly.json": "d21ccc3c02dd7d2136c3c67d689dd03f36b15f083fc2274f73d29371b94d4ee9",
+        "c17_Ibadan/buildings.json": "54d7d2205392609f00789da86555ab122e6cec55ef9372b8d714354b4e085a56",
+        "c17_Ibadan/ever.json": "ee81efdd745736a56c8f62a1bc238a174e4e49669bd41b31f54f9a97bad8247e",
+        "c17_Ibadan/yearly.json": "a6f01096b4eb4158818a05f286640a05a6bcc1e539c61aed673b09acc0cfa24d",
+        "c18_Dakar/buildings.json": "a984f3f335d06df7120b7ab66b150eea7e95815f531abcc193f0380468ffc827",
+        "c18_Dakar/ever.json": "326cc9f194fe307a3be10564287dd4abed2d6180a5348db4974d2bd134074d0f",
+        "c18_Dakar/yearly.json": "dd9f77f89e653146cc32ff6f4fc31904b7c613eaa7481a5aa68fc1be8a886c13",
+        "c19_Tunis/buildings.json": "12eb226e0c312e49471c46d64218462f737c94cc7c72f7eb3de1b32513e203aa",
+        "c19_Tunis/ever.json": "cf277816184306b94472402801ee66deddc69cc870443438ace3a1aa1fafc119",
+        "c19_Tunis/yearly.json": "fa4ee45894a03580176dc2aa05941f0cdb04adeb7f5a2fef4bdd0016d3372343",
+        "c20_Tripoli/buildings.json": "63e200c3bd683214d9c8899662ec0c268de1eb18290c9499999602d12e7fac48",
+        "c20_Tripoli/ever.json": "0e053ead9bc9cd78aec4ad57d65954c8300dc9c994e033553f564459cd2fef0d",
+        "c20_Tripoli/yearly.json": "f1bd5eff63cb73664c0e3a4758b91625bbfa715fc4b55d49fa403ffb787caefa",
+        "c21_Accra/buildings.json": "c6fb5076ca5e2e6dd0388cfe265cb3c4fd00a076d9a9c4ceb3b59e4115cfebe7",
+        "c21_Accra/ever.json": "d916c0d829aa8518fd8469c3e4c3ead6f117bfdcef90e8665a7fe72a8b2608f5",
+        "c21_Accra/yearly.json": "2a7c482b7429d9652a9c892ebfe2285d540731ecbd2f9c5b12e39075806808c7",
+        "c22_Douala/buildings.json": "1d78f592ad6c7f3542fbf32a51dc47f93fdac1536100d890fa8a3619c0425b41",
+        "c22_Douala/ever.json": "c9f86ded6ffc8a84f2f97827bb6a23ace46baf2817943e8019c9d06375d18b3e",
+        "c22_Douala/yearly.json": "9fd290fdb16986e2a1d97c6ad8ec02dba11858b406214f550a5707bab574233e",
+        "c23_Rabat/buildings.json": "2a69276d3c71ada2b6ce6cf10e8397fd03c84ce2641ccfb72d4ff6da54df3e9b",
+        "c23_Rabat/ever.json": "2473ce4f7f842f35e073b0b29419d34219a26676690ba4726ed8b5e6a62a2e63",
+        "c23_Rabat/yearly.json": "759a0e79e9cdb8c978e35da9150bd0d3534fcaad33a68b03dbf1530ee588fb77",
+        "c24_Antananarivo/buildings.json": "65b20a26b06aca84dff19fcc7328040ec9a015d22dee74cbf9ab63c23d53c3b2",
+        "c24_Antananarivo/ever.json": "5aa5c521923fb56f05f853f70b982cb5509c0e9fbde32c16e20dbc4b26bd901b",
+        "c24_Antananarivo/yearly.json": "d6edc718bd5f1d333b432a162c602b8a099d26c890f48c5b8ed33b845db44a95",
+        "c25_Kumasi/buildings.json": "c7de9848c8883f157034ee86b095e13728d93c3f732baebb20aa3ba28074218b",
+        "c25_Kumasi/ever.json": "7f815b467099017f164394a0920fe51fa84955b72e2312298f656f5de935a083",
+        "c25_Kumasi/yearly.json": "40ecf2095aed52b7ea908cc1a3d89308ace4aefec2c9235c472d5ba4f7690518",
+        "c26_Yaounde/buildings.json": "ee1403ae900a55f3c994ae55b37104e13176e415a481d50826a10eed14348fd4",
+        "c26_Yaounde/ever.json": "d52c900559f270a1742420fac2c8ea87bc1d56b2b6d004595f97a92daa6bccbd",
+        "c26_Yaounde/yearly.json": "1a622562d28bffe0108c90e5a5e9dd81a87bfd4f57d30c5c997d64eab83f8d42",
+        "c27_Abuja/buildings.json": "71af63489574f9ab54bb1f586df41f0ce2914caba631f570df479b24bdc48e6e",
+        "c27_Abuja/ever.json": "69128da90c41d61724e481e5fc7fc7a922449110cceb93768bde5817d4fe22be",
+        "c27_Abuja/yearly.json": "110125191cb4d61db7fd87f3d90689e6a08b9203ce9b00e17a5f02caf070959d",
+        "c28_Harare/buildings.json": "5e7031268de48a6e39ec4c48723d8bf1845dfecc571e8f97079e19fc16067b2e",
+        "c28_Harare/ever.json": "4f486a8e4004fb5e553102d5e20684d794ba3f972491c83d6b35ed8bc31755e5",
+        "c28_Harare/yearly.json": "267f90d73cae398ac881740d49d44b56701271e25a2c56839db13c5d5273a881",
+        "c29_Bamako/buildings.json": "7bf1701d6ed5fbcba870dda9eb786dd76af44e0e921e068e98bdd38d35bb677a",
+        "c29_Bamako/ever.json": "d8023cb6891ffe2bb27591d7db9c0f1f4338958dc7384dbd05d074599c776ce9",
+        "c29_Bamako/yearly.json": "c8d9091791b75bfb7df5dcf1da8e6c586d2e4fc7dc135609c34a2a86b6d982ae",
+        "c30_Conakry/buildings.json": "b35412abd2d3a6c386fd34684e9b47d32039a7c572386f7c0842780eba60c650",
+        "c30_Conakry/ever.json": "3ca7bb228087ef28e2983800f700c2b20aa5f70538e242acad0c34d39ebb5cbf",
+        "c30_Conakry/yearly.json": "142921fc161e5000934a4dadc1572b3e3c67b93316bfdfa7f8d8aaf305ca3f93",
+        "c31_Lome/buildings.json": "13322cfab6df1811778af1a1a6921ffa9e6c6d25261cabb82ab6ca820cb28a97",
+        "c31_Lome/ever.json": "c68ec26ac2006d41586b680fb35c1e932288d71734ada862d19528459659bbba",
+        "c31_Lome/yearly.json": "eed1253d12181a5053ba80fe534760043200bcac0d96573c6f91b1b767460d18",
+        "c32_Maputo/buildings.json": "7ed7e4461cde579bf1338037d8cea2e5c6a949447a910b101c5771aa0f4b6ab7",
+        "c32_Maputo/ever.json": "9055547611ed4e6ea2873660da493529c0b48faccf7b4f2fce60cd230753c8e6",
+        "c32_Maputo/yearly.json": "dd9ea346357f507751885f2d0436ed42338a081e507c82f59c35385a09b1af69",
+        "c33_Kaduna/buildings.json": "88e3ab82606c714b3869f7effd3222c8b8868a4c1946249e6d8a6c65856af834",
+        "c33_Kaduna/ever.json": "12b7f82bf1f56e95a04514f56f2e845e86c4b50fae42a63f46368c2fe992a6a3",
+        "c33_Kaduna/yearly.json": "c2d0ec8c9c2c7e1075ca30c902f65b3554326e18439f47c5e2c9c81cd43356e6",
+        "c34_Kampala/buildings.json": "88ea6829c1e948a49b1233ea484d099f4fd448512d47f57dcd70da6b8236dabb",
+        "c34_Kampala/ever.json": "213415cc9c3b1d5b7ad97578fc84bb1d54d630ab33e67108871e4d82de59dfa5",
+        "c34_Kampala/yearly.json": "f125d44df2976c798cdc27975de29163df95e1070c01b02b41978ed76ba8ebb9",
+        "c35_Lubumbashi/buildings.json": "097baaf4454959ff0499972473aac40946003a10848ee0e489a084e3c725f7cb",
+        "c35_Lubumbashi/ever.json": "3655cc469c23b0e03edac6c7c0c869392c7c43fc8e4932744a2faae26abbf8a2",
+        "c35_Lubumbashi/yearly.json": "8c16688e5063f2f132184bde4edf7b490055a7c6975242827197fd4ebcec5f25",
+        "c36_Pretoria/buildings.json": "82e15ad139a3f7c5b4b08e97ac0a6cbc8a97e5071ac9b1407d051203e3944f18",
+        "c36_Pretoria/ever.json": "490bbe9e394b79da3fee651d2e153b3e3a20b9060dfed13fe7435dfde630ca27",
+        "c36_Pretoria/yearly.json": "659541ee23da9599779c51d7407c777188d4800bb041d9393d9f7d8391f106d6",
+        "c37_Lusaka/buildings.json": "c095b8f707da0cca066a61225bfdae40cae36c241332d64a0bb76ab295d1814c",
+        "c37_Lusaka/ever.json": "789c738564bf5678e70c6d3e05ad1a70f8ef78534f80ed7f753f1801f7a94128",
+        "c37_Lusaka/yearly.json": "c829d9f081248901e7845731841a5c004332dee7b0ad043bfc4110fc8a90020d",
+        "c38_Mbuji-Mayi/buildings.json": "528c41f3b6a3d33917b70c99fc6c215a05bd67acbb4754b0d5e64d6443ad7d0d",
+        "c38_Mbuji-Mayi/ever.json": "17b5f3c62fc9d711549db21515c84eee5d5816a9d8abccbc586a9b267dea78d2",
+        "c38_Mbuji-Mayi/yearly.json": "1b7941378a8b4689fe8a257b0457d9bbb19fc44c27731005674bddcc90172902",
+        "c39_Benin_City/buildings.json": "869efb0c57b6d8e6e79c277eafd449b2c2e470bb7e1469d057a48675f90f5912",
+        "c39_Benin_City/ever.json": "657b11ee91907fd1552470a1d6bfe832a292161165c356c30f423721848416a7",
+        "c39_Benin_City/yearly.json": "53110ecc26d89ce7b30da29891f4dc509f71aa83997898dcfa35e26da1f7e68f",
+        "c40_Banghazi/buildings.json": "f8ba37f43429b2b3242b77c19d31225d7eeeaf2e4b6ab31f27ac372859f59c34",
+        "c40_Banghazi/ever.json": "fe77c65260d10f47feb9bcce4aea7ebb5f23619325f49aea57974eb5bda9ecc0",
+        "c40_Banghazi/yearly.json": "da91e3e67dc8f515edcf33f6af29e217e42e5b38891d2efcdc9e1eaa604b672a",
+        "c41_Ouagadougou/buildings.json": "15a524f2d9716054a568f8e0efbcac1a41386eb84ca980b9fb7dab64df48adb0",
+        "c41_Ouagadougou/ever.json": "c430c1ac63893d8741b608e2daadda6a13a00fd951002e2da7fb6208517b4480",
+        "c41_Ouagadougou/yearly.json": "4f6e0a4e5d5a89f7aa3c7428cb537fa1df98a2764b756975025c3244e5196e12",
+        "c42_Mogadishu/buildings.json": "13e6c102ae683cdefff6054ad76ccee8784a4ebacbcfe0a12929a6b568b9702c",
+        "c42_Mogadishu/ever.json": "3882ce004066e51d6b7eb15104fdd71946c7bcef44e650d4422f1ef6a7549efc",
+        "c42_Mogadishu/yearly.json": "02752caaacd24125d95799169b88a1ed7e203b3eb7e1559fb5d3af575e199de2",
+        "c43_Huambo/buildings.json": "510b07c6ff1fcfe0ba3e7027c9b7a24dd689a8b49f0a01d8b67d0be176b493a4",
+        "c43_Huambo/ever.json": "06ee74b7efc62563966377f39b5939ae3c4418fdc77f66473d7117929de6cb6b",
+        "c43_Huambo/yearly.json": "d257714446cf8b8cdd6573f93170ee9d496412d7941555927dd702375e3d26a9",
+        "c44_Ikare/buildings.json": "8fb9ad4f4c64336f616d6abf496a59b5a76dcc1654e6f76abee3f6a93a925fff",
+        "c44_Ikare/ever.json": "719c579e9e27568eaf9275ed0de169994805e512c6c2afb427c2d70e2c05c8ce",
+        "c44_Ikare/yearly.json": "4e5f44b5636785f60f030986e7a97d009380ee87c418fd83fd676cd644280899",
+        "c45_Vereeniging/buildings.json": "c34691eab00cc573b5e8957e0e752a69425d5365a0a46d32c1c9af64e7ff2d34",
+        "c45_Vereeniging/ever.json": "47ece08e09539f5ada7094a06d7231f7b136eb78b9236fd78ea57888dc529ca5",
+        "c45_Vereeniging/yearly.json": "0a1d7b296cce780fcbad67dbbd848984816811e2a0a8a08a74346f205fab2cbf",
+        "c46_Monrovia/buildings.json": "f878bcc5452e29080a70832bc2bcbc04943e761ae22947d0ec776af1674db8ca",
+        "c46_Monrovia/ever.json": "bd26c9b1d800e01fcedb6eaf3cbf9ca68def1aa9d918fc0d836ea1cf59440930",
+        "c46_Monrovia/yearly.json": "2c604517e0a122a8698182efb3554ddeeecd971483a61c18cbc4b967b045a957",
+        "c47_Port_Elizabeth/buildings.json": "797ccb9d806e8eeff4846aa33a988f0cb516c63af66ec74ab231b6631ea64b26",
+        "c47_Port_Elizabeth/ever.json": "daca095357a97db4231f474521e064f11db55a38188531020403da8ea7e8f9a4",
+        "c47_Port_Elizabeth/yearly.json": "29c85430896d999a7385fcbf20e8570616ecf09591d3292fc180e5f7c66bce0b",
+        "c48_Port_Harcourt/buildings.json": "65a88d3d8a6776ae9e68b8cf71a08ee58ca1826d8e44b0051630808ce73bdbc6",
+        "c48_Port_Harcourt/ever.json": "829dd2193ad6f6e20bea9fdfcf4661af9f01d8badc83d6ef81db9538d390782c",
+        "c48_Port_Harcourt/yearly.json": "c3d01c730e204e92adf751187fdfc129d23e4f69e0bbb3347562e1d7069d04cc",
+        "c49_Fez/buildings.json": "f23e7628954ad24d1fdf87070ee71d844fd742575db223f990feae2644f11c55",
+        "c49_Fez/ever.json": "00ff9edd928c8c67e4776c50b75d362f6cf18298c348e731f2e2f3fafa92bf39",
+        "c49_Fez/yearly.json": "6ee4f3845d18c0cec1cb2a74302513da0e331964761dcf696ebeb101ed1ea00b",
+        "c50_Hargeisa/buildings.json": "a3d28eb983f5b7fa831135164689d48aa24e4eac440466c9418ab42061938cc3",
+        "c50_Hargeisa/ever.json": "403ee9e86dd6702d158001a8d05e9c779b2fc1e3b07192d16772200f168d84c6",
+        "c50_Hargeisa/yearly.json": "0369a5baf729d77677c4d8bd6f85268592fda2f80e749f698e6d1c712243b375"
+      },
+      "metadata_json": {
+        "sha256": "73c85864154521531daec67be4c19d7c5505c9b164b171b6647f4187a4d80bcd",
+        "bytes": 753
+      },
+      "terms_read_2026-11-17_on_ohsome.org/copyrights": "data and statistics are based on data by (c) OpenStreetMap contributors; ODbL 1.0; aggregated results can be considered facts; acknowledge the provenance by attributing HeiGIT",
+      "attribution_given": {
+        "url": "https://ohsome.org/copyrights",
+        "text": "© OpenStreetMap contributors"
+      }
+    },
+    "natural_earth": {
+      "publisher": "Natural Earth 1:10m populated places (simple), admin 0 countries, admin 0 boundary lines (land) and lakes, the files downloaded for Day 12 (12_power/East_Africa_Wind_Package/downloads/natural_earth/) and read by path; Hargeisa is the place named \"Hargeisa\" in the places file (its ASCII spelling there is Hargeysa), listed under the unit Somaliland",
+      "sha256": {
+        "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+        "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+        "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+        "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+      },
+      "licence": "public domain as its terms are generally known; not re-read in this session"
+    }
+  },
+  "results": {
+    "cities": 50,
+    "cities_of_a_million_or_more": 49,
+    "extra_cities": [
+      {
+        "name": "Hargeisa",
+        "country": "Somaliland",
+        "pop_max": 477876,
+        "why": "added by choice; below the cutoff in Natural Earth figures"
+      }
+    ],
+    "places_of_a_million_or_more_in_africa": 53,
+    "merged_into_larger_neighbour": [
+      [
+        "Benoni",
+        "Johannesburg"
+      ],
+      [
+        "El Giza",
+        "Cairo"
+      ],
+      [
+        "Omdurman",
+        "Khartoum"
+      ],
+      [
+        "Brazzaville",
+        "Kinshasa"
+      ]
+    ],
+    "rule": {
+      "min_pop_max": 1000000,
+      "merge_if_closer_than_km": 40.0,
+      "box_km": 40.0,
+      "extra_named_places": [
+        "Hargeisa"
+      ]
+    },
+    "largest": [
+      {
+        "city": "Durban",
+        "mappers_ever": 4370
+      },
+      {
+        "city": "Kampala",
+        "mappers_ever": 4169
+      },
+      {
+        "city": "Nairobi",
+        "mappers_ever": 3918
+      },
+      {
+        "city": "Dar es Salaam",
+        "mappers_ever": 3412
+      },
+      {
+        "city": "Lagos",
+        "mappers_ever": 3111
+      }
+    ],
+    "smallest": [
+      {
+        "city": "Hargeisa",
+        "mappers_ever": 377
+      },
+      {
+        "city": "Mbuji-Mayi",
+        "mappers_ever": 178
+      },
+      {
+        "city": "Ikare",
+        "mappers_ever": 114
+      }
+    ],
+    "hargeisa": {
+      "mappers_ever": 377,
+      "mappers_per_year_2016_2025": [
+        20,
+        20,
+        27,
+        65,
+        21,
+        37,
+        50,
+        30,
+        73,
+        44
+      ],
+      "busiest_year": 2024,
+      "busiest_year_mappers": 73,
+      "median_of_other_years": 30,
+      "wave": false,
+      "buildings_2026": 14714,
+      "buildings_per_mapper": 39
+    },
+    "cities_with_a_wave": {
+      "count": 24,
+      "rule": "busiest year has at least 50 mappers and at least 2.5 times the median of the other nine years",
+      "list": [
+        [
+          "Lagos",
+          2021,
+          922
+        ],
+        [
+          "Khartoum",
+          2025,
+          904
+        ],
+        [
+          "Alexandria",
+          2023,
+          288
+        ],
+        [
+          "Abidjan",
+          2020,
+          439
+        ],
+        [
+          "Kano",
+          2021,
+          982
+        ],
+        [
+          "Durban",
+          2022,
+          2356
+        ],
+        [
+          "Ibadan",
+          2025,
+          337
+        ],
+        [
+          "Tripoli",
+          2022,
+          894
+        ],
+        [
+          "Rabat",
+          2019,
+          276
+        ],
+        [
+          "Antananarivo",
+          2021,
+          440
+        ],
+        [
+          "Yaounde",
+          2024,
+          317
+        ],
+        [
+          "Harare",
+          2016,
+          430
+        ],
+        [
+          "Conakry",
+          2022,
+          255
+        ],
+        [
+          "Kaduna",
+          2024,
+          183
+        ],
+        [
+          "Kampala",
+          2018,
+          1531
+        ],
+        [
+          "Pretoria",
+          2021,
+          607
+        ],
+        [
+          "Lusaka",
+          2018,
+          758
+        ],
+        [
+          "Mbuji-Mayi",
+          2019,
+          80
+        ],
+        [
+          "Banghazi",
+          2022,
+          1194
+        ],
+        [
+          "Ouagadougou",
+          2020,
+          766
+        ],
+        [
+          "Mogadishu",
+          2021,
+          919
+        ],
+        [
+          "Huambo",
+          2025,
+          184
+        ],
+        [
+          "Port Harcourt",
+          2020,
+          508
+        ],
+        [
+          "Fez",
+          2019,
+          213
+        ]
+      ]
+    },
+    "inset_cities": [
+      "Abidjan",
+      "Abuja",
+      "Accra",
+      "Benin City",
+      "Douala",
+      "Ibadan",
+      "Ikare",
+      "Kaduna",
+      "Kano",
+      "Kumasi",
+      "Lagos",
+      "Lome",
+      "Ouagadougou",
+      "Port Harcourt",
+      "Yaounde"
+    ],
+    "km_per_inch": {
+      "main": 790.0,
+      "inset": 438.89
+    },
+    "projection": "+proj=laea +lat_0=2 +lon_0=20 +datum=WGS84 +units=m",
+    "layout": {
+      "lines_through_another_block": {
+        "main": 0,
+        "inset": 0
+      },
+      "lines_crossing_lines": {
+        "main": 0,
+        "inset": 0
+      },
+      "lines_across_another_circle": {
+        "main": 1,
+        "inset": 0
+      },
+      "note": "the one line across another circle (main map) is Vereeniging's: its circle lies inside Johannesburg's"
+    }
+  },
+  "validation": {
+    "run_for_v2 (data/validation_log.json)": {
+      "cities_and_boxes": {
+        "cities": 50,
+        "every_box_is_40_km_by_40_km_within_0.1_km": true
+      },
+      "checked_cities": {
+        "Port Elizabeth": {
+          "mappers_ever_stored": 764,
+          "per_year_stored": [
+            32,
+            38,
+            48,
+            83,
+            160,
+            94,
+            78,
+            94,
+            99,
+            117
+          ],
+          "again": {
+            "ever": 764,
+            "per_year": [
+              32,
+              38,
+              48,
+              83,
+              160,
+              94,
+              78,
+              94,
+              99,
+              117
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              25.5439,
+              -34.0133,
+              25.6522,
+              -33.9229
+            ],
+            "mappers_ever_in_the_10_km_box": 501,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "done": false,
+            "why": "HTTPError: HTTP Error 502: Bad Gateway"
+          }
+        },
+        "Huambo": {
+          "mappers_ever_stored": 543,
+          "per_year_stored": [
+            9,
+            7,
+            46,
+            36,
+            10,
+            71,
+            29,
+            127,
+            43,
+            184
+          ],
+          "again": {
+            "ever": 543,
+            "per_year": [
+              9,
+              7,
+              46,
+              36,
+              10,
+              71,
+              29,
+              127,
+              43,
+              184
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              15.712,
+              -12.7933,
+              15.8041,
+              -12.7028
+            ],
+            "mappers_ever_in_the_10_km_box": 353,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "accounts_that_made_the_current_version_of_a_way_in_the_10_km_box": 310,
+            "not_more_than_the_ohsome_count_for_the_same_box": true,
+            "done": true
+          }
+        },
+        "Luanda": {
+          "mappers_ever_stored": 897,
+          "per_year_stored": [
+            78,
+            80,
+            120,
+            97,
+            55,
+            90,
+            92,
+            83,
+            125,
+            143
+          ],
+          "again": {
+            "ever": 897,
+            "per_year": [
+              78,
+              80,
+              120,
+              97,
+              55,
+              90,
+              92,
+              83,
+              125,
+              143
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              13.187,
+              -8.8816,
+              13.2779,
+              -8.7911
+            ],
+            "mappers_ever_in_the_10_km_box": 494,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "done": false,
+            "why": "HTTPError: HTTP Error 502: Bad Gateway"
+          }
+        },
+        "Hargeisa": {
+          "mappers_ever_stored": 377,
+          "per_year_stored": [
+            20,
+            20,
+            27,
+            65,
+            21,
+            37,
+            50,
+            30,
+            73,
+            44
+          ],
+          "again": {
+            "ever": 377,
+            "per_year": [
+              20,
+              20,
+              27,
+              65,
+              21,
+              37,
+              50,
+              30,
+              73,
+              44
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              44.0198,
+              9.5148,
+              44.1109,
+              9.6052
+            ],
+            "mappers_ever_in_the_10_km_box": 328,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "accounts_that_made_the_current_version_of_a_way_in_the_10_km_box": 217,
+            "not_more_than_the_ohsome_count_for_the_same_box": true,
+            "done": true
+          }
+        }
+      },
+      "other_service_checks_done": 2,
+      "passed": true
+    },
+    "run_for_v1 (v1_snapshot/data/validation_log.json)": {
+      "cities_and_boxes": {
+        "cities": 49,
+        "every_box_is_40_km_by_40_km_within_0.1_km": true
+      },
+      "checked_cities": {
+        "Port Elizabeth": {
+          "mappers_ever_stored": 764,
+          "per_year_stored": [
+            32,
+            38,
+            48,
+            83,
+            160,
+            94,
+            78,
+            94,
+            99,
+            117
+          ],
+          "again": {
+            "ever": 764,
+            "per_year": [
+              32,
+              38,
+              48,
+              83,
+              160,
+              94,
+              78,
+              94,
+              99,
+              117
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              25.5439,
+              -34.0133,
+              25.6522,
+              -33.9229
+            ],
+            "mappers_ever_in_the_10_km_box": 501,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "accounts_that_made_the_current_version_of_a_way_in_the_10_km_box": 305,
+            "not_more_than_the_ohsome_count_for_the_same_box": true,
+            "done": true
+          }
+        },
+        "Huambo": {
+          "mappers_ever_stored": 543,
+          "per_year_stored": [
+            9,
+            7,
+            46,
+            36,
+            10,
+            71,
+            29,
+            127,
+            43,
+            184
+          ],
+          "again": {
+            "ever": 543,
+            "per_year": [
+              9,
+              7,
+              46,
+              36,
+              10,
+              71,
+              29,
+              127,
+              43,
+              184
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              15.712,
+              -12.7933,
+              15.8041,
+              -12.7028
+            ],
+            "mappers_ever_in_the_10_km_box": 353,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "done": false,
+            "why": "HTTPError: HTTP Error 502: Bad Gateway"
+          }
+        },
+        "Luanda": {
+          "mappers_ever_stored": 897,
+          "per_year_stored": [
+            78,
+            80,
+            120,
+            97,
+            55,
+            90,
+            92,
+            83,
+            125,
+            143
+          ],
+          "again": {
+            "ever": 897,
+            "per_year": [
+              78,
+              80,
+              120,
+              97,
+              55,
+              90,
+              92,
+              83,
+              125,
+              143
+            ],
+            "identical_to_stored": true
+          },
+          "nested": {
+            "box_10_km": [
+              13.187,
+              -8.8816,
+              13.2779,
+              -8.7911
+            ],
+            "mappers_ever_in_the_10_km_box": 494,
+            "not_more_than_the_40_km_box": true
+          },
+          "other_service": {
+            "accounts_that_made_the_current_version_of_a_way_in_the_10_km_box": 328,
+            "not_more_than_the_ohsome_count_for_the_same_box": true,
+            "done": true
+          }
+        }
+      },
+      "other_service_checks_done": 2,
+      "passed": true
+    },
+    "overpass_bound_done_in_at_least_one_run": {
+      "Hargeisa": 217,
+      "Huambo": 310,
+      "Luanda": 328,
+      "Port Elizabeth": 305
+    },
+    "note": "Overpass answered HTTP 502 for two of the cities in each run; every checked city has the Overpass bound from the run in which it answered"
+  },
+  "method": "see the docstrings of select_cities.py, prepare_geometry.py, prepare_data.py and make_map.py",
+  "checks": [
+    "every answer carries the asked-for time stamps and whole non-negative counts; for every city mappers ever is at least the busiest single year (asserted in prepare_data.py)",
+    "validate_counts.py (v2 run) for Port Elizabeth, Huambo, Luanda, Hargeisa: asking again gave identical answers; a 10 km box inside the 40 km box counted fewer mappers (501 against 764, 353 against 543, 494 against 897, 328 against 377); the three cities of v1 were also checked in the v1 run, with the same results",
+    "Overpass (second service) found fewer accounts that made the current version of a way in the 10 km box than ohsome counted ever for the same box, a sanity bound since the two measure different things: Hargeisa 217, Huambo 310, Luanda 328, Port Elizabeth 305 (v1 run: Port Elizabeth, Luanda; v2 run: Huambo, Hargeisa; the other two answered HTTP 502 in that run)",
+    "the first 49 cities of v2 are identical to v1 in id, name, box, counts and projected point (compared in code)",
+    "all 50 boxes are 40 km by 40 km within 0.1 km",
+    "the data date and API version of the service were unchanged when Hargeisa was fetched about 80 minutes after the others",
+    "make_map.py asserts after placement: every label inside its window and clear of the keep-out rectangles, every circle and every other label; the legend, scale bar and inset over sea; the title and subtitle inside the page; the lines through another label (0) and crossing lines (0) are counted",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at and the Facebook JPEG was opened; the 600 dpi PNG at full size in a crop of the Horn of Africa and a crop of the source lines; the label blocks of the inset are in the same positions as in v1 (compared in code; v1 inset was looked at in full-size crops)"
+  ],
+  "interpretation_limits": [
+    "a mapper is an OpenStreetMap account: one person can have several, and organised drives, imports and bots are accounts too",
+    "only edits to objects tagged building or highway are counted",
+    "\"active in a year\" is not \"new in that year\"; \"ever\" starts at 2007-10-08",
+    "a burst in one year is a fact of the data; its cause is not in the data",
+    "each count is for a 40 km box around Natural Earth's point, not the official city; a box can hold neighbouring towns that are not in the list; an account that edited in two boxes counts in each",
+    "Natural Earth's pop_max is its own figure; some entries are odd (Ikare); cities it puts below a million are left out, except Hargeisa, which was added by choice",
+    "Hargeisa's busiest year (2024, 73 mappers) is 2.4 times the median of its other years, just under the 2.5 used for 'burst', so no year is written under its bars",
+    "buildings per mapper range widely; where buildings were imported a few accounts can account for many",
+    "equal-area projection: shapes bent away from the centre; the 1,000 km bar is true at the centre only"
+  ],
+  "not_checked": [
+    "a second-route check of the counts for the other 46 cities",
+    "a comparison with OpenStreetMap statistics sites",
+    "which accounts are imports or bots",
+    "accounts that appear in more than one city",
+    "other population figures for Hargeisa",
+    "the Natural Earth terms",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "select_cities.py": "b636dd8633185893db5a68f38fb5bc3674de7c506f85474f9afeb5b29c6c5113",
+    "fetch_counts.py": "6270c1e7906ff6e0646a9d08eb9224b68ec3ab14db57f7815d16ece3dde8bdbc",
+    "prepare_geometry.py": "ce47daf55527245070ad646743cee603ad4cb69557585d9f1e4955200bdf0ed6",
+    "prepare_data.py": "fbe55abe64aedcc6550f790ff76034dea817fbf1c4599cb264e853fa3c53df27",
+    "validate_counts.py": "74c64ac74e364a93653e4e77bc1a96675449e9f098189444ea1c33da1da0e052",
+    "make_map.py": "65b6ffcbec8613f12baeea7b1759452e155797d9ae17fe8c67adf69c5b29a2ce",
+    "package_outputs.py": "91df9091ffaf449897fc8206be887b742c1c0de5d543979eeca583a042198a9c",
+    "write_metadata.py": "1547bdb2357d6dcadd888d401d725ec023535d78386599f7670e188252ab82f2"
+  },
+  "data_files": {
+    "base.npz": {
+      "sha256": "9cbd215978dbabe0c926189781a167d0ac862e2effa48b4e81c739eda7b22fe6",
+      "bytes": 747411
+    },
+    "cities.json": {
+      "sha256": "895608ff130f6d923b6635b2139e7a47a09fd56466df2a066c873d900cc46395",
+      "bytes": 14430
+    },
+    "geometry_log.json": {
+      "sha256": "2c639215f9f5d76a7d61d98ce12700c554bc7bf1466f88e1bbf535ba925107fc",
+      "bytes": 764
+    },
+    "mappers.csv": {
+      "sha256": "7abb14805817887eed48505e2719bf23202ac06554037b75406fc0213f0d5bfd",
+      "bytes": 6823
+    },
+    "mappers.json": {
+      "sha256": "294b4e94fd35d2afe0a1d9336246333ea393a200e9e3f32b118576a52edde850",
+      "bytes": 31707
+    },
+    "select_log.json": {
+      "sha256": "5e64817985ffd5b0a67419e98cfcd0dec1363c57d035837938fd68e2995c78a3",
+      "bytes": 864
+    },
+    "validation_log.json": {
+      "sha256": "2b16498db8f3ed394fbf4de15b967c900acb02fed5833fb17ae983f1d48934e4",
+      "bytes": 2856
+    }
+  },
+  "post_text": {
+    "Post_Day16_LinkedIn.txt": "116e48fb3b9cc15aedb15b663fdf891f6fb2d4e2fb8c68c153769abd3704f37d"
+  },
+  "outputs": {
+    "Africa_Mappers_By_City.csv": {
+      "sha256": "af906eb345f8ce8426df29fef630d311858ba3a09666c05161da772880215be0",
+      "bytes": 6417
+    },
+    "Africa_Mappers_By_City_v2.csv": {
+      "sha256": "a18a16a258d5521d6cd155f1450a36264b6040f3c46d266089638130d2d199d3",
+      "bytes": 6862
+    },
+    "Africa_Mappers_Day16_Collaborative_v1.png": {
+      "sha256": "883389f59bd132b35aa7b3bca9e6547358a4c1a9be735c5d88329dc37bbc616d",
+      "bytes": 1465523
+    },
+    "Africa_Mappers_Day16_Collaborative_v1_600dpi.png": {
+      "sha256": "0fff328da453ff39a5b7843cef085edacb1dbdd47cbe5b395f87844939311614",
+      "bytes": 3464652
+    },
+    "Africa_Mappers_Day16_Collaborative_v1_facebook.jpg": {
+      "sha256": "55a35db3099771ba22f1eb0c3da77a35b01337c1af18130b6d683a5af420be62",
+      "bytes": 563026
+    },
+    "Africa_Mappers_Day16_Collaborative_v2.png": {
+      "sha256": "6026f7d3f6f8da76068456fb320770653c5d29ac2b01c154fc683f0ff70ff434",
+      "bytes": 1481625
+    },
+    "Africa_Mappers_Day16_Collaborative_v2_600dpi.png": {
+      "sha256": "dda5994f4f3b298ee68b7a2143e7d073329b194ce67271d58cc5ef738e0b564e",
+      "bytes": 3505431
+    },
+    "Africa_Mappers_Day16_Collaborative_v2_facebook.jpg": {
+      "sha256": "52818debc5f2f41374e927b8c2b08848a0a830f029732e63b7de404c778f6434",
+      "bytes": 571816
+    },
+    "Africa_Mappers_Key_numbers.json": {
+      "sha256": "24961c9f45c871bac6c89fbb032c0e09ecf3093d71a6f19b862cb96674d69104",
+      "bytes": 6002
+    },
+    "Africa_Mappers_Key_numbers_v2.json": {
+      "sha256": "f57759305b442b2c096a438c78f33daec6e3e28adf4996a5c0c8e426697edfbb",
+      "bytes": 6241
+    }
+  },
+  "v1_snapshot": {
+    "Post_Day16_LinkedIn.txt": "be2279b8ad26c891d222e8f6365547d410d076b3a51754dc2317efc278abb8fb",
+    "README.md": "6207f91ca535dbab7bd2a0bd31481d0ac6469d99cbf0f4cf8f07577ad89ae4fa",
+    "SOURCE_METADATA.json": "f5e706d1b432d60609a24b420e5e47abf4de1393e3597dadcf60842f22493977",
+    "data/base.npz": "46a7e651e1de3694a74c73aff971255e69d81e577d4edfcdd6097311d772f04f",
+    "data/cities.json": "84b8e301001ca96cf04c2495267a4f0688d904a14f82aa36d4175cfc32dd5133",
+    "data/geometry_log.json": "7c170ef583441047869d91bb7f405c3ce2c7d11232b21453359a26b9ab2ce490",
+    "data/mappers.csv": "9192d934d4447e5ebac7642d2539c0a069e5ad96ee5e69904eb593305a40582a",
+    "data/mappers.json": "4c7ed392b0fd8a8460bcdbe50924a0fc5d3e1408aaea0f0ec141543bc31a5e61",
+    "data/select_log.json": "f3c4789632de119d0429c68687f04485bf3023be7b74d3a03bca2839cb347b8c",
+    "data/validation_log.json": "6afce8a1e587a2449610ea35282e214aef5c5493f5e272d3cd76a9250711de40",
+    "fetch_counts.py": "4bd1fdd82d1f34c0398e38fd4cc8973564a99401364b243d60e30ded0e972a76",
+    "make_map.py": "c2a377d2651b5e9225bc24044dce1c2b3115041c82c2cf7a418b2112bab25291",
+    "package_outputs.py": "9e2c6b0cb8acf6e9414cd81d5f8e03ad3cd277491c63e1cb0fcdaa5fa5c5f122",
+    "prepare_data.py": "af918ea09136c511fca9ff7656ebd7f56df0a8ff4eaca2c736388385358e987b",
+    "prepare_geometry.py": "ce47daf55527245070ad646743cee603ad4cb69557585d9f1e4955200bdf0ed6",
+    "requirements.txt": "0f18d6b55e968bb4a2038276f25cdaaca736e824018618828dc12fd3767bb6c5",
+    "select_cities.py": "a29dc04a28238729f871140f97412a04b8951a82183c0d12897f0a5380ee634c",
+    "validate_counts.py": "784d63456755f2bf04d5b1d3fe09e09e136bdd8b5082c9f22efd1cd44ac67020",
+    "write_metadata.py": "d67bb721e9fd2fb30768b8d4f1adc8c7e2a63b240bc7cfc8ebe5657878b81835"
+  },
+  "posting_copies": {
+    "africa_mappers_linkedin maps/Africa_Mappers_Day16_Collaborative_v2_600dpi.png": {
+      "sha256": "dda5994f4f3b298ee68b7a2143e7d073329b194ce67271d58cc5ef738e0b564e",
+      "bytes": 3505431
+    },
+    "africa_mappers_linkedin maps/Post_Day16_LinkedIn.txt": {
+      "sha256": "116e48fb3b9cc15aedb15b663fdf891f6fb2d4e2fb8c68c153769abd3704f37d",
+      "bytes": 1178
+    },
+    "africa_mappers_facebook maps/Africa_Mappers_Day16_Collaborative_v2_facebook.jpg": {
+      "sha256": "52818debc5f2f41374e927b8c2b08848a0a830f029732e63b7de404c778f6434",
+      "bytes": 571816
+    }
+  }
+}

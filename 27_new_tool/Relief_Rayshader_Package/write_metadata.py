@@ -1,0 +1,54 @@
+"""#30DayMapChallenge 2026 | Day 27: New tool | The climb from the sea to Hargeisa, made in R with rayshader: write SOURCE_METADATA.json (checksums, results, checks, limits).
+Run last, after everything under "Reproduce" in README.md:   ../../.venv/bin/python -I write_metadata.py"""
+import csv, hashlib, json, platform
+from pathlib import Path
+import numpy, PIL
+ROOT = Path(__file__).resolve().parent; OUT, DATA, QGIS = ROOT / 'outputs', ROOT / 'data', ROOT.parent / 'Relief_QGIS_Package'
+sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest(); fil = lambda p: {'sha256': sha(p), 'bytes': Path(p).stat().st_size}; read = lambda p: json.loads(Path(p).read_text(encoding='utf-8'))
+T, V, C, RL, K, R = read(DATA / 'terrain_log.json'), read(DATA / 'validation_log.json'), read(DATA / 'scene_check.json'), read(DATA / 'render_log.json'), read(OUT / 'Relief_Rayshader_Key_numbers.json'), read(DATA / 'repro_log.json')
+assert V['passed'] and V['checks_done'] == 5 and C['passed'] and C['checks_done'] == 5; v, c = V['checks'], C['checks']; stem = 'Relief_Rayshader_Day27_NewTool_v1'
+tiles = list(csv.DictReader(open(QGIS / 'downloads' / 'copernicus_dem' / 'tiles.csv', newline='', encoding='utf-8'))); cran = list(csv.DictReader(open(ROOT / 'r_packages_from_cran_source.csv', newline='', encoding='utf-8')))
+meta = {
+    'built_on': '2026-11-27', 'challenge': '#30DayMapChallenge 2026, Day 27: New tool', 'title': 'The climb from the sea to Hargeisa (3D, made in R with rayshader)', 'version': 'v1 (a second Day 27 map; the QGIS map is in ../Relief_QGIS_Package/ and is untouched)',
+    'request': 'the user asked why QGIS was the new tool and for other tools; from the list given they chose "R with rayshader" ("use this"), knowing R was not installed',
+    'what_it_is': f"A strip of {K['strip_km_wide_long'][0]:.0f} x {K['strip_km_wide_long'][1]:.1f} km along the straight line from Berbera to Hargeisa, cells of 100 m from the Copernicus GLO-30 model, shown as a path-traced 3D block seen from above the sea end looking south-west "
+                  f"(bearing {K['looking_towards_bearing_deg']} degrees), heights drawn {K['vertical_exaggeration']} times too high. Hargeisa {K['hargeisa_height_m']:.1f} m (label: about {K['hargeisa_height_label_m']:,} m), {K['distance_km']} km from Berbera on the ellipsoid.",
+    'tool': {'R': RL['versions'], 'terra_gdal_proj': {k: T['versions'][k] for k in ('terra', 'gdal', 'proj')}, 'environment': 'a conda environment in the series folder (../../.r-env, conda-forge, R 4.5): see r_env_conda_explicit.txt; packages compiled from CRAN source: r_packages_from_cran_source.csv',
+             'r_env_conda_explicit.txt': fil(ROOT / 'r_env_conda_explicit.txt'), 'packages_from_cran_source': {r['package']: r['version'] for r in cran}, 'window': 'none: rgl null device (options(rgl.useNULL = TRUE)); the picture is path traced by rayrender'},
+    'sources': {'copernicus_glo30': {'tiles': {t['tile']: {'sha256': t['sha256'], 'bytes': int(t['bytes']), 'from': t['source']} for t in tiles}, 'note': 'the six tiles of the QGIS package (four there, two in the Day 5 package), read in place; nothing was downloaded for this map',
+                                     'credit': 'produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved'},
+                'natural_earth_places': {'file': '../Relief_QGIS_Package/data/places.gpkg', **fil(QGIS / 'data' / 'places.gpkg'), 'use': 'the points of Berbera and Hargeisa'},
+                'fonts': 'DejaVu Sans, the files shipped with matplotlib in ../../.venv (registered in R with systemfonts)'},
+    'results': {'terrain': T, 'render': RL, 'key_numbers': K}, 'validation_terrain': V, 'validation_picture': C, 'reproducibility': R, 'method': 'see the header comments of prepare_terrain.R, render_scene.R, make_map.R and the docstrings of validate_terrain.py and check_scene.py',
+    'checks': [f"strip against the QGIS map's raster at {v['3']['cells_compared']:,} cells: median difference {v['3']['median_absolute_difference_m']} m, 99th percentile {v['3']['p99_m']} m", f"strip against single cells of the tiles at {v['4']['points']} points: median {v['4']['median_absolute_difference_m']} m",
+               f"positions by the Krüger series: {v['2']['largest_position_difference_m']} m; distance by Vincenty: {v['2']['berbera_to_hargeisa_ellipsoid_km']} km", f"half-size picture equals the 2 x 2 mean: largest colour difference {c['1']['half_size_largest_colour_difference_of_255']} of 255",
+               f"six marks on the line fall on the middle of the picture; cross-ratio of four points on a line: {c['3']['difference_pct']} per cent off", 'north arrow direction, near and far, sea and land under the marks', 'make_map.R asserts the layout and that no country is named; check_post_numbers.py recomputes the post',
+               'prepare_terrain.R twice, render_scene.R again and make_map.R twice at 300 and 600 dpi gave identical files', 'posting copies byte-identical to the package outputs'],
+    'interpretation_limits': [f"heights are drawn {K['vertical_exaggeration']} times too high", 'a perspective view has no single scale; distances cannot be measured on the picture', 'the light is placed to show form (a lamp 35 degrees up from the east-south-east and an even sky); it is not the sun at any hour',
+                              'Copernicus GLO-30 is a surface model (roofs and tree tops count); cells of 100 m are averages', 'the sea is every cell at or under 0.5 m; low land can be drawn as sea', 'the colours of the key are before shading',
+                              'the label height is the model at Natural Earth\'s point, rounded to 10 m; a town is not at one height', '142 km is the straight line, not the road', 'Burco and the roads of the QGIS map are not on this one'],
+    'not_checked': ['the camera was not rebuilt from first principles (positions rest on marker balls, the middle-line and cross-ratio checks)', 'the Copernicus licence document was not opened (wording as on the QGIS map)', 'display on LinkedIn and Facebook', 'a second elevation source'],
+    'environment': {'python': platform.python_version(), 'platform': f'{platform.system()} {platform.machine()}', 'packages': {'numpy': numpy.__version__, 'pillow': PIL.__version__}},
+    'scripts': {n: sha(ROOT / n) for n in ('prepare_terrain.R', 'validate_terrain.py', 'render_scene.R', 'check_scene.py', 'make_map.R', 'check_post_numbers.py', 'package_outputs.py', 'repro_test.py', 'write_metadata.py')},
+    'data_files': {p.name: fil(p) for p in sorted(DATA.iterdir()) if p.is_file()}, 'post_text': {'Post_Day27_Relief_Rayshader_LinkedIn.txt': sha(ROOT / 'Post_Day27_Relief_Rayshader_LinkedIn.txt')}, 'outputs': {p.name: fil(p) for p in sorted(OUT.iterdir()) if p.is_file()},
+    'posting_copies': {f'{d}/{p.name}': fil(p) for d in ('relief_rayshader_linkedin maps', 'relief_rayshader_facebook maps') for p in sorted((ROOT.parent / d).iterdir()) if p.is_file()},
+}
+for k, d in ((f'{stem}_600dpi.png', 'relief_rayshader_linkedin maps'), (f'{stem}_facebook.jpg', 'relief_rayshader_facebook maps')): assert meta['posting_copies'][f'{d}/{k}']['sha256'] == meta['outputs'][k]['sha256'], k
+# ---- the film (if it has been made): render_frames.R, check_camera.R, compose_frames.R, encode_video.py, check_video.py, package_film.py
+VID = ROOT / 'video'; FILM = OUT / 'Relief_Rayshader_Day27_NewTool_film_v1.mp4'; film = FILM.exists()
+if film:
+    FL, CCK, CL = read(VID / 'frames_log.json'), read(VID / 'camera_check.json'), read(VID / 'compose_log.json'); assert CCK['passed'] and CCK['checks_done'] == 4; chk = (OUT / 'video_check.txt').read_text(encoding='utf-8'); assert 'FAIL' not in chk and str(FILM.stat().st_size) in chk
+    frames = sorted((VID / 'frames').glob('f_*.png')); composed = sorted((VID / 'composed').glob('c_*.png')); assert len(frames) == FL['pictures'] == 451 and len(composed) == CL['frames'] == 630
+    hall = hashlib.sha256(); [hall.update(bytes.fromhex(sha(f))) for f in frames]; hcomp = hashlib.sha256(); [hcomp.update(bytes.fromhex(sha(f))) for f in composed]
+    meta['film'] = {'built_on': '2026-11-28', 'request': 'the user approved the rayshader map ("VERY GOOD AND approved this") and asked for "another version for mp4 video"', 'file': {FILM.name: fil(FILM)},
+                    'what_it_is': f"{CL['seconds']:.0f} seconds, {CL['frames']} frames at {CL['fps']} a second, {CL['size_px'][0]} x {CL['size_px'][1]} px, H.264, no sound: the block seen from straight above, a tilt down to the view of the still map, a swing of {FL['swing_degrees']} degrees to each side, and a hold on the still map's view",
+                    'pictures': {'count': len(frames), 'sha256_of_all_sha256': hall.hexdigest(), **FL}, 'frames_drawn': {'count': len(composed), 'sha256_of_all_sha256': hcomp.hexdigest(), **CL}, 'camera_check': CCK, 'video_check': chk.splitlines(),
+                    'camera_path.csv': fil(VID / 'camera_path.csv'), 'post_text': {'Post_Day27_Relief_Rayshader_Film_LinkedIn.txt': sha(ROOT / 'Post_Day27_Relief_Rayshader_Film_LinkedIn.txt')},
+                    'scripts': {n: sha(ROOT / n) for n in ('camera_math.R', 'render_frames.R', 'check_camera.R', 'compose_frames.R', 'encode_video.py', 'check_video.py', 'check_film_post.py', 'package_film.py', 'repro_film.py')},
+                    'reproducibility': read(VID / 'repro_film_log.json'), 'encoder': 'libx264 (crf 17, preset medium, yuv420p, +faststart) through the ffmpeg bundled with imageio-ffmpeg',
+                    'limits': ['the film surface has cells of 200 m (the still map: 100 m)', 'labels are placed by camera formulas tested against rendered balls (within 1.5 px)', 'H.264 is lossy', 'no sound'], 'not_checked': ['display and autoplay on LinkedIn and Facebook', 'playback on a phone']}
+    for d in ('relief_rayshader_linkedin maps', 'relief_rayshader_facebook maps'): assert meta['posting_copies'][f'{d}/{FILM.name}']['sha256'] == meta['film']['file'][FILM.name]['sha256'], d
+    assert meta['posting_copies']['relief_rayshader_linkedin maps/Post_Day27_Relief_Rayshader_Film_LinkedIn.txt']['sha256'] == meta['film']['post_text']['Post_Day27_Relief_Rayshader_Film_LinkedIn.txt']
+assert meta['posting_copies']['relief_rayshader_linkedin maps/Post_Day27_Relief_Rayshader_LinkedIn.txt']['sha256'] == meta['post_text']['Post_Day27_Relief_Rayshader_LinkedIn.txt'] and len(meta['posting_copies']) == (6 if film else 3)
+assert R['make_map_twice_300dpi']['png_sha256'] == meta['outputs'][f'{stem}.png']['sha256'] and R['make_map_twice_600dpi']['png_sha256'] == meta['outputs'][f'{stem}_600dpi.png']['sha256']
+(ROOT / 'SOURCE_METADATA.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False, default=str) + '\n', encoding='utf-8'); print('wrote SOURCE_METADATA.json')

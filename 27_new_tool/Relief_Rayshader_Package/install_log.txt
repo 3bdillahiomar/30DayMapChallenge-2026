@@ -1,0 +1,308 @@
+begin installing package ‘swephR’
+begin installing package ‘tiff’
+begin installing package ‘tinydng’
+begin installing package ‘stbimageheaders’
+* installing *source* package ‘stbimageheaders’ ...
+** this is package ‘stbimageheaders’ version ‘0.1.0’
+** package ‘stbimageheaders’ successfully unpacked and MD5 sums checked
+** using staged installation
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (stbimageheaders)
+begin installing package ‘RcppThread’
+* installing *source* package ‘tinydng’ ...
+** this is package ‘tinydng’ version ‘0.1.0-0’
+** package ‘tinydng’ successfully unpacked and MD5 sums checked
+** using staged installation
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (tinydng)
+begin installing package ‘decido’
+* installing *source* package ‘decido’ ...
+** this is package ‘decido’ version ‘0.4.0’
+** package ‘decido’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘clang version 21.1.8’
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../inst/include/ -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../inst/include/ -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c decido.cpp -o decido.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o decido.so RcppExports.o decido.o -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-decido/00new/decido/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (decido)
+* installing *source* package ‘RcppThread’ ...
+** this is package ‘RcppThread’ version ‘2.4.0’
+** package ‘RcppThread’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘clang version 21.1.8’
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG -I../inst/include  -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c detectCores.cpp -o detectCores.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG -I../inst/include  -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c testGlobal.cpp -o testGlobal.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o RcppThread.so detectCores.o testGlobal.o -latomic -lpthread -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-RcppThread/00new/RcppThread/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (RcppThread)
+begin installing package ‘libimath’
+begin installing package ‘terrainmeshr’
+* installing *source* package ‘tiff’ ...
+** this is package ‘tiff’ version ‘0.1-12’
+** package ‘tiff’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking for pkg-config... /opt/homebrew/bin/pkg-config
+checking for arm64-apple-darwin20.0.0-gcc... arm64-apple-darwin20.0.0-clang
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether arm64-apple-darwin20.0.0-clang accepts -g... yes
+checking for arm64-apple-darwin20.0.0-clang option to enable C11 features... none needed
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for unistd.h... (cached) yes
+checking for TIFFClientOpen in -ltiff... yes
+configure:  PKG_CPPFLAGS: -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include 
+configure:  PKG_LIBS    : -ltiff  
+checking for tiff.h... yes
+checking for tiffio.h... yes
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C compiler: ‘clang version 21.1.8’
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c common.c -o common.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c read.c -o read.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c reg.c -o reg.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c write.c -o write.o
+arm64-apple-darwin20.0.0-clang -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o tiff.so common.o read.o reg.o write.o -ltiff -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-tiff/00new/tiff/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (tiff)
+begin installing package ‘rayimage’
+* installing *source* package ‘swephR’ ...
+** this is package ‘swephR’ version ‘0.3.2’
+** package ‘swephR’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘clang version 21.1.8’
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c swephR.cpp -o swephR.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swedate.c -o libswe/swedate.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swehouse.c -o libswe/swehouse.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swejpl.c -o libswe/swejpl.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swemmoon.c -o libswe/swemmoon.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swemplan.c -o libswe/swemplan.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/sweph.c -o libswe/sweph.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swephlib.c -o libswe/swephlib.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swecl.c -o libswe/swecl.o
+arm64-apple-darwin20.0.0-clang -I"<series>/.r-env/lib/R/include" -DNDEBUG -I./libswe/ -DSTRICT_R_HEADERS -I'<series>/.r-env/lib/R/library/Rcpp/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix  -c libswe/swehel.c -o libswe/swehel.o
+arm64-apple-darwin20.0.0-ar rcs libswe.a libswe/swedate.o libswe/swehouse.o libswe/swejpl.o libswe/swemmoon.o libswe/swemplan.o libswe/sweph.o libswe/swephlib.o libswe/swecl.o libswe/swehel.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o swephR.so RcppExports.o swephR.o -L. -lswe -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-swephR/00new/swephR/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (swephR)
+* installing *source* package ‘terrainmeshr’ ...
+** this is package ‘terrainmeshr’ version ‘1.0.1’
+** package ‘terrainmeshr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘clang version 21.1.8’
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c heightmap.cpp -o heightmap.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c triangular_mesh.cpp -o triangular_mesh.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG   -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c triangulator.cpp -o triangulator.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o terrainmeshr.so heightmap.o triangular_mesh.o triangulator.o -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-terrainmeshr/00new/terrainmeshr/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (terrainmeshr)
+* installing *source* package ‘rayimage’ ...
+** this is package ‘rayimage’ version ‘0.27.1’
+** package ‘rayimage’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘clang version 21.1.8’
+using C++17
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/RcppArmadillo/include' -I'<series>/.r-env/lib/R/library/progress/include' -I'<series>/.r-env/lib/R/library/tinydng/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/RcppArmadillo/include' -I'<series>/.r-env/lib/R/library/progress/include' -I'<series>/.r-env/lib/R/library/tinydng/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c bool_distance.cpp -o bool_distance.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/RcppArmadillo/include' -I'<series>/.r-env/lib/R/library/progress/include' -I'<series>/.r-env/lib/R/library/tinydng/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c covert_to_nr.cpp -o covert_to_nr.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/RcppArmadillo/include' -I'<series>/.r-env/lib/R/library/progress/include' -I'<series>/.r-env/lib/R/library/tinydng/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c dng_io.cpp -o dng_io.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/RcppArmadillo/include' -I'<series>/.r-env/lib/R/library/progress/include' -I'<series>/.r-env/lib/R/library/tinydng/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c load_image_stb.cpp -o load_image_stb.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/RcppArmadillo/include' -I'<series>/.r-env/lib/R/library/progress/include' -I'<series>/.r-env/lib/R/library/tinydng/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include    -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c pointspread.cpp -o pointspread.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o rayimage.so RcppExports.o bool_distance.o covert_to_nr.o dng_io.o load_image_stb.o pointspread.o -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-rayimage/00new/rayimage/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (rayimage)
+begin installing package ‘rayvertex’
+* installing *source* package ‘rayvertex’ ...
+** this is package ‘rayvertex’ version ‘0.15.0’
+** package ‘rayvertex’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘clang version 21.1.8’
+using SDK: ‘MacOSX26.5.sdk’
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+In file included from RcppExports.cpp:5:
+In file included from <series>/.r-env/lib/R/library/Rcpp/include/Rcpp.h:27:
+In file included from <series>/.r-env/lib/R/library/Rcpp/include/RcppCommon.h:29:
+<series>/.r-env/lib/R/library/Rcpp/include/Rcpp/r/check_r_headers.h:27:13: warning: R.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410 [-W#pragma-messages]
+   27 |     #pragma message "R.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410"
+      |             ^
+<series>/.r-env/lib/R/library/Rcpp/include/Rcpp/r/check_r_headers.h:35:13: warning: Rinternals.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410 [-W#pragma-messages]
+   35 |     #pragma message "Rinternals.h has been included before any Rcpp headers. This can lead to hard-to-debug errors, and is not necessary. See https://github.com/RcppCore/Rcpp/issues/1410"
+      |             ^
+2 warnings generated.
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c assert.cpp -o assert.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c calcnormals.cpp -o calcnormals.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c calctangents.cpp -o calctangents.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c displacement.cpp -o displacement.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c filltri.cpp -o filltri.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c light.cpp -o light.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c line.cpp -o line.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c load_obj.cpp -o load_obj.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c load_ply.cpp -o load_ply.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c loopsubdiv.cpp -o loopsubdiv.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c miniply.cpp -o miniply.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c rasterize_lines_rcpp.cpp -o rasterize_lines_rcpp.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c rayimage.cpp -o rayimage.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c rayraster.cpp -o rayraster.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c shaders.cpp -o shaders.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c smooth_normals_mesh_rcpp.cpp -o smooth_normals_mesh_rcpp.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -I"<series>/.r-env/lib/R/include" -DNDEBUG  -I'<series>/.r-env/lib/R/library/Rcpp/include' -I'<series>/.r-env/lib/R/library/spacefillr/include' -I'<series>/.r-env/lib/R/library/RcppThread/include' -I'<series>/.r-env/lib/R/library/stbimageheaders/include' -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem <series>/.r-env/include   -I<series>/.r-env/include   -I../src/glm -I../src/glm/gtc -fPIC  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem <series>/.r-env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/r-base-split_1794062058614/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=<series>/.r-env=/usr/local/src/conda-prefix   -c wireframe.cpp -o wireframe.o
+arm64-apple-darwin20.0.0-clang++ -std=gnu++17 -dynamiclib -Wl,-headerpad_max_install_names -undefined dynamic_lookup -L<series>/.r-env/lib/R/lib -Wl,-dead_strip_dylibs -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,<series>/.r-env/lib -L<series>/.r-env/lib -o rayvertex.so RcppExports.o assert.o calcnormals.o calctangents.o displacement.o filltri.o light.o line.o load_obj.o load_ply.o loopsubdiv.o miniply.o rasterize_lines_rcpp.o rayimage.o rayraster.o shaders.o smooth_normals_mesh_rcpp.o wireframe.o -L<series>/.r-env/lib/R/lib -lR
+installing to <series>/.r-env/lib/R/library/00LOCK-rayvertex/00new/rayvertex/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (rayvertex)
+* installing *source* package ‘libimath’ ...
+** this is package ‘libimath’ version ‘3.2.2-1’
+** package ‘libimath’ successfully unpacked and MD5 sums checked
+** using staged installation
+** preparing to configure package 'libimath' ...
+Error in eval(parse(text = contents), envir = envir) : 
+  CMake not found during configuration.
+Calls: source_file -> eval -> eval
+Execution halted
+ERROR: configuration failed for package ‘libimath’
+* removing ‘<series>/.r-env/lib/R/library/libimath’
+also installing the dependencies ‘swephR’, ‘tiff’, ‘tinydng’, ‘stbimageheaders’, ‘RcppThread’, ‘decido’, ‘skymodelr’, ‘libopenexr’, ‘libimath’, ‘terrainmeshr’, ‘rayimage’, ‘rayvertex’, ‘rayrender’
+
+trying URL 'https://cloud.r-project.org/src/contrib/swephR_0.3.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tiff_0.1-12.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/tinydng_0.1.0-0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/stbimageheaders_0.1.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/RcppThread_2.4.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/decido_0.4.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/skymodelr_0.6.4.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/libopenexr_3.4.12-6.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/libimath_3.2.2-1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/terrainmeshr_1.0.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rayimage_0.27.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rayvertex_0.15.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rayrender_0.42.0.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/rayshader_0.41.2.tar.gz'
+make: *** [libimath.ts] Error 1
+make: Target `all' not remade because of errors.
+
+The downloaded source packages are in
+	‘/private/var/folders/8p/g79qgb4j57d5vnyvc8lt6pp40000gn/T/RtmpLYV27L/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Warning message:
+In install.packages("rayshader", Ncpus = 4, type = "source") :
+  installation of 5 packages failed:
+  ‘libimath’, ‘libopenexr’, ‘skymodelr’, ‘rayrender’, ‘rayshader’
+Error in packageVersion(p) : there is no package called ‘rayshader’
+Calls: cat -> packageVersion
+Execution halted
+ERROR conda.cli.main_run:execute(148): `conda run Rscript -e options(repos = c(CRAN = "https://cloud.r-project.org")); install.packages("rayshader", Ncpus = 4, type = "source"); for (p in c("rayshader", "rayrender", "rayimage", "rayvertex", "terrainmeshr")) cat(p, as.character(packageVersion(p)), "\n")` failed. (See above for error)

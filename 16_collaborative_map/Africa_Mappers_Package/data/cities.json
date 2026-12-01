@@ -1,0 +1,922 @@
+{
+ "cities": [
+  {
+   "id": "c01",
+   "city": "Cairo",
+   "country": "Egypt",
+   "adm0_a3": "EGY",
+   "pop_max": 11893000,
+   "lat": 30.051906,
+   "lon": 31.248022,
+   "bbox": [
+    31.0405,
+    29.871,
+    31.4556,
+    30.2328
+   ],
+   "merged": [
+    {
+     "name": "El Giza",
+     "pop_max": 2681863,
+     "km_away": 7.3
+    }
+   ],
+   "extra": false
+  },
+  {
+   "id": "c02",
+   "city": "Lagos",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 9466000,
+   "lat": 6.445208,
+   "lon": 3.389585,
+   "bbox": [
+    3.2088,
+    6.2643,
+    3.5704,
+    6.6261
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c03",
+   "city": "Kinshasa",
+   "country": "Congo (Kinshasa)",
+   "adm0_a3": "COD",
+   "pop_max": 7843000,
+   "lat": -4.327778,
+   "lon": 15.313026,
+   "bbox": [
+    15.1329,
+    -4.5087,
+    15.4932,
+    -4.1469
+   ],
+   "merged": [
+    {
+     "name": "Brazzaville",
+     "pop_max": 1355000,
+     "km_away": 8.5
+    }
+   ],
+   "extra": false
+  },
+  {
+   "id": "c04",
+   "city": "Luanda",
+   "country": "Angola",
+   "adm0_a3": "AGO",
+   "pop_max": 5172900,
+   "lat": -8.83634,
+   "lon": 13.232481,
+   "bbox": [
+    13.0507,
+    -9.0172,
+    13.4143,
+    -8.6555
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c05",
+   "city": "Khartoum",
+   "country": "Sudan",
+   "adm0_a3": "SDN",
+   "pop_max": 4754000,
+   "lat": 15.590024,
+   "lon": 32.532233,
+   "bbox": [
+    32.3457,
+    15.4091,
+    32.7188,
+    15.7709
+   ],
+   "merged": [
+    {
+     "name": "Omdurman",
+     "pop_max": 2395159,
+     "km_away": 6.3
+    }
+   ],
+   "extra": false
+  },
+  {
+   "id": "c06",
+   "city": "Alexandria",
+   "country": "Egypt",
+   "adm0_a3": "EGY",
+   "pop_max": 4165000,
+   "lat": 31.201965,
+   "lon": 29.94805,
+   "bbox": [
+    29.738,
+    31.0211,
+    30.1581,
+    31.3828
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c07",
+   "city": "Abidjan",
+   "country": "Ivory Coast",
+   "adm0_a3": "CIV",
+   "pop_max": 3802000,
+   "lat": 5.321943,
+   "lon": -4.041994,
+   "bbox": [
+    -4.2224,
+    5.1411,
+    -3.8616,
+    5.5028
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c08",
+   "city": "Johannesburg",
+   "country": "South Africa",
+   "adm0_a3": "ZAF",
+   "pop_max": 3435000,
+   "lat": -26.168099,
+   "lon": 28.028064,
+   "bbox": [
+    27.8279,
+    -26.349,
+    28.2282,
+    -25.9872
+   ],
+   "merged": [
+    {
+     "name": "Benoni",
+     "pop_max": 2986000,
+     "km_away": 30.0
+    }
+   ],
+   "extra": false
+  },
+  {
+   "id": "c09",
+   "city": "Algiers",
+   "country": "Algeria",
+   "adm0_a3": "DZA",
+   "pop_max": 3354000,
+   "lat": 36.765011,
+   "lon": 3.048607,
+   "bbox": [
+    2.8243,
+    36.5841,
+    3.2729,
+    36.9459
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c10",
+   "city": "Cape Town",
+   "country": "South Africa",
+   "adm0_a3": "ZAF",
+   "pop_max": 3215000,
+   "lat": -33.918065,
+   "lon": 18.433042,
+   "bbox": [
+    18.2165,
+    -34.0989,
+    18.6495,
+    -33.7372
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c11",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "adm0_a3": "MAR",
+   "pop_max": 3181000,
+   "lat": 33.601922,
+   "lon": -7.618313,
+   "bbox": [
+    -7.834,
+    33.421,
+    -7.4026,
+    33.7828
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c12",
+   "city": "Kano",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 3140000,
+   "lat": 12.001923,
+   "lon": 8.518092,
+   "bbox": [
+    8.3344,
+    11.821,
+    8.7018,
+    12.1828
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c13",
+   "city": "Addis Ababa",
+   "country": "Ethiopia",
+   "adm0_a3": "ETH",
+   "pop_max": 3100000,
+   "lat": 9.035256,
+   "lon": 38.698059,
+   "bbox": [
+    38.5161,
+    8.8544,
+    38.88,
+    9.2161
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c14",
+   "city": "Nairobi",
+   "country": "Kenya",
+   "adm0_a3": "KEN",
+   "pop_max": 3010000,
+   "lat": -1.281401,
+   "lon": 36.814711,
+   "bbox": [
+    36.635,
+    -1.4623,
+    36.9944,
+    -1.1005
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c15",
+   "city": "Dar es Salaam",
+   "country": "Tanzania",
+   "adm0_a3": "TZA",
+   "pop_max": 2930000,
+   "lat": -6.798067,
+   "lon": 39.266396,
+   "bbox": [
+    39.0855,
+    -6.9789,
+    39.4473,
+    -6.6172
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c16",
+   "city": "Durban",
+   "country": "South Africa",
+   "adm0_a3": "ZAF",
+   "pop_max": 2729000,
+   "lat": -29.863067,
+   "lon": 30.978065,
+   "bbox": [
+    30.7709,
+    -30.0439,
+    31.1852,
+    -29.6822
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c17",
+   "city": "Ibadan",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 2628000,
+   "lat": 7.381972,
+   "lon": 3.928036,
+   "bbox": [
+    3.7469,
+    7.2011,
+    4.1092,
+    7.5628
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c18",
+   "city": "Dakar",
+   "country": "Senegal",
+   "adm0_a3": "SEN",
+   "pop_max": 2604000,
+   "lat": 14.717778,
+   "lon": -17.475076,
+   "bbox": [
+    -17.6608,
+    14.5369,
+    -17.2893,
+    14.8987
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c19",
+   "city": "Tunis",
+   "country": "Tunisia",
+   "adm0_a3": "TUN",
+   "pop_max": 2412500,
+   "lat": 36.802778,
+   "lon": 10.179678,
+   "bbox": [
+    9.9553,
+    36.6219,
+    10.4041,
+    36.9837
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c20",
+   "city": "Tripoli",
+   "country": "Libya",
+   "adm0_a3": "LBY",
+   "pop_max": 2189000,
+   "lat": 32.8925,
+   "lon": 13.180012,
+   "bbox": [
+    12.966,
+    32.7116,
+    13.394,
+    33.0734
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c21",
+   "city": "Accra",
+   "country": "Ghana",
+   "adm0_a3": "GHA",
+   "pop_max": 2121000,
+   "lat": 5.551981,
+   "lon": -0.218662,
+   "bbox": [
+    -0.3992,
+    5.3711,
+    -0.0382,
+    5.7329
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c22",
+   "city": "Douala",
+   "country": "Cameroon",
+   "adm0_a3": "CMR",
+   "pop_max": 1906000,
+   "lat": 4.062356,
+   "lon": 9.708045,
+   "bbox": [
+    9.5279,
+    3.8815,
+    9.8882,
+    4.2432
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c23",
+   "city": "Rabat",
+   "country": "Morocco",
+   "adm0_a3": "MAR",
+   "pop_max": 1705000,
+   "lat": 34.025307,
+   "lon": -6.836408,
+   "bbox": [
+    -7.0532,
+    33.8444,
+    -6.6196,
+    34.2062
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c24",
+   "city": "Antananarivo",
+   "country": "Madagascar",
+   "adm0_a3": "MDG",
+   "pop_max": 1697000,
+   "lat": -18.914692,
+   "lon": 47.514678,
+   "bbox": [
+    47.3248,
+    -19.0956,
+    47.7046,
+    -18.7338
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c25",
+   "city": "Kumasi",
+   "country": "Ghana",
+   "adm0_a3": "GHA",
+   "pop_max": 1646000,
+   "lat": 6.691937,
+   "lon": -1.63196,
+   "bbox": [
+    -1.8129,
+    6.5111,
+    -1.4511,
+    6.8728
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c26",
+   "city": "Yaounde",
+   "country": "Cameroon",
+   "adm0_a3": "CMR",
+   "pop_max": 1611000,
+   "lat": 3.868647,
+   "lon": 11.514705,
+   "bbox": [
+    11.3346,
+    3.6878,
+    11.6948,
+    4.0495
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c27",
+   "city": "Abuja",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 1576000,
+   "lat": 9.085279,
+   "lon": 7.531382,
+   "bbox": [
+    7.3494,
+    8.9044,
+    7.7133,
+    9.2662
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c28",
+   "city": "Harare",
+   "country": "Zimbabwe",
+   "adm0_a3": "ZWE",
+   "pop_max": 1572000,
+   "lat": -17.815844,
+   "lon": 31.042764,
+   "bbox": [
+    30.8541,
+    -17.9967,
+    31.2315,
+    -17.635
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c29",
+   "city": "Bamako",
+   "country": "Mali",
+   "adm0_a3": "MLI",
+   "pop_max": 1494000,
+   "lat": 12.651961,
+   "lon": -8.001985,
+   "bbox": [
+    -8.1861,
+    12.4711,
+    -7.8179,
+    12.8328
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c30",
+   "city": "Conakry",
+   "country": "Guinea",
+   "adm0_a3": "GIN",
+   "pop_max": 1494000,
+   "lat": 9.533469,
+   "lon": -13.682181,
+   "bbox": [
+    -13.8644,
+    9.3526,
+    -13.5,
+    9.7143
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c31",
+   "city": "Lome",
+   "country": "Togo",
+   "adm0_a3": "TGO",
+   "pop_max": 1452000,
+   "lat": 6.133883,
+   "lon": 1.220811,
+   "bbox": [
+    1.0401,
+    5.953,
+    1.4015,
+    6.3148
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c32",
+   "city": "Maputo",
+   "country": "Mozambique",
+   "adm0_a3": "MOZ",
+   "pop_max": 1446000,
+   "lat": -25.953332,
+   "lon": 32.587217,
+   "bbox": [
+    32.3874,
+    -26.1342,
+    32.787,
+    -25.7725
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c33",
+   "city": "Kaduna",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 1442000,
+   "lat": 10.521961,
+   "lon": 7.438055,
+   "bbox": [
+    7.2553,
+    10.3411,
+    7.6208,
+    10.7028
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c34",
+   "city": "Kampala",
+   "country": "Uganda",
+   "adm0_a3": "UGA",
+   "pop_max": 1420000,
+   "lat": 0.318605,
+   "lon": 32.581378,
+   "bbox": [
+    32.4017,
+    0.1377,
+    32.761,
+    0.4995
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c35",
+   "city": "Lubumbashi",
+   "country": "Congo (Kinshasa)",
+   "adm0_a3": "COD",
+   "pop_max": 1352000,
+   "lat": -11.678079,
+   "lon": 27.478072,
+   "bbox": [
+    27.2946,
+    -11.859,
+    27.6615,
+    -11.4972
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c36",
+   "city": "Pretoria",
+   "country": "South Africa",
+   "adm0_a3": "ZAF",
+   "pop_max": 1338000,
+   "lat": -25.704975,
+   "lon": 28.227483,
+   "bbox": [
+    28.0281,
+    -25.8858,
+    28.4269,
+    -25.5241
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c37",
+   "city": "Lusaka",
+   "country": "Zambia",
+   "adm0_a3": "ZMB",
+   "pop_max": 1328000,
+   "lat": -15.414698,
+   "lon": 28.281382,
+   "bbox": [
+    28.095,
+    -15.5956,
+    28.4677,
+    -15.2338
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c38",
+   "city": "Mbuji-Mayi",
+   "country": "Congo (Kinshasa)",
+   "adm0_a3": "COD",
+   "pop_max": 1295000,
+   "lat": -6.148081,
+   "lon": 23.59805,
+   "bbox": [
+    23.4173,
+    -6.329,
+    23.7788,
+    -5.9672
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c39",
+   "city": "Benin City",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 1190000,
+   "lat": 6.342423,
+   "lon": 5.618062,
+   "bbox": [
+    5.4373,
+    6.1615,
+    5.7988,
+    6.5233
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c40",
+   "city": "Banghazi",
+   "country": "Libya",
+   "adm0_a3": "LBY",
+   "pop_max": 1180000,
+   "lat": 32.118679,
+   "lon": 20.064777,
+   "bbox": [
+    19.8526,
+    31.9378,
+    20.2769,
+    32.2996
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c41",
+   "city": "Ouagadougou",
+   "country": "Burkina Faso",
+   "adm0_a3": "BFA",
+   "pop_max": 1149000,
+   "lat": 12.372262,
+   "lon": -1.52667,
+   "bbox": [
+    -1.7106,
+    12.1914,
+    -1.3427,
+    12.5531
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c42",
+   "city": "Mogadishu",
+   "country": "Somalia",
+   "adm0_a3": "SOM",
+   "pop_max": 1100000,
+   "lat": 2.068627,
+   "lon": 45.364732,
+   "bbox": [
+    45.185,
+    1.8878,
+    45.5445,
+    2.2495
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c43",
+   "city": "Huambo",
+   "country": "Angola",
+   "adm0_a3": "AGO",
+   "pop_max": 1100000,
+   "lat": -12.74804,
+   "lon": 15.758064,
+   "bbox": [
+    15.5739,
+    -12.9289,
+    15.9423,
+    -12.5672
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c44",
+   "city": "Ikare",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 1099931,
+   "lat": 7.530431,
+   "lon": 5.76,
+   "bbox": [
+    5.5788,
+    7.3496,
+    5.9412,
+    7.7113
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c45",
+   "city": "Vereeniging",
+   "country": "South Africa",
+   "adm0_a3": "ZAF",
+   "pop_max": 1074000,
+   "lat": -26.647656,
+   "lon": 27.958042,
+   "bbox": [
+    27.757,
+    -26.8285,
+    28.1591,
+    -26.4668
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c46",
+   "city": "Monrovia",
+   "country": "Liberia",
+   "adm0_a3": "LBR",
+   "pop_max": 1041000,
+   "lat": 6.314582,
+   "lon": -10.79966,
+   "bbox": [
+    -10.9804,
+    6.1337,
+    -10.6189,
+    6.4955
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c47",
+   "city": "Port Elizabeth",
+   "country": "South Africa",
+   "adm0_a3": "ZAF",
+   "pop_max": 1021000,
+   "lat": -33.968088,
+   "lon": 25.598083,
+   "bbox": [
+    25.3815,
+    -34.149,
+    25.8147,
+    -33.7872
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c48",
+   "city": "Port Harcourt",
+   "country": "Nigeria",
+   "adm0_a3": "NGA",
+   "pop_max": 1020000,
+   "lat": 4.811948,
+   "lon": 7.008055,
+   "bbox": [
+    6.8278,
+    4.6311,
+    7.1884,
+    4.9928
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c49",
+   "city": "Fez",
+   "country": "Morocco",
+   "adm0_a3": "MAR",
+   "pop_max": 1002000,
+   "lat": 34.056546,
+   "lon": -5.002323,
+   "bbox": [
+    -5.2192,
+    33.8757,
+    -4.7855,
+    34.2374
+   ],
+   "merged": [],
+   "extra": false
+  },
+  {
+   "id": "c50",
+   "city": "Hargeisa",
+   "country": "Somaliland",
+   "adm0_a3": "SOL",
+   "pop_max": 477876,
+   "lat": 9.560022,
+   "lon": 44.06531,
+   "bbox": [
+    43.8831,
+    9.3791,
+    44.2475,
+    9.7409
+   ],
+   "merged": [],
+   "extra": true
+  }
+ ],
+ "log": {
+  "rule": {
+   "min_pop_max": 1000000,
+   "merge_if_closer_than_km": 40.0,
+   "box_km": 40.0,
+   "extra_named_places": [
+    "Hargeisa"
+   ]
+  },
+  "african_units_in_natural_earth": 55,
+  "places_of_a_million_or_more_in_africa": 53,
+  "cities_of_a_million_or_more_kept": 49,
+  "extra_cities": [
+   {
+    "name": "Hargeisa",
+    "country": "Somaliland",
+    "pop_max": 477876,
+    "why": "added by choice; below the cutoff in Natural Earth figures"
+   }
+  ],
+  "cities_kept": 50,
+  "merged": [
+   [
+    "Benoni",
+    "Johannesburg"
+   ],
+   [
+    "El Giza",
+    "Cairo"
+   ],
+   [
+    "Omdurman",
+    "Khartoum"
+   ],
+   [
+    "Brazzaville",
+    "Kinshasa"
+   ]
+  ],
+  "inputs_sha256": {
+   "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+   "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  }
+ }
+}

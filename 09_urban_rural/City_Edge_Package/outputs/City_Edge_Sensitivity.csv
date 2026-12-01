@@ -1,0 +1,4 @@
+city,half_way_km_median_centre,half_way_km_densest_500m_square_centre,densest_square_offset_m,half_way_km_R8,half_way_km_R10,half_way_km_R12,half_way_km_R14,p90_km_R8,p90_km_R12,city_buildings_link100,city_buildings_link150,city_buildings_link250,city_edge_km_link100,city_edge_km_link150,city_edge_km_link250
+Hargeisa,3.13,3.96,2846,3.04,3.10,3.13,3.16,5.45,6.02,174824,177306,181277,6.58,6.76,8.79
+Borama,1.62,1.72,354,1.50,1.56,1.62,1.67,4.06,7.05,27961,30145,31539,2.85,3.05,4.39
+Berbera,1.15,1.26,502,1.13,1.14,1.15,1.15,3.46,3.61,14215,15185,16575,2.45,3.61,3.88

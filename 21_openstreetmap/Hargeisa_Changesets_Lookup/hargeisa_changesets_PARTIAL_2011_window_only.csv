@@ -1,0 +1,11 @@
+big_day,changeset,user,created_at,changes_count,editor,comment,source,imagery_used,hashtags
+22 Aug 2011,9099337,IknowJoseph,2011-08-22T23:48:42Z,3690,Potlatch 2,cleaning import,,,
+22 Aug 2011,9099292,IknowJoseph,2011-08-22T23:38:07Z,309,Potlatch 2,tidying the mass of data I imported,,,
+22 Aug 2011,9099222,IknowJoseph,2011-08-22T23:25:35Z,5121,JOSM/1.5 (4279 en_GB),source=MadMappers-SOM-2008-01,,,
+22 Aug 2011,9099195,IknowJoseph,2011-08-22T23:20:00Z,5121,JOSM/1.5 (4279 en_GB),source=MadMappers-SOM-2008-01,,,
+22 Aug 2011,9099178,IknowJoseph,2011-08-22T23:12:52Z,5121,JOSM/1.5 (4279 en_GB),source=MadMappers-SOM-2008-01,,,
+22 Aug 2011,9098907,ueliw0,2011-08-22T22:07:58Z,19160,JOSM/1.5 (4332 en),,MadMappers-SOM-2008-01,,
+22 Aug 2011,9097667,lyx,2011-08-22T19:54:02Z,292,JOSM/1.5 (4279 de),Somalia roads import - merge pre-existing data,,,
+22 Aug 2011,9096881,lyx,2011-08-22T18:40:30Z,13111,JOSM/1.5 (4279 de),Somalia roads import - partial sbz48s,MadMappers-SOM-2008-01,,
+22 Aug 2011,9096499,xybot,2011-08-22T18:01:11Z,155,FixDoubleNodes,"removing multiple consecutive identical nodes in ways/delete one node ways. please help by giving hints, about how this potlatch bug can be reproduced http://trac.openstreetmap.org/ticket/2501",,,
+22 Aug 2011,9096280,xybot,2011-08-22T17:33:35Z,217,FixTypo7,Fixing typo errors in keys and key/value pairs,,,

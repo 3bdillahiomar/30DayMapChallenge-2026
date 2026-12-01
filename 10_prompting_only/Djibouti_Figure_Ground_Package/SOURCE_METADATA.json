@@ -1,0 +1,111 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, Day 10: Prompting only",
+  "title": "Djibouti City: a figure-ground map with the port in one accent colour",
+  "sources": {
+    "osm": {
+      "publisher": "OpenStreetMap contributors via Geofabrik",
+      "licence": "ODbL 1.0",
+      "file": "downloads/geofabrik_djibouti/djibouti-261109.osm.pbf (the Geofabrik extract of 9 November 2026, 7,031,526 bytes)",
+      "sha256": "479c8adf1c1b7fe0f8b2d45d8f2819e0790d618606363f3b93ea4098829d8102",
+      "request": "downloads/geofabrik_djibouti/request.txt; server headers beside it"
+    }
+  },
+  "results": {
+    "building_footprints_read": 130281,
+    "buildings_within_8km": 118172,
+    "buildings_in_frame": 129573,
+    "buildings_flagged_port": 1055,
+    "buildings_flagged_port_in_frame": 1055,
+    "industrial_areas": 122,
+    "port_areas_in_all": 45,
+    "port_areas_tagged": 21,
+    "industrial_areas_counted_as_port": 24,
+    "pier_or_quay_or_breakwater_lines": 29,
+    "pier_polygons": 15,
+    "breakwater_polygons": 2,
+    "quay_polygons": 0,
+    "harbour_landuse": 2,
+    "industrial_port": 2,
+    "docks": 0,
+    "cranes": 17,
+    "ferry_terminal_points": 2,
+    "coastline_ways": 23
+  },
+  "port_rule": {
+    "tags_searched": "landuse=harbour (and landuse=port, harbour=yes), landuse=industrial with industrial=port, man_made = pier / quay / breakwater / crane, waterway=dock, amenity=ferry_terminal",
+    "found": "2 harbour areas, 2 industrial=port areas, 15 pier areas, 2 breakwater areas, 29 pier/quay/breakwater lines, 17 cranes, 2 ferry terminal points, no docks, 122 landuse=industrial areas",
+    "widening": "the tagged areas cover only part of the port, so the tag list was widened: landuse=industrial land whose edge lies within 250 m of the coastline, a pier, a quay or a breakwater, or within 150 m of a crane or the ferry terminal, counts as port, and so does industrial land within 100 m of land already counted (24 industrial areas)",
+    "flagged_buildings": "a building is port if any corner of its footprint or its centre lies inside a port area (an approximation of intersects)"
+  },
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON (SHA-256 compared)",
+    "the PNG was opened and criticised twice: the first render had too much empty sea at the top, so the frame was moved south; the labels and the title had no collisions",
+    "the first sea fill leaked (seeds on the water side of the coastline also landed on land, and the land was flooded: 99.94% of building centres were in the sea mask); it was replaced by region labelling with votes from both sides of the coastline, and the check now fails if more than 2% of building centres fall in the sea mask (0.00% in the final run)"
+  ],
+  "interpretation_limits": [
+    "OpenStreetMap coverage is uneven; blank areas may be unmapped, and the scattered buildings at the edges are only what has been mapped",
+    "the port outline is partly a judgement: the widened rule may include industrial land that is not port or miss port land that is not tagged industrial; the large orange-red block in the east of the peninsula is port-tagged in OSM (harbour / industrial=port) and was not checked on the ground",
+    "port buildings are found by corners and centres, not by exact intersection",
+    "the sea is a 12 m raster from the coastline ways with the coastline drawn over it; the shoreline was not checked against imagery",
+    "the page is a crop (16 km wide, 20 km high), centred south-west of the city centre so that the Doraleh terminals fit; 118,172 buildings lie within 8 km of the centre and 129,573 are inside the frame"
+  ],
+  "deviations_from_the_prompt": [
+    "osmnx was not used (not installed here; installing it would change the project dependencies): the same OpenStreetMap data was read from the Geofabrik extract for Djibouti with the GDAL command-line tools",
+    "the frame reaches beyond 8 km from the centre (to the west and south) because the Doraleh terminals lie about 9 to 10 km west of it"
+  ],
+  "not_checked": [
+    "the OSM port areas and shoreline against imagery",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 command-line tools"
+  },
+  "scripts": {
+    "djibouti_figure_ground.py": "08666e0e4d9c0c97587ad9fdf5d9c89ae1b5f08c2b98ff3807bbf06f283ca289",
+    "package_outputs.py": "be8a4945cefcf312c2bbe57dca1de98ce4e76362954fc9b00d24ff7c991d2aae"
+  },
+  "outputs": {
+    "Djibouti_Figure_Ground_Counts.csv": {
+      "sha256": "83374690101b96c43269a10a7fd40b8bc17c5c3796972cb2793739e32d5e108f",
+      "bytes": 472
+    },
+    "Djibouti_Figure_Ground_Day10_Prompting_v1.png": {
+      "sha256": "ba740ccc3427c39b14045b3e0389d813db066d2e6952298e7aed1faefba77e5a",
+      "bytes": 2384384
+    },
+    "Djibouti_Figure_Ground_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "d6dcaefde0617c61d5c553eabafca19c5829c1c99904c12684c5736e56f31e6c",
+      "bytes": 413835
+    },
+    "Djibouti_Figure_Ground_Key_numbers.json": {
+      "sha256": "c7d8c5f49789459fc149b1d9851868572237b893a6b9f93849dd714a7e85bada",
+      "bytes": 1006
+    }
+  },
+  "posting_copies": {
+    "djibouti_figure_ground_linkedin maps/Djibouti_Figure_Ground_Day10_Prompting_v1.png": {
+      "sha256": "ba740ccc3427c39b14045b3e0389d813db066d2e6952298e7aed1faefba77e5a",
+      "bytes": 2384384
+    },
+    "djibouti_figure_ground_linkedin maps/caption.txt": {
+      "sha256": "6d397f78af42f883a3751e2d4775a121eab4c3e81ee3ebd9315fc8d9eeecbd09",
+      "bytes": 321
+    },
+    "djibouti_figure_ground_facebook maps/Djibouti_Figure_Ground_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "d6dcaefde0617c61d5c553eabafca19c5829c1c99904c12684c5736e56f31e6c",
+      "bytes": 413835
+    },
+    "djibouti_figure_ground_facebook maps/caption.txt": {
+      "sha256": "6d397f78af42f883a3751e2d4775a121eab4c3e81ee3ebd9315fc8d9eeecbd09",
+      "bytes": 321
+    }
+  }
+}

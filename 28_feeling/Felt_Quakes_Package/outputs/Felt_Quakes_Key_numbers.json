@@ -1,0 +1,281 @@
+{
+  "fetched": "2026-11-25T16:21:59Z",
+  "frame_lon_lat": [
+    28.0,
+    -5.0,
+    62.0,
+    24.0
+  ],
+  "events_in_the_list": 690,
+  "events_without_a_10km_file": [
+    "usp000j5vv",
+    "usp000j7ud",
+    "usp000j980",
+    "usp000j9hn",
+    "usp000jcp9",
+    "usp000jcvq",
+    "usp000jdux",
+    "usp000jg4b",
+    "usp000jg5f",
+    "usp000jj6q",
+    "usp000js0s",
+    "usp000ju98",
+    "usp000jvvy",
+    "us7000tw76"
+  ],
+  "squares_with_a_report": 479,
+  "reports": 3530,
+  "events_with_a_report_in_the_frame": 335,
+  "of_them_centred_in_the_frame": 295,
+  "squares_by_strongest_class": {
+    "II-III": 241,
+    "V": 78,
+    "VI": 14,
+    "IV": 125,
+    "VII+": 15,
+    "I": 6
+  },
+  "squares_with_one_report": 269,
+  "squares_with_10_or_more": 38,
+  "most_reports_in_one_square": {
+    "square": "UTM:(37P 047 099 10000)",
+    "reports": 441,
+    "lon_lat": [
+      38.773,
+      9.001
+    ]
+  },
+  "squares_that_hold_half_of_the_reports": 7,
+  "strongest": {
+    "cdi": 8.2,
+    "square": "UTM:(37P 060 099 10000)",
+    "event": "us7000pdu6",
+    "lon_lat": [
+      39.955,
+      9.0
+    ]
+  },
+  "first_year": 2005,
+  "last_year": 2026,
+  "events_by_year": {
+    "2005": 1,
+    "2007": 14,
+    "2008": 6,
+    "2009": 4,
+    "2010": 9,
+    "2011": 10,
+    "2012": 3,
+    "2013": 9,
+    "2014": 2,
+    "2015": 9,
+    "2016": 8,
+    "2017": 15,
+    "2018": 10,
+    "2019": 17,
+    "2020": 13,
+    "2021": 34,
+    "2022": 15,
+    "2023": 24,
+    "2024": 44,
+    "2025": 75,
+    "2026": 13
+  },
+  "reports_by_year": {
+    "2005": 44,
+    "2007": 525,
+    "2008": 51,
+    "2009": 37,
+    "2010": 54,
+    "2011": 135,
+    "2012": 33,
+    "2013": 121,
+    "2014": 6,
+    "2015": 65,
+    "2016": 197,
+    "2017": 133,
+    "2018": 35,
+    "2019": 253,
+    "2020": 107,
+    "2021": 178,
+    "2022": 39,
+    "2023": 204,
+    "2024": 516,
+    "2025": 735,
+    "2026": 62
+  },
+  "top_events_by_reports_in_frame": [
+    {
+      "id": "us6000phrk",
+      "time_utc": "2025-01-04T00:52:21Z",
+      "magnitude": "5.7",
+      "place": "52 km N of Āwash, Ethiopia",
+      "answers_in_frame": 209,
+      "farthest_square_in_frame_km": 446.0
+    },
+    {
+      "id": "usp000fgey",
+      "time_utc": "2007-07-17T14:10:42Z",
+      "magnitude": "5.9",
+      "place": "37 km W of Longido, Tanzania",
+      "answers_in_frame": 189,
+      "farthest_square_in_frame_km": 704.0
+    },
+    {
+      "id": "us10006nkx",
+      "time_utc": "2016-09-10T12:27:33Z",
+      "magnitude": "5.9",
+      "place": "27 km ENE of Nsunga, Tanzania",
+      "answers_in_frame": 178,
+      "farthest_square_in_frame_km": 994.0
+    },
+    {
+      "id": "us7000mzmk",
+      "time_utc": "2024-07-16T17:32:54Z",
+      "magnitude": "4.6",
+      "place": "7 km NW of Magadi, Kenya",
+      "answers_in_frame": 166,
+      "farthest_square_in_frame_km": 315.0
+    },
+    {
+      "id": "us1000jl0h",
+      "time_utc": "2019-03-24T16:21:15Z",
+      "magnitude": "4.7",
+      "place": "41 km S of Mtito Andei, Kenya",
+      "answers_in_frame": 147,
+      "farthest_square_in_frame_km": 382.0
+    },
+    {
+      "id": "us6000nwx4",
+      "time_utc": "2024-10-06T17:10:04Z",
+      "magnitude": "5.2",
+      "place": "28 km N of Āwash, Ethiopia",
+      "answers_in_frame": 146,
+      "farthest_square_in_frame_km": 181.0
+    },
+    {
+      "id": "usp000fgfb",
+      "time_utc": "2007-07-17T18:27:51Z",
+      "magnitude": "5.3",
+      "place": "56 km W of Longido, Tanzania",
+      "answers_in_frame": 59,
+      "farthest_square_in_frame_km": 526.0
+    },
+    {
+      "id": "usp000fh56",
+      "time_utc": "2007-07-26T18:54:37Z",
+      "magnitude": "5.2",
+      "place": "76 km W of Longido, Tanzania",
+      "answers_in_frame": 50,
+      "farthest_square_in_frame_km": 255.0
+    },
+    {
+      "id": "us7000pfpk",
+      "time_utc": "2025-02-23T23:44:50Z",
+      "magnitude": "5.3",
+      "place": "58 km NW of Āsbe Teferī, Ethiopia",
+      "answers_in_frame": 49,
+      "farthest_square_in_frame_km": 219.0
+    },
+    {
+      "id": "usp000hx9x",
+      "time_utc": "2011-03-15T03:25:19Z",
+      "magnitude": "5",
+      "place": "16 km NNW of Kigorobya, Uganda",
+      "answers_in_frame": 47,
+      "farthest_square_in_frame_km": 282.0
+    }
+  ],
+  "farthest_felt_in_frame": [
+    {
+      "id": "us6000pm1e",
+      "time_utc": "2025-01-24T13:54:26Z",
+      "magnitude": "4.7",
+      "place": "17 km N of Āwash, Ethiopia",
+      "answers_in_frame": 1,
+      "farthest_square_in_frame_km": 1456.0
+    },
+    {
+      "id": "us7000hets",
+      "time_utc": "2022-06-04T01:28:03Z",
+      "magnitude": "4.4",
+      "place": "21 km SSW of Al A?mad?, Kuwait",
+      "answers_in_frame": 1,
+      "farthest_square_in_frame_km": 1439.0
+    },
+    {
+      "id": "us6000f3wc",
+      "time_utc": "2021-08-10T15:25:12Z",
+      "magnitude": "5.2",
+      "place": "Gulf of Aden",
+      "answers_in_frame": 1,
+      "farthest_square_in_frame_km": 1334.0
+    },
+    {
+      "id": "us7000fu12",
+      "time_utc": "2021-11-14T12:08:38Z",
+      "magnitude": "6.4",
+      "place": "63 km NNW of Bandar Abbas, Iran",
+      "answers_in_frame": 3,
+      "farthest_square_in_frame_km": 1201.0
+    },
+    {
+      "id": "us1000jjp9",
+      "time_utc": "2019-03-21T09:15:40Z",
+      "magnitude": "5.5",
+      "place": "54 km E of Sumbawanga, Tanzania",
+      "answers_in_frame": 10,
+      "farthest_square_in_frame_km": 1119.0
+    }
+  ],
+  "places_30km": {
+    "Hargeisa": {
+      "squares": 1,
+      "reports": 4,
+      "strongest_cdi": 3.4,
+      "nearest_square_with_a_report_km": 0.6
+    },
+    "Addis Ababa": {
+      "squares": 12,
+      "reports": 840,
+      "strongest_cdi": 6.4,
+      "nearest_square_with_a_report_km": 4.2
+    },
+    "Mogadishu": {
+      "squares": 1,
+      "reports": 1,
+      "strongest_cdi": 1.0,
+      "nearest_square_with_a_report_km": 6.7
+    },
+    "Nairobi": {
+      "squares": 21,
+      "reports": 547,
+      "strongest_cdi": 4.8,
+      "nearest_square_with_a_report_km": 3.7
+    },
+    "Khartoum": {
+      "squares": 1,
+      "reports": 1,
+      "strongest_cdi": 2.5,
+      "nearest_square_with_a_report_km": 10.0
+    },
+    "Sanaa": {
+      "squares": 1,
+      "reports": 1,
+      "strongest_cdi": 3.4,
+      "nearest_square_with_a_report_km": 3.0
+    },
+    "Salalah": {
+      "squares": 2,
+      "reports": 4,
+      "strongest_cdi": 5.3,
+      "nearest_square_with_a_report_km": 4.7
+    },
+    "Juba": {
+      "squares": 2,
+      "reports": 13,
+      "strongest_cdi": 3.4,
+      "nearest_square_with_a_report_km": 2.6
+    }
+  },
+  "km_per_inch": 345.0
+}

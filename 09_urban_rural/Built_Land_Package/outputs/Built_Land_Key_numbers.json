@@ -1,0 +1,78 @@
+{
+  "dpi": 300,
+  "png": "Built_Land_Day09_UrbanRural_v1.png",
+  "display_block_m": 600,
+  "land_km2": 640819.2,
+  "built_km2": 251.44,
+  "centres": 39,
+  "built_inside_centres_pct": 51.47,
+  "built_outside_centres_pct": 48.53,
+  "land_inside_centres_pct": 0.098,
+  "land_inside_centres_km2": 627.6,
+  "built_pct_by_band": {
+    "Inside an urban centre": 51.47,
+    "Within 5 km of one": 6.97,
+    "5 to 20 km away": 8.96,
+    "20 to 50 km away": 15.04,
+    "Over 50 km away": 17.56
+  },
+  "land_pct_by_band": {
+    "Inside an urban centre": 0.1,
+    "Within 5 km of one": 0.87,
+    "5 to 20 km away": 7.06,
+    "20 to 50 km away": 27.13,
+    "Over 50 km away": 64.84
+  },
+  "top8": [
+    [
+      "Mogadishu",
+      48.9,
+      19.45
+    ],
+    [
+      "Hargeisa",
+      18.66,
+      7.42
+    ],
+    [
+      "Burao",
+      5.88,
+      2.34
+    ],
+    [
+      "Galkayo",
+      5.35,
+      2.13
+    ],
+    [
+      "Baidoa",
+      5.33,
+      2.12
+    ],
+    [
+      "Beledweyne",
+      4.06,
+      1.61
+    ],
+    [
+      "Bosaso",
+      4.01,
+      1.6
+    ],
+    [
+      "Garoowe",
+      2.84,
+      1.13
+    ]
+  ],
+  "top8_pct": 37.79,
+  "km_per_inch": 176.0,
+  "frame_e_m": [
+    4043500,
+    6155500
+  ],
+  "frame_n_m": [
+    -233560,
+    1503560
+  ]
+}

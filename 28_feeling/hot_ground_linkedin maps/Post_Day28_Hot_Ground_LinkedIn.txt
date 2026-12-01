@@ -1,0 +1,15 @@
+Day 28: Feeling 🌡️ | #30DayMapChallenge
+
+How hot the ground gets in East Africa. Not the air: the ground, the part bare feet feel.
+
+The map shows the land surface in each place's hottest month of 2025, measured in the afternoon by NASA's Aqua satellite, in cells of about 5.6 km.
+
+Half of the land passes 43 °C and almost a quarter passes 50 °C. The hottest cell, in the Danakil desert, averaged 63 °C on the clear afternoons of April.
+
+Berbera's ground reaches about 50 °C. Hargeisa, up on the plateau, about 42 °C. The highest mountains stay near 20 °C.
+
+Caution: NASA has a second method for the same instrument, and it reads about 5 degrees higher. These are the cooler of the two readings.
+
+Data: NASA MODIS/Aqua land surface temperature (MYD11C3), from NASA's Global Imagery Browse Services (GIBS). Map: Natural Earth.
+
+#30DayMapChallenge #Feeling #RemoteSensing #DataViz

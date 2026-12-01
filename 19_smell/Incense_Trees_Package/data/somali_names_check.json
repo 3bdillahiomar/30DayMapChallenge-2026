@@ -1,0 +1,187 @@
+{
+ "checked_at_utc": "2026-11-18T08:59:35Z",
+ "pages": {
+  "icraf_commiphora_myrrha.html": {
+   "url": "https://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=17990",
+   "sha256": "0442f4cab9ffd3837daabde148d4c5571f5b0492fc06094060254e9d9275b818",
+   "quoted_names_found": {
+    "Somali (didin)": true
+   },
+   "context": {
+    "Somali (didin)": " <div id=\"centercol\"><p><pre>Local names:<br/> English (myrrha,gum myrrh,common myrrh), Somali (didin)</pre><p><pre>Commiphora myrrha is a sturdy, spiny, glabrous shrub or small tree, usually with a"
+   }
+  },
+  "wikipedia_Frankincense.wikitext": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Frankincense&action=raw",
+   "sha256": "1445aef5660b8004c62e8acf89303a77fbb6709226ffb6d4b766b875758d017f",
+   "quoted_names_found": {
+    "foox": true
+   },
+   "context": {
+    "foox": "ין|busmin}}, {{langx|he|לבונה|ləvonā}}, {{langx|bn|লোবান, ধুনো|lōban, dhunō}}, {{langx|so|foox}} (fooḥ), {{langx|tr|akgünlük}}, {{langx|la|tūs|label=[[Classical Latin]]}}.<ref name=\"LatinDict1879_tus\""
+   }
+  },
+  "wikipedia_Boswellia_frereana.wikitext": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Boswellia_frereana&action=raw",
+   "sha256": "60c7fa0ad308911bfa96d53c5f95d8ef1186c55534e71316295229248338ef53",
+   "quoted_names_found": {
+    "yagcar": true,
+    "yagar": true,
+    "yigaar": true,
+    "yegaar": true,
+    "maydi": true,
+    "fooh": true,
+    "malmal": true
+   },
+   "context": {
+    "yagcar": "2008]|publisher=Royal Botanic Gardens, Kew |language=en}}</ref> where it is known as '''''yagcar''''', '''''yagar''''', '''''yigaar''''', or '''''yegaar'''''.<ref name=\"Tucker\" /> Its [[frankincense]]",
+    "yagar": "yal Botanic Gardens, Kew |language=en}}</ref> where it is known as '''''yagcar''''', '''''yagar''''', '''''yigaar''''', or '''''yegaar'''''.<ref name=\"Tucker\" /> Its [[frankincense]] is nicknamed the ",
+    "yigaar": "ns, Kew |language=en}}</ref> where it is known as '''''yagcar''''', '''''yagar''''', '''''yigaar''''', or '''''yegaar'''''.<ref name=\"Tucker\" /> Its [[frankincense]] is nicknamed the king of all frank",
+    "yegaar": "}</ref> where it is known as '''''yagcar''''', '''''yagar''''', '''''yigaar''''', or '''''yegaar'''''.<ref name=\"Tucker\" /> Its [[frankincense]] is nicknamed the king of all frankincense, and called b",
+    "maydi": "[[frankincense]] is nicknamed the king of all frankincense, and called by the locals '''''maydi''''' (other spellings include: ''meydi'', ''meyti'', ''maidi'', ''maieti'', and ''mayeti'') or the commo",
+    "fooh": "i'', ''maidi'', ''maieti'', and ''mayeti'') or the common name for all frankincense, '''''fooh'''''.<ref name=\"Gopalan T\">{{cite web |author=Gopalan |date=June 23, 2011 |title=West Learns Utility Of F",
+    "malmal": "uses, the locals also use it for medicinal purposes; they make it into a paste called \"'''malmal'''\" and apply it on the joints to treat inflammation and arthritis.<ref name=\"Birdwood\">{{cite journal "
+   }
+  },
+  "wikipedia_langlinks_so.json": {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Frankincense%7CCommiphora_myrrha&prop=langlinks&lllang=so&format=json",
+   "sha256": "2d6e48f7ef2e1a79f0edbbacc586fa293a3d7ba635a3e86923737a01857ec9e4",
+   "quoted_names_found": {
+    "\"Uunsi\"": true,
+    "\"Dheddin\"": true
+   },
+   "context": {
+    "\"Uunsi\"": "}]},\"320737\":{\"pageid\":320737,\"ns\":0,\"title\":\"Frankincense\",\"langlinks\":[{\"lang\":\"so\",\"*\":\"Uunsi\"}]}}}}",
+    "\"Dheddin\"": "0435\":{\"pageid\":11150435,\"ns\":0,\"title\":\"Commiphora myrrha\",\"langlinks\":[{\"lang\":\"so\",\"*\":\"Dheddin\"}]},\"320737\":{\"pageid\":320737,\"ns\":0,\"title\":\"Frankincense\",\"langlinks\":[{\"lang\":\"so\",\"*\":\"Uunsi\"}]}}"
+   }
+  }
+ },
+ "gbif_somali_names": {
+  "Boswellia sacra": {
+   "key": 8330171,
+   "url": "https://api.gbif.org/v1/species/8330171/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "moxor",
+     "Catalogue of Life"
+    ],
+    [
+     "moxor",
+     "GRIN Taxonomy"
+    ]
+   ]
+  },
+  "Boswellia frereana": {
+   "key": 5421351,
+   "url": "https://api.gbif.org/v1/species/5421351/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "yagar",
+     "Catalogue of Life"
+    ],
+    [
+     "yagar",
+     "GRIN Taxonomy"
+    ]
+   ]
+  },
+  "Boswellia rivae": {
+   "key": 5636096,
+   "url": "https://api.gbif.org/v1/species/5636096/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "Baye medow",
+     "Catalogue of Life"
+    ],
+    [
+     "Baye medow",
+     "The IUCN Red List of Threatened Species"
+    ],
+    [
+     "Foox",
+     "Catalogue of Life"
+    ],
+    [
+     "Foox",
+     "The IUCN Red List of Threatened Species"
+    ],
+    [
+     "Merafur",
+     "Catalogue of Life"
+    ],
+    [
+     "Merafur",
+     "The IUCN Red List of Threatened Species"
+    ],
+    [
+     "Mirafur",
+     "Catalogue of Life"
+    ],
+    [
+     "Mirafur",
+     "The IUCN Red List of Threatened Species"
+    ],
+    [
+     "Murken",
+     "Catalogue of Life"
+    ],
+    [
+     "Murken",
+     "The IUCN Red List of Threatened Species"
+    ]
+   ]
+  },
+  "Boswellia ogadensis": {
+   "key": 5636105,
+   "url": "https://api.gbif.org/v1/species/5636105/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "Milafu",
+     "Catalogue of Life"
+    ],
+    [
+     "Milafu",
+     "The IUCN Red List of Threatened Species"
+    ]
+   ]
+  },
+  "Commiphora alaticaulis": {
+   "key": 3994108,
+   "url": "https://api.gbif.org/v1/species/3994108/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "Maron saneh",
+     "Catalogue of Life"
+    ],
+    [
+     "Maron saneh",
+     "The IUCN Red List of Threatened Species"
+    ]
+   ]
+  },
+  "Commiphora stellatopubescens": {
+   "key": 3993149,
+   "url": "https://api.gbif.org/v1/species/3993149/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "Malmal cadde",
+     "Catalogue of Life"
+    ],
+    [
+     "Malmal cadde",
+     "The IUCN Red List of Threatened Species"
+    ]
+   ]
+  },
+  "Commiphora staphyleifolia": {
+   "key": 7790236,
+   "url": "https://api.gbif.org/v1/species/7790236/vernacularNames?limit=200",
+   "names_and_sources": [
+    [
+     "Bacaroor",
+     "The IUCN Red List of Threatened Species"
+    ]
+   ]
+  }
+ }
+}

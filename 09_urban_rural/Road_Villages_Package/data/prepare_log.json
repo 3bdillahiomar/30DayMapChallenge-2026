@@ -1,0 +1,91 @@
+{
+ "tiles_sha256": {
+  "163": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf",
+  "3d9": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4"
+ },
+ "roads_file": "som_roads/roads_lines.shp (OSM export, oex, 2026-06-22)",
+ "roads_sha256": "4402dfa6a1d806e26b69971eea50478f65864ff5e6fa825235345f2e4ecbd955",
+ "corridor": {
+  "length_m": 141773.8,
+  "half_width_m": 25000.0,
+  "centre_hargeisa_e_n_m": [
+   397330.0,
+   1057525.7
+  ],
+  "centre_berbera_e_n_m": [
+   501439.8,
+   1153759.5
+  ],
+  "city_edge_radius_m": {
+   "Hargeisa": 6764.9,
+   "Berbera": 3614.1
+  },
+  "lonlat_box": [
+   43.832,
+   9.3233,
+   45.2455,
+   10.68
+  ]
+ },
+ "footprints_in_lonlat_box_by_tile": {
+  "163": 234087,
+  "3d9": 28357
+ },
+ "repeated_plus_codes_dropped": 11,
+ "footprints_in_corridor": 105152,
+ "in_the_two_cities": 83976,
+ "outside_the_cities": 21176,
+ "osm_features_in_box": 16965,
+ "highway_values_in_box": {
+  "residential": 10477,
+  "unclassified": 2469,
+  "track": 2084,
+  "path": 1120,
+  "service": 401,
+  "tertiary": 206,
+  "trunk": 126,
+  "secondary": 73,
+  "living_street": 3,
+  "construction": 2,
+  "trunk_link": 1,
+  "primary": 1,
+  "steps": 1,
+  "tertiary_link": 1
+ },
+ "main_classes": [
+  "primary",
+  "primary_link",
+  "secondary",
+  "secondary_link",
+  "tertiary",
+  "tertiary_link",
+  "trunk",
+  "trunk_link"
+ ],
+ "link_classes": [
+  "road",
+  "track",
+  "unclassified"
+ ],
+ "street_classes": [
+  "living_street",
+  "residential",
+  "service"
+ ],
+ "road_lines": {
+  "main": 408,
+  "other_roads": 4553,
+  "streets": 10881
+ },
+ "road_points": {
+  "main": 51655,
+  "roads": 514859,
+  "with_streets": 622252
+ },
+ "land_sample": 600000,
+ "seed": 20261109,
+ "step_m": 25.0,
+ "cell_m": 1000.0,
+ "max_distance_m": 4000.0,
+ "seconds": 6
+}

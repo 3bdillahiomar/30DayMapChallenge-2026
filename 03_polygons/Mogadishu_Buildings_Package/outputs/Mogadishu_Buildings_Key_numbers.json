@@ -1,0 +1,63 @@
+{
+  "footprints_supplied": 536960,
+  "footprints_in_view": 536960,
+  "footprints_outside_frame": 0,
+  "multipart": 3,
+  "courtyard_holes": 151,
+  "footprints_with_courtyards": 150,
+  "duplicate_plus_codes": 22,
+  "duplicate_pairs_with_identical_outline": 14,
+  "confidence_range": [
+    0.65,
+    0.979
+  ],
+  "median_footprint_m2": 40.9,
+  "total_footprint_km2": 39.561,
+  "computed_over_source_area_ratio_median": 0.9948,
+  "share_under_50_m2_pct": 54.0,
+  "share_of_footprint_area_in_500_and_over_pct": 4.4,
+  "densest_square_share_of_footprints_pct": 1.68,
+  "footprints_under_inset_boxes": 3323,
+  "footprints_under_inset_boxes_pct": 0.62,
+  "imagery_years_under_footprints": [
+    "2023",
+    "2026"
+  ],
+  "dpi": 300,
+  "png": "Mogadishu_Buildings_Day03_Polygons_v1.png",
+  "insets": [
+    {
+      "name": "Densest",
+      "x": 531500.0,
+      "y": 225750.0,
+      "n": 9008,
+      "drawn": 9124,
+      "median": 28.63390064239502,
+      "s200": 2.708703374777975,
+      "s500": 0.18872113676731794,
+      "rule": "densest square overall"
+    },
+    {
+      "name": "North",
+      "x": 540250.0,
+      "y": 232500.0,
+      "n": 3960,
+      "drawn": 4027,
+      "median": 54.56355094909668,
+      "s200": 6.48989898989899,
+      "s500": 0.10101010101010101,
+      "rule": "densest square wholly north of N 232,000"
+    },
+    {
+      "name": "East",
+      "x": 545250.0,
+      "y": 229500.0,
+      "n": 4294,
+      "drawn": 4338,
+      "median": 31.116649627685547,
+      "s200": 1.3972985561248252,
+      "s500": 0.04657661853749418,
+      "rule": "densest square wholly east of E 544,000"
+    }
+  ]
+}

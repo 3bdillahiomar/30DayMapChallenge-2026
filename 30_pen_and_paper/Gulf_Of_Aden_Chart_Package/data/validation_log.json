@@ -1,0 +1,65 @@
+{
+ "checks_done": 6,
+ "passed": true,
+ "checks": {
+  "1": {
+   "name": "files",
+   "natural_earth_zips_equal_their_sources": 2,
+   "land_features": 11,
+   "populated_places": 7342,
+   "font": "Bradley Hand Bold.ttf"
+  },
+  "2": {
+   "name": "land by a second route",
+   "land_pixels_001deg": 1144126,
+   "pixels_that_differ": 0,
+   "share_that_differs_pct": 0.0
+  },
+  "3": {
+   "name": "towns recomputed from a densified coast",
+   "drawn": 20,
+   "red": [
+    "Aden",
+    "Al Hudaydah",
+    "Al Mukalla",
+    "Berbera",
+    "Salalah"
+   ],
+   "largest_difference_in_distance_km": 0.14,
+   "closest_to_the_12_km_limit_km": 1.86,
+   "left_out_named_like_a_country": [
+    "Djibouti"
+   ]
+  },
+  "4": {
+   "name": "projection and scale",
+   "largest_difference_to_PROJ_m": 0.0,
+   "chart_corners_at_the_frame": "exact",
+   "degree_of_longitude_at_11N_km": {
+    "chart": 109.274,
+    "invgeod": 109.288
+   },
+   "hundred_km_in_px": 196.1
+  },
+  "5": {
+   "name": "roses and sea names on the sea; rhumb lines have their bearings",
+   "roses": 2,
+   "lines": 32,
+   "largest_bearing_error_deg": 0.211
+  },
+  "6": {
+   "name": "pen wobble bounded and smooth",
+   "amplitude_px": 1.3,
+   "largest_in_2000_seeds_px": 3.37,
+   "bound_px": 3.38,
+   "bound_km_at_4N": 1.752,
+   "largest_change_of_the_displacement_per_px_of_line": 0.387
+  }
+ },
+ "data_sha256": {
+  "land_frame.geojson": "27821c5a88af6a8b6ab8ebeb609f55f835a109da8ad7eac6bbf3b361ae326102",
+  "places_frame.csv": "204763148a30400bc506e5b321290061634e470e8442bc148fdd4ca7456bb5b8",
+  "prepare_log.json": "935544680811335e2bf36ed5d75ca515284588b4dff77ff8e72219000da21d4c"
+ },
+ "validated_utc": "2026-12-01T13:33:34Z"
+}

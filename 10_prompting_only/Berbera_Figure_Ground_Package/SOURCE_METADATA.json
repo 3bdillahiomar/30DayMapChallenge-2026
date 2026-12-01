@@ -1,0 +1,108 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, Day 10: Prompting only",
+  "title": "Berbera: a figure-ground map with the port in one accent colour",
+  "sources": {
+    "osm": {
+      "publisher": "OpenStreetMap contributors via Geofabrik",
+      "licence": "ODbL 1.0",
+      "file": "../Water_Distance_Package/downloads/geofabrik_somalia/somalia-261109.osm.pbf (not copied; read in place)",
+      "sha256": "e95a125a7b7f207ba41524a6722b89d5c783e738ac13866cb244c1c8a8ad0142"
+    }
+  },
+  "results": {
+    "building_footprints_read": 798,
+    "buildings_within_5km": 736,
+    "buildings_in_frame": 736,
+    "buildings_flagged_port": 59,
+    "buildings_flagged_port_in_frame": 59,
+    "industrial_areas": 23,
+    "port_areas_from_widened_rule": 9,
+    "port_areas_tagged": 3,
+    "pier_or_quay_or_breakwater_lines": 4,
+    "pier_polygons": 2,
+    "breakwater_polygons": 1,
+    "harbour_landuse": 0,
+    "industrial_port": 0,
+    "docks": 0,
+    "cranes": 0,
+    "ferry_terminal_points": 1,
+    "coastline_ways": 9
+  },
+  "port_rule": {
+    "tags_searched": "landuse=harbour, landuse=industrial with industrial=port, man_made = pier / quay / breakwater / crane, waterway=dock, amenity=ferry_terminal",
+    "found": "no landuse=harbour, no industrial=port, no docks, no cranes; 2 pier areas, 4 pier lines, 1 breakwater area (outside the frame), 1 ferry terminal point, 23 landuse=industrial areas",
+    "widening": "the port came back nearly empty, so the tag list was widened: landuse=industrial land whose edge lies within 250 m of the coastline, a pier, a quay, a breakwater or the ferry terminal is port, and so is industrial land within 100 m of land already counted",
+    "flagged_buildings": "a building is port if any corner of its footprint or its centre lies inside a port area (an approximation of intersects)"
+  },
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON (SHA-256 compared)",
+    "the PNG was opened and criticised three times: first render had a long leader line for the port label across the spit and a frame that left most of the page empty; then \"Gulf of Aden\" was clipped by the tighter frame and stray buildings touched the title; fixed each and re-rendered",
+    "a first re-run after the frame change did not re-render (its output was cut short by a shell pipe); the next run caught that the sea fill started outside the grid, and the check was replaced by one that also tests that no building centre falls in the sea mask (0.00%)"
+  ],
+  "interpretation_limits": [
+    "OpenStreetMap holds only 736 buildings within 5 km of the town centre (Google Open Buildings has about 15,000 footprints for Berbera), so the town looks much emptier than it is",
+    "the port is not tagged as a port in this extract; the widened rule is a judgement and may include industrial land that is not port (such as the waterfront parcel at the left) or miss port land that is not industrial-tagged",
+    "port buildings are found by corners and centres, not by exact intersection",
+    "the sea is a 6 m raster filled from the coastline ways, with the coastline drawn over it; the sand spit and harbour follow the OSM coastline, which has not been checked against imagery",
+    "the page is a crop (7.2 km wide, 9 km high, centred slightly south-west of the town centre); all 736 buildings within 5 km fall inside it"
+  ],
+  "deviations_from_the_prompt": [
+    "osmnx was not used (not installed here; installing it would change the project dependencies): the same OpenStreetMap data was read from the Geofabrik extract with the GDAL command-line tools",
+    "the prompt gives the topic as \"Berbera, Somaliland\"; the map and caption name only Berbera and the Gulf of Aden, as the prompt's own label list asks"
+  ],
+  "not_checked": [
+    "the OSM coastline and port areas against imagery",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 command-line tools"
+  },
+  "scripts": {
+    "berbera_figure_ground.py": "e61be2c62efbb22c3bae72a40a2a8ed36b27b6f2bbaf84a152d00358b8bcad09",
+    "package_outputs.py": "32f5c4138bed06922b976c6ddd28493898ac93c19ad0af6c510b521aef0264be"
+  },
+  "outputs": {
+    "Berbera_Figure_Ground_Counts.csv": {
+      "sha256": "098e8a1b61d5136e88442a63b79e4a979bc0a6a5f8ec62362b2c5f8469d5e049",
+      "bytes": 409
+    },
+    "Berbera_Figure_Ground_Day10_Prompting_v1.png": {
+      "sha256": "f448bd2feab3ee12cf277077eb85bce34674f5fb4d24b0dd5514e96fa1249ad2",
+      "bytes": 634391
+    },
+    "Berbera_Figure_Ground_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "cbeb77bd3a5e605429c4c8efa66b2a0a81b029f102fd75a9aab4a231522a7b3e",
+      "bytes": 191224
+    },
+    "Berbera_Figure_Ground_Key_numbers.json": {
+      "sha256": "8ee7805560f8d3008d121b87a18315da7f4ee12fb35ec97d4458b83d9feb6161",
+      "bytes": 868
+    }
+  },
+  "posting_copies": {
+    "berbera_figure_ground_linkedin maps/Berbera_Figure_Ground_Day10_Prompting_v1.png": {
+      "sha256": "f448bd2feab3ee12cf277077eb85bce34674f5fb4d24b0dd5514e96fa1249ad2",
+      "bytes": 634391
+    },
+    "berbera_figure_ground_linkedin maps/caption.txt": {
+      "sha256": "442d3188de7eabdfd21d27caad8cbaf9ad91583bd603f791ab569bd2fdbc96c0",
+      "bytes": 471
+    },
+    "berbera_figure_ground_facebook maps/Berbera_Figure_Ground_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "cbeb77bd3a5e605429c4c8efa66b2a0a81b029f102fd75a9aab4a231522a7b3e",
+      "bytes": 191224
+    },
+    "berbera_figure_ground_facebook maps/caption.txt": {
+      "sha256": "442d3188de7eabdfd21d27caad8cbaf9ad91583bd603f791ab569bd2fdbc96c0",
+      "bytes": 471
+    }
+  }
+}

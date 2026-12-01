@@ -1,0 +1,110 @@
+{
+  "dpi": 300,
+  "png": "Place_Names_Day07_10MinuteMap_v1.png",
+  "records_in_file": 17538,
+  "places_drawn": 17536,
+  "left_out": [
+    [
+      "59844",
+      "far dhurwa",
+      49.6509,
+      8.9925
+    ],
+    [
+      "11154479",
+      "erbach schloss",
+      49.65717,
+      8.9925
+    ]
+  ],
+  "coloured": 1674,
+  "families": [
+    {
+      "family": "Ceel / El",
+      "places": 455,
+      "top_types": [
+        [
+          "settlements",
+          40
+        ],
+        [
+          "wells",
+          35
+        ]
+      ],
+      "lat_median": 4.2,
+      "lon_median": 45.5
+    },
+    {
+      "family": "Buur / Bur / Buuraha",
+      "places": 754,
+      "top_types": [
+        [
+          "hills and mountains",
+          88
+        ],
+        [
+          "settlements",
+          4
+        ]
+      ],
+      "lat_median": 9.0,
+      "lon_median": 45.7
+    },
+    {
+      "family": "Uadi",
+      "places": 173,
+      "top_types": [
+        [
+          "wadis",
+          99
+        ],
+        [
+          "streams",
+          1
+        ]
+      ],
+      "lat_median": 10.9,
+      "lon_median": 49.9
+    },
+    {
+      "family": "Buulo / Bulo",
+      "places": 120,
+      "top_types": [
+        [
+          "settlements",
+          89
+        ],
+        [
+          "localities",
+          4
+        ]
+      ],
+      "lat_median": 2.9,
+      "lon_median": 44.2
+    },
+    {
+      "family": "Bannaanka",
+      "places": 172,
+      "top_types": [
+        [
+          "plains",
+          99
+        ],
+        [
+          "areas",
+          1
+        ]
+      ],
+      "lat_median": 9.2,
+      "lon_median": 45.9
+    }
+  ],
+  "window_lat_lon": [
+    -2.0,
+    12.5,
+    40.5,
+    51.6
+  ],
+  "places_under_legend": 1
+}

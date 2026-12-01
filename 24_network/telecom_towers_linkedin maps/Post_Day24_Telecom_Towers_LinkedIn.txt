@@ -1,0 +1,13 @@
+Day 24: Network 📡 | #30DayMapChallenge
+
+The communication towers of East Africa, as OpenStreetMap has them.
+
+One dot for each tower, mast or antenna that mappers have tagged for communication: 6,043 in the area shown. A phone network stands on towers like these, but this is a map of what volunteers have added, not of everything on the ground.
+
+Half of the dots lie in 63 of the 510 one-degree squares that hold any, so the picture shows where mappers have worked as much as where towers are. Only 177 of them name an operator.
+
+Caution: 1,816 more towers and masts carry no type and are not drawn. An empty area can mean no towers or no mappers.
+
+Data: © OpenStreetMap contributors (ODbL), 24 November 2026. Map: Natural Earth.
+
+#30DayMapChallenge #Network #OpenStreetMap #DataViz

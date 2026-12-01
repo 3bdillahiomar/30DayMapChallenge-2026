@@ -1,0 +1,324 @@
+{
+  "built_on": "2026-11-13",
+  "challenge": "#30DayMapChallenge 2026, Day 13: Interactions",
+  "title": "Where the Juba and Shabelle begin",
+  "version": "v4 (v3 with one sentence removed from the credit on the image, at the user's request: it no longer explains the dashed lines; the picture is otherwise identical and the lines are still dashed where Natural Earth classes them so; drawn by make_map_v4.py). v3 = (the dark theme with Natural Earth coast and country boundary lines, drawn by make_map_v3.py; v2, by make_map_v2.py, is the same without coast and boundaries: near-black page, rivers only, title block at the bottom left; same reaches, country tags and numbers as v1, the cream version by make_map.py, whose files are kept)",
+  "what_it_is": "the drainage lines of two rivers from a published hydrography dataset, coloured by the country each reach lies in; no estimate of mine and no statistics on the image",
+  "sources": {
+    "rivers": {
+      "publisher": "HydroRIVERS v1.0 Africa (Lehner and Grill, 2013; HydroSHEDS), read from 10_prompting_only/Africa_Water_Package/downloads/hydrorivers_africa/",
+      "sha256": "63cc615134d8812b73f27ee9dfd9d790c520af96bc609dfc97bcd47811fec125",
+      "licence": "the technical note inside the zip says the data are free for non-commercial and commercial use under the HydroSHEDS licence and asks for the Lehner and Grill (2013) citation; the licence text on hydrosheds.org was not opened"
+    },
+    "natural_earth": {
+      "publisher": "Natural Earth 1:10m countries 5.1.1, boundary lines 5.1.0, lakes 5.0.0, populated places 5.1.2, read from 12_power/East_Africa_Wind_Package/downloads/natural_earth/",
+      "files": {
+        "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+        "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+        "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251"
+      },
+      "licence": "public domain as its terms are generally known; not re-read"
+    },
+    "shabelle_note": "English Wikipedia, \"Shebelle River\", read 2026-11-13: \"During most years, the river dries up near the mouth of the Jubba River\"; not in the river data"
+  },
+  "selection": {
+    "outlet": 10999453,
+    "juba_above_the_junction": 10987440,
+    "shabelle_above_the_junction": 10987441,
+    "lagh_dera_left_out": 10993844,
+    "upland_km2": {
+      "10999453": 745374.1,
+      "10987440": 214441.4,
+      "10987441": 298252.8,
+      "10993844": 230634.3
+    }
+  },
+  "shared_lower_course": {
+    "reaches": 14,
+    "km": 73.9
+  },
+  "results": {
+    "both": {
+      "catchment_km2": 513009.8,
+      "reaches": 23065,
+      "by_unit": {
+        "Ethiopia": {
+          "reaches": 15486,
+          "catchment_km2": 335759.9,
+          "share_pct": 65.45,
+          "river_km": 76248.1
+        },
+        "Somalia": {
+          "reaches": 7132,
+          "catchment_km2": 167203.1,
+          "share_pct": 32.59,
+          "river_km": 40944.3
+        },
+        "Kenya": {
+          "reaches": 447,
+          "catchment_km2": 10046.8,
+          "share_pct": 1.96,
+          "river_km": 2493.2
+        }
+      }
+    },
+    "juba": {
+      "catchment_km2": 214759.0,
+      "reaches": 9883,
+      "by_unit": {
+        "Ethiopia": {
+          "reaches": 6788,
+          "catchment_km2": 146030.5,
+          "share_pct": 68.0,
+          "river_km": 33413.0
+        },
+        "Somalia": {
+          "reaches": 2648,
+          "catchment_km2": 58681.8,
+          "share_pct": 27.32,
+          "river_km": 13498.8
+        },
+        "Kenya": {
+          "reaches": 447,
+          "catchment_km2": 10046.8,
+          "share_pct": 4.68,
+          "river_km": 2493.2
+        }
+      }
+    },
+    "shabelle": {
+      "catchment_km2": 298250.7,
+      "reaches": 13182,
+      "by_unit": {
+        "Ethiopia": {
+          "reaches": 8698,
+          "catchment_km2": 189729.4,
+          "share_pct": 63.61,
+          "river_km": 42835.1
+        },
+        "Somalia": {
+          "reaches": 4484,
+          "catchment_km2": 108521.3,
+          "share_pct": 36.39,
+          "river_km": 27445.5
+        }
+      }
+    },
+    "juba_main_stem": {
+      "main_stem_reaches": 365,
+      "main_stem_km": 1555.5,
+      "source_xy_m": [
+        -376329.4,
+        254388.9
+      ],
+      "upstream_km2_at_the_first_main_stem_reach_in_Somalia": 142946.5,
+      "upstream_km2_at_the_foot": 214441.4,
+      "modelled_discharge_m3_s_there_and_at_the_foot": [
+        386.107,
+        316.382
+      ],
+      "units_along_the_main_stem": [
+        "Ethiopia",
+        "Somalia"
+      ]
+    },
+    "shabelle_main_stem": {
+      "main_stem_reaches": 522,
+      "main_stem_km": 2041.9,
+      "source_xy_m": [
+        -405108.5,
+        287270.9
+      ],
+      "upstream_km2_at_the_first_main_stem_reach_in_Somalia": 191733.7,
+      "upstream_km2_at_the_foot": 298252.8,
+      "modelled_discharge_m3_s_there_and_at_the_foot": [
+        219.388,
+        71.232
+      ],
+      "units_along_the_main_stem": [
+        "Ethiopia",
+        "Somalia"
+      ]
+    },
+    "km_per_inch": 109.62
+  },
+  "boundaries": {
+    "rule": "v3 draws the Natural Earth coast and boundary lines in grey-blue under the rivers, international solid, disputed and indefinite dashed, fading out above the title block. v2 draws none. v1 drew them as Natural Earth classes them: international solid; disputed and indefinite dashed",
+    "not_plain_international": [
+      "Disputed (please verify): SOL-SOM",
+      "Indefinite (please verify): SOM-ETH"
+    ]
+  },
+  "grid": {
+    "x_m": [
+      -603000.0,
+      712500.0
+    ],
+    "y_m": [
+      -601000.0,
+      634500.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      2631,
+      2471
+    ]
+  },
+  "projection": "+proj=laea +lat_0=4.5 +lon_0=42.5 +datum=WGS84 +units=m",
+  "validation": {
+    "selection": {
+      "juba_reaches": 9869,
+      "shabelle_reaches": 13182,
+      "shared_lower_reaches": 14,
+      "lagh_dera_reaches_left_out": 9889,
+      "same_sets_by_separate_code": true
+    },
+    "areas_km2": {
+      "juba_sum_of_catchments": 214441.1,
+      "juba_upstream_at_foot": 214441.4,
+      "shabelle_sum_of_catchments": 298250.7,
+      "shabelle_upstream_at_foot": 298252.8
+    },
+    "country_share_of_both_basins_pct": {
+      "by_middle_vertex_as_used": {
+        "Ethiopia": 65.45,
+        "Somalia": 32.59,
+        "Kenya": 1.96
+      },
+      "by_first_vertex": {
+        "Ethiopia": 65.41,
+        "Somalia": 32.7,
+        "Kenya": 1.89
+      },
+      "by_last_vertex": {
+        "other (0)": 0.0,
+        "Ethiopia": 65.51,
+        "Somalia": 32.56,
+        "Kenya": 1.93
+      },
+      "in_prepare_log": {
+        "Ethiopia": 65.45,
+        "Somalia": 32.59,
+        "Kenya": 1.96
+      }
+    }
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py: reaches selected by walking the NEXT_DOWN links up from two key reaches; each reach tagged with the Natural Earth unit under its middle vertex (units burned on a 500 m Lambert azimuthal equal-area grid centred 42.5 E, 4.5 N); five line widths by upstream area",
+  "checks": [
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256 compared, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave an identical rivers.npz; the Facebook JPEG was made twice with identical bytes",
+    "selection repeated with separate code: 9,869 Juba, 13,182 Shabelle and 14 shared reaches, identical sets; 9,889 Lagh Dera reaches left out",
+    "catchment areas add up to the upstream area at the foot: Juba 214441.1 against 214441.4 km2; Shabelle 298250.7 against 298252.8 km2",
+    "country share of both basins by middle, first and last vertex: Ethiopia 65.45%, 65.41%, 65.51%",
+    "v4: two consecutive runs of make_map_v4.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; the credit block was looked at on the render",
+    "v3: two consecutive runs of make_map_v3.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; prepare_data.py run twice gave an identical lines_wide.npz, and rivers.npz kept the SHA-256 it had before the wide line work was added; the render and a full-size crop of the fade above the title block were looked at",
+    "v2: two consecutive runs of make_map_v2.py gave a byte-identical PNG at 300 dpi and again at 600 dpi; the render was opened at full size (faint streams, the Dolo junction, the title block) and the bottom margin was widened so that Kismayo clears the title block; the Facebook JPEG was opened",
+    "the PNG was opened and criticised: the last legend row ran into the scale-bar label (legend heading shortened, rows tightened); full-resolution crops of the lower rivers, the Dolo junction and the legend were looked at; the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "drainage paths traced from an elevation model: where water would run, not where it runs all year",
+    "the Shabelle is drawn joining the Juba as in the data; in most years it dries up before that",
+    "line width is upstream area, not the amount of water; the modelled discharge in the data is not drawn and was not checked",
+    "a reach is counted for the country under its middle vertex; boundaries and units are Natural Earth's",
+    "\"begin\" means where the feeding streams start, not how much of the water comes from each country"
+  ],
+  "not_checked": [
+    "the basin areas against a hydrological agency's figures (Wikipedia's Shabelle figure is the same HydroSHEDS number)",
+    "which drainage lines actually carry water, and when",
+    "the HydroSHEDS licence text and the Natural Earth terms",
+    "Natural Earth boundaries against any official source",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_data.py": "fcb6458d56a4896dddfc4f87428cd4b67c498551c4c37c62f7b2564e92e91c6e",
+    "validate_rivers.py": "806c166c2536e68335446b7c2ddd0fbc5af7f88cd26beb7ebd0bfc00ebc3ab79",
+    "make_map.py": "2c5c1c074f6a3a2939aab79510378370c7aed123ff4a26c5cec9abb8e3a79348",
+    "make_map_v2.py": "4dbe11a83ea16ddb0ab02c8cc26757fd0b541a7b6881029f4818222c2a4c14ad",
+    "make_map_v3.py": "89156af30223fbf0dd86838c21d1a5294680b68c215645a2f06f3586585cf32f",
+    "make_map_v4.py": "ccd41c6d39230f999534ad7a47876c792fc9e86abcc1db8ab24631069ffe6cc4",
+    "package_outputs.py": "1cb9e93995c3c60b893d02c09b7f3622067e14e272487c57b4f32634968e5402",
+    "write_metadata.py": "88087537620563550ccb61a6a7b188571a4c7a2beec3935398a4d12060fc3705"
+  },
+  "outputs": {
+    "Juba_Shabelle_By_Country.csv": {
+      "sha256": "d03439fc7dd6072f6be69548094e69dc4d5d3c00237471200aee56f1b321e522",
+      "bytes": 655
+    },
+    "Juba_Shabelle_Day13_Interactions_v1.png": {
+      "sha256": "84ba7961e310ec25f976082f028e228d3e63686c85402314e18efbae8b5b7c8c",
+      "bytes": 2959774
+    },
+    "Juba_Shabelle_Day13_Interactions_v1_600dpi.png": {
+      "sha256": "57dfadf865f3b7b66e97432a4eda640971df5ad63c14d9f3b23e3d3e950dac68",
+      "bytes": 6853662
+    },
+    "Juba_Shabelle_Day13_Interactions_v1_facebook.jpg": {
+      "sha256": "e93e0abddeb68fb165d1ac100b9d31e0c93edaf340e2f7f118b98dc20071b664",
+      "bytes": 806934
+    },
+    "Juba_Shabelle_Day13_Interactions_v2.png": {
+      "sha256": "a4fdb1b5ed03ea019a9ea2bd1c59da23ef55084506df623089b61e5aa72cffe5",
+      "bytes": 2953286
+    },
+    "Juba_Shabelle_Day13_Interactions_v2_600dpi.png": {
+      "sha256": "c92eeccf6e419bbde163e4c02cba47d7f0e705ea71f92650cdd1dcb5e49faa3e",
+      "bytes": 6670552
+    },
+    "Juba_Shabelle_Day13_Interactions_v2_facebook.jpg": {
+      "sha256": "319214c96bbbb8473025484e63ed7e4c63f623f1081b5b93628e4e60824a92a6",
+      "bytes": 618362
+    },
+    "Juba_Shabelle_Day13_Interactions_v3.png": {
+      "sha256": "e8ded5dd4ae0d0be7f13785a6c146c0f563e1e9436343092defdc8a638a806c7",
+      "bytes": 3045123
+    },
+    "Juba_Shabelle_Day13_Interactions_v3_600dpi.png": {
+      "sha256": "eb1834376afaf129fc4ff8fed65570222a71cb1138a0c26e5ba9e76b7a403ffc",
+      "bytes": 6874635
+    },
+    "Juba_Shabelle_Day13_Interactions_v3_facebook.jpg": {
+      "sha256": "2e48e92bfd4772b1b17544b4dfc2838802fc629cf6079effe3389d58cf9a2a44",
+      "bytes": 638693
+    },
+    "Juba_Shabelle_Day13_Interactions_v4.png": {
+      "sha256": "975cde430e1b33ed6330800554d1737b3e7aa216e346d9bab6bfb7c3d5d1ba4c",
+      "bytes": 3032010
+    },
+    "Juba_Shabelle_Day13_Interactions_v4_600dpi.png": {
+      "sha256": "56437e602a8dc9952434ff720921c8767023c34f79b4cb224fdfb15631f6931f",
+      "bytes": 6845761
+    },
+    "Juba_Shabelle_Day13_Interactions_v4_facebook.jpg": {
+      "sha256": "60b344b11081cbc1601ab5710a1f5e3f35b295bcf8b0de8ef4b6801f5cad01f8",
+      "bytes": 632905
+    },
+    "Juba_Shabelle_Key_numbers.json": {
+      "sha256": "537a73a1da082d74c3354c86aa86449d3947838132f7634ca7f7715710eea890",
+      "bytes": 2662
+    }
+  },
+  "posting_copies": {
+    "juba_shabelle_linkedin maps/Juba_Shabelle_Day13_Interactions_v4_600dpi.png": {
+      "sha256": "56437e602a8dc9952434ff720921c8767023c34f79b4cb224fdfb15631f6931f",
+      "bytes": 6845761
+    },
+    "juba_shabelle_linkedin maps/Post_Day13_LinkedIn.txt": {
+      "sha256": "77551cb927bc70ec3a86edbcfd9fc5070e7a78a4658f232bf3ea76ef3be6cdba",
+      "bytes": 615
+    },
+    "juba_shabelle_facebook maps/Juba_Shabelle_Day13_Interactions_v4_facebook.jpg": {
+      "sha256": "60b344b11081cbc1601ab5710a1f5e3f35b295bcf8b0de8ef4b6801f5cad01f8",
+      "bytes": 632905
+    }
+  }
+}

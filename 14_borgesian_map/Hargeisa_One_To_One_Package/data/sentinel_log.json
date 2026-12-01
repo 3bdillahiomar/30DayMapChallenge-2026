@@ -1,0 +1,89 @@
+{
+ "10": {
+  "file": "downloads/sentinel2/S2C_38PLR_20261102_window10m/TCI_window_10m.tif",
+  "sha256": "0a267af60e392951782fa10672d55575f4905299cccf29cd7b5467a0f8121772",
+  "size": [
+   1001,
+   1001
+  ],
+  "pixel_m": 10.0,
+  "extent_from_the_corner_m": [
+   -5003.5,
+   5006.5,
+   -5002.300000000047,
+   5007.699999999953
+  ],
+  "pixels_with_no_data_pct": 0.0,
+  "mean_rgb": [
+   234.9,
+   201.8,
+   152.7
+  ]
+ },
+ "40": {
+  "file": "downloads/sentinel2/S2C_20261102_mosaic40m/TCI_40m.tif",
+  "sha256": "8b77709daef671fa2296d5b818d6eb009841bdb633067814506e21c2d31b1e41",
+  "size": [
+   2300,
+   2300
+  ],
+  "pixel_m": 40.0,
+  "extent_from_the_corner_m": [
+   -45983.5,
+   46016.5,
+   -46002.30000000005,
+   45997.69999999995
+  ],
+  "pixels_with_no_data_pct": 0.0,
+  "mean_rgb": [
+   232.1,
+   178.3,
+   117.7
+  ]
+ },
+ "pixel_under_the_corner": {
+  "column": 500,
+  "row": 500,
+  "west_edge_from_the_corner_m": -3.5,
+  "south_edge_from_the_corner_m": -2.3,
+  "rgb": [
+   255,
+   234,
+   185
+  ]
+ },
+ "scenes": {
+  "S2C_38PLR_20261102_0_L2A": {
+   "datetime": "2026-11-02T07:37:12.161000Z",
+   "platform": "sentinel-2c",
+   "grid_code": "MGRS-38PLR",
+   "cloud_cover_pct": 0.000109,
+   "nodata_pixel_pct": 11.586587,
+   "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PLR_20261102T112106.SAFE"
+  },
+  "S2C_38PLS_20261102_0_L2A": {
+   "datetime": "2026-11-02T07:36:57.502000Z",
+   "platform": "sentinel-2c",
+   "grid_code": "MGRS-38PLS",
+   "cloud_cover_pct": 0.091437,
+   "nodata_pixel_pct": 31.75768,
+   "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PLS_20261102T112106.SAFE"
+  },
+  "S2C_38PMR_20261102_0_L2A": {
+   "datetime": "2026-11-02T07:37:08.883000Z",
+   "platform": "sentinel-2c",
+   "grid_code": "MGRS-38PMR",
+   "cloud_cover_pct": 0.097846,
+   "nodata_pixel_pct": 0,
+   "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PMR_20261102T112106.SAFE"
+  },
+  "S2C_38PMS_20261102_0_L2A": {
+   "datetime": "2026-11-02T07:36:54.442000Z",
+   "platform": "sentinel-2c",
+   "grid_code": "MGRS-38PMS",
+   "cloud_cover_pct": 1.113752,
+   "nodata_pixel_pct": 0,
+   "product_uri": "S2C_MSIL2A_20261102T072041_N0513_R006_T38PMS_20261102T112106.SAFE"
+  }
+ }
+}

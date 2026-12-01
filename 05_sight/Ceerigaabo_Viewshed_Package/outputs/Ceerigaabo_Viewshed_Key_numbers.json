@@ -1,0 +1,84 @@
+{
+  "dpi": 300,
+  "png": "Ceerigaabo_Viewshed_Day05_Sight_v1.png",
+  "scale_m_per_inch": 3333.3333333333335,
+  "frame_e_m": [
+    734400.0,
+    774400.0
+  ],
+  "frame_n_m": [
+    1164216.7,
+    1197583.3
+  ],
+  "observer_e_n_m": [
+    745703.7,
+    1187543.1
+  ],
+  "observer_osm_node": 1401897950,
+  "observer_osm_ele_m": 2460.0,
+  "observer_dem_ground_m": 2437.2,
+  "target_height_m": 3.0,
+  "town_footprints": 9003,
+  "other_footprints_in_frame": 3443,
+  "footprints_in_frame": 12446,
+  "footprints_in_cutout": 17087,
+  "town_class_counts": [
+    1707,
+    1298,
+    4880,
+    1118
+  ],
+  "town_class_share_pct": [
+    19.0,
+    14.4,
+    54.2,
+    12.4
+  ],
+  "town_cumulative_in_sight_pct": {
+    "2": 19.0,
+    "20": 33.4,
+    "100": 87.6
+  },
+  "sensitivity_range_pct": {
+    "2": [
+      0.0,
+      19.0
+    ],
+    "20": [
+      28.7,
+      33.4
+    ],
+    "100": [
+      86.0,
+      87.6
+    ]
+  },
+  "land_in_sight_km2_in_frame": {
+    "2": 173.8,
+    "20": 313.4,
+    "100": 706.3
+  },
+  "frame_km2": 1336.3,
+  "line_of_sight_km": 18.59,
+  "town_centre_dem_m": 1785.3,
+  "profile": {
+    "2": {
+      "blocked": true,
+      "first_block_km": 2.77,
+      "viewshed_at_town_centre_cell": false,
+      "viewshed_any_neighbouring_cell": false
+    },
+    "20": {
+      "blocked": true,
+      "first_block_km": 12.75,
+      "viewshed_at_town_centre_cell": false,
+      "viewshed_any_neighbouring_cell": false
+    },
+    "100": {
+      "blocked": false,
+      "first_block_km": null,
+      "viewshed_at_town_centre_cell": true,
+      "viewshed_any_neighbouring_cell": true
+    }
+  }
+}

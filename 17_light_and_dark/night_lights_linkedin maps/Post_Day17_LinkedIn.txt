@@ -1,0 +1,11 @@
+Day 17: Light & dark 🌙 | #30DayMapChallenge
+
+The Horn of Africa at night.
+
+Every gold point is a light that a NASA satellite saw from space this month, in the small hours of six nights around the new moon. Hargeisa, Berbera, Burao, Mogadishu, Djibouti, Addis Ababa: the towns show up on their own, and most of the land between them stays dark.
+
+Cautions: lights are brightened and widened so that small towns can be seen. Dark does not mean empty, because many lights are off at that hour.
+
+Data: NASA night pictures (VIIRS Day/Night Band, NOAA-20 satellite). We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS). Coast, boundaries and names: Natural Earth.
+
+#30DayMapChallenge #LightAndDark #NightLights #HornOfAfrica #DataViz

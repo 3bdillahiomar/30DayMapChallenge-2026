@@ -1,0 +1,754 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 21: OpenStreetMap (\"The awesome data source for mapping. You can also use this day to edit OSM.\") (third of three maps made for the day)",
+  "title": "When Hargeisa's roads were added to OpenStreetMap",
+  "version": "v1",
+  "what_it_is": "Every way tagged highway that OpenStreetMap holds in the box 43.95 to 44.17 E, 9.45 to 9.66 N on 18 November 2026 (10,342 ways), coloured by the burst of work in which it was created: a burst is a run of busy days no more than 8 days apart, a busy day being one on which at least 100 of today's roads were created. 8 bursts hold 6,727 roads (65.0 per cent) and cover 41 calendar days; 3,284 roads were created on other days and 331 are newer than the history (after 27 July 2026). Under the map, the roads created in each month. Nothing is estimated; no editor is named; the data say when, not who or why. No edit was made to OpenStreetMap.",
+  "sources": {
+    "road_table": {
+      "what": "the first map's table of the 10,342 highway ways (Overpass API, 18 November 2026): ../Hargeisa_Street_Names_Package/data/ways.csv and ways.npz, copied to data/street_ways.* after their SHA-256 were checked against that package's SOURCE_METADATA.json (asserted in prepare_data.py)"
+    },
+    "history": {
+      "service": "ohsome API (HeiGIT), https://api.ohsome.org/v1/contributions/centroid, filter highway=* and type:way, properties=metadata (open, no login)",
+      "service_version": "1.10.4",
+      "data_until": "2026-07-27T09:00Z",
+      "windows": [
+        {
+          "from": "2007-10-08T00:00:00Z",
+          "to": "2012-01-01T00:00:00Z",
+          "contributions": 14224,
+          "count_before": 14224,
+          "count_after": 14224
+        },
+        {
+          "from": "2012-01-01T00:00:00Z",
+          "to": "2013-12-31T12:00:00Z",
+          "contributions": 1516,
+          "count_before": 1516,
+          "count_after": 1516
+        },
+        {
+          "from": "2013-12-31T12:00:00Z",
+          "to": "2016-01-01T00:00:00Z",
+          "contributions": 24772,
+          "count_before": 24772,
+          "count_after": 24772
+        },
+        {
+          "from": "2016-01-01T00:00:00Z",
+          "to": "2019-01-01T00:00:00Z",
+          "contributions": 14523,
+          "count_before": 14523,
+          "count_after": 14523
+        },
+        {
+          "from": "2019-01-01T00:00:00Z",
+          "to": "2020-01-01T00:00:00Z",
+          "contributions": 5881,
+          "count_before": 5881,
+          "count_after": 5881
+        },
+        {
+          "from": "2020-01-01T00:00:00Z",
+          "to": "2021-01-01T00:00:00Z",
+          "contributions": 643,
+          "count_before": 643,
+          "count_after": 643
+        },
+        {
+          "from": "2021-01-01T00:00:00Z",
+          "to": "2022-01-01T00:00:00Z",
+          "contributions": 779,
+          "count_before": 779,
+          "count_after": 779
+        },
+        {
+          "from": "2022-01-01T00:00:00Z",
+          "to": "2023-01-01T00:00:00Z",
+          "contributions": 1617,
+          "count_before": 1617,
+          "count_after": 1617
+        },
+        {
+          "from": "2023-01-01T00:00:00Z",
+          "to": "2024-01-01T00:00:00Z",
+          "contributions": 1466,
+          "count_before": 1466,
+          "count_after": 1466
+        },
+        {
+          "from": "2024-01-01T00:00:00Z",
+          "to": "2025-01-01T00:00:00Z",
+          "contributions": 1602,
+          "count_before": 1602,
+          "count_after": 1602
+        },
+        {
+          "from": "2025-01-01T00:00:00Z",
+          "to": "2026-01-01T00:00:00Z",
+          "contributions": 1544,
+          "count_before": 1544,
+          "count_after": 1544
+        },
+        {
+          "from": "2026-01-01T00:00:00Z",
+          "to": "2026-07-27T09:00:00Z",
+          "contributions": 1064,
+          "count_before": 1064,
+          "count_after": 1064
+        }
+      ],
+      "count_of_the_whole_period": 69631,
+      "sum_of_windows": 69631,
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "what_was_asked_for": "OSM id, version, time, changeset number, creation or deletion flag and centroid of every contribution; no editor name",
+      "note": "the centroids are not used; a road is joined to its first creation contribution by OSM id"
+    },
+    "osm_api_checks": {
+      "service": "OpenStreetMap API 0.6, https://api.openstreetmap.org/api/0.6/way/<id>/1.json (first version of a way), 50 ids, one request every 1.2 s",
+      "answers_kept": "downloads/osm_api/",
+      "api_policy": "the OpenStreetMap API usage policy was not read; 50 read requests were made, with the generic client name"
+    },
+    "ohsome_counts_for_the_check": "elements/count of highway ways at 1 January 2012 to 2026 and 2026-07-27 00:00, fetched for the first map (../Hargeisa_Street_Names_Package/downloads/ohsome/); and at 2026-07-27 09:00 asked again by validate_roads.py",
+    "raw_files_sha256": {
+      "ohsome/contrib_20071008T000000Z_20120101T000000Z.json": "f25c3ee00aff554673af04d2477132339676af44731feec785ae497d0009d802",
+      "ohsome/contrib_20071008T000000Z_20120101T000000Z.request.json": "cc1f5be2bee94f26a7d27f0182623ac5bd25ea7c35b585bdf96d6b90d8d7a6cf",
+      "ohsome/contrib_20120101T000000Z_20131231T120000Z.json": "64161b3552b96c4a763a3f748d36a8f6a7607014f1834cfeb529962b3deea804",
+      "ohsome/contrib_20120101T000000Z_20131231T120000Z.request.json": "aa6d89d526543737c6911cc2bcdfa518e9170103ee163f37a7ff51a006193863",
+      "ohsome/contrib_20131231T120000Z_20160101T000000Z.json": "145034c571d9655d18c556590e0a4a3fe8c6acc9a88020faefd550d136fa9394",
+      "ohsome/contrib_20131231T120000Z_20160101T000000Z.request.json": "ffd95b30aaf2d79ec1dd440cdced7f4144803a5f3e87ab005073615acccc724e",
+      "ohsome/contrib_20160101T000000Z_20190101T000000Z.json": "dbe4aa2346805482f80f7ba353007fbb8317ba9dd2652c4b518188fc4bee035a",
+      "ohsome/contrib_20160101T000000Z_20190101T000000Z.request.json": "672f263ede9835aacd134995c98c31e1468d5dd8dcfcf9cdf4eb178eaef72e1e",
+      "ohsome/contrib_20190101T000000Z_20200101T000000Z.json": "4f771551ab2bb745a3f923ebb79b14e4ddf3b63e89c7fa8b73b902d7e4f80a59",
+      "ohsome/contrib_20190101T000000Z_20200101T000000Z.request.json": "214ce656d57054e8ea4d1281bdecdd7aab3744080043a9e02506513d8505904b",
+      "ohsome/contrib_20200101T000000Z_20210101T000000Z.json": "6735304bc6fb06f0d3993346f686b3ae3def0ebca25c87f5d2036fdd8e537013",
+      "ohsome/contrib_20200101T000000Z_20210101T000000Z.request.json": "8f5c8c5b7416bb738072471c8932d6f7b8a9db65a82d84c436b8e354e9742e40",
+      "ohsome/contrib_20210101T000000Z_20220101T000000Z.json": "84dadbb11dea6afcf9165adb0e93330c9e21893d4c324a1a14d324b23ddcdcde",
+      "ohsome/contrib_20210101T000000Z_20220101T000000Z.request.json": "0f2177e705b382ed2aa3818cb0517507617484757cad8a5962ad0c28a58d9e66",
+      "ohsome/contrib_20220101T000000Z_20230101T000000Z.json": "e917732712310cfeda1550026855e642a51d374d24440a13995c1f934add8516",
+      "ohsome/contrib_20220101T000000Z_20230101T000000Z.request.json": "db3d78cda888df4f989b32ebcc47c70c14cb18fface6374f60c4593267858af6",
+      "ohsome/contrib_20230101T000000Z_20240101T000000Z.json": "32ff082c88f29fbcf33165539110b58e55fd1da79ac8bab22e518974af23cc9f",
+      "ohsome/contrib_20230101T000000Z_20240101T000000Z.request.json": "fbb1ddff4711e74285c8ec5c4cd97881a7c22d242ec58d3aafc81ddcf0ac82c4",
+      "ohsome/contrib_20240101T000000Z_20250101T000000Z.json": "1e724d2349c3694e642519d80e47a61b15bd204cc0bd24e96f19529b5b0ef2a8",
+      "ohsome/contrib_20240101T000000Z_20250101T000000Z.request.json": "feefcfafa0f723fba143ede8b245beb70b424de1ffaa66d8fab0bda016a7f9f9",
+      "ohsome/contrib_20250101T000000Z_20260101T000000Z.json": "e7ce8247e4548aa9fb580a1d230cd10cabbd525927ed442abad50c99f3ac2a19",
+      "ohsome/contrib_20250101T000000Z_20260101T000000Z.request.json": "b1afe966c939fb47360cb4fd659961f4f2807acbbfc37211a078e81217c24db1",
+      "ohsome/contrib_20260101T000000Z_20260727T090000Z.json": "a6753469eb38306f140a5709d206de579b6193e8ef74f7085fd40271cd15d6c1",
+      "ohsome/contrib_20260101T000000Z_20260727T090000Z.request.json": "b1ff9c830a436242917486c4a762889411f4d55c3a5b1a9e7e4d581f549e5ae3",
+      "ohsome/fetch_log.json": "8e549fef9b2af092e6a5ff9aa65811614f88af7204d6731d21efb668e0166948",
+      "osm_api/way_1015939115_v1.json": "18d1ffa6d1fe0381224949970b825d29cbab4501d9e4e495f38b507355259102",
+      "osm_api/way_1015942237_v1.json": "46f4e32063626673ce981f28659576da3b5b8f017bc8cf7c3333b6ace4bf0ef3",
+      "osm_api/way_1017277600_v1.json": "c32f444c8654bb1e990bfc571cd38afc1e1e0294ed67173c050d83b418b4cdb9",
+      "osm_api/way_1103226447_v1.json": "02121be155b8a2700f8454bfae3805ea5b05b68be66a6c4c6a3f4ff48b35c982",
+      "osm_api/way_1117733936_v1.json": "4e3ce1ec6348991257f3983cfe295ead6ef111c816fdc3c4760e499dff17c3fd",
+      "osm_api/way_1172936593_v1.json": "a59e8df4e78cd8807209d11fd691d874007fa72535cdcbc33985699cba37bc33",
+      "osm_api/way_1206032916_v1.json": "bde74653bfbbce98633f17459a8432c334091b537e4d6c4133f1b4c8bf71c87a",
+      "osm_api/way_1262925988_v1.json": "64d52a9720a328c87192cd44403bee36b2f0fdc32d36a1552f03dc543b10509b",
+      "osm_api/way_127272583_v1.json": "4fe67a0a05485bb1cfb90ec9168364be21797371265acd3e086d74881d68f6ee",
+      "osm_api/way_127273162_v1.json": "f0dab9e1302bee48da12347faadb5ac0e8e7b13eac725a43184e943e39283f49",
+      "osm_api/way_127273431_v1.json": "2ab73cc230dfadf512aa5dce508a1d8d468a07f051a00ab3304d40b18428e68e",
+      "osm_api/way_127273678_v1.json": "30f30ae22ecaff4f0ef50d4f701a9aff5502f586cd28d41cf44df0d2194c3bcb",
+      "osm_api/way_127274286_v1.json": "fbd333c45653895b7f7be2d656919ff9c76b58cfee1296c804ea2d329734f4ce",
+      "osm_api/way_127274742_v1.json": "20f5b5bb17cfdc615038535fa013fb690742bac7219e0b1e9d467f82d05dda2b",
+      "osm_api/way_127277174_v1.json": "7442230baf577f890a4cbb6ee0b804663195ce20872e22655b316d55da8abd58",
+      "osm_api/way_127279299_v1.json": "fe28f65b9166960bb597c08108b6cce72896a579dade48c657df9064541bf0c3",
+      "osm_api/way_1278777241_v1.json": "0336d9f6d1fb937b1f6bc197cb3993476b4b36f00ed50020ce5e642d736eb884",
+      "osm_api/way_1300098352_v1.json": "8e367d18a7f6eb57fca588c6c3c5237e64beb76a00b48fc88d6c0f7cc6e80f65",
+      "osm_api/way_1352960137_v1.json": "c24d5f29a849830efffa0396863f4e5f5d106bbc7662a0ccc5773816f20bd0aa",
+      "osm_api/way_1462015256_v1.json": "c5dba0244bc8281efa7023f5854bd201582fc6193cf85e462c611ac9f4c2444b",
+      "osm_api/way_1545390658_v1.json": "325c75cfd34d525b87b3beb043d8706661152bf264d44025109b92a95b8157fb",
+      "osm_api/way_1558276076_v1.json": "9b807d6728308ee5503407e3016b68011dd71e979b614613ed15ab37c46c0bf2",
+      "osm_api/way_1563484905_v1.json": "7ca4581223507b7e48363d95fd4c60de70c0b6fa124e1e2a45d2702ca8d38918",
+      "osm_api/way_1564189396_v1.json": "a4bae5c0b4702d4b0a1cccc4153d0d89a0386892e8310b41fd1679d189e5074d",
+      "osm_api/way_1564189852_v1.json": "ae5131783417a367f4fe2573ba37899978b6266f13bce12aac88cd96ba34070b",
+      "osm_api/way_1564199660_v1.json": "4839de89594c36a632ba68b2a47deb38fb0ff83c70d5a60c6be0ad35afb51f92",
+      "osm_api/way_1564202195_v1.json": "9e11217b433c8c42c35585aecbf6e74234e5f86e3860c1681f76f93325157f5d",
+      "osm_api/way_1568215934_v1.json": "7f1a0b91e11b6060b2a43e2c2b733648e365c1b47da161d6567e195363ce29c4",
+      "osm_api/way_1575185673_v1.json": "bff4e60b29f12558884b799038b0f2520ca8c2a78e0e765b64734dd1a0637323",
+      "osm_api/way_1575185681_v1.json": "3870f098a0198ae31baef2834b7d7e0178bbf1e64512f90d66f1c08c6932b69d",
+      "osm_api/way_304929028_v1.json": "9f255efd859b6c7ecbfe622ee561ecd33a434c33cbb3a2d60947fcc14d4ac8e3",
+      "osm_api/way_336675616_v1.json": "b84d3d8e8908b0d297029ffeda72d7310d6b64eef3737b4e0387248daf4b2933",
+      "osm_api/way_383669986_v1.json": "df1c93fe1bf42cd1ae013af85e27d6af27572f626a0f251cadcc1bade95c4f44",
+      "osm_api/way_412511959_v1.json": "42ae391ff28327b0c37a73d436e329aaca62e1a692369be8b6764a8a77aebb25",
+      "osm_api/way_412532926_v1.json": "9f92480464b38b4dc4c8bb87c93814554ccf578cf0e9e92254dd4acbb7761cc9",
+      "osm_api/way_412546078_v1.json": "6b755b24e076006121767fb5ecce8eecf86179c3dfe37c157748d8c176ced916",
+      "osm_api/way_430366607_v1.json": "bda83c82d6ed4fdea337c349166bf02ec7c7c7218dece1bb0134fc24d4d796f0",
+      "osm_api/way_586840095_v1.json": "5f0e5fab915d203056b9d4cb8f00377f6461c6aa27221611768f80cda4fdc864",
+      "osm_api/way_587214151_v1.json": "5e2404708934e3350a2171e53e6a4e28fab319a8cf37684eaf24d39ce19505d1",
+      "osm_api/way_587351485_v1.json": "ca3b8c51c02baaa49076e40f95c9e183017175652629ebf95999efb224eecf10",
+      "osm_api/way_587358345_v1.json": "302b0242a30a55412e87af59b5acab1af48ec7cae2a42cc771fd009682cbb15a",
+      "osm_api/way_588522586_v1.json": "0a58b1ae8cdd38d0f30c850c44261d08b74ac62097ad051dff3e523fa0ff3c52",
+      "osm_api/way_589720476_v1.json": "d09e2ae20baf7cbc572e08cb9bbf416aebab85056c7a30442430e794de2db247",
+      "osm_api/way_589998510_v1.json": "6fd0a411715afa9416188f92eee2a2ad845c4724a88fc82e4e64041ac016b1e7",
+      "osm_api/way_590641774_v1.json": "babd50fa3d889d7c09f665a2d5b1bf890044fad939cf88b9b0ae5634fb7b80ce",
+      "osm_api/way_590729843_v1.json": "2a38fc2fbb3b7ff32dc1dd7fb89837eabafd7d3d62da752e1bede4cccb70458f",
+      "osm_api/way_690291211_v1.json": "6e10e6c2a8eb57fc43cc83eb30d6cf52ad685844010c8241cd2cf8a470d7754d",
+      "osm_api/way_724544244_v1.json": "a61ce6bc220695b359cfe0f9cd18a6f2ba00fef01da1794f77e3518be272c63c",
+      "osm_api/way_724544245_v1.json": "0e1e5675d67b9bc2b51444dd5bcf20f76aea37f073fc35e7cf258f7c47996618",
+      "osm_api/way_912896532_v1.json": "c9b17445310270cbcc37501dfd555aa48229b5927ce81d29dea95fb7238a45e3"
+    },
+    "licence_and_credit": "OpenStreetMap copyright page (https://www.openstreetmap.org/copyright) read 2026-11-18: open data under the ODbL; credit OpenStreetMap and its contributors and make clear the data are under the ODbL; a work that alters or builds upon the data may be distributed only under the same licence. The image carries \"(c) OpenStreetMap contributors\" and the ODbL statement with the address. Whether the image counts as a produced work under the ODbL was not examined."
+  },
+  "results": {
+    "roads_today": 10342,
+    "with_a_creation_record": 10011,
+    "created_after_the_history": {
+      "roads": 331,
+      "km": 92.9,
+      "smallest_id": 1545050509,
+      "largest_id_in_the_history": 1545021957
+    },
+    "rule": {
+      "busy_day_at_least_roads": 100,
+      "merge_busy_days_within_days": 8
+    },
+    "bursts": [
+      {
+        "burst": 1,
+        "first_day": "2011-08-22",
+        "last_day": "2011-08-22",
+        "busy_days": 1,
+        "roads": 1656,
+        "km": 273.7,
+        "main_roads": 19,
+        "changesets": 5,
+        "largest_changeset": [
+          9098907,
+          1505
+        ]
+      },
+      {
+        "burst": 2,
+        "first_day": "2015-11-30",
+        "last_day": "2015-11-30",
+        "busy_days": 1,
+        "roads": 297,
+        "km": 121.0,
+        "main_roads": 1,
+        "changesets": 14,
+        "largest_changeset": [
+          35671730,
+          97
+        ]
+      },
+      {
+        "burst": 3,
+        "first_day": "2016-04-21",
+        "last_day": "2016-04-21",
+        "busy_days": 1,
+        "roads": 370,
+        "km": 135.8,
+        "main_roads": 35,
+        "changesets": 14,
+        "largest_changeset": [
+          38770400,
+          76
+        ]
+      },
+      {
+        "burst": 4,
+        "first_day": "2018-05-08",
+        "last_day": "2018-05-28",
+        "busy_days": 14,
+        "roads": 3162,
+        "km": 586.4,
+        "main_roads": 24,
+        "changesets": 246,
+        "largest_changeset": [
+          58969825,
+          46
+        ]
+      },
+      {
+        "burst": 5,
+        "first_day": "2021-12-27",
+        "last_day": "2022-01-01",
+        "busy_days": 2,
+        "roads": 602,
+        "km": 96.1,
+        "main_roads": 0,
+        "changesets": 21,
+        "largest_changeset": [
+          115627587,
+          50
+        ]
+      },
+      {
+        "burst": 6,
+        "first_day": "2024-04-23",
+        "last_day": "2024-05-01",
+        "busy_days": 2,
+        "roads": 252,
+        "km": 68.4,
+        "main_roads": 0,
+        "changesets": 5,
+        "largest_changeset": [
+          150747324,
+          126
+        ]
+      },
+      {
+        "burst": 7,
+        "first_day": "2025-12-22",
+        "last_day": "2025-12-22",
+        "busy_days": 1,
+        "roads": 222,
+        "km": 67.3,
+        "main_roads": 0,
+        "changesets": 1,
+        "largest_changeset": [
+          176285148,
+          222
+        ]
+      },
+      {
+        "burst": 8,
+        "first_day": "2026-04-12",
+        "last_day": "2026-04-12",
+        "busy_days": 1,
+        "roads": 166,
+        "km": 51.8,
+        "main_roads": 0,
+        "changesets": 1,
+        "largest_changeset": [
+          181244069,
+          166
+        ]
+      }
+    ],
+    "created_in_a_burst": {
+      "roads": 6727,
+      "share_of_dated_pct": 67.2,
+      "share_of_all_today_pct": 65.0,
+      "km": 1400.4
+    },
+    "other_days": {
+      "roads": 3284,
+      "km": 1262.2
+    },
+    "changesets_that_created_todays_roads": 978,
+    "largest_changesets": [
+      [
+        9098907,
+        1505
+      ],
+      [
+        176285148,
+        222
+      ],
+      [
+        181244069,
+        166
+      ],
+      [
+        150747324,
+        126
+      ],
+      [
+        35671730,
+        97
+      ]
+    ],
+    "by_year_of_creation": {
+      "2008": 1,
+      "2010": 1,
+      "2011": 1669,
+      "2013": 55,
+      "2014": 271,
+      "2015": 454,
+      "2016": 569,
+      "2017": 101,
+      "2018": 3453,
+      "2019": 327,
+      "2020": 101,
+      "2021": 306,
+      "2022": 606,
+      "2023": 435,
+      "2024": 620,
+      "2025": 647,
+      "2026": 395
+    },
+    "ids_in_the_history": 23876,
+    "contributions": 69631,
+    "main_roads_by_class": {
+      "after_the_history": {
+        "roads": 64,
+        "of": 331
+      },
+      "burst_1": {
+        "roads": 19,
+        "of": 1656
+      },
+      "burst_2": {
+        "roads": 1,
+        "of": 297
+      },
+      "burst_3": {
+        "roads": 35,
+        "of": 370
+      },
+      "burst_4": {
+        "roads": 24,
+        "of": 3162
+      },
+      "burst_5": {
+        "roads": 0,
+        "of": 602
+      },
+      "burst_6": {
+        "roads": 0,
+        "of": 252
+      },
+      "burst_7": {
+        "roads": 0,
+        "of": 222
+      },
+      "burst_8": {
+        "roads": 0,
+        "of": 166
+      },
+      "other_days": {
+        "roads": 105,
+        "of": 3284
+      }
+    },
+    "not_drawn_outside_the_frame": 752,
+    "km_per_inch": 1.667,
+    "burst_rule_sensitivity": [
+      {
+        "min_roads_a_day": 50,
+        "merge_gap_days": 3,
+        "bursts": 19,
+        "days_covered": 41,
+        "roads_in_bursts": 7494,
+        "share_of_all_roads_pct": 72.5
+      },
+      {
+        "min_roads_a_day": 50,
+        "merge_gap_days": 8,
+        "bursts": 17,
+        "days_covered": 52,
+        "roads_in_bursts": 7514,
+        "share_of_all_roads_pct": 72.7
+      },
+      {
+        "min_roads_a_day": 50,
+        "merge_gap_days": 14,
+        "bursts": 17,
+        "days_covered": 52,
+        "roads_in_bursts": 7514,
+        "share_of_all_roads_pct": 72.7
+      },
+      {
+        "min_roads_a_day": 100,
+        "merge_gap_days": 3,
+        "bursts": 11,
+        "days_covered": 27,
+        "roads_in_bursts": 6613,
+        "share_of_all_roads_pct": 63.9
+      },
+      {
+        "min_roads_a_day": 100,
+        "merge_gap_days": 8,
+        "bursts": 8,
+        "days_covered": 41,
+        "roads_in_bursts": 6727,
+        "share_of_all_roads_pct": 65.0
+      },
+      {
+        "min_roads_a_day": 100,
+        "merge_gap_days": 14,
+        "bursts": 8,
+        "days_covered": 41,
+        "roads_in_bursts": 6727,
+        "share_of_all_roads_pct": 65.0
+      },
+      {
+        "min_roads_a_day": 200,
+        "merge_gap_days": 3,
+        "bursts": 7,
+        "days_covered": 19,
+        "roads_in_bursts": 5442,
+        "share_of_all_roads_pct": 52.6
+      },
+      {
+        "min_roads_a_day": 200,
+        "merge_gap_days": 8,
+        "bursts": 6,
+        "days_covered": 23,
+        "roads_in_bursts": 5442,
+        "share_of_all_roads_pct": 52.6
+      },
+      {
+        "min_roads_a_day": 200,
+        "merge_gap_days": 14,
+        "bursts": 6,
+        "days_covered": 23,
+        "roads_in_bursts": 5442,
+        "share_of_all_roads_pct": 52.6
+      }
+    ],
+    "projection": "+proj=laea +lat_0=9.56 +lon_0=44.06 +datum=WGS84 +units=m"
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T10:51:34Z",
+    "1_history": {
+      "done": true,
+      "dates": 17,
+      "dates_compared": 17,
+      "counts": {
+        "2012-01-01T00:00:00": {
+          "replay": 3708,
+          "ohsome": 3708
+        },
+        "2013-01-01T00:00:00": {
+          "replay": 3708,
+          "ohsome": 3708
+        },
+        "2014-01-01T00:00:00": {
+          "replay": 3630,
+          "ohsome": 3630
+        },
+        "2015-01-01T00:00:00": {
+          "replay": 3349,
+          "ohsome": 3349
+        },
+        "2016-01-01T00:00:00": {
+          "replay": 3751,
+          "ohsome": 3751
+        },
+        "2017-01-01T00:00:00": {
+          "replay": 3290,
+          "ohsome": 3290
+        },
+        "2018-01-01T00:00:00": {
+          "replay": 3390,
+          "ohsome": 3390
+        },
+        "2019-01-01T00:00:00": {
+          "replay": 6915,
+          "ohsome": 6915
+        },
+        "2020-01-01T00:00:00": {
+          "replay": 7167,
+          "ohsome": 7167
+        },
+        "2021-01-01T00:00:00": {
+          "replay": 7209,
+          "ohsome": 7209
+        },
+        "2022-01-01T00:00:00": {
+          "replay": 7513,
+          "ohsome": 7513
+        },
+        "2023-01-01T00:00:00": {
+          "replay": 8131,
+          "ohsome": 8131
+        },
+        "2024-01-01T00:00:00": {
+          "replay": 8495,
+          "ohsome": 8495
+        },
+        "2025-01-01T00:00:00": {
+          "replay": 9058,
+          "ohsome": 9058
+        },
+        "2026-01-01T00:00:00": {
+          "replay": 9672,
+          "ohsome": 9672
+        },
+        "2026-07-27T00:00:00": {
+          "replay": 10030,
+          "ohsome": 10030
+        },
+        "2026-07-27T09:00:00": {
+          "replay": 10035,
+          "ohsome": 10035
+        }
+      },
+      "equal": true
+    },
+    "2_database_first_versions": {
+      "done": true,
+      "asked": 40,
+      "answered": 40,
+      "seed": 21,
+      "not_answered": [],
+      "test": "same changeset and same calendar day (UTC)",
+      "differences_in_changeset_or_day": [],
+      "time_of_day_differs": [
+        {
+          "id": "589720476",
+          "table": "2018-05-21T01:37:15Z",
+          "api": "2018-05-21T01:37:14Z",
+          "table_minus_api_s": 1
+        },
+        {
+          "id": "304929028",
+          "table": "2014-09-25T01:15:15Z",
+          "api": "2014-09-25T01:14:42Z",
+          "table_minus_api_s": 33
+        },
+        {
+          "id": "590641774",
+          "table": "2018-05-24T04:03:20Z",
+          "api": "2018-05-24T04:03:19Z",
+          "table_minus_api_s": 1
+        },
+        {
+          "id": "127279299",
+          "table": "2011-08-22T23:31:41Z",
+          "api": "2011-08-22T23:28:49Z",
+          "table_minus_api_s": 172
+        }
+      ],
+      "time_of_day_equal": 36,
+      "equal": true,
+      "roads_created_in_the_first_5_minutes_after_midnight_UTC": 0
+    },
+    "3_newest_roads": {
+      "done": true,
+      "asked": 10,
+      "answered": 10,
+      "first_versions_after_the_history_end": 10,
+      "earliest_of_them": "2026-07-28T12:30:25Z",
+      "not_answered": [],
+      "equal": true
+    },
+    "4_bursts": {
+      "done": true,
+      "bursts_by_the_second_implementation": 8,
+      "same_as_prepare_data": true,
+      "roads_in_bursts": 6727,
+      "roads_in_bursts_in_the_log": 6727,
+      "parts_add_up": true,
+      "equal": true
+    },
+    "checks_done": 4,
+    "checks_not_done": [],
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_roads.py, prepare_data.py, burst_rule_sensitivity.py and make_map.py",
+  "checks": [
+    "the windows add up to the service's count of the whole period (69,631 contributions); each window's rows equal its count before and after the download (asserted in fetch_roads.py and prepare_data.py)",
+    "every road that exists today but has no contribution has an id larger than every id in the history, so it was created after 27 July 2026 09:00 UTC (331 roads; asserted in prepare_data.py)",
+    "the road layer rebuilt from the contributions equals ohsome's own count of highway ways (a different question) at 17 dates, exactly: 2012-01-01 3,708, 2013-01-01 3,708, 2014-01-01 3,630, 2015-01-01 3,349, 2016-01-01 3,751, 2017-01-01 3,290, 2018-01-01 3,390, 2019-01-01 6,915, 2020-01-01 7,167, 2021-01-01 7,209, 2022-01-01 7,513, 2023-01-01 8,131, 2024-01-01 8,495, 2025-01-01 9,058, 2026-01-01 9,672, 2026-07-27 10,030, 2026-07-27 10,035",
+    "40 roads drawn at random (seed 21) were asked for from the OpenStreetMap API (first version): changeset and calendar day equal the creation record in all 40; the time of the day equals it in 36 and differs by 1 to 172 s in 4 (the test was first equal seconds and was changed to changeset and day after it stopped on those four; the cause was not examined; no road was created in the first five minutes after midnight UTC, so the offset cannot move a road to the day before)",
+    "10 of the newest roads (no contribution in the history) were asked for from the OpenStreetMap API: all 10 were first created after the end of the history",
+    "the bursts found again by a second implementation are the same (8); roads in bursts + on other days + newer = all roads",
+    "a rough pixel count per burst colour in the 300 dpi map looked for a wrongly assigned colour and found none (not a measurement)",
+    "make_map.py asserts that the titles fit the page, that no legend or chart label overlaps another, and that the sources band fits",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, four files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at, the monthly chart at 300 dpi, the 600 dpi PNG at full size in a crop of the centre of the city, and the Facebook JPEG was opened",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "the data say when a road was created and in which changeset; they do not say who made the edit, how, or why; an import, a survey, tracing and a clean-up are all possible readings and none is claimed or examined",
+    "\"created\" is the creation of the OpenStreetMap way: splitting a road makes new ways at the time of the split, so a road can carry the date of a later edit that split an older one",
+    "the history ends on 2026-07-27 09:00 UTC and the roads are those of 18 November 2026; a road created and deleted in between is not in the picture, and a road changed after its creation shows its creation date",
+    "the bursts are the result of a rule of mine (minimum 100 roads on a day, gap of 8 days); with a minimum of 50 the share is 72.7 per cent and with 200 it is 52.6 per cent; the gap hardly matters between 8 and 14 days (data/burst_rule_sensitivity.json)",
+    "the box is a box, not the city's boundary, and includes countryside tracks; 752 roads lie wholly outside the map frame and are not drawn",
+    "whether the roads match real roads on the ground was not checked",
+    "a local equal-area projection centred on Hargeisa (distances true at the centre, error below 0.01 per cent across the box); 5 km bar is true at the centre"
+  ],
+  "not_checked": [
+    "who made the edits and why",
+    "whether the roads match real roads on the ground",
+    "the OpenStreetMap API usage policy beyond the volume (50 requests)",
+    "whether the image is a produced work under the ODbL",
+    "the cause of the 1 to 172 second offsets in the creation time",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    }
+  },
+  "scripts": {
+    "fetch_roads.py": "4dec6ac807efb1f002830247554c05e6539883d727ddd81906833fcc43f27511",
+    "prepare_data.py": "c058be319ccdc290cf1fbc3d48d3f7219a489de16070a580d402528f5948f211",
+    "burst_rule_sensitivity.py": "c6c3add78d5a1ebde8cb985d1dd57fa8fb6c83d793cb41486267a48a66fbc624",
+    "validate_roads.py": "0ccbd292fc87f1b5d5a6ea1a5b67fa3e7c121e1bc2ef2f0bb5d8f4061a542f28",
+    "make_map.py": "0db966c4e6cd8fd69d386f6ebd00e9f0493756535cb8e1eb61a91e48c3f86c69",
+    "package_outputs.py": "3a6a122b7593043ba1a9fe50272d5ad2c5214de02095cb025ddfbe759b5b2eed",
+    "write_metadata.py": "86618108e623a571a0ac4f16837cf7b1ef1883c1e5f4496e34bd7cb7684540f3"
+  },
+  "data_files": {
+    "burst_rule_sensitivity.json": {
+      "sha256": "2b55e3c30d2a1a7cc98694c071b2913d9669f68394d91b3609503e1f4b6d4c38",
+      "bytes": 1384
+    },
+    "bursts.csv": {
+      "sha256": "c1bd4a6c2084da284a312d4bf3b0093643bf3ccf077ae80742ba335932813b98",
+      "bytes": 578
+    },
+    "monthly.csv": {
+      "sha256": "2c0b6f771ab247e4644280c493824b05fe122557e9ba63d8ada31f6eb9284e2e",
+      "bytes": 3067
+    },
+    "roads.csv": {
+      "sha256": "09ed9d3a458ae4ce931d48e6cb952158061e8dcb8148f5fa5048a2ce8b865509",
+      "bytes": 829153
+    },
+    "roads_log.json": {
+      "sha256": "aef7762f5d4c588e375e752c7a485e4f0a42cd30e3f886191644f63e4dc206e9",
+      "bytes": 4343
+    },
+    "street_ways.csv": {
+      "sha256": "18ed4c9d3227eb9aa49ec26324bdcbb9f5d7331f7c35df97e67e736846dba066",
+      "bytes": 702680
+    },
+    "street_ways.npz": {
+      "sha256": "f1209d6e51bdc835840bf59b3e65826125d2b3d2be294616cbdd3a4d2fad071d",
+      "bytes": 1284761
+    },
+    "validation_log.json": {
+      "sha256": "03f02f20d71f63bb4f11fdcf6a63d6c2704b854479222bb3e6dba27ee774ec40",
+      "bytes": 2771
+    }
+  },
+  "post_text": {
+    "Post_Day21_Roads_LinkedIn.txt": "9c953757ce26107c7f520fea04411e65ee24c8659b0a70404d05084407fef4ce"
+  },
+  "outputs": {
+    "Hargeisa_Road_Bursts.csv": {
+      "sha256": "6d4a95c5fd177c28dac8bcbbf2fd9cab5e74383ffa7f047bdc5bec844163faf0",
+      "bytes": 660
+    },
+    "Hargeisa_Road_Sessions_Day21_OpenStreetMap_v1.png": {
+      "sha256": "f4d7b729a16c8cd2b1132ded485bf87791f0659344b31b84892f2ed7cc46802c",
+      "bytes": 3639840
+    },
+    "Hargeisa_Road_Sessions_Day21_OpenStreetMap_v1_600dpi.png": {
+      "sha256": "eff9467a986bd456e1cb3ddecca15bf3266e108616bc38fc02bb08e8be24a714",
+      "bytes": 8299920
+    },
+    "Hargeisa_Road_Sessions_Day21_OpenStreetMap_v1_facebook.jpg": {
+      "sha256": "c8cb11411b89355cc967a86f77a5a309e837d3cd3d457bc93b4603d33e231a79",
+      "bytes": 912050
+    },
+    "Hargeisa_Road_Sessions_Key_numbers.json": {
+      "sha256": "403358b8d264147cc1a6961c599f4c918b1210ba904529bbc8706900385d8cf9",
+      "bytes": 3196
+    }
+  },
+  "posting_copies": {
+    "hargeisa_road_sessions_linkedin maps/Hargeisa_Road_Sessions_Day21_OpenStreetMap_v1_600dpi.png": {
+      "sha256": "eff9467a986bd456e1cb3ddecca15bf3266e108616bc38fc02bb08e8be24a714",
+      "bytes": 8299920
+    },
+    "hargeisa_road_sessions_linkedin maps/Post_Day21_Roads_LinkedIn.txt": {
+      "sha256": "9c953757ce26107c7f520fea04411e65ee24c8659b0a70404d05084407fef4ce",
+      "bytes": 1362
+    },
+    "hargeisa_road_sessions_facebook maps/Hargeisa_Road_Sessions_Day21_OpenStreetMap_v1_facebook.jpg": {
+      "sha256": "c8cb11411b89355cc967a86f77a5a309e837d3cd3d457bc93b4603d33e231a79",
+      "bytes": 912050
+    }
+  }
+}

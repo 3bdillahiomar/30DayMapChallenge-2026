@@ -1,0 +1,13 @@
+Day 10: Prompting only 💧 | #30DayMapChallenge
+
+Africa, drawn by water.
+
+No coastline, no borders, no land fill: just rivers and lakes. The continent appears anyway. The Congo, Nile, Niger and Zambezi are the bright trunks, thousands of small tributaries fade into threads, and the Sahara goes almost dark.
+
+This map was made by prompting only: one written prompt, and the map was built, checked and fixed from it. No manual drawing.
+
+Two cautions: the river flows are modelled, not measured, and the coast of Libya and Egypt looks empty because the data has almost no streams there. I added the smallest streams in the dry belts so the outline holds.
+
+Data: HydroSHEDS (HydroRIVERS, HydroLAKES).
+
+#30DayMapChallenge #Prompting #Hydrology #Africa #Rivers #DataViz

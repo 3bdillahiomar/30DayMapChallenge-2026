@@ -1,0 +1,483 @@
+{
+  "retrieved_utc": "2026-11-05T10:56:11+00:00",
+  "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "service_copyright_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+  "service_max_image_px": [
+    4096,
+    4096
+  ],
+  "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+  "images": [
+    {
+      "role": "Hargeisa map panel tile, row 0 (top = 0), column 0",
+      "file": "data/esri_world_imagery_hargeisa_r0c0.jpg",
+      "bbox_epsg32638": [
+        379760.0,
+        1059150.0,
+        387880.0,
+        1065950.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=379760.000%2C1059150.000%2C387880.000%2C1065950.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 623701,
+      "sha256": "437ab3ab0406845afdc7b66967ed6b748f8bcfbbfa1d2a2cb3d83000a93257c5"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 0 (top = 0), column 1",
+      "file": "data/esri_world_imagery_hargeisa_r0c1.jpg",
+      "bbox_epsg32638": [
+        387880.0,
+        1059150.0,
+        396000.0,
+        1065950.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=387880.000%2C1059150.000%2C396000.000%2C1065950.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 563100,
+      "sha256": "ae27ed0141f3c962c159ff7dc1134da783ba60cd5291e45d0f89f9c6993ffe92"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 0 (top = 0), column 2",
+      "file": "data/esri_world_imagery_hargeisa_r0c2.jpg",
+      "bbox_epsg32638": [
+        396000.0,
+        1059150.0,
+        404120.0,
+        1065950.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=396000.000%2C1059150.000%2C404120.000%2C1065950.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 564461,
+      "sha256": "3ccb37c36076e5ae143020884c8d91d797bb7f54de6981e8a2474b73acb78c37"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 0 (top = 0), column 3",
+      "file": "data/esri_world_imagery_hargeisa_r0c3.jpg",
+      "bbox_epsg32638": [
+        404120.0,
+        1059150.0,
+        412240.0,
+        1065950.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=404120.000%2C1059150.000%2C412240.000%2C1065950.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 558038,
+      "sha256": "a896272797507a20601a5bf54ceb059d05afb99ddc8aa087033214f931af9b5e"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 1 (top = 0), column 0",
+      "file": "data/esri_world_imagery_hargeisa_r1c0.jpg",
+      "bbox_epsg32638": [
+        379760.0,
+        1052350.0,
+        387880.0,
+        1059150.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=379760.000%2C1052350.000%2C387880.000%2C1059150.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 607197,
+      "sha256": "001ea8d15feb3134888d92c49dbccf2470f9acf74609e53e37dd43c27035792d"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 1 (top = 0), column 1",
+      "file": "data/esri_world_imagery_hargeisa_r1c1.jpg",
+      "bbox_epsg32638": [
+        387880.0,
+        1052350.0,
+        396000.0,
+        1059150.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=387880.000%2C1052350.000%2C396000.000%2C1059150.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 578822,
+      "sha256": "ab8655b08b9d16758fe3e78a0ef079c220e88c1eae52de8801dbbe90ec4c1979"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 1 (top = 0), column 2",
+      "file": "data/esri_world_imagery_hargeisa_r1c2.jpg",
+      "bbox_epsg32638": [
+        396000.0,
+        1052350.0,
+        404120.0,
+        1059150.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=396000.000%2C1052350.000%2C404120.000%2C1059150.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 631250,
+      "sha256": "b2a40e5000ceefc0ad96a077fb1e6810b72618ec3b17379dfbfda47d62b16870"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 1 (top = 0), column 3",
+      "file": "data/esri_world_imagery_hargeisa_r1c3.jpg",
+      "bbox_epsg32638": [
+        404120.0,
+        1052350.0,
+        412240.0,
+        1059150.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=404120.000%2C1052350.000%2C412240.000%2C1059150.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 568440,
+      "sha256": "357afaeaf9e148b876e2330367d79ac996d0bb4ff961b222eaabc533e575cfaa"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 2 (top = 0), column 0",
+      "file": "data/esri_world_imagery_hargeisa_r2c0.jpg",
+      "bbox_epsg32638": [
+        379760.0,
+        1045550.0,
+        387880.0,
+        1052350.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=379760.000%2C1045550.000%2C387880.000%2C1052350.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 551694,
+      "sha256": "2a9f055d015f3b53186e413e44beae2d188b8564bca22477e4dc7017e47950ac"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 2 (top = 0), column 1",
+      "file": "data/esri_world_imagery_hargeisa_r2c1.jpg",
+      "bbox_epsg32638": [
+        387880.0,
+        1045550.0,
+        396000.0,
+        1052350.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=387880.000%2C1045550.000%2C396000.000%2C1052350.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 478367,
+      "sha256": "3b67954d54fef30983626229030bc8a4f3faacf2798bedf3756615464a46992d"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 2 (top = 0), column 2",
+      "file": "data/esri_world_imagery_hargeisa_r2c2.jpg",
+      "bbox_epsg32638": [
+        396000.0,
+        1045550.0,
+        404120.0,
+        1052350.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=396000.000%2C1045550.000%2C404120.000%2C1052350.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 451498,
+      "sha256": "a6e452bc59fef08545eb8a96ccd3a40f9e1ea456db0ce180ac4f0ddd9cf7fff7"
+    },
+    {
+      "role": "Hargeisa map panel tile, row 2 (top = 0), column 3",
+      "file": "data/esri_world_imagery_hargeisa_r2c3.jpg",
+      "bbox_epsg32638": [
+        404120.0,
+        1045550.0,
+        412240.0,
+        1052350.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=404120.000%2C1045550.000%2C412240.000%2C1052350.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 387417,
+      "sha256": "1a4c41dfd9ba6759e1aa1a379338b582dc0319aca304be5d29022664f7732142"
+    },
+    {
+      "role": "Hargeisa densest square inset (1 km square)",
+      "file": "data/esri_world_imagery_inset_hargeisa.jpg",
+      "bbox_epsg32638": [
+        397250.0,
+        1057500.0,
+        398250.0,
+        1058500.0
+      ],
+      "size_px": [
+        1600,
+        1600
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=397250.000%2C1057500.000%2C398250.000%2C1058500.000&bboxSR=32638&imageSR=32638&size=1600%2C1600&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 927051,
+      "sha256": "126ae5612455ea56b9519b7099014dca6c5ab6c6122c99f6262f9c1614fc08ab",
+      "copied_from": "../Hargeisa_Buildings_Package/data/esri_world_imagery_inset_centre.jpg",
+      "retrieved_utc_in_source_log": "2026-11-03T16:28:44+00:00",
+      "imagery_under_square_in_source_log": [
+        {
+          "name": "Vivid",
+          "provider": "Vantor",
+          "source_date": 20230901,
+          "source_res_m": 0.31,
+          "features": 1
+        }
+      ]
+    },
+    {
+      "role": "Mogadishu map panel tile, row 0 (top = 0), column 0",
+      "file": "data/esri_world_imagery_mogadishu_r0c0.jpg",
+      "bbox_epsg32638": [
+        522960.0,
+        231250.0,
+        531080.0,
+        238050.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=522960.000%2C231250.000%2C531080.000%2C238050.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 673994,
+      "sha256": "cde0d30258db716587aba809a40873fa5707051cc158954f95dc6517208014dd"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 0 (top = 0), column 1",
+      "file": "data/esri_world_imagery_mogadishu_r0c1.jpg",
+      "bbox_epsg32638": [
+        531080.0,
+        231250.0,
+        539200.0,
+        238050.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=531080.000%2C231250.000%2C539200.000%2C238050.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 729819,
+      "sha256": "fb776c9e13cd1e8a6e53a9ad4002bdfb371ef40bfa520129cfa27955e331136f"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 0 (top = 0), column 2",
+      "file": "data/esri_world_imagery_mogadishu_r0c2.jpg",
+      "bbox_epsg32638": [
+        539200.0,
+        231250.0,
+        547320.0,
+        238050.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=539200.000%2C231250.000%2C547320.000%2C238050.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 712737,
+      "sha256": "e35b9057ecc4e9393065d2a3463ed5633aa629eec1a959e5427143af6e47bf9c"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 0 (top = 0), column 3",
+      "file": "data/esri_world_imagery_mogadishu_r0c3.jpg",
+      "bbox_epsg32638": [
+        547320.0,
+        231250.0,
+        555440.0,
+        238050.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=547320.000%2C231250.000%2C555440.000%2C238050.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 555561,
+      "sha256": "51edd21219bb975b5227cc659075e0051f367d09189ffd6a1c6d81909db4d280"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 1 (top = 0), column 0",
+      "file": "data/esri_world_imagery_mogadishu_r1c0.jpg",
+      "bbox_epsg32638": [
+        522960.0,
+        224450.0,
+        531080.0,
+        231250.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=522960.000%2C224450.000%2C531080.000%2C231250.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 744527,
+      "sha256": "5ac6902db14d7c75c3aaa2f6ed6dcdd7f9239ebc68b913a1479254e94e630861"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 1 (top = 0), column 1",
+      "file": "data/esri_world_imagery_mogadishu_r1c1.jpg",
+      "bbox_epsg32638": [
+        531080.0,
+        224450.0,
+        539200.0,
+        231250.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=531080.000%2C224450.000%2C539200.000%2C231250.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 790989,
+      "sha256": "0981396800288adf6bd9673b36085cbb6db31991272d02ab4562b003ad48c3ec"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 1 (top = 0), column 2",
+      "file": "data/esri_world_imagery_mogadishu_r1c2.jpg",
+      "bbox_epsg32638": [
+        539200.0,
+        224450.0,
+        547320.0,
+        231250.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=539200.000%2C224450.000%2C547320.000%2C231250.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 522665,
+      "sha256": "1da52534fa35dff57e072cd0b4ba5f1a5611ddb70fc03ea4dd32df0dbd04282f"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 1 (top = 0), column 3",
+      "file": "data/esri_world_imagery_mogadishu_r1c3.jpg",
+      "bbox_epsg32638": [
+        547320.0,
+        224450.0,
+        555440.0,
+        231250.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=547320.000%2C224450.000%2C555440.000%2C231250.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 81840,
+      "sha256": "4609e5e645b63299f3bc6d549131a1cf86de85136c30b4d89e98dc0a08e3669a"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 2 (top = 0), column 0",
+      "file": "data/esri_world_imagery_mogadishu_r2c0.jpg",
+      "bbox_epsg32638": [
+        522960.0,
+        217650.0,
+        531080.0,
+        224450.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=522960.000%2C217650.000%2C531080.000%2C224450.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 593528,
+      "sha256": "d26d81c78fe345c6d615edc4a7a2d995af70cefe71ec2c1747f26da77b20c10f"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 2 (top = 0), column 1",
+      "file": "data/esri_world_imagery_mogadishu_r2c1.jpg",
+      "bbox_epsg32638": [
+        531080.0,
+        217650.0,
+        539200.0,
+        224450.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=531080.000%2C217650.000%2C539200.000%2C224450.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 270621,
+      "sha256": "be8426938e9708ff1d6e20571e08745b47d4eaef6c7eeb24047ef6c3eb605f52"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 2 (top = 0), column 2",
+      "file": "data/esri_world_imagery_mogadishu_r2c2.jpg",
+      "bbox_epsg32638": [
+        539200.0,
+        217650.0,
+        547320.0,
+        224450.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=539200.000%2C217650.000%2C547320.000%2C224450.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 44477,
+      "sha256": "737b421910a85bc23b90042dab9dc6dde33c890d9c313a45d4a54837e0bbb8cd"
+    },
+    {
+      "role": "Mogadishu map panel tile, row 2 (top = 0), column 3",
+      "file": "data/esri_world_imagery_mogadishu_r2c3.jpg",
+      "bbox_epsg32638": [
+        547320.0,
+        217650.0,
+        555440.0,
+        224450.0
+      ],
+      "size_px": [
+        1200,
+        1005
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=547320.000%2C217650.000%2C555440.000%2C224450.000&bboxSR=32638&imageSR=32638&size=1200%2C1005&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 36546,
+      "sha256": "a8ece0113afa9a69861d71344bcaf162e6254245b67a96bc2984cda277574a95"
+    },
+    {
+      "role": "Mogadishu densest square inset (1 km square)",
+      "file": "data/esri_world_imagery_inset_mogadishu.jpg",
+      "bbox_epsg32638": [
+        531500.0,
+        225750.0,
+        532500.0,
+        226750.0
+      ],
+      "size_px": [
+        1600,
+        1600
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=531500.000%2C225750.000%2C532500.000%2C226750.000&bboxSR=32638&imageSR=32638&size=1600%2C1600&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 1285320,
+      "sha256": "1182a1dabd62cade6111ef8bae331be0845ecd1c05eb2e152118d88ce0f3fc82",
+      "copied_from": "../Mogadishu_Buildings_Package/data/esri_world_imagery_inset_densest.jpg",
+      "retrieved_utc_in_source_log": "2026-11-05T10:29:09+00:00",
+      "imagery_under_square_in_source_log": [
+        {
+          "name": "Vivid Advanced",
+          "provider": "Vantor",
+          "source_date": 20240115,
+          "source_res_m": 0.5,
+          "features": 1
+        },
+        {
+          "name": "Vivid Advanced",
+          "provider": "Vantor",
+          "source_date": 20240206,
+          "source_res_m": 0.5,
+          "features": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "sample": 5000,
+ "bands_agree": 4902,
+ "bands_differ": 98,
+ "agree_pct": 98.04,
+ "max_distance_to_nearest_limit_m_of_those_that_differ": 4.78,
+ "exact_within_m_pct": {
+  "25": 5.72,
+  "50": 12.96,
+  "100": 24.56,
+  "200": 45.5
+ }
+}

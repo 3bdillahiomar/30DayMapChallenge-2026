@@ -1,0 +1,11 @@
+Day 12: Power ⚡ | #30DayMapChallenge
+
+Wind along Somaliland's coast.
+
+The colours show how strong the wind is on average, about 100 m up, around the height of a wind turbine. Berbera and Bulhar are in the windiest parts of the map. Zeila and Lughaya, further west along the same coast, are much calmer.
+
+Cautions: this is a computer model of the average wind, not measurements on the ground, and strong wind alone does not mean a wind farm would work there. It ignores the power grid, roads, cost and security.
+
+Data: Global Wind Atlas 4.0 (DTU Wind and Energy Systems); GHS-BUILT-S (JRC) as the land mask.
+
+#30DayMapChallenge #Power #WindEnergy #Somaliland #DataViz

@@ -1,0 +1,387 @@
+{
+  "built_on": "2026-11-05",
+  "challenge": "#30DayMapChallenge 2026, Day 5: Sight",
+  "title": "Ceerigaabo: what can you see from Shimbiris?",
+  "question": "Which land, and which of the town's buildings, can be seen from the Shimbiris summit, for an observer standing 2 m, 20 m and 100 m above the ground there?",
+  "design": {
+    "vantage": "the OpenStreetMap node 1401897950 (Shimbiris, tagged 2460 m), E 745703.7 N 1187543.1 (UTM 38N), 18.6 km north-west of the town centre; the DEM reads 2437.2 m at that point and 2445.4 m at its highest cell within 500 m (324 m away)",
+    "observer_heights_m": [
+      2,
+      20,
+      100
+    ],
+    "target_height_m": 3.0,
+    "max_distance_m": 60000,
+    "curvature_refraction_coefficient": 0.85714,
+    "viewshed_tool": "gdal_viewshed (GDAL 3.13.1) on the 30 m UTM 38N DEM, -vv 255 -iv 0 -ov 2 -cc 0.85714 -md 60000, observer at the OSM point; the viewsheds are nested (asserted)",
+    "classes": "each footprint is classed by the lowest observer height at which its bounding-box centre cell is in sight: 2 m, 20 m, 100 m, or never",
+    "town": "the largest cluster of footprint centres linked within 150 m: 9003 footprints (the next largest has 325); 3443 other footprints in the frame are drawn but not counted",
+    "frame": "E 734400.0 to 774400.0, N 1164216.7 to 1197583.3 (UTM 38N), 40 x 33.3 km, 1 inch = 3,333 m; page 12 x 14 in, 3600 x 4200 px at 300 dpi",
+    "basemap": "hillshade of the Copernicus DEM (Horn, sun from the north-west at 40 degrees, vertical exaggeration 1.5) with 100 m contours; no satellite imagery is used",
+    "palette": "Day 3 v4 neutral charcoal template",
+    "no_country_name": "no country name appears in any drawn text"
+  },
+  "sources": {
+    "buildings": {
+      "publisher": "Google Research, Open Buildings v3",
+      "file": "downloads/google_open_buildings/3d9_buildings.csv.gz (S2 level-4 tile 3d9)",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/3d9_buildings.csv.gz",
+      "tile_found_with": "https://openbuildings-public-dot-gweb-research.uw.r.appspot.com/public/tiles.geojson (tile 3d9 contains 47.367 E, 10.617 N; listed size 47.7 MB)",
+      "retrieved": "2026-11-05",
+      "sha256": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4",
+      "bytes": 47728534,
+      "derived_file": "data/ceerigaabo_area_buildings.geojson.gz",
+      "command": "ogr2ogr -f GeoJSON area.geojson /vsigzip/3d9_buildings.csv.gz -oo GEOM_POSSIBLE_NAMES=geometry -oo KEEP_GEOM_COLUMNS=NO -s_srs EPSG:4326 -t_srs EPSG:32638 -spat 47.00 10.35 47.75 11.00 -select area_in_meters,confidence,full_plus_code -lco COORDINATE_PRECISION=1 -lco WRITE_BBOX=NO; then gzip (mtime 0)",
+      "changes_from_source": "cut to a 75 x 65 km box, reprojected to EPSG:32638, coordinates rounded to 0.1 m; no footprint added, removed or edited; fields are text in the GeoJSON and converted by the scripts",
+      "footprints_in_cutout": 17087,
+      "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing",
+      "note": "a different download from the shapefiles used for Days 3 and 4 (those were supplied locally, version not recorded); the imagery date of the footprints is not in the file"
+    },
+    "elevation": {
+      "publisher": "Copernicus DEM GLO-30 (a digital SURFACE model: it includes buildings and tree canopy, at 1 arc-second)",
+      "file": "downloads/copernicus_dem/Copernicus_DSM_COG_10_N10_00_E047_00_DEM.tif",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N10_00_E047_00_DEM/Copernicus_DSM_COG_10_N10_00_E047_00_DEM.tif",
+      "retrieved": "2026-11-05",
+      "sha256": "2bb34f777ce9e98869e769a718e43f3072717aeff752f209def368bba700755c",
+      "bytes": 38567580,
+      "derived_files": "data/dem_utm38n_30m.tif and .npz: gdalwarp -t_srs EPSG:32638 -tr 30 30 -r bilinear -te 727000 1158000 778000 1204000 (a 51 x 46 km window), then the viewsheds",
+      "attribution_printed_on_the_map": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "attribution_basis": "the wording the Copernicus licence gives for adapted or modified data, as reported by several secondary sources; the full licence PDF was not opened, so check it before publishing: https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf"
+    },
+    "peaks": {
+      "publisher": "OpenStreetMap contributors (ODbL), via the Overpass API (overpass-api.de)",
+      "file": "downloads/osm_overpass/peaks_within_45km.json",
+      "query": "[out:json][timeout:60];node(around:45000,10.617,47.367)[\"natural\"=\"peak\"];out body;",
+      "osm_base_timestamp": "2026-11-05T11:17:46Z",
+      "retrieved": "2026-11-05",
+      "sha256": "b611efa8cdef250c01483cb12f25641896493e1ead1dfb3fcde99835667d3bdf",
+      "result": "28 peaks; Shimbiris (2,460 m) is the highest tagged, then Surud Cad (2,370 m); data/osm_peaks.csv lists them with UTM coordinates",
+      "note": "the query centre (47.367 E, 10.617 N) is an approximate town centre from general knowledge; the map uses the centre of the footprints instead (E 758919, N 1174470)"
+    }
+  },
+  "key_numbers": {
+    "dpi": 300,
+    "png": "Ceerigaabo_Viewshed_Day05_Sight_v1.png",
+    "scale_m_per_inch": 3333.3333333333335,
+    "frame_e_m": [
+      734400.0,
+      774400.0
+    ],
+    "frame_n_m": [
+      1164216.7,
+      1197583.3
+    ],
+    "observer_e_n_m": [
+      745703.7,
+      1187543.1
+    ],
+    "observer_osm_node": 1401897950,
+    "observer_osm_ele_m": 2460.0,
+    "observer_dem_ground_m": 2437.2,
+    "target_height_m": 3.0,
+    "town_footprints": 9003,
+    "other_footprints_in_frame": 3443,
+    "footprints_in_frame": 12446,
+    "footprints_in_cutout": 17087,
+    "town_class_counts": [
+      1707,
+      1298,
+      4880,
+      1118
+    ],
+    "town_class_share_pct": [
+      19.0,
+      14.4,
+      54.2,
+      12.4
+    ],
+    "town_cumulative_in_sight_pct": {
+      "2": 19.0,
+      "20": 33.4,
+      "100": 87.6
+    },
+    "sensitivity_range_pct": {
+      "2": [
+        0.0,
+        19.0
+      ],
+      "20": [
+        28.7,
+        33.4
+      ],
+      "100": [
+        86.0,
+        87.6
+      ]
+    },
+    "land_in_sight_km2_in_frame": {
+      "2": 173.8,
+      "20": 313.4,
+      "100": 706.3
+    },
+    "frame_km2": 1336.3,
+    "line_of_sight_km": 18.59,
+    "town_centre_dem_m": 1785.3,
+    "profile": {
+      "2": {
+        "blocked": true,
+        "first_block_km": 2.77,
+        "viewshed_at_town_centre_cell": false,
+        "viewshed_any_neighbouring_cell": false
+      },
+      "20": {
+        "blocked": true,
+        "first_block_km": 12.75,
+        "viewshed_at_town_centre_cell": false,
+        "viewshed_any_neighbouring_cell": false
+      },
+      "100": {
+        "blocked": false,
+        "first_block_km": null,
+        "viewshed_at_town_centre_cell": true,
+        "viewshed_any_neighbouring_cell": true
+      }
+    }
+  },
+  "sensitivity": {
+    "table": "data/viewshed_sensitivity.csv",
+    "rows": [
+      {
+        "variant": "main run",
+        "observer_e_m": "745703.7",
+        "observer_n_m": "1187543.1",
+        "target_height_m": "3.0",
+        "town_buildings_visible_pct_observer_2m": "19.0",
+        "town_buildings_visible_pct_observer_20m": "33.4",
+        "town_buildings_visible_pct_observer_100m": "87.6"
+      },
+      {
+        "variant": "target height 0 m",
+        "observer_e_m": "745703.7",
+        "observer_n_m": "1187543.1",
+        "target_height_m": "0.0",
+        "town_buildings_visible_pct_observer_2m": "13.7",
+        "town_buildings_visible_pct_observer_20m": "29.2",
+        "town_buildings_visible_pct_observer_100m": "84.3"
+      },
+      {
+        "variant": "target height 6 m",
+        "observer_e_m": "745703.7",
+        "observer_n_m": "1187543.1",
+        "target_height_m": "6.0",
+        "town_buildings_visible_pct_observer_2m": "22.7",
+        "town_buildings_visible_pct_observer_20m": "37.6",
+        "town_buildings_visible_pct_observer_100m": "89.6"
+      },
+      {
+        "variant": "observer at the highest DEM cell within 500 m",
+        "observer_e_m": "745435.0",
+        "observer_n_m": "1187725.0",
+        "target_height_m": "3.0",
+        "town_buildings_visible_pct_observer_2m": "0.0",
+        "town_buildings_visible_pct_observer_20m": "29.9",
+        "town_buildings_visible_pct_observer_100m": "86.1"
+      },
+      {
+        "variant": "observer -100 m east",
+        "observer_e_m": "745603.7",
+        "observer_n_m": "1187543.1",
+        "target_height_m": "3.0",
+        "town_buildings_visible_pct_observer_2m": "0.9",
+        "town_buildings_visible_pct_observer_20m": "32.8",
+        "town_buildings_visible_pct_observer_100m": "86.8"
+      },
+      {
+        "variant": "observer 100 m east",
+        "observer_e_m": "745803.7",
+        "observer_n_m": "1187543.1",
+        "target_height_m": "3.0",
+        "town_buildings_visible_pct_observer_2m": "12.4",
+        "town_buildings_visible_pct_observer_20m": "28.7",
+        "town_buildings_visible_pct_observer_100m": "86.0"
+      },
+      {
+        "variant": "observer -100 m north",
+        "observer_e_m": "745703.7",
+        "observer_n_m": "1187443.1",
+        "target_height_m": "3.0",
+        "town_buildings_visible_pct_observer_2m": "5.0",
+        "town_buildings_visible_pct_observer_20m": "33.4",
+        "town_buildings_visible_pct_observer_100m": "87.2"
+      },
+      {
+        "variant": "observer 100 m north",
+        "observer_e_m": "745703.7",
+        "observer_n_m": "1187643.1",
+        "target_height_m": "3.0",
+        "town_buildings_visible_pct_observer_2m": "16.3",
+        "town_buildings_visible_pct_observer_20m": "31.6",
+        "town_buildings_visible_pct_observer_100m": "86.8"
+      }
+    ],
+    "reading": "at 2 m the share of the town in sight is unstable (0 to 19% across observer positions within 324 m); at 20 m 29 to 33%; at 100 m 86 to 88%; a lower roof (0 m) or higher roof (6 m) shifts each figure by a few points but not the ranking"
+  },
+  "validation": {
+    "file": "outputs/Ceerigaabo_Viewshed_Validation.json",
+    "script": "validate_viewshed.py",
+    "result": {
+      "random_cells": {
+        "2": {
+          "cells": 600,
+          "agreement": 0.99,
+          "gdal_visible_share": 0.233,
+          "own_visible_share": 0.227,
+          "disagreements": 6,
+          "own_visible_gdal_hidden": 1,
+          "own_hidden_gdal_visible": 5
+        },
+        "20": {
+          "cells": 600,
+          "agreement": 0.99,
+          "gdal_visible_share": 0.26,
+          "own_visible_share": 0.253,
+          "disagreements": 6,
+          "own_visible_gdal_hidden": 1,
+          "own_hidden_gdal_visible": 5
+        },
+        "100": {
+          "cells": 600,
+          "agreement": 0.995,
+          "gdal_visible_share": 0.503,
+          "own_visible_share": 0.502,
+          "disagreements": 3,
+          "own_visible_gdal_hidden": 1,
+          "own_hidden_gdal_visible": 2
+        }
+      },
+      "seed": 20261105,
+      "checks": {
+        "observer_cell_visible": {
+          "2": true,
+          "20": true,
+          "100": true
+        },
+        "nested": true,
+        "dem_window_highest_m": 2445.4,
+        "dem_window_highest_km_from_osm_summit": 0.32,
+        "highest_osm_tagged_peak_within_45_km": [
+          2460.0,
+          "Shimbiris"
+        ],
+        "dem_window_km": [
+          51,
+          46
+        ]
+      }
+    },
+    "summary": "600 random cells per height: this independent line-of-sight test agrees with gdal_viewshed on 99.0%, 99.0% and 99.5% of them (2, 20, 100 m); the disagreements are boundary cells; the profile on the map reproduces the viewshed at the town centre for all three heights"
+  },
+  "data_checks": {
+    "run_by_script": [
+      "footprint cut-out is non-empty and in EPSG:32638",
+      "no DEM no-data cells",
+      "GeoTIFF and ENVI viewsheds are identical",
+      "viewsheds are nested",
+      "no cell is beyond the maximum distance",
+      "the map frame lies inside the DEM window",
+      "all town footprints lie inside the frame and the DEM",
+      "the class shares equal the main row of the sensitivity table",
+      "the observer point is the OSM Shimbiris node"
+    ],
+    "checked_independently": [
+      "line-of-sight test on random cells (see validation)",
+      "the highest DEM cell in the 51 x 46 km window is 0.32 km from the OSM summit and Shimbiris is the highest-tagged OSM peak within 45 km"
+    ],
+    "not_checked": [
+      "building heights (none are in the data; every footprint is treated as a 3 m target)",
+      "how well the 30 m surface model represents ridges, trees and buildings",
+      "the date of the footprints, and whether the detection is complete",
+      "the Open Buildings licence for this download",
+      "the exact Copernicus licence wording",
+      "whether the OSM point is the true summit (the DEM puts the highest cell 324 m away)"
+    ]
+  },
+  "environment": {
+    "python": "3.14.6",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "gdal": "GDAL 3.13.1 (ogr2ogr, gdalwarp, gdal_translate, gdaltransform, gdal_viewshed; used by prepare_data.py only)",
+    "font": "DejaVu Sans",
+    "machine": "macOS (Darwin 25.5.0)"
+  },
+  "reproducibility": "make_map.py run twice in a row gave a byte-identical 300 dpi PNG (same sha256 both times); prepare_data.py reproduced the same data files when run twice",
+  "scripts": {
+    "make_map.py": "8c9f0dc35762f88fd5c49e5fda267b380163b97bb7e999d1fad12ef9f382a6ef",
+    "package_outputs.py": "527772a4fdd6e0899bf6d963633cb85387dcfae7c41bb533db6d6bbcdbde86d9",
+    "prepare_data.py": "538cb286570d50a000ccf0b34f34479f21f59921f2b004ee83307ee1a34375d4",
+    "validate_viewshed.py": "ce55a8234a20151d355c6234d5722d934ddc11c53acb62775bab15901afe78fd",
+    "write_metadata.py": "bbc087d40dd7702fb1ef6d2be5276221fae2bd127b62392cf7f9fca522f5f87b"
+  },
+  "downloads": {
+    "downloads/copernicus_dem/Copernicus_DSM_COG_10_N10_00_E047_00_DEM.tif": {
+      "sha256": "2bb34f777ce9e98869e769a718e43f3072717aeff752f209def368bba700755c",
+      "bytes": 38567580
+    },
+    "downloads/google_open_buildings/3d9_buildings.csv.gz": {
+      "sha256": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4",
+      "bytes": 47728534
+    },
+    "downloads/osm_overpass/peaks_within_45km.json": {
+      "sha256": "b611efa8cdef250c01483cb12f25641896493e1ead1dfb3fcde99835667d3bdf",
+      "bytes": 7912
+    }
+  },
+  "data_files": {
+    "ceerigaabo_area_buildings.geojson.gz": "d4ae7473f6bf9e18327a7289690d7d3a8656aaecb5d1e0b44f1968966f11818b",
+    "dem_utm38n_30m.npz": "d7d0d0544c69eff90f1a7c70ea36c3435f1ebeee302f211977508c15a4b42775",
+    "dem_utm38n_30m.tif": "d5e9b5b911cbe23ec1ef46324cca989ce070a72cc8a42a489d3adcfb2af201fa",
+    "osm_peaks.csv": "0d408d24834589165252277c732f0ce037c9385aa969fa8af2f93a404eda12bf",
+    "town.npz": "48d10ec28a90eaf40b2d3e2cf11af7bb445a05fb28030697345527689b1b1e0d",
+    "viewshed.npz": "2044c5b93fbd1b4b5f4a763ae28d36e75c722389d58189627e0613455a3a9993",
+    "viewshed_sensitivity.csv": "137f220f9478944a3de1b5ac95135503bea1e51258be906b1a72500f6da9cefa",
+    "viewshed_shimbiris_100m.tif": "6bafb2496d8b171f71a79f833bee1a52c73bf12d243b97803ed18b6aee4d84f0",
+    "viewshed_shimbiris_20m.tif": "275750a8d69662dd3949dd3d7d20f7392d0e06bd7f1e6b05f0a53b55a10987a0",
+    "viewshed_shimbiris_2m.tif": "5cc2069fd8beced6f13521bd847e3037deef86c34c2849b7471aa56811278018"
+  },
+  "outputs": {
+    "Ceerigaabo_Viewshed_Day05_Sight_v1.png": {
+      "sha256": "7cee06f787d7599ebdf036c94d5b954329eb067b709bbaa942d8afc3bf7a6630",
+      "bytes": 6358974
+    },
+    "Ceerigaabo_Viewshed_Day05_Sight_v1_600dpi.png": {
+      "sha256": "8e057979cd315c8b357c58e1cff0eaf0af249892145f93c4f2ac02fb47cede24",
+      "bytes": 16893472
+    },
+    "Ceerigaabo_Viewshed_Day05_Sight_v1_facebook.jpg": {
+      "sha256": "2dac27f3f3aaeaf12fff190253176888df061a9bcd44f6a471eabb43e1052586",
+      "bytes": 774470
+    },
+    "Ceerigaabo_Viewshed_Key_numbers.json": {
+      "sha256": "429c89d6f89ee082b277e8225a5ee1e94fbe44f096ce08dda299464df2738e86",
+      "bytes": 1588
+    },
+    "Ceerigaabo_Viewshed_Stats.csv": {
+      "sha256": "8d1c05e34dd94fadf8d3b4d0c45e7851f45acfac856e2c9c4b255a77d9b0522a",
+      "bytes": 289
+    },
+    "Ceerigaabo_Viewshed_Validation.json": {
+      "sha256": "8f60e1a7c162f176c1bbeecd51964c0d40ab2d02f2ce0042726e903eca26903a",
+      "bytes": 1086
+    }
+  },
+  "posting_copies": {
+    "day5_facebook maps/Ceerigaabo_Viewshed_Day05_Sight_v1_facebook.jpg": {
+      "sha256": "2dac27f3f3aaeaf12fff190253176888df061a9bcd44f6a471eabb43e1052586",
+      "bytes": 774470
+    },
+    "day5_linkedin maps/Ceerigaabo_Viewshed_Day05_Sight_v1.png": {
+      "sha256": "7cee06f787d7599ebdf036c94d5b954329eb067b709bbaa942d8afc3bf7a6630",
+      "bytes": 6358974
+    },
+    "day5_linkedin maps/Ceerigaabo_Viewshed_Day05_Sight_v1_600dpi.png": {
+      "sha256": "8e057979cd315c8b357c58e1cff0eaf0af249892145f93c4f2ac02fb47cede24",
+      "bytes": 16893472
+    }
+  }
+}

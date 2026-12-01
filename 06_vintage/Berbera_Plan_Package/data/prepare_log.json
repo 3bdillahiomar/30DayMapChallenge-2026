@@ -1,0 +1,45 @@
+{
+  "footprints_from_tile_3d9": 16185,
+  "footprints_from_tile_163": 1821,
+  "footprints": 18006,
+  "repeated_plus_codes": 0,
+  "footprint_extent_e_m": [
+    489131,
+    510717
+  ],
+  "footprint_extent_n_m": [
+    1146344,
+    1161088
+  ],
+  "town_footprints": 15185,
+  "next_largest_cluster": 946,
+  "town_centre_e_n_m": [
+    501440,
+    1153760
+  ],
+  "town_extent_e_m": [
+    497960,
+    503847
+  ],
+  "town_extent_n_m": [
+    1150644,
+    1155384
+  ],
+  "osm_timestamp": "2026-11-06T22:41:38Z",
+  "osm_ways": {
+    "coastline": 9,
+    "pier": 6,
+    "breakwater": 1,
+    "harbour": 0,
+    "roads": {
+      "path": 2,
+      "residential": 743,
+      "service": 107,
+      "tertiary": 71,
+      "tertiary_link": 1,
+      "track": 79,
+      "trunk": 10,
+      "unclassified": 115
+    }
+  }
+}

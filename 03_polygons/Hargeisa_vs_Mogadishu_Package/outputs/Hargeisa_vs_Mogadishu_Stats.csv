@@ -1,0 +1,15 @@
+city,size_class,lower_m2_inclusive,buildings,share_of_city_pct,footprint_km2,share_of_footprint_area_pct
+Hargeisa,Under 25 m²,0,57329,30.2,0.869,5.4
+Hargeisa,25–50 m²,25,38007,20.0,1.354,8.3
+Hargeisa,50–100 m²,50,38267,20.1,2.623,16.2
+Hargeisa,100–200 m²,100,36962,19.5,5.332,32.9
+Hargeisa,200–500 m²,200,18152,9.6,4.975,30.7
+Hargeisa,500 m² and over,500,1318,0.7,1.064,6.6
+Hargeisa,All footprints supplied,0,190035,100.0,16.217,100.0
+Mogadishu,Under 25 m²,0,204712,38.1,2.820,7.1
+Mogadishu,25–50 m²,25,85010,15.8,3.000,7.6
+Mogadishu,50–100 m²,50,103226,19.2,7.540,19.1
+Mogadishu,100–200 m²,100,108317,20.2,15.735,39.8
+Mogadishu,200–500 m²,200,33600,6.3,8.709,22.0
+Mogadishu,500 m² and over,500,2095,0.4,1.758,4.4
+Mogadishu,All footprints supplied,0,536960,100.0,39.561,100.0

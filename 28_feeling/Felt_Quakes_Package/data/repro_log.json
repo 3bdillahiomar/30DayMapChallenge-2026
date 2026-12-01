@@ -1,0 +1,14 @@
+{
+ "prepare_felt_twice": {
+  "files_compared": 5,
+  "identical": true
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "00e2b84c63256eae87cd6a054df9e5855d29a6cd2fb293c575a0ed7c01fc3d80",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "aacb16adf19c174987db41da3495640de2c1d382859327dd578717c243f0f7bc",
+  "identical": true
+ }
+}

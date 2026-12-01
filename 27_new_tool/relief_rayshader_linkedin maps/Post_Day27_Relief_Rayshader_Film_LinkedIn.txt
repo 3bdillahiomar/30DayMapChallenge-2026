@@ -1,0 +1,13 @@
+Day 27: New tool 🛠️ | #30DayMapChallenge
+
+The climb from the sea to Hargeisa, as a short film. The new tool for this series is R with rayshader.
+
+It starts from straight above, where the land looks like a flat map. Then the camera tilts down and the relief stands up: the coast at Berbera, the mountains, and the plateau where Hargeisa sits about 1,260 m above the sea, 142 km from Berbera in a straight line.
+
+Every frame is the same 3D model with traced light: 451 pictures in all. The labels follow the towns because their places are calculated from the camera.
+
+Caution: heights are drawn 5 times too high, and the light is not the sun at any hour.
+
+Elevation: Copernicus GLO-30 (© DLR e.V., © Airbus; provided under COPERNICUS by the EU and ESA), modified. Places: Natural Earth.
+
+#30DayMapChallenge #rayshader #RStats #Relief

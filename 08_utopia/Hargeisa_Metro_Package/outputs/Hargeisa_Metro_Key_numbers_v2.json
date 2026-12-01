@@ -1,0 +1,69 @@
+{
+  "dpi": 300,
+  "png": "Hargeisa_Metro_Day08_Utopia_v2.png",
+  "stations": 40,
+  "lines": 4,
+  "city_buildings": 177316,
+  "footprints_outside_city": 12719,
+  "seed": 20261107,
+  "mean_walk_m": 530.8,
+  "p90_walk_m": 826.6,
+  "max_walk_m": 2594.4,
+  "share_within_400m_pct": 31.0,
+  "share_within_800m_pct": 88.2,
+  "share_beyond_800m_pct": 11.8,
+  "stations_per_line": [
+    9,
+    11,
+    12,
+    11
+  ],
+  "line_km_straight": [
+    12.53,
+    16.37,
+    19.06,
+    15.0
+  ],
+  "mean_hop_m": 1614.0,
+  "interchange_e_n_m": [
+    397023.2,
+    1057745.5
+  ],
+  "arm_turn_degrees": 5,
+  "min_stations_on_an_arm": 3,
+  "berbera_km": 137.4,
+  "berbera_bearing_deg": 46.3,
+  "frame_e_m": [
+    386701.0,
+    408701.0
+  ],
+  "frame_n_m": [
+    1046993.5,
+    1065088.5
+  ],
+  "city_buildings_under_chart": 0,
+  "city_buildings_under_number_box": 0,
+  "version": 2,
+  "palette": {
+    "bg": "#F0E9DF",
+    "band": "#FBF8F1",
+    "ink": "#182A36",
+    "muted": "#6F6A5B",
+    "teal": "#1E788A",
+    "rule": "#D8CFBC",
+    "amber": "#C68A0C",
+    "amber_text": "#AE7200",
+    "lines": [
+      "#5A3696",
+      "#1E788A",
+      "#C68A0C",
+      "#C05436"
+    ],
+    "buildings": [
+      "#182A36",
+      "#8DB4BD",
+      "#E08C72",
+      "#C6C3B4"
+    ]
+  }
+}

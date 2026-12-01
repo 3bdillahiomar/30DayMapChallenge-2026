@@ -1,0 +1,37 @@
+{
+ "centre": {
+  "name": "Hargeisa",
+  "source": "Natural Earth populated places 5.1.2",
+  "lat": 9.560022,
+  "lon": 44.06531
+ },
+ "sphere_radius_m": 6371007.181,
+ "rim_km": 20015.109,
+ "land_features": 1420,
+ "land_polygons": 1421,
+ "land_rings": 1422,
+ "land_holes": 1,
+ "land_vertices_after_densifying": 70708,
+ "max_edge_deg": 0.25,
+ "farthest_land_vertex_km": 19703.9,
+ "cities": [
+  "Nairobi",
+  "Cairo",
+  "Dubai",
+  "Mumbai",
+  "Johannesburg",
+  "Lagos",
+  "London",
+  "Moscow",
+  "Beijing",
+  "Tokyo",
+  "Sydney",
+  "S\u00e3o Paulo",
+  "Toronto",
+  "Los Angeles"
+ ],
+ "antipode": {
+  "lat": -9.560022,
+  "lon": -135.93469
+ }
+}

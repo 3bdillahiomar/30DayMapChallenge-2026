@@ -1,0 +1,63 @@
+{
+  "dpi": 300,
+  "png": "Road_Villages_Day09_UrbanRural_v2.png",
+  "near_m": 400.0,
+  "corridor_km": [
+    141.8,
+    50.0
+  ],
+  "buildings_outside_cities": 21176,
+  "buildings_in_cities_not_counted": 83976,
+  "land_sample": 600000,
+  "buildings_pct_near_main_road": 37.26,
+  "buildings_pct_near_other_road_only": 46.16,
+  "buildings_pct_far_from_every_road": 16.58,
+  "main_road": {
+    "buildings_pct": 37.26,
+    "land_pct": 5.06,
+    "ratio": 7.36,
+    "land_pct_standard_error": 0.028
+  },
+  "roads_joining_places": {
+    "buildings_pct": 83.42,
+    "land_pct": 29.92,
+    "ratio": 2.79
+  },
+  "with_village_streets": {
+    "buildings_pct": 87.4,
+    "land_pct": 30.28,
+    "ratio": 2.89
+  },
+  "buildings_pct_2km_or_more_from_a_main_road": 27.99,
+  "median_distance_to_main_road_m": {
+    "buildings": 1015,
+    "land": "4000 or more: more than half of the land is at least 4 km from a main road, and distances are capped at 4 km"
+  },
+  "zoom": {
+    "centre_along_across_corridor_m": [
+      55200,
+      -11696
+    ],
+    "width_km": 14.0,
+    "height_km": 3.44,
+    "buildings": 1911,
+    "pct_within_near": 82.4,
+    "rule": "the 14 km window along the main road with the most buildings outside the cities that stand near the main road"
+  },
+  "dots_drawn_strip": {
+    "near_main": 7891,
+    "near_other_road_only": 9774,
+    "far": 3511,
+    "city": 83976
+  },
+  "strip_km_per_inch": 12.96,
+  "corridor_bearing_deg": 47.3,
+  "crs": "EPSG:32638 (drawn turned to the corridor)",
+  "version": 2,
+  "village_label": {
+    "name": "Dacarbudhug",
+    "alternate_names": "Daarbuduq,Dacarbudhug",
+    "geonameid": "62178",
+    "distance_to_cluster_centre_km": 0.48
+  }
+}

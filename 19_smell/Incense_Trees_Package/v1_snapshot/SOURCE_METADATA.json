@@ -1,0 +1,437 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 19: Smell (\"How do you map things which your nose can sense? What does a smelly map look like?\")",
+  "title": "Where frankincense and myrrh trees have been recorded",
+  "version": "v1",
+  "what_it_is": "A dot map of the places where trees of the genus Boswellia (the frankincense trees) and of the genus Commiphora (which includes the myrrh trees; most of its species give no myrrh) were recorded in GBIF, in the box 28 to 62 E, 5 S to 24 N: 4,621 records at 2,643 places. It maps where people recorded these trees, not where they grow; nothing is estimated and no range is drawn.",
+  "sources": {
+    "records": {
+      "service": "GBIF occurrence search, https://api.gbif.org/v1/occurrence/search (open, no login)",
+      "fetched": "2026-11-18T08:31:20Z",
+      "filters": {
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "occurrenceStatus": "PRESENT",
+        "decimalLatitude": "-5,24",
+        "decimalLongitude": "28,62"
+      },
+      "genus_keys": {
+        "Boswellia": 3190439,
+        "Commiphora": 2972896
+      },
+      "count_before_after_paging": {
+        "before": {
+          "Boswellia": 788,
+          "Commiphora": 3833
+        },
+        "after": {
+          "Boswellia": 788,
+          "Commiphora": 3833
+        },
+        "records_fetched": {
+          "Boswellia": 788,
+          "Commiphora": 3833
+        }
+      },
+      "requests": 75,
+      "seconds": 46,
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "raw_files_sha256": {
+        "Boswellia/page_00000.json": "26ccd2e14250aa94b03a9d5fb881a6e3b38b191de3ea54b0faae9da8446010fd",
+        "Boswellia/page_00300.json": "5b1725a70263f5dbcce99582f54ede10f788f1bc5b7c7b142528f484aa6312f7",
+        "Boswellia/page_00600.json": "766422343dc8ada5feea0a5faca311de98866bf2210dcf598fefd4286e6b08e2",
+        "Commiphora/page_00000.json": "95739108b405f71f3bb8d7f7155f4d2d5d46c86f370ef034541e4989b4962e3a",
+        "Commiphora/page_00300.json": "7b221fe5c2775a7137b0ab3359203e96ca850887db5b908c0c2f04cf601baef0",
+        "Commiphora/page_00600.json": "6e3449c80929b9eecea1b48585735aac3af8f5cc31a2d64684ac7a5fa3a804e0",
+        "Commiphora/page_00900.json": "60b2ffc3eb8b941a58bc1d1add378bcc257284f6654d0d0e69ba75622968a9fb",
+        "Commiphora/page_01200.json": "ea37344bc3151fbedd40ec755914bd94dad6e5c1bfca7230c1272f424fe9b66d",
+        "Commiphora/page_01500.json": "f2b82650c01f9072f6e79dd5e0215934ea87e68c5a4ceedfa95cfbec1ad9aeaf",
+        "Commiphora/page_01800.json": "52db932352edeb9dcd4652a10d03e60475b6095ed4526d95016cd7be35944847",
+        "Commiphora/page_02100.json": "d20141f05ab034a4d943acf5e4155d9cc75f4ddd7066f6a7d33670832a3ff8df",
+        "Commiphora/page_02400.json": "7aadeaed8b76178624a02157a76682e4c3d2cb0afcf23e331c9e8fe2356ea539",
+        "Commiphora/page_02700.json": "58151d08a62841290e58db6a8c2b6394e1e31c0e76189feda3864656dd4c1e32",
+        "Commiphora/page_03000.json": "c1ca6225da4101460e74ac10c1c09b87aabd2978efc93e6b09702d177ba31196",
+        "Commiphora/page_03300.json": "96522f559ca8613ced1339afc27a0b4d0d95b487adc68e7934cd1a7e8c3c700d",
+        "Commiphora/page_03600.json": "4eb68042332a2985acec8e42b1eae5679103d0f35e45aa7128254e74150f1921",
+        "datasets/040c5662-da76-4782-a48e-cdea1892d14c.json": "2c05ec3df98b3d4eaceb75ecd828fdc5d190ae389ded61b08786c66f34c540f8",
+        "datasets/064508e2-255e-4d82-9f13-05d73476cc03.json": "0f7fc1335434c0e04be71f100a669d26a5e964d8d5a0f07d3db70d283a68dc95",
+        "datasets/0943f690-fde5-11dd-83f4-b8a03c50a862.json": "74bd31fec964ea8b90158218327de893461a82bb1e2ab2a2dcf5840be14b408e",
+        "datasets/0afba960-be3b-4202-a7de-736ae05aec9e.json": "0519dd2b44203bbf8e470d64701b8f586f232b7fc28396594f0be5cbbd8373a6",
+        "datasets/0d1f9cee-7cb7-4d3a-a8c4-d2ca6edcd23b.json": "a8ad64941c01bcb125a66162c78a9f097fa90111cffbc99e0bf8467b09c706de",
+        "datasets/0e89ef93-34c2-4942-97f6-9d995edb1f8f.json": "8e07c44709dbbf5d929f44ca4821989a0b51abfd370d690503d0a6c7ea86fcbf",
+        "datasets/14d5676a-2c54-4f94-9023-1e8dcd822aa0.json": "9eba2d7f056927b157972e21c2ff8d7ed5f13ef81036a34bc080d754d61297ef",
+        "datasets/15f819bd-6612-4447-854b-14d12ee1022d.json": "3dea0849fc809e2582782474950bb9821a641338e296445128efea0ff2f0bbd3",
+        "datasets/1d31211e-350e-492a-a597-34d24bbc1769.json": "2bf77c3588221d7efd9fd74b3ff2d8bd1fb316985b86df94c6885d329c5db035",
+        "datasets/253fa82c-65ec-4f92-8892-c54b864dfd68.json": "d49307f26bf6be231f6d523f1337373496e59c740bf3f0f30b316ddc64f85fd8",
+        "datasets/27b4ff4b-29c3-4017-9c48-3750861392f7.json": "2bb60e43b56abf4a32dc3684f425e83c7150cc02aaec3d35c151be7638cd0b4b",
+        "datasets/2bab94ec-876d-4137-a324-a54e947ef5ed.json": "b89e953e0317998f984ca895fd4eba1a30b8d487e779a9bd01921dde04fb5dee",
+        "datasets/33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa.json": "58f089494dbc901a886febe1ae3e0e2295aec4bb8eb1df9ec1858bf2edf20a4a",
+        "datasets/50c9509d-22c7-4a22-a47d-8c48425ef4a7.json": "a914ba0eb3ece7cdbd71d37c1e3b0cec914c7bd1d5f3abf5fd772debadfe5138",
+        "datasets/5c9d65fc-dd85-44cd-add1-16590de266cb.json": "5a2aaa375e7f565041ce65a75ecaa6a7578f9e3a7934f8889b2f14f0faef6e56",
+        "datasets/648e3756-5dff-462b-9323-41e3214d9c3c.json": "61bf01d100957ce49914e7dcfd65877b9913ffe26af7c8d84062d8b77e795520",
+        "datasets/6ac3f774-d9fb-4796-b3e9-92bf6c81c084.json": "27ea58ddab7a376c0c083c180fe45015f6537ec92484f958fa44a25826896dc5",
+        "datasets/718d628f-149a-4789-a062-05415f042c40.json": "863cc53ef4ae03336a8981e01ba2fa540c4a4ab1e2692dbaed71cce86d49fdbf",
+        "datasets/7a3679ef-5582-4aaa-81f0-8c2545cafc81.json": "aa6160ea3a97b432e35fc5ed3e5755533014967f7aef21364a90b871b05df145",
+        "datasets/7adf20e0-c955-11de-95c0-b8a03c50a862.json": "58cb41038f5d9176105afc4fc92a7f8a5033248dc6b7fa655b2621c303749e35",
+        "datasets/7bd65a7a-f762-11e1-a439-00145eb45e9a.json": "b1e6aebaad7e41e49684d1f34d9b7579ba2492d4a3cd831ee20f90ba4fde7955",
+        "datasets/7e380070-f762-11e1-a439-00145eb45e9a.json": "3d0b9cdfddf705e8b6179219989066ba2775fc182e87195051ada26e5936a840",
+        "datasets/7f5260c2-f762-11e1-a439-00145eb45e9a.json": "43ca5125e395efbeddb5cb30fd1bd72e1d2f17e16f2e761818b1790487bfb19d",
+        "datasets/821cc27a-e3bb-4bc5-ac34-89ada245069d.json": "5a08ead6269c79ad3f1a3e23c0d377887ac11264c3624950d571162caeb05431",
+        "datasets/833db434-f762-11e1-a439-00145eb45e9a.json": "d10a78d93c3774dab7a9ac63e2e68f3ee42c8249b9b46b9a0076227a6639cdfc",
+        "datasets/834c9918-f762-11e1-a439-00145eb45e9a.json": "befdb6b3c5ce0a4fdb9d290be7c2ec16f06a4019a410b0356365e41322630360",
+        "datasets/838475f4-f762-11e1-a439-00145eb45e9a.json": "afefa94986a4ca8dababfa2040927936229548ccccee19b22f456efef58b0ab9",
+        "datasets/85714c48-f762-11e1-a439-00145eb45e9a.json": "5ec7331ecbcf7bafddf743f654b7171cc7a89e11abbd367702e0b468f1b80741",
+        "datasets/86234e52-45fa-45dc-bc6e-91e5d1bf4143.json": "4a21dbad257dd2b7298ce1bf11b5044069d4f8dbaebe20c65b393afe390df0a7",
+        "datasets/88e15b3d-e8fa-4527-b164-83078901de99.json": "4d4f52269c1a95a6557206bbed023c77637020beb8928cb32c5a51fbd4844bb2",
+        "datasets/8a863029-f435-446a-821e-275f4f641165.json": "716e878e9ecfc0f62a597134057bb76e3b568f2cf8004cba8598757d09c69e2b",
+        "datasets/902c8fe7-8f38-45b0-854e-c324fed36303.json": "669c3b7309ce7b5f6780610539aa55a3aa28615f8802692aeacb5e7c888b3e90",
+        "datasets/966426ce-f762-11e1-a439-00145eb45e9a.json": "958d03b0256d0d221a5b1ef2a0cd88e55f9ba961ba01eea4671298d59a7053b9",
+        "datasets/aab0cf80-0c64-11dd-84d1-b8a03c50a862.json": "ac5be948f000a4720555cab3c3ef3acf05d602ab78d2171901ceb38a0b55ccbb",
+        "datasets/b5cdf794-8fa4-4a85-8b26-755d087bf531.json": "98055560ab96ea1194dbb9a87e54138811ef5e1b3e27642b3cebfd05e53f8b9e",
+        "datasets/b740eaa0-0679-41dc-acb7-990d562dfa37.json": "2fc0979e55053fa21e1945eb344aafea78f4c2ec3dc8ce56b737ce29b08bd5c3",
+        "datasets/b902bb74-8deb-49dc-bf88-a3061f71cb31.json": "b29d883155dfa140c531eee9eb37de80529093a5f981f31cd078d6499bc3f255",
+        "datasets/bcffbc19-b28c-42ae-995a-ff852e158ce5.json": "74aae46c49a279299a3dd3e09746d0958566bc8b7bc9a255d36a48ccf0c11721",
+        "datasets/bf2a4bf0-5f31-11de-b67e-b8a03c50a862.json": "718d3793a29a03e494e2db1f601aadfe38bbdf206181e4922dac03056bb1c68a",
+        "datasets/c1a13bf0-0c71-11dd-84d4-b8a03c50a862.json": "52f867ab69d63a86e84a1d12f2347ad2f2be114ead153be546e804f922d1e494",
+        "datasets/c267909d-184f-4138-9e67-a074d478d52b.json": "070ca7660b3d48cb7b783e3d96762b01c68aae28bfac355755826aff49d5247d",
+        "datasets/c7346e49-7056-4f1e-ac64-bde1286f5cec.json": "604e5d22766caa08feb3d1d218d35459b9441abdf2d0aa2e966c1119ab82e5a4",
+        "datasets/cbc3c3cb-4351-42cd-8209-70c3f12f4dad.json": "1948148462e83ce36746ba1526f670293bdf0c52cbb3cf90e684fae49a1b00e8",
+        "datasets/cd6e21c8-9e8a-493a-8a76-fbf7862069e5.json": "25272980eb2bc0a081da78c77d385175a277606539d83beaa31fa1172ad924b5",
+        "datasets/d0963cee-1a29-47a2-b9bf-fb0e7690077c.json": "d4577a590dd6ed8f9f40b439420b4c0c31fc5e4308299c6d1a6551637b6532eb",
+        "datasets/d415c253-4d61-4459-9d25-4015b9084fb0.json": "5b15543d33b6109df141184643ade0b5bb3e434f84910c9660b209706f6fe1ea",
+        "datasets/d5a8d3f2-9bad-4724-b793-daf78f8bca29.json": "1403d3ae418686348f8c20728e88fddad7636c62aeadb515899706f25c419889",
+        "datasets/d8cd16ba-bb74-4420-821e-083f2bac17c2.json": "29704fbe13a5057f9cf5e4e41c3e5f71c2d1ee0f2ff146e212f7f6a443cbbcd5",
+        "datasets/ddd2906a-5a0e-4df5-8f3b-7b3d651a8c31.json": "751cd33093792f0fbc847abd7cb92a4c175b61e7fed6176ccaebe7e9be9f872b",
+        "datasets/defb9a47-c1a7-4fb2-9a0b-2da7c5260cad.json": "3dd6c2fd7490e1e16b8acf34db5885a625d9a7972136a186249b2f89988f0478",
+        "datasets/e053ff53-c156-4e2e-b9b5-4462e9625424.json": "f389baad303b6e837f5e24d82a117399a1c5cfdcc80ff28ff2329d96c08f7907",
+        "datasets/e1966d34-2144-4a07-a6d4-b246d6f047aa.json": "5c00bead188af6132f87dfe6f6870dfb5067aed58bd03f32bdeec5345df48002",
+        "datasets/e5774d90-9f01-42bb-a747-32331be82b18.json": "9e0d601e914b1e863b8dcf05bf8376e542afd0cf68d2d374c27505164b7e5136",
+        "datasets/e5dfbff2-8ce1-4393-8c51-cc9c678ec8be.json": "ffab319914602a312edfb35466d6e4fee376ee4e902034aa910593cfb3ec0b13",
+        "datasets/e96fe4cb-0770-4514-abc2-f0dde2ed52b4.json": "b4cce7a1490a67d6f9af9b73d74257606795059f6b2d6e87e6cab49f97437998",
+        "datasets/eb605c7a-a91c-4ab8-a588-85d0ccb2be9e.json": "57bf79c73345c95db360f679019ce1e2f08c94d3896c000863b87256fb63fc45",
+        "datasets/f3f03cbf-1a01-4739-ae15-c1355b8c2dbf.json": "16e4c9a12f5f20eebaa02c5272202f5798157512b959c323aca7e4751e3d7064",
+        "datasets/f577c9f3-ae71-4278-b6bf-512ba1dfaa21.json": "b6735f54440abfce7b275d2f503287f3b10cf4d80ba16feb387e368bac510a56",
+        "datasets/f934f8e2-32ca-46a7-b2f8-b032a4740454.json": "5e2eaef74fd99c1ab7093a3318776c88149bc7c8548142ef5a28312f8600b21e"
+      },
+      "fetch_log": {
+        "sha256": "5923b1b64d44b502d34b3c7848509e2c2528ec19b562a6a99d0ba9212152bffe",
+        "bytes": 655
+      },
+      "datasets": {
+        "count": 59,
+        "licences": {
+          "CC BY 4.0": 30,
+          "CC BY-NC 4.0": 13,
+          "CC0 1.0": 16
+        },
+        "all_have_a_doi": true,
+        "table": "data/datasets.csv (title, DOI, licence, records)"
+      },
+      "record_licences": {
+        "CC0 1.0": 1020,
+        "CC BY 4.0": 3278,
+        "CC BY-NC 4.0": 323
+      },
+      "absences_left_out": "the same search without the presence filter finds 341 more Commiphora records, all with status ABSENT (non-detections); Boswellia has none (checked 2026-11-18)",
+      "terms": "NOT READ: gbif.org/terms/data-user and gbif.org/citation-guidelines returned HTTP 403 to the fetch tool on 2026-11-18. What is known is from the records themselves: each record and each dataset carries its licence (CC0 1.0, CC BY 4.0 or CC BY-NC 4.0) and each dataset a DOI. The records come from the occurrence search, not a download with its own DOI, so the citation gives the date of the search."
+    },
+    "natural_earth": {
+      "publisher": "Natural Earth 1:10m countries, land boundary lines, lakes and populated places (files from Day 12) and marine areas (file from Day 15), read by path",
+      "sha256": {
+        "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+        "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+        "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+        "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+      },
+      "licence": "public domain as its terms are generally known; not re-read in this session"
+    }
+  },
+  "results": {
+    "records": 4621,
+    "places": 2643,
+    "datasets": 59,
+    "by_genus": {
+      "Boswellia": {
+        "records": 788,
+        "places": 596,
+        "only_genus_known": 61,
+        "no_year": 30,
+        "year_range": [
+          1837,
+          2026
+        ]
+      },
+      "Commiphora": {
+        "records": 3833,
+        "places": 2047,
+        "only_genus_known": 332,
+        "no_year": 246,
+        "year_range": [
+          1824,
+          2026
+        ]
+      }
+    },
+    "by_country": {
+      "Boswellia": {
+        "YE": 396,
+        "ET": 140,
+        "OM": 111,
+        "SO": 71,
+        "KE": 52,
+        "TZ": 8,
+        "SD": 7,
+        "UG": 3
+      },
+      "Commiphora": {
+        "KE": 1043,
+        "SO": 905,
+        "ET": 695,
+        "TZ": 665,
+        "YE": 287,
+        "OM": 86,
+        "SD": 42,
+        "BI": 29,
+        "DJ": 26,
+        "UG": 24,
+        "SA": 22,
+        "RW": 7,
+        "ER": 1,
+        "CD": 1
+      }
+    },
+    "by_kind_of_record": {
+      "Boswellia": {
+        "HUMAN_OBSERVATION": 328,
+        "PRESERVED_SPECIMEN": 448,
+        "MATERIAL_SAMPLE": 11,
+        "LIVING_SPECIMEN": 1
+      },
+      "Commiphora": {
+        "PRESERVED_SPECIMEN": 3141,
+        "HUMAN_OBSERVATION": 377,
+        "MATERIAL_SAMPLE": 6,
+        "LIVING_SPECIMEN": 309
+      }
+    },
+    "uncertainty": {
+      "stated": 607,
+      "not_stated": 4014,
+      "blurred_25_to_50_km": 360,
+      "blurred_by_dataset": {
+        "iNaturalist Research-grade Observations": 359,
+        "Royal Botanic Gardens, Kew - Herbarium Specimens": 1
+      },
+      "blurred_by_genus": {
+        "Boswellia": 288,
+        "Commiphora": 72
+      },
+      "stated_over_50_km": 2
+    },
+    "places_inside_the_frame": 2642,
+    "places_on_natural_earth_land": 2515,
+    "places_not_on_land": {
+      "Boswellia": 81,
+      "Commiphora": 47,
+      "of_which_with_a_blurred_record": 87
+    },
+    "places_with_a_blurred_record": 360,
+    "most_records_at_one_place": 91,
+    "projection": "+proj=laea +lat_0=9.5 +lon_0=45 +datum=WGS84 +units=m",
+    "frame_km": [
+      3788,
+      3258
+    ],
+    "km_per_inch": 345.0,
+    "names_drawn": [
+      "RED SEA",
+      "GULF OF ADEN",
+      "ARABIAN SEA",
+      "INDIAN OCEAN",
+      "Socotra",
+      "Hargeisa",
+      "Addis Ababa",
+      "Mogadishu",
+      "Nairobi",
+      "Khartoum",
+      "Sanaa",
+      "Salalah"
+    ]
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T08:40:03Z",
+    "fetch_time": "2026-11-18T08:31:20Z",
+    "1_totals_against_gbif_facets": {
+      "Boswellia": {
+        "gbif_count": 788,
+        "records_in_table": 788,
+        "country_equal": true,
+        "basis_equal": true,
+        "year_equal": true,
+        "equal": true
+      },
+      "Commiphora": {
+        "gbif_count": 3833,
+        "records_in_table": 3833,
+        "country_equal": true,
+        "basis_equal": true,
+        "year_equal": true,
+        "equal": true
+      }
+    },
+    "2_datasets": {
+      "datasets": 59,
+      "queries": 90,
+      "mismatches": [],
+      "sum_of_table_counts": 4621,
+      "sum_of_gbif_counts": 4621,
+      "records": 4621,
+      "equal": true
+    },
+    "3_spot_check": {
+      "records_checked": 40,
+      "seed": 19,
+      "differences": [],
+      "equal": true
+    },
+    "4_frame": {
+      "area_of_the_box_on_the_ellipsoid_km2": 11850210,
+      "area_of_the_projected_frame_km2": 11850208,
+      "difference_pct": -0.0,
+      "equal": true,
+      "frame_points": 1260
+    },
+    "5_blurred_25_to_50_km": {
+      "records": 360,
+      "by_reason_in_the_raw_record": {
+        "threatened taxon": 309,
+        "observer request": 50,
+        "no reason given": 1
+      },
+      "datasets": {
+        "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 359,
+        "cd6e21c8-9e8a-493a-8a76-fbf7862069e5": 1
+      },
+      "equal_to_records_log": true
+    },
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_gbif.py, prepare_data.py, prepare_geometry.py and make_map.py",
+  "checks": [
+    "every record is of the genus asked for, has a unique key, coordinates inside the box, a presence status, a basis other than fossil and one of three licences (asserted in prepare_data.py); the counts equal GBIF's own counts before and after the paging (asserted in fetch_gbif.py)",
+    "GBIF's server-side tallies by country, kind of record and year equal the tallies from the downloaded records, for both genera (exactly)",
+    "for every dataset and genus GBIF's count of that dataset's records for the same search equals the table's (90 queries, no mismatch); the counts add up to 4,621",
+    "40 records drawn at random (seed 19) fetched one by one equal the table in genus, position, year, country, dataset and kind",
+    "the projected frame has the area of the box on the WGS84 ellipsoid (11,850,210 km2 against 11,850,208 km2)",
+    "the hand-placed sea names lie inside their Natural Earth areas and Socotra inside the Yemen unit (asserted in prepare_geometry.py)",
+    "make_map.py asserts that the titles fit the page, every name lies inside the frame and no two names overlap",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at, the 600 dpi PNG at full size in three crops (the Arabian coast and Socotra; Hargeisa and northern Somalia; the legend and sources), and the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "a dot shows where someone collected or saw a tree, not where it grows: collectors went where they could go, so roads, towns and survey plots shape the pattern, and a blank is a place nobody recorded (or recorded and did not share)",
+    "4,014 of 4,621 records state no coordinate uncertainty; 360 are blurred by 25 to 50 km on purpose (iNaturalist: 309 to protect a threatened taxon, 50 at the observer's request, plus 1 other); blurred places are not corrected, and 87 of the 128 places that fall off Natural Earth's land have a blurred record",
+    "Commiphora is a large genus; only some of its species give myrrh (general knowledge, not looked up in this session); the map does not separate them",
+    "393 records are identified only to the genus; identifications were not checked",
+    "duplicate herbarium sheets and many trees of one survey plot share a position (the largest place holds 91 records, a plot in northern Tanzania); the map draws places, the legend counts records and places",
+    "310 records have the kind \"living specimen\": 305 are trees of one survey-plot dataset in northern Tanzania, 2 come from a botanic garden's living collection and 3 from a collecting-mission database; they were kept",
+    "276 records have no year; the years run from 1824 to 2026 and are not shown on the map",
+    "GBIF flags COORDINATE_ROUNDED on 490 Boswellia and 2576 Commiphora records: many positions are rounded, and position accuracy varies from record to record",
+    "323 records are under CC BY-NC 4.0 and were kept because this is a personal, non-commercial post; that is a choice made here, and GBIF's terms were not read; the licence of every record is in data/records.csv, and every dataset is credited in data/datasets.csv",
+    "equal-area projection: shapes are bent a little away from the centre; the 500 km scale bar is true at the centre only; one record lies exactly on the southern edge of the frame (latitude -5) and is drawn on the edge"
+  ],
+  "not_checked": [
+    "GBIF terms and citation rules (not read, HTTP 403)",
+    "whether the species names of the records are right (taxonomy and identification were not reviewed)",
+    "a comparison with published range maps or IUCN maps",
+    "the datasets' own metadata beyond title, licence and DOI",
+    "which species give frankincense or myrrh (general knowledge, not looked up in this session)",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_gbif.py": "d090ea3eb8890ed3fcd97a56c06a406f22c681fa8118f6d4c33d691449564e7b",
+    "prepare_data.py": "3d4f46a5feee8fdd429930a0e73b6d053532b2561e4cb92c0c230710c7de2c6d",
+    "prepare_geometry.py": "0757e2f8672d0be15095f77b5cf3f411525c7aa7274b9007bf60d6bd1dd505a9",
+    "validate_records.py": "a27f4fa9585f0aff240562be8be0b5b210a460d1b102451ff4768f3e71066b9e",
+    "make_map.py": "9c0ad68db8a06201395a81cbd810edbb4fec84e7f4726bf21164bddc77bd682a",
+    "package_outputs.py": "dfc17a0b63fe21c9a8fcd9d82f67c759c95db2b359b36a5b1dc76ea890557168",
+    "write_metadata.py": "ff83ff5f1b43416c927512f168a3e2c5df53293c3ad60c448d333bb17797b366"
+  },
+  "data_files": {
+    "base.npz": {
+      "sha256": "dde650f1e2490938805a39d00e4253f95bf81d17b73a4c13449af0f482edfb56",
+      "bytes": 450020
+    },
+    "datasets.csv": {
+      "sha256": "ebc2a5f97038832afe08124486ad64be81ec78d23c4db46bc28b7a1e8029f48c",
+      "bytes": 7730
+    },
+    "geometry_log.json": {
+      "sha256": "b97d8d7d481f44185011600c63318343909b497f83eaa19663013e42543dad6e",
+      "bytes": 2259
+    },
+    "records.csv": {
+      "sha256": "8ff2c99ca9d606d479af79dd0ad8302e2c8109cb1815cdc8a577c1a0445aafd3",
+      "bytes": 678321
+    },
+    "records_log.json": {
+      "sha256": "bab169fda5ef9056a913fa00172ac5b8621442081c737a6754f28a501a737092",
+      "bytes": 2960
+    },
+    "validation_log.json": {
+      "sha256": "1cc6c08a08a5caa453747ad33d645212ad264f7d08141661282543dff2b1db9e",
+      "bytes": 1235
+    }
+  },
+  "post_text": {
+    "Post_Day19_LinkedIn.txt": "77a4dfbc139d2c67f2a6c54fb586e99615c03eff9c6dc9611755f8431815913c"
+  },
+  "outputs": {
+    "Incense_Trees_By_Country.csv": {
+      "sha256": "ffa8569f245371672f5a738f0e80d1862e73469df82178b0eae542e06738d18c",
+      "bytes": 702
+    },
+    "Incense_Trees_Day19_Smell_v1.png": {
+      "sha256": "53e9156d775144901bc2f457b8879f101cdd04078794624d5763b2faee80666d",
+      "bytes": 1268440
+    },
+    "Incense_Trees_Day19_Smell_v1_600dpi.png": {
+      "sha256": "9969c24366eda9e60aff6c0f0b4124a3cc43c81c667e93ca23312fc422a022f9",
+      "bytes": 3165972
+    },
+    "Incense_Trees_Day19_Smell_v1_facebook.jpg": {
+      "sha256": "f2ad509372750adf17fe68d84f17ec6e6f6036b7ce49197106999570e232b279",
+      "bytes": 419666
+    },
+    "Incense_Trees_Key_numbers.json": {
+      "sha256": "56cdfc6769acc62dbba608f7fda143179e2ab3096cf63cb5cd3e633442eee168",
+      "bytes": 844
+    }
+  },
+  "posting_copies": {
+    "incense_trees_linkedin maps/Incense_Trees_Day19_Smell_v1_600dpi.png": {
+      "sha256": "9969c24366eda9e60aff6c0f0b4124a3cc43c81c667e93ca23312fc422a022f9",
+      "bytes": 3165972
+    },
+    "incense_trees_linkedin maps/Post_Day19_LinkedIn.txt": {
+      "sha256": "77a4dfbc139d2c67f2a6c54fb586e99615c03eff9c6dc9611755f8431815913c",
+      "bytes": 1249
+    },
+    "incense_trees_facebook maps/Incense_Trees_Day19_Smell_v1_facebook.jpg": {
+      "sha256": "f2ad509372750adf17fe68d84f17ec6e6f6036b7ce49197106999570e232b279",
+      "bytes": 419666
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "sample": 4000,
+ "native_value_available": 4000,
+ "relative_difference_median": 0.0046,
+ "relative_difference_p90": 0.065,
+ "share_in_same_class_pct": 94.6,
+ "town_medians_within_10_km_w_m2": {
+  "Zeila": {
+   "median_250m_grid": 107.0,
+   "median_national_500m_grid": 107.0
+  },
+  "Lughaya": {
+   "median_250m_grid": 147.0,
+   "median_national_500m_grid": 147.0
+  },
+  "Bulhar": {
+   "median_250m_grid": 691.0,
+   "median_national_500m_grid": 692.0
+  },
+  "Berbera": {
+   "median_250m_grid": 943.0,
+   "median_national_500m_grid": 944.0
+  },
+  "Hargeisa": {
+   "median_250m_grid": 400.0,
+   "median_national_500m_grid": 401.0
+  }
+ }
+}

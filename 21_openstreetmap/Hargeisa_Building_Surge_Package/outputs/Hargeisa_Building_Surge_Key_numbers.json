@@ -1,0 +1,26 @@
+{
+  "earlier_present": 14470,
+  "added": 82734,
+  "added_kept": 36192,
+  "added_deleted": 46542,
+  "deleted_on_9_and_10_june": 46494,
+  "deleted_other_days": 48,
+  "creation_changesets": 16,
+  "first_added_utc": "2026-05-24T07:58:44Z",
+  "last_added_utc": "2026-05-24T20:03:52Z",
+  "first_main_deletion_utc": "2026-06-09T19:22:04Z",
+  "last_main_deletion_utc": "2026-06-10T00:04:02Z",
+  "present_at_the_end": 50619,
+  "not_drawn_outside_the_frame": 146,
+  "km_per_inch": 1.6203703703703702,
+  "frame_local_metres": {
+    "x": [
+      -9500.0,
+      8000.0
+    ],
+    "y": [
+      -5200.0,
+      6000.0
+    ]
+  }
+}

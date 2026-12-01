@@ -1,0 +1,259 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 10: Prompting only",
+  "title": "Nine days, six places",
+  "idea": "a map of the places the series visited (Days 1 to 9) with a thumbnail of each day's map; the user chose 'a map of this series' from a list of Day 10 options. Only the folder name 'Prompting only' was known; the official description of the theme was not read",
+  "version_history": "version 1 (built 2026-11-07) also printed, on each card, the sentence that asked for that day's map; the user said the sentences were not needed, asked for the map to be recreated and the Day 10 maps deleted, and version 1 (its images, posting copies and two tables) was deleted the same day. Version 2 has no sentences",
+  "sources": {
+    "series_csv": {
+      "file": "series.csv",
+      "sha256": "d8fa0a68dc17a28316560e193c205bb7d71f2a3f0ba67be3eeaf55a013dd0510",
+      "what": "one row per day: theme, a short title, the places and the final LinkedIn PNG (edit it to change what the map shows)"
+    },
+    "thumbnails": {
+      "what": "the nine final LinkedIn PNGs (3600 x 4200 px) resized to 1200 x 1400 px with Lanczos",
+      "sources": {
+        "day01.png": {
+          "source": "01_points/day1_linkedin maps/Hargeisa_Schools_Day01_Points_v4.png",
+          "source_sha256": "be53da5db60c3a0a01348baa8744d40160506440b86984593cacba8f740e8b8d"
+        },
+        "day02.png": {
+          "source": "02_lines/day2_linkedin maps/Hargeisa_Roads_Day02_Lines_v1.png",
+          "source_sha256": "de26a788d694cbf8a69c01f017a664ed258eef342d3f799b4d5efbf5e09cad4a"
+        },
+        "day03.png": {
+          "source": "03_polygons/day3_linkedin maps/Hargeisa_Buildings_Day03_Polygons_v4.png",
+          "source_sha256": "15a91ba267a27bfe656585a13247daa74a653889fe45eb2209adee76407de1c0"
+        },
+        "day04.png": {
+          "source": "04_clusters/day4_linkedin maps/Mogadishu_Connect_Day04_Clusters_still.png",
+          "source_sha256": "e9797b5b2e626599a60d72da4c38863428313a357ecbac716a181d7641dc8f01"
+        },
+        "day05.png": {
+          "source": "05_sight/day5_linkedin maps/Ceerigaabo_Viewshed_Day05_Sight_v1.png",
+          "source_sha256": "7cee06f787d7599ebdf036c94d5b954329eb067b709bbaa942d8afc3bf7a6630"
+        },
+        "day06.png": {
+          "source": "06_vintage/day6_linkedin maps/Berbera_Plan_Day06_Vintage_v1.png",
+          "source_sha256": "a1a7468813ccb1e9f479e4c148d81dc64a7a69a7a5490daa15e42165a688cb63"
+        },
+        "day07.png": {
+          "source": "07_10_minute_map/day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v1.png",
+          "source_sha256": "5a41dd2962a17b31a044e2627a1b502a4cf68f2f793efca7854de0cbc53184dc"
+        },
+        "day08.png": {
+          "source": "08_utopia/day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v1.png",
+          "source_sha256": "6623646b8c22713f8fabe164991b3e4734ff9741f793cd052f405a9f336b2df4"
+        },
+        "day09.png": {
+          "source": "09_urban_rural/City_Edge_Package/outputs/City_Edge_Day09_UrbanRural_v2.png",
+          "source_sha256": "864ee861139874e07f9ed893edba0114e4bed8ae66cdbe6ad97de0b90d0f03f8"
+        }
+      }
+    },
+    "places": {
+      "file": "../09_urban_rural/Built_Land_Package/data/urban_centres_mollweide.geojson",
+      "sha256": "c47951a923e048d470ba84b48d205d5f8d3085c15fa77054c320cfaae3aa9224",
+      "method": "a place is the vertex mean of its GHSL urban-centre polygon (ESRI:54009), converted to lon/lat with gdaltransform; the layer spells Burco 'Burao' and Ceerigaabo 'Erigavo'; positions are approximate (about 1 to 2 km against the centres used in earlier packages)",
+      "positions": {
+        "Berbera": {
+          "lon": 45.00483,
+          "lat": 10.44212,
+          "ghsl_name": "Berbera",
+          "polygon_area_km2": 17.0
+        },
+        "Borama": {
+          "lon": 43.18138,
+          "lat": 9.94218,
+          "ghsl_name": "Borama",
+          "polygon_area_km2": 17.0
+        },
+        "Burco": {
+          "lon": 45.54376,
+          "lat": 9.5246,
+          "ghsl_name": "Burao",
+          "polygon_area_km2": 30.0
+        },
+        "Ceerigaabo": {
+          "lon": 47.36921,
+          "lat": 10.61166,
+          "ghsl_name": "Erigavo",
+          "polygon_area_km2": 6.0
+        },
+        "Hargeisa": {
+          "lon": 44.06574,
+          "lat": 9.55459,
+          "ghsl_name": "Hargeisa",
+          "polygon_area_km2": 84.0
+        },
+        "Mogadishu": {
+          "lon": 45.33187,
+          "lat": 2.03199,
+          "ghsl_name": "Mogadishu",
+          "polygon_area_km2": 186.0
+        }
+      }
+    }
+  },
+  "method": {
+    "map": "no borders and no basemap: a dotted graticule every degree; equirectangular, true to scale along 10 degrees north, 49.0 km per inch, centred on [45.28, 10.05] (lon, lat); badges are the day numbers on a ring around each place; dotted rings at 100, 200 and 300 km from Hargeisa; Mogadishu lies off the map to the south (great-circle 848.1 km from Hargeisa) and is marked by an arrow and in a small overview of 12 x 12 degrees",
+    "cells": "two rows of five: the nine thumbnails (2.0 x 2.33 in each), each with its day badge, theme and a one-line title, and a tenth dashed cell for this map",
+    "frame": {
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    },
+    "choice_of_maps": "one map per day, chosen: Day 1 the Hargeisa schools map (version 4), Day 2 the Hargeisa roads map, Day 3 the Hargeisa buildings map (version 4), Day 4 the Mogadishu clusters still, Day 5 the Ceerigaabo viewshed, Day 6 the Berbera plan, Day 7 the sea of Berbera, Day 8 the Hargeisa metro, Day 9 the city-edge map version 2. Not shown: the Day 1 airports and runway maps, the Hargeisa and Mogadishu comparison, the Hargeisa viewshed, the Borama centres map, the built-land map and the place-names map"
+  },
+  "results": {
+    "places": 6,
+    "places_and_days": {
+      "Hargeisa": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "Mogadishu": [
+        4
+      ],
+      "Ceerigaabo": [
+        5
+      ],
+      "Berbera": [
+        6,
+        7
+      ],
+      "Burco": [
+        9
+      ],
+      "Borama": [
+        9
+      ]
+    },
+    "mogadishu_km_from_hargeisa": 848.1
+  },
+  "checks": [
+    "every source PNG is 6:7 and 3600 x 4200 px (asserted) and its SHA-256 is recorded; the thumbnails rebuilt byte for byte",
+    "make_map.py asserts that no map title contains a country name; the notes and labels were read: none does",
+    "every cell title fits on one line (asserted); the notes fit inside the page (asserted)",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSV and JSON; the 300 dpi PNG was also identical after the thumbnails were rebuilt"
+  ],
+  "interpretation_limits": [
+    "one map per day is shown although some days have several (see method.choice_of_maps)",
+    "a place used on several days carries several badges, so the badges are not counts of maps",
+    "place positions are approximate",
+    "the thumbnails are the final LinkedIn versions of 2026-11-07; if a poster is changed later, run prepare_data.py again"
+  ],
+  "not_checked": [
+    "the user's review of version 2 and of the choice of one map per day",
+    "the official wording of the Day 10 theme",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "gdaltransform from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 of all four files compared); prepare_data.py was re-run and rebuilt the nine thumbnails byte for byte",
+  "scripts": {
+    "make_map.py": "03f85571e7dc5ddaa750f1e0e4525ece4e25783bcd8dcdb9a6dba1cc9ef6d238",
+    "package_outputs.py": "0f1eefea191b4fe9b38fac24ca3490d1135a3faabed6407d81155ee56f177129",
+    "prepare_data.py": "4c8614796895a427f1c1350e4e6272e98c6f82a90b44d73c92a84d5c5259b78f",
+    "write_metadata.py": "d50af5cbb82917deb89b1b2dfe6c193a341be5646738990c671018ba6a11beed"
+  },
+  "inputs": {
+    "series.csv": {
+      "sha256": "d8fa0a68dc17a28316560e193c205bb7d71f2a3f0ba67be3eeaf55a013dd0510",
+      "bytes": 1036
+    }
+  },
+  "data_files": {
+    "places.json": {
+      "sha256": "12e16c99ce5cbdfb73def43a31c243c32f03f76a78683348f00038ad4e8472d2",
+      "bytes": 655
+    },
+    "prepare_log.json": {
+      "sha256": "9296bc52f95427447654bd11b31967bf20159d3489aaacab668be509292c17a4",
+      "bytes": 3818
+    },
+    "thumbs/day01.png": {
+      "sha256": "937d775bab311caa8de39b48ad47e3cd6ddf3d2699820751e93e7d8511a43b46",
+      "bytes": 2146084
+    },
+    "thumbs/day02.png": {
+      "sha256": "efd564580988e0e1aef2a15191c91b9a148aa0dffecabf28a020170e1ae5d9a4",
+      "bytes": 1099580
+    },
+    "thumbs/day03.png": {
+      "sha256": "07bb90dabbae9464410c95a6955f7824ed886687d4f7ce1ddbbbcbf146bf5d22",
+      "bytes": 2417268
+    },
+    "thumbs/day04.png": {
+      "sha256": "c972503422536309f91fd7a8f05fee9ce7a466138082371fcf277b1805ee6677",
+      "bytes": 1065989
+    },
+    "thumbs/day05.png": {
+      "sha256": "90b0add35e411ece8c82a5ae864c521fd69f00a07824dd7a885ea98984f131a9",
+      "bytes": 1338596
+    },
+    "thumbs/day06.png": {
+      "sha256": "fe754ab9f187a5c39d027d62dae24925fb05e2009e8b9d55acfe98857767f53b",
+      "bytes": 1553517
+    },
+    "thumbs/day07.png": {
+      "sha256": "aed74be8f8e6ed21f7de21a487c252b036a298f86c0c45a5db82290039c86e88",
+      "bytes": 568578
+    },
+    "thumbs/day08.png": {
+      "sha256": "242e896b68a17aaec77d4a6fd96a465035241eeb4316685768c21bab517a1236",
+      "bytes": 964283
+    },
+    "thumbs/day09.png": {
+      "sha256": "61c38c59539cdbff031e7526954ada714dcec13f766a76839d42e23623487110",
+      "bytes": 681123
+    }
+  },
+  "outputs": {
+    "Series_Map_Day10_PromptingOnly_v2.png": {
+      "sha256": "0111897f0e4ed9e8c2f890d58e26f9e9fd274bd98a2759ad1e6d8078d39c62cc",
+      "bytes": 3849671
+    },
+    "Series_Map_Day10_PromptingOnly_v2_600dpi.png": {
+      "sha256": "1a876f18c3c0362f400d01ad30cca06510dcb6d170a179f8ee17a38f87d1582d",
+      "bytes": 12816874
+    },
+    "Series_Map_Day10_PromptingOnly_v2_facebook.jpg": {
+      "sha256": "f7cb6cca92861a943df019e88d639f65e7a0d77382400063f04987e53cdd3855",
+      "bytes": 618006
+    },
+    "Series_Map_Key_numbers_v2.json": {
+      "sha256": "ee523ef7f169106009ab8d13097534df41a1be4e9de4ba55d22f8039cb213d83",
+      "bytes": 2530
+    },
+    "Series_Map_Places_v2.csv": {
+      "sha256": "5556feb0f1696f79aa95ce4c96f1960d01faa6c7dea62123d3b0f81c7e28cd45",
+      "bytes": 269
+    }
+  },
+  "posting_copies": {
+    "day10_linkedin maps/Series_Map_Day10_PromptingOnly_v2.png": {
+      "sha256": "0111897f0e4ed9e8c2f890d58e26f9e9fd274bd98a2759ad1e6d8078d39c62cc",
+      "bytes": 3849671
+    },
+    "day10_linkedin maps/Series_Map_Day10_PromptingOnly_v2_600dpi.png": {
+      "sha256": "1a876f18c3c0362f400d01ad30cca06510dcb6d170a179f8ee17a38f87d1582d",
+      "bytes": 12816874
+    },
+    "day10_facebook maps/Series_Map_Day10_PromptingOnly_v2_facebook.jpg": {
+      "sha256": "f7cb6cca92861a943df019e88d639f65e7a0d77382400063f04987e53cdd3855",
+      "bytes": 618006
+    }
+  }
+}

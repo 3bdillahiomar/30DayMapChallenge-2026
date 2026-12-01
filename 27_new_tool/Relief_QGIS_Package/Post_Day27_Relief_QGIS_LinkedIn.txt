@@ -1,0 +1,13 @@
+Day 27: New tool 🛠️ | #30DayMapChallenge
+
+The climb from the sea to Hargeisa, made in QGIS 4.
+
+Berbera is on the Gulf of Aden coast. Hargeisa, 142 km away in a straight line, is about 1,260 m above the sea, up a steep slope and onto a plateau. Burco, to the east, is at about 1,040 m. Colour shows height from 0 to 2,000 m, the shading is QGIS's multidirectional hillshade, and the lines mark every 100 m.
+
+QGIS did the terrain, the styling, the labels (each one reads its height out of the elevation raster) and the page layout, and exported the map.
+
+Caution: heights come from a surface model, so a place can read as a roof or a tree. The sea is masked at 0 m.
+
+Elevation: Copernicus GLO-30 (© DLR e.V., © Airbus; provided under COPERNICUS by the EU and ESA), modified. Roads: © OpenStreetMap contributors. Places: Natural Earth.
+
+#30DayMapChallenge #QGIS #Relief #DataViz

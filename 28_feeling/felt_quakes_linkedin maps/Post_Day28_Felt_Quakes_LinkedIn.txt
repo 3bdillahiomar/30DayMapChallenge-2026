@@ -1,0 +1,13 @@
+Day 28: Feeling 📳 | #30DayMapChallenge
+
+Where people said they felt an earthquake.
+
+After an earthquake the USGS asks the public one question: "Did You Feel It?" This map adds up the answers from 2005 to 2026 in squares of 10 km. Bigger dots mean more answers. Darker dots mean stronger shaking reported.
+
+There are 3,530 answers in 479 squares, after 335 earthquakes. Half of them come from just 7 squares, in six cities. Hargeisa has 4 answers, all after one earthquake in August 2011, 111 km away.
+
+Caution: this shows who answered a web form, not everyone who felt the ground move. A blank area can mean no shaking, or nobody who answered.
+
+Data: U.S. Geological Survey, "Did You Feel It?" (fetched 25 November 2026). Base map: Natural Earth.
+
+#30DayMapChallenge #Feeling #Earthquakes #DataViz

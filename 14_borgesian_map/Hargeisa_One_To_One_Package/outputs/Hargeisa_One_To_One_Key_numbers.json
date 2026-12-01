@@ -1,0 +1,66 @@
+{
+  "footprints": 190035,
+  "building": {
+    "outline_index": 166454,
+    "feature_index": 166454,
+    "parts_of_this_feature": 1,
+    "plus_code": "6HX6H387+9MQV",
+    "area_m2": 26.1,
+    "confidence": 0.7666,
+    "corners": 4,
+    "centre_to_middle_m": 8.11,
+    "outline_from_the_corner_m": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.2,
+        5.0
+      ],
+      [
+        5.3,
+        4.9
+      ],
+      [
+        5.1,
+        -0.2
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "corner": {
+    "utm_e_n": [
+      397303.5,
+      1057562.3
+    ],
+    "corner_number": 0,
+    "angle_between_its_two_sides_deg": 90.0,
+    "side_lengths_m": [
+      5.1,
+      5.0
+    ]
+  },
+  "middle_of_buildings_utm": [
+    397298.5,
+    1057562.1
+  ],
+  "outlines_per_view": {
+    "1:1,000,000": 190036,
+    "1:100,000": 153837,
+    "1:10,000": 3059,
+    "1:1,000": 66,
+    "1:100": 3,
+    "1:10": 2,
+    "1:1": 1
+  },
+  "view_size_in": 3.5,
+  "strip_size_in": [
+    11.1,
+    2.3
+  ],
+  "page_width_in_for_true_scale": 12.0
+}

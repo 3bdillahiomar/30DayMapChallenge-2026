@@ -1,0 +1,13 @@
+quantity,value
+city_buildings,177316
+stations,40
+lines,4
+mean_walk_m,531
+p90_walk_m,827
+max_walk_m,2594
+share_within_400m_pct,31.0
+share_within_800m_pct,88.2
+share_beyond_800m_pct,11.8
+network_km_straight_between_stations,62.9
+mean_hop_between_stations_m,1614
+berbera_km_straight_line_from_city_middle,137.4

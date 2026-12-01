@@ -1,0 +1,55 @@
+{
+ "inputs_sha256": {
+  "thames.json": "14670f7117214542abb91f136eae86f7121de8817ff5b5adb7b03a87c3a7fa04",
+  "London_GLA_Boundary.shp": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+  "London_GLA_Boundary.shx": "40986fff03e794c0dd6c6b6e82a5b821ee354b114bd99bf896320d1a67b2e676",
+  "London_GLA_Boundary.dbf": "9face085fbb13de0acd8a052004846a42444555a9f39b120508a3306cf7730a0",
+  "London_GLA_Boundary.prj": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89"
+ },
+ "osm_base_timestamp": "2026-11-07T18:07:06Z",
+ "ways": 149,
+ "vertices": 3457,
+ "connected_parts": 1,
+ "all_ways_length_km": 118.7,
+ "all_ways_length_inside_outline_km": 74.5,
+ "main_channel_data_box_km": 102.3,
+ "main_channel_vertices": 3061,
+ "entry_leave": {
+  "entry_e_n_m": [
+   512901,
+   168899
+  ],
+  "entry_lon_lat": [
+   -0.37812,
+   51.40789
+  ],
+  "exit_e_n_m": [
+   554502,
+   178268
+  ],
+  "exit_lon_lat": [
+   0.22368,
+   51.48227
+  ]
+ },
+ "through_london": {
+  "length_km": 70.13,
+  "straight_line_km": 42.64,
+  "ratio": 1.645,
+  "vertices": 2375,
+  "inside_outline_toggles_on_whole_path": 4,
+  "km_with_an_end_outside_the_polygon": 3.66,
+  "max_m_outside_the_polygon": 66
+ },
+ "outline": {
+  "extent_e_m": [
+   503568,
+   561958
+  ],
+  "extent_n_m": [
+   155851,
+   200934
+  ],
+  "ring_vertices": 10921
+ }
+}

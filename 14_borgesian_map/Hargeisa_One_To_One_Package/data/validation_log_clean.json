@@ -1,0 +1,27 @@
+{
+ "corner_turns_deg": [
+  90.4,
+  89.3,
+  90.2,
+  90.1
+ ],
+ "sides_m": [
+  8.8,
+  11.4,
+  8.7,
+  11.5
+ ],
+ "other_outlines_within_40_m": 39,
+ "smallest_distance_to_another_outline_m_by_points_2_cm_apart": 1.78,
+ "points_of_one_outline_inside_another": 0,
+ "outlines_reaching_into_the_view_exact_test": {
+  "1:100": 1,
+  "1:10": 1,
+  "1:1": 1
+ },
+ "outlines_drawn": {
+  "1:100": 1,
+  "1:10": 1,
+  "1:1": 1
+ }
+}

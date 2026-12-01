@@ -1,0 +1,970 @@
+{
+ "checked_at_utc": "2026-11-18T12:59:58Z",
+ "1_federator": {
+  "done": true,
+  "federator_codes": {
+   "irisdmc": 2352,
+   "geofon": 131,
+   "eposfr": 101,
+   "ipgp": 1,
+   "raspishake": 21
+  },
+  "list_codes": {
+   "irisdmc": 2355,
+   "geofon": 132,
+   "eposfr": 102,
+   "ipgp": 3,
+   "raspishake": 21
+  },
+  "in_federator_not_in_the_centres_list": {
+   "irisdmc": 0,
+   "geofon": 0,
+   "eposfr": 0,
+   "ipgp": 0,
+   "raspishake": 0
+  },
+  "examples": {
+   "irisdmc": [],
+   "geofon": [],
+   "eposfr": [],
+   "ipgp": [],
+   "raspishake": []
+  },
+  "in_the_lists_not_in_the_federator": 0,
+  "examples_in_lists_only": [],
+  "equal": true
+ },
+ "2_reread": {
+  "done": true,
+  "sites": 43,
+  "questions_asked": 48,
+  "answered": 48,
+  "seed": 24,
+  "ipgp_sites_included": 3,
+  "differences": [],
+  "equal": true
+ },
+ "3_country": {
+  "done": true,
+  "sites_in_two_polygons": 0,
+  "sites_in_a_polygon_whose_unit_differs_from_the_table": 0,
+  "sites_in_no_polygon": 10,
+  "sites_in_no_polygon_with_the_same_assignment_by_the_second_method": 10,
+  "sites_in_no_polygon_rows": [
+   [
+    "1T.MAH4A",
+    "FRA",
+    "FRA",
+    40.4
+   ],
+   [
+    "7C.MCH",
+    "DJI",
+    "DJI",
+    14.7
+   ],
+   [
+    "AF.MTVE",
+    "TZA",
+    "TZA",
+    0.7
+   ],
+   [
+    "AM.REB73",
+    "sea",
+    "sea",
+    349.6
+   ],
+   [
+    "QM.GGLO",
+    "ATF",
+    "ATF",
+    1.8
+   ],
+   [
+    "XV.DGOS",
+    "MDG",
+    "MDG",
+    1.0
+   ],
+   [
+    "XW.ADEN",
+    "YEM",
+    "YEM",
+    0.4
+   ],
+   [
+    "XW.UAYA",
+    "YEM",
+    "YEM",
+    0.2
+   ],
+   [
+    "YH.KIMA",
+    "TZA",
+    "TZA",
+    0.2
+   ],
+   [
+    "YV.GLOR",
+    "ATF",
+    "ATF",
+    1.8
+   ]
+  ],
+  "sites_in_each_unit_by_ray_casting": {
+   "ERI": 15,
+   "DJI": 33,
+   "ETH": 474,
+   "SOL": 0,
+   "SOM": 0,
+   "SDS": 0,
+   "KEN": 1469,
+   "UGA": 97,
+   "RWA": 31,
+   "BDI": 1,
+   "TZA": 239
+  },
+  "sites_in_each_unit_in_the_table": {
+   "ERI": 15,
+   "DJI": 34,
+   "ETH": 474,
+   "SOL": 0,
+   "SOM": 0,
+   "SDS": 0,
+   "KEN": 1469,
+   "UGA": 97,
+   "RWA": 31,
+   "BDI": 1,
+   "TZA": 241
+  },
+  "sites_in_no_polygon_assigned_to_a_unit": {
+   "DJI": 1,
+   "TZA": 2
+  },
+  "sites_in_the_units_with_no_site_by_ray_casting": {
+   "SOL": 0,
+   "SOM": 0,
+   "SDS": 0
+  },
+  "equal": true
+ },
+ "4_projection": {
+  "done": true,
+  "points": 5545,
+  "max_difference_m": 0.0,
+  "sites_in_geometry_file_max_difference_from_sites_csv_m": 0.0,
+  "equal": true
+ },
+ "5_distances": {
+  "done": true,
+  "places": [
+   "Hargeisa",
+   "Mogadishu"
+  ],
+  "rows": [
+   [
+    "Hargeisa",
+    "any",
+    "ZF.BOBE",
+    187.2,
+    187.1,
+    -0.032
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "ZF.HYNE",
+    217.7,
+    217.9,
+    0.111
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "YR.ALE",
+    223.2,
+    223.5,
+    0.118
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "7C.ATA2",
+    230.8,
+    229.8,
+    -0.417
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "7C.ARTA",
+    256.0,
+    255.1,
+    -0.349
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "G.ATD",
+    256.4,
+    255.6,
+    -0.349
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "G.AGD",
+    257.6,
+    256.7,
+    -0.344
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "7C.MCH",
+    258.7,
+    257.5,
+    -0.44
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "G.ATD",
+    256.4,
+    255.6,
+    -0.349
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "AF.ANKE",
+    474.1,
+    474.6,
+    0.121
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "AF.DESE",
+    514.6,
+    514.9,
+    0.05
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "AM.R6957#2",
+    549.7,
+    550.2,
+    0.084
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "GE.DAMY",
+    558.5,
+    555.6,
+    -0.511
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "AM.RE2F2",
+    519.3,
+    516.7,
+    -0.513
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "AM.REB73",
+    656.5,
+    657.0,
+    0.074
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "6R.MOYE",
+    720.8,
+    721.4,
+    0.078
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "YY.NGLE",
+    737.9,
+    737.5,
+    -0.047
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "YY.GINR",
+    763.0,
+    761.1,
+    -0.247
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "GE.KIBK",
+    951.2,
+    950.6,
+    -0.067
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "IU.KMBO",
+    969.4,
+    969.6,
+    0.022
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "GE.KMBO",
+    969.4,
+    969.6,
+    0.022
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "AM.R6957#2",
+    980.4,
+    978.2,
+    -0.227
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "AM.R8A6C",
+    1008.8,
+    1009.1,
+    0.025
+   ]
+  ],
+  "max_abs_difference_pct": 0.513,
+  "equal": true
+ },
+ "7_rebuild": {
+  "done": true,
+  "sites_rebuilt": 2545,
+  "sites_in_the_table": 2545,
+  "same_site_codes": true,
+  "max_difference_in_years_listened": 0.0,
+  "operating_flags_that_differ": 0,
+  "published_positions_that_differ": 0,
+  "sites": 2545,
+  "station_years": 2063.8,
+  "listed_as_operating": 63,
+  "sites_under_1_year": 1828,
+  "sites_in_the_eleven_units": 2362,
+  "station_years_in_the_eleven_units": 1656.8,
+  "operating_in_the_eleven_units": 33,
+  "sites_under_1_year_in_the_eleven_units": 1733,
+  "by_country": {
+   "UGA": 97,
+   "KEN": 1469,
+   "ETH": 474,
+   "FRA": 1,
+   "ERI": 15,
+   "COD": 43,
+   "DJI": 34,
+   "RWA": 31,
+   "TZA": 241,
+   "MWI": 61,
+   "SDN": 1,
+   "sea": 1,
+   "YEM": 47,
+   "BDI": 1,
+   "ATF": 2,
+   "SAU": 1,
+   "ZMB": 25,
+   "MDG": 1
+  },
+  "equal": true
+ },
+ "6_units": {
+  "done": true,
+  "largest_difference_in_a_median_km": 3.77,
+  "largest_difference_in_a_share_points": 0.48,
+  "units": {
+   "ERI": {
+    "grid_points_log": 1028,
+    "grid_points_0.05": 4127,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 100.5,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 1.0,
+     "difference_share_points": 0.1
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 101.2,
+     "share_over_300_km_pct": 0.1,
+     "difference_median_km": 0.3,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 101.5,
+     "share_over_300_km_pct": 0.1
+    },
+    "open_grid_0.05": {
+     "median_km": 505.0,
+     "share_over_300_km_pct": 88.8,
+     "difference_median_km": 0.1,
+     "difference_share_points": 0.2
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 505.6,
+     "share_over_300_km_pct": 89.1,
+     "difference_median_km": 0.7,
+     "difference_share_points": 0.5
+    },
+    "open_log": {
+     "median_km": 504.9,
+     "share_over_300_km_pct": 88.6
+    }
+   },
+   "DJI": {
+    "grid_points_log": 179,
+    "grid_points_0.05": 723,
+    "tolerance_km_and_points": [
+     3.0,
+     4.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 23.3,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.2,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 24.4,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 1.3,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 23.1,
+     "share_over_300_km_pct": 0.0
+    },
+    "open_grid_0.05": {
+     "median_km": 73.9,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 1.4,
+     "difference_share_points": 0.0
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 75.0,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 2.5,
+     "difference_share_points": 0.0
+    },
+    "open_log": {
+     "median_km": 72.5,
+     "share_over_300_km_pct": 0.0
+    }
+   },
+   "ETH": {
+    "grid_points_log": 9279,
+    "grid_points_0.05": 37080,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 46.2,
+     "share_over_300_km_pct": 2.8,
+     "difference_median_km": 0.0,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 46.4,
+     "share_over_300_km_pct": 2.8,
+     "difference_median_km": 0.2,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 46.2,
+     "share_over_300_km_pct": 2.8
+    },
+    "open_grid_0.05": {
+     "median_km": 306.2,
+     "share_over_300_km_pct": 51.4,
+     "difference_median_km": 0.3,
+     "difference_share_points": 0.0
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 305.9,
+     "share_over_300_km_pct": 51.4,
+     "difference_median_km": 0.0,
+     "difference_share_points": 0.0
+    },
+    "open_log": {
+     "median_km": 305.9,
+     "share_over_300_km_pct": 51.4
+    }
+   },
+   "SOL": {
+    "grid_points_log": 1372,
+    "grid_points_0.05": 5527,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 290.0,
+     "share_over_300_km_pct": 45.5,
+     "difference_median_km": 0.8,
+     "difference_share_points": 0.4
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 289.9,
+     "share_over_300_km_pct": 45.4,
+     "difference_median_km": 0.7,
+     "difference_share_points": 0.3
+    },
+    "any_log": {
+     "median_km": 289.2,
+     "share_over_300_km_pct": 45.1
+    },
+    "open_grid_0.05": {
+     "median_km": 463.1,
+     "share_over_300_km_pct": 77.7,
+     "difference_median_km": 2.7,
+     "difference_share_points": 0.2
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 464.2,
+     "share_over_300_km_pct": 77.8,
+     "difference_median_km": 3.8,
+     "difference_share_points": 0.3
+    },
+    "open_log": {
+     "median_km": 460.4,
+     "share_over_300_km_pct": 77.5
+    }
+   },
+   "SOM": {
+    "grid_points_log": 3840,
+    "grid_points_0.05": 15420,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 379.5,
+     "share_over_300_km_pct": 70.1,
+     "difference_median_km": 0.5,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 379.6,
+     "share_over_300_km_pct": 70.1,
+     "difference_median_km": 0.4,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 380.0,
+     "share_over_300_km_pct": 70.1
+    },
+    "open_grid_0.05": {
+     "median_km": 760.8,
+     "share_over_300_km_pct": 100.0,
+     "difference_median_km": 0.3,
+     "difference_share_points": 0.0
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 761.3,
+     "share_over_300_km_pct": 100.0,
+     "difference_median_km": 0.2,
+     "difference_share_points": 0.0
+    },
+    "open_log": {
+     "median_km": 761.1,
+     "share_over_300_km_pct": 100.0
+    }
+   },
+   "SDS": {
+    "grid_points_log": 5134,
+    "grid_points_0.05": 20550,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 325.4,
+     "share_over_300_km_pct": 56.1,
+     "difference_median_km": 0.4,
+     "difference_share_points": 0.3
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 325.9,
+     "share_over_300_km_pct": 56.0,
+     "difference_median_km": 0.9,
+     "difference_share_points": 0.2
+    },
+    "any_log": {
+     "median_km": 325.0,
+     "share_over_300_km_pct": 55.8
+    },
+    "open_grid_0.05": {
+     "median_km": 695.8,
+     "share_over_300_km_pct": 93.3,
+     "difference_median_km": 0.2,
+     "difference_share_points": 0.0
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 696.3,
+     "share_over_300_km_pct": 93.3,
+     "difference_median_km": 0.3,
+     "difference_share_points": 0.0
+    },
+    "open_log": {
+     "median_km": 696.0,
+     "share_over_300_km_pct": 93.3
+    }
+   },
+   "KEN": {
+    "grid_points_log": 4766,
+    "grid_points_0.05": 19024,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 70.8,
+     "share_over_300_km_pct": 4.3,
+     "difference_median_km": 0.4,
+     "difference_share_points": 0.2
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 70.9,
+     "share_over_300_km_pct": 4.3,
+     "difference_median_km": 0.3,
+     "difference_share_points": 0.2
+    },
+    "any_log": {
+     "median_km": 71.2,
+     "share_over_300_km_pct": 4.5
+    },
+    "open_grid_0.05": {
+     "median_km": 181.2,
+     "share_over_300_km_pct": 25.6,
+     "difference_median_km": 0.6,
+     "difference_share_points": 0.4
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 181.2,
+     "share_over_300_km_pct": 25.6,
+     "difference_median_km": 0.6,
+     "difference_share_points": 0.4
+    },
+    "open_log": {
+     "median_km": 181.8,
+     "share_over_300_km_pct": 26.0
+    }
+   },
+   "UGA": {
+    "grid_points_log": 1971,
+    "grid_points_0.05": 7856,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 34.7,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.2,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 35.3,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.4,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 34.9,
+     "share_over_300_km_pct": 0.0
+    },
+    "open_grid_0.05": {
+     "median_km": 153.4,
+     "share_over_300_km_pct": 10.4,
+     "difference_median_km": 0.4,
+     "difference_share_points": 0.2
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 151.9,
+     "share_over_300_km_pct": 10.2,
+     "difference_median_km": 1.9,
+     "difference_share_points": 0.4
+    },
+    "open_log": {
+     "median_km": 153.8,
+     "share_over_300_km_pct": 10.6
+    }
+   },
+   "RWA": {
+    "grid_points_log": 203,
+    "grid_points_0.05": 823,
+    "tolerance_km_and_points": [
+     3.0,
+     4.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 22.0,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.1,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 22.5,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.4,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 22.1,
+     "share_over_300_km_pct": 0.0
+    },
+    "open_grid_0.05": {
+     "median_km": 44.9,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.2,
+     "difference_share_points": 0.0
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 45.7,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.6,
+     "difference_share_points": 0.0
+    },
+    "open_log": {
+     "median_km": 45.1,
+     "share_over_300_km_pct": 0.0
+    }
+   },
+   "BDI": {
+    "grid_points_log": 219,
+    "grid_points_0.05": 886,
+    "tolerance_km_and_points": [
+     3.0,
+     4.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 56.4,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.3,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 56.8,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.7,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 56.1,
+     "share_over_300_km_pct": 0.0
+    },
+    "open_grid_0.05": {
+     "median_km": 73.6,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.8,
+     "difference_share_points": 0.0
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 75.1,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 2.3,
+     "difference_share_points": 0.0
+    },
+    "open_log": {
+     "median_km": 72.8,
+     "share_over_300_km_pct": 0.0
+    }
+   },
+   "TZA": {
+    "grid_points_log": 7709,
+    "grid_points_0.05": 30817,
+    "tolerance_km_and_points": [
+     5.0,
+     2.0
+    ],
+    "any_grid_0.05": {
+     "median_km": 52.4,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.0,
+     "difference_share_points": 0.0
+    },
+    "any_grid_0.1_shifted": {
+     "median_km": 52.5,
+     "share_over_300_km_pct": 0.0,
+     "difference_median_km": 0.1,
+     "difference_share_points": 0.0
+    },
+    "any_log": {
+     "median_km": 52.4,
+     "share_over_300_km_pct": 0.0
+    },
+    "open_grid_0.05": {
+     "median_km": 180.0,
+     "share_over_300_km_pct": 12.7,
+     "difference_median_km": 0.0,
+     "difference_share_points": 0.1
+    },
+    "open_grid_0.1_shifted": {
+     "median_km": 180.8,
+     "share_over_300_km_pct": 12.7,
+     "difference_median_km": 0.8,
+     "difference_share_points": 0.1
+    },
+    "open_log": {
+     "median_km": 180.0,
+     "share_over_300_km_pct": 12.6
+    }
+   }
+  },
+  "equal": true
+ },
+ "8_isc": {
+  "done": true,
+  "boxes": {
+   "somalia_and_somaliland": {
+    "rows_by_the_second_method": 68,
+    "rows_in_the_log": 68,
+    "inside_the_units": 0,
+    "units": [
+     "SOM",
+     "SOL"
+    ]
+   },
+   "south_sudan": {
+    "rows_by_the_second_method": 14,
+    "rows_in_the_log": 14,
+    "inside_the_units": 0,
+    "units": [
+     "SDS"
+    ]
+   }
+  },
+  "equal": true
+ },
+ "9_border": {
+  "done": true,
+  "boundary_vertices_every_degrees": 0.005,
+  "units": {
+   "SOL": {
+    "sites_within_5_km": [
+     [
+      "7C.ATA2",
+      1.46
+     ]
+    ],
+    "next_nearest": [
+     [
+      "ZF.BOBE",
+      20.91
+     ],
+     [
+      "7C.MCH",
+      26.83
+     ]
+    ],
+    "in_the_log_within_5_km": [
+     "7C.ATA2"
+    ],
+    "equal": true
+   },
+   "SOM": {
+    "sites_within_5_km": [
+     [
+      "AM.RE2F2",
+      3.41
+     ]
+    ],
+    "next_nearest": [
+     [
+      "AM.REB73",
+      349.61
+     ],
+     [
+      "YY.GINR",
+      360.96
+     ]
+    ],
+    "in_the_log_within_5_km": [
+     "AM.RE2F2"
+    ],
+    "equal": true
+   },
+   "SDS": {
+    "sites_within_5_km": [
+     [
+      "Z5.DUFI",
+      3.52
+     ]
+    ],
+    "next_nearest": [
+     [
+      "Z5.KOBK",
+      20.57
+     ],
+     [
+      "Z5.LAMW",
+      22.71
+     ]
+    ],
+    "in_the_log_within_5_km": [
+     "Z5.DUFI"
+    ],
+    "equal": true
+   }
+  },
+  "equal": true
+ },
+ "10_frame": {
+  "done": true,
+  "units_found_in_natural_earth": {
+   "ERI": "Eritrea",
+   "DJI": "Djibouti",
+   "ETH": "Ethiopia",
+   "SOL": "Somaliland",
+   "SOM": "Somalia",
+   "SDS": "South Sudan",
+   "KEN": "Kenya",
+   "UGA": "Uganda",
+   "RWA": "Rwanda",
+   "BDI": "Burundi",
+   "TZA": "United Republic of Tanzania"
+  },
+  "extent_lon_lat_of_the_eleven_units": [
+   24.12,
+   -11.73,
+   51.42,
+   18.0
+  ],
+  "box": [
+   23.0,
+   -12.5,
+   52.0,
+   18.8
+  ],
+  "lines_between_somaliland_and_somalia_in_the_geometry_file": [
+   "SOL|SOM|Disputed (please verify)"
+  ],
+  "equal": true
+ },
+ "checks_done": 10,
+ "passed": true
+}

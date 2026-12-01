@@ -1,0 +1,52 @@
+{
+ "passed": true,
+ "checks_done": 6,
+ "results": {
+  "1_files": {
+   "answers": 9,
+   "sha256_equal": 9,
+   "remarks": 0,
+   "drawn_objects_by_the_second_rule": 6043,
+   "same_ids": true
+  },
+  "2_server_counts": {
+   "server": {
+    "typed_communication": 5581,
+    "communications_tower": 301,
+    "antenna": 432
+   },
+   "downloaded": {
+    "typed_communication": 5581,
+    "communications_tower": 301,
+    "antenna": 432
+   },
+   "server_database_time": "2026-11-24T10:08:36Z",
+   "download_database_times": [
+    "2026-11-24T09:52:21Z",
+    "2026-11-24T10:07:32Z"
+   ]
+  },
+  "3_osm_api": {
+   "objects_read_again": 40,
+   "unchanged": 40,
+   "changed_or_gone": []
+  },
+  "4_projection": {
+   "objects": 2000,
+   "largest_difference_m": 0.0
+  },
+  "5_units": {
+   "objects_tested": 3000,
+   "disagreements": 0,
+   "all_in_frame": true,
+   "counts_by_unit_add_up": true
+  },
+  "6_places_and_squares": {
+   "objects_tested_by_brute_force": 2000,
+   "disagreements": 0,
+   "places": 5637,
+   "squares_with_a_tower": 510,
+   "squares_that_hold_half": 63
+  }
+ }
+}

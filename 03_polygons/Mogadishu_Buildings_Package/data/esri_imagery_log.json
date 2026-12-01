@@ -1,0 +1,501 @@
+{
+  "retrieved_utc": "2026-11-05T10:29:09+00:00",
+  "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "service_copyright_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+  "service_max_image_px": [
+    4096,
+    4096
+  ],
+  "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+  "images": [
+    {
+      "role": "map window tile, row 0 (top = 0), column 0",
+      "file": "data/esri_world_imagery_map_r0c0.jpg",
+      "bbox_epsg32638": [
+        523000.0,
+        232589.55,
+        533833.3333333334,
+        242068.71666666667
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=523000.000%2C232589.550%2C533833.333%2C242068.717&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 678578,
+      "sha256": "7cf7c560bfbf6f597d2a9c8821e9389389fd1178757afcca995683038ddcd680"
+    },
+    {
+      "role": "map window tile, row 0 (top = 0), column 1",
+      "file": "data/esri_world_imagery_map_r0c1.jpg",
+      "bbox_epsg32638": [
+        533833.3333333334,
+        232589.55,
+        544666.6666666666,
+        242068.71666666667
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=533833.333%2C232589.550%2C544666.667%2C242068.717&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 756878,
+      "sha256": "05ae1df76ad142cdfde6265805d64fcb050053bb628f635bcae7b1661c0e2994"
+    },
+    {
+      "role": "map window tile, row 0 (top = 0), column 2",
+      "file": "data/esri_world_imagery_map_r0c2.jpg",
+      "bbox_epsg32638": [
+        544666.6666666666,
+        232589.55,
+        555500.0,
+        242068.71666666667
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=544666.667%2C232589.550%2C555500.000%2C242068.717&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 694776,
+      "sha256": "699a7d85bc28ae630874b35b4da59c3959b9db09126d88879eaf5b1059d8b16b"
+    },
+    {
+      "role": "map window tile, row 1 (top = 0), column 0",
+      "file": "data/esri_world_imagery_map_r1c0.jpg",
+      "bbox_epsg32638": [
+        523000.0,
+        223110.38333333333,
+        533833.3333333334,
+        232589.55
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=523000.000%2C223110.383%2C533833.333%2C232589.550&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 833904,
+      "sha256": "5a2b1436ed9fbb6ee32627ce8ae66234536a0cddd7cdae44f929ae1381850fde"
+    },
+    {
+      "role": "map window tile, row 1 (top = 0), column 1",
+      "file": "data/esri_world_imagery_map_r1c1.jpg",
+      "bbox_epsg32638": [
+        533833.3333333334,
+        223110.38333333333,
+        544666.6666666666,
+        232589.55
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=533833.333%2C223110.383%2C544666.667%2C232589.550&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 726267,
+      "sha256": "5821af2b5fdc4f97cd9eaca8e69581fcf3a91f16117eac63a2e7e7d01c2e2276"
+    },
+    {
+      "role": "map window tile, row 1 (top = 0), column 2",
+      "file": "data/esri_world_imagery_map_r1c2.jpg",
+      "bbox_epsg32638": [
+        544666.6666666666,
+        223110.38333333333,
+        555500.0,
+        232589.55
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=544666.667%2C223110.383%2C555500.000%2C232589.550&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 192578,
+      "sha256": "8827c193949536e7df2c5893509f99ec57043c3572b24a1d939f1ef99d28ab59"
+    },
+    {
+      "role": "map window tile, row 2 (top = 0), column 0",
+      "file": "data/esri_world_imagery_map_r2c0.jpg",
+      "bbox_epsg32638": [
+        523000.0,
+        213631.21666666665,
+        533833.3333333334,
+        223110.38333333333
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=523000.000%2C213631.217%2C533833.333%2C223110.383&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 370221,
+      "sha256": "5311356c36542669a2f72a823de969e52ab1a0db4443c3b5dd4b6cb0c93b0593"
+    },
+    {
+      "role": "map window tile, row 2 (top = 0), column 1",
+      "file": "data/esri_world_imagery_map_r2c1.jpg",
+      "bbox_epsg32638": [
+        533833.3333333334,
+        213631.21666666665,
+        544666.6666666666,
+        223110.38333333333
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=533833.333%2C213631.217%2C544666.667%2C223110.383&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 59401,
+      "sha256": "730ac0d31c1a7579c18cd5da81df5d718d45ada3ba6679e6465d9c6dfb2cf3a6"
+    },
+    {
+      "role": "map window tile, row 2 (top = 0), column 2",
+      "file": "data/esri_world_imagery_map_r2c2.jpg",
+      "bbox_epsg32638": [
+        544666.6666666666,
+        213631.21666666665,
+        555500.0,
+        223110.38333333333
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=544666.667%2C213631.217%2C555500.000%2C223110.383&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 38703,
+      "sha256": "0e49b7c40824794691408b92961c6bb1e8722a250d8c8f7058d189cc6da23b3e"
+    },
+    {
+      "role": "Densest inset (1 km square)",
+      "file": "data/esri_world_imagery_inset_densest.jpg",
+      "bbox_epsg32638": [
+        531500.0,
+        225750.0,
+        532500.0,
+        226750.0
+      ],
+      "size_px": [
+        1600,
+        1600
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=531500.000%2C225750.000%2C532500.000%2C226750.000&bboxSR=32638&imageSR=32638&size=1600%2C1600&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 1285320,
+      "sha256": "1182a1dabd62cade6111ef8bae331be0845ecd1c05eb2e152118d88ce0f3fc82",
+      "imagery_under_square": [
+        {
+          "name": "Vivid Advanced",
+          "provider": "Vantor",
+          "source_date": 20240115,
+          "source_res_m": 0.5,
+          "features": 1
+        },
+        {
+          "name": "Vivid Advanced",
+          "provider": "Vantor",
+          "source_date": 20240206,
+          "source_res_m": 0.5,
+          "features": 1
+        }
+      ]
+    },
+    {
+      "role": "North inset (1 km square)",
+      "file": "data/esri_world_imagery_inset_north.jpg",
+      "bbox_epsg32638": [
+        540250.0,
+        232500.0,
+        541250.0,
+        233500.0
+      ],
+      "size_px": [
+        1600,
+        1600
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=540250.000%2C232500.000%2C541250.000%2C233500.000&bboxSR=32638&imageSR=32638&size=1600%2C1600&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 1223065,
+      "sha256": "07d16a5e39df486a112e7ad118e6a5ce57d2f0371e2bf7071e18d74a35c65719",
+      "imagery_under_square": [
+        {
+          "name": "Vivid Advanced",
+          "provider": "Vantor",
+          "source_date": 20240206,
+          "source_res_m": 0.5,
+          "features": 2
+        }
+      ]
+    },
+    {
+      "role": "East inset (1 km square)",
+      "file": "data/esri_world_imagery_inset_east.jpg",
+      "bbox_epsg32638": [
+        545250.0,
+        229500.0,
+        546250.0,
+        230500.0
+      ],
+      "size_px": [
+        1600,
+        1600
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=545250.000%2C229500.000%2C546250.000%2C230500.000&bboxSR=32638&imageSR=32638&size=1600%2C1600&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 1245678,
+      "sha256": "3fe657fedf92390e1a26672f15c9f25dc001e07879939235953c74d9562d0d8c",
+      "imagery_under_square": [
+        {
+          "name": "Vivid Advanced",
+          "provider": "Vantor",
+          "source_date": 20240206,
+          "source_res_m": 0.5,
+          "features": 1
+        }
+      ]
+    }
+  ],
+  "imagery_under_map_window": {
+    "citations_layer_4": [
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240115,
+        "source_res_m": 0.5,
+        "features": 9
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20221231,
+        "source_res_m": 0.46,
+        "features": 9
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240206,
+        "source_res_m": 0.5,
+        "features": 8
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20230324,
+        "source_res_m": 0.5,
+        "features": 4
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240205,
+        "source_res_m": 0.46,
+        "features": 4
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240110,
+        "source_res_m": 0.5,
+        "features": 4
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250121,
+        "source_res_m": 0.31,
+        "features": 3
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20260109,
+        "source_res_m": 0.34,
+        "features": 2
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20251229,
+        "source_res_m": 0.31,
+        "features": 2
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250202,
+        "source_res_m": 0.31,
+        "features": 2
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20260110,
+        "source_res_m": 0.31,
+        "features": 2
+      },
+      {
+        "name": "TerraColor NextGen",
+        "provider": "Earthstar Geographics",
+        "source_date": null,
+        "source_res_m": 15,
+        "features": 1
+      },
+      {
+        "name": "Vivid - Africa",
+        "provider": "Vantor",
+        "source_date": 20101229,
+        "source_res_m": 0.5,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250105,
+        "source_res_m": 0.34,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250120,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20260111,
+        "source_res_m": 0.34,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250214,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20251007,
+        "source_res_m": 0.34,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20260201,
+        "source_res_m": 0.34,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250317,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20250513,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20260122,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20260202,
+        "source_res_m": 0.34,
+        "features": 1
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20230326,
+        "source_res_m": 0.46,
+        "features": 1
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20210109,
+        "source_res_m": 0.46,
+        "features": 1
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20210329,
+        "source_res_m": 0.5,
+        "features": 1
+      }
+    ],
+    "sixty_cm_metadata_layer_10": [
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20221231,
+        "source_res_m": 0.46,
+        "features": 9
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240115,
+        "source_res_m": 0.5,
+        "features": 7
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240206,
+        "source_res_m": 0.5,
+        "features": 5
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240110,
+        "source_res_m": 0.5,
+        "features": 3
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20240205,
+        "source_res_m": 0.46,
+        "features": 2
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20230324,
+        "source_res_m": 0.5,
+        "features": 2
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20230326,
+        "source_res_m": 0.46,
+        "features": 1
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20210109,
+        "source_res_m": 0.46,
+        "features": 1
+      },
+      {
+        "name": "Vivid Advanced",
+        "provider": "Vantor",
+        "source_date": 20210329,
+        "source_res_m": 0.5,
+        "features": 1
+      }
+    ]
+  }
+}

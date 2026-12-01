@@ -1,0 +1,122 @@
+{
+  "dpi": 300,
+  "png": "Hargeisa_Viewshed_Day05_Sight_v1.png",
+  "scale_m_per_inch": 3000.0,
+  "frame_e_m": [
+    380000.0,
+    416000.0
+  ],
+  "frame_n_m": [
+    1040985.0,
+    1071015.0
+  ],
+  "observer_e_n_m": [
+    403600.6,
+    1060624.8
+  ],
+  "observer_osm_node": 1401898289,
+  "observer_osm_ele_m": 1420.0,
+  "observer_dem_ground_m": 1414.2,
+  "target_height_m": 3.0,
+  "city_footprints": 177316,
+  "other_footprints_in_frame": 12719,
+  "footprints_in_frame": 190035,
+  "city_class_counts": [
+    126372,
+    6923,
+    17455,
+    26566
+  ],
+  "city_class_share_pct": [
+    71.3,
+    3.9,
+    9.8,
+    15.0
+  ],
+  "city_cumulative_in_sight_pct": {
+    "2": 71.3,
+    "20": 75.2,
+    "100": 85.0
+  },
+  "sensitivity_pct": {
+    "main run": [
+      71.3,
+      75.2,
+      85.0
+    ],
+    "target height 0 m": [
+      56.9,
+      61.1,
+      74.1
+    ],
+    "target height 6 m": [
+      78.3,
+      81.6,
+      89.9
+    ],
+    "observer at the highest DEM cell within 500 m": [
+      72.1,
+      75.5,
+      85.2
+    ],
+    "observer -100 m east": [
+      60.6,
+      67.0,
+      81.3
+    ],
+    "observer 100 m east": [
+      0.5,
+      10.8,
+      80.8
+    ],
+    "observer -100 m north": [
+      68.0,
+      72.0,
+      83.4
+    ],
+    "observer 100 m north": [
+      0.7,
+      41.7,
+      79.7
+    ]
+  },
+  "land_in_sight_km2_in_frame": {
+    "2": 604.4,
+    "20": 671.0,
+    "100": 825.6
+  },
+  "frame_km2": 1081.1,
+  "line_of_sight_km": 6.99,
+  "city_centre_dem_m": 1277.5,
+  "city_centre_e_n_m": [
+    397330,
+    1057526
+  ],
+  "zoom_box": {
+    "origin_e_m": 393000.0,
+    "origin_n_m": 1056985.0,
+    "size_m": 4500.0,
+    "city_buildings": 48295,
+    "not_seen_standing": 23714
+  },
+  "profile": {
+    "2": {
+      "blocked": true,
+      "first_block_km": 6.07,
+      "viewshed_at_city_centre_cell": false,
+      "viewshed_any_neighbouring_cell": false
+    },
+    "20": {
+      "blocked": true,
+      "first_block_km": 6.09,
+      "viewshed_at_city_centre_cell": false,
+      "viewshed_any_neighbouring_cell": false
+    },
+    "100": {
+      "blocked": true,
+      "first_block_km": 6.74,
+      "viewshed_at_city_centre_cell": false,
+      "viewshed_any_neighbouring_cell": false
+    }
+  }
+}

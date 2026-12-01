@@ -1,0 +1,26 @@
+{
+ "prepare_terrain_twice": {
+  "files_compared": 3,
+  "identical": true,
+  "strip_heights.bin": "8fccb2f949d39a183cc64b40ac86339d683e30b94e14077d0bc29789f0f83d46",
+  "strip.json": "d22629bae3fa541962b2419c03d10c3c0b3bc49cec0abeccd49086421b32d491",
+  "places.csv": "3ad72107077f05c0d68dedfddbdb4a6289a68aae7133e66151133478424756e9"
+ },
+ "render_scene_again": {
+  "files_compared": 5,
+  "identical": true,
+  "scene.png": "41a2f4c4c75df8870936b9a9a7327af81446a727f1965e207bb6b88a28f3278f",
+  "scene_half.png": "d81eb54578d2b7ca41a5a856d291afd16a01ee30a53e60c96c23aea40c871085",
+  "markers_1.png": "6fe96d083a4108b3b34fbb591186607ac96354a465d05a07f6fc3ec54d0d299a",
+  "markers_2.png": "f1c8210f5e787eb96bcc0fe79c0e12b3c6403b72fc49f6471a15fb4dc37a4796",
+  "scene_points.csv": "4fe6b1f24c5de29f523eb3266c73e65076d118937c351e5c31d9d8f73a8963db"
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "466517d769bccb6881a1b193d0ef7c86eac72f23b97e6c71d4467e065397bf99",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "a01663b44f3a47c290e4138d0010681987c3940d291e7b805f81736c95314c98",
+  "identical": true
+ }
+}

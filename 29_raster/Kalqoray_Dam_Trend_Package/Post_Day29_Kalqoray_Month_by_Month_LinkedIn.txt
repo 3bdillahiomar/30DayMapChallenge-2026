@@ -1,0 +1,15 @@
+Day 29: Raster 🛰️ | #30DayMapChallenge
+
+The Kalqoray dam, month by month.
+
+Twenty Sentinel-2 pictures of the same 2 km square, one a month from April 2025 to November 2026. Every square is a 10 m pixel; the red line marks the water of that day.
+
+On 23 April 2025 the basin holds no water. On 16 May 2025 it holds 0.30 km², by 17 March 2026 only 0.18 km², and a month later 0.29 km² again.
+
+The large picture counts how often each pixel was water in 117 clear pictures: 0.33 km² was water at least once, 0.17 km² every time.
+
+Caution: the water comes from a simple rule on two bands, and one picture a month hides what happens in between.
+
+Pictures: contains modified Copernicus Sentinel data 2025-2026. Dam-full date: Hargeisa Water Agency.
+
+#30DayMapChallenge #Raster #Sentinel2 #RemoteSensing #Hargeisa

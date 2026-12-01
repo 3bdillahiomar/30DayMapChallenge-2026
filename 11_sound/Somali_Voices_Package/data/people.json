@@ -1,0 +1,434 @@
+{
+ "places": [
+  {
+   "place": "Mogadishu",
+   "lon": 45.341944444,
+   "lat": 2.039166666,
+   "x_m": -184558.5,
+   "y_m": -437674.2,
+   "people": [
+    {
+     "name": "Ladan Osman",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Shaykh Sufi",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Abdirashid Muhiyadin",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    },
+    {
+     "name": "Abdul Rachid Soufi",
+     "class": "sound",
+     "occupations": [
+      "qāriʾ"
+     ]
+    },
+    {
+     "name": "Knowmadic",
+     "class": "sound",
+     "occupations": [
+      "musician",
+      "poet"
+     ]
+    },
+    {
+     "name": "K’naan",
+     "class": "sound",
+     "occupations": [
+      "musician",
+      "poet",
+      "rapper",
+      "record producer",
+      "singer",
+      "songwriter"
+     ]
+    },
+    {
+     "name": "Mohamed",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    },
+    {
+     "name": "Nimco Happy",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    },
+    {
+     "name": "Saba Anglana",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Hargeisa",
+   "lon": 44.060556,
+   "lat": 9.565556,
+   "x_m": -322821.2,
+   "y_m": 395253.6,
+   "people": [
+    {
+     "name": "Amran Mohamed Ahmed",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Deqo Nuh Yunis Abdi",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Gaarriye",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Ali Sugule Egal",
+     "class": "sound",
+     "occupations": [
+      "composer",
+      "poet"
+     ]
+    },
+    {
+     "name": "Khadra Daahir Cige",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    },
+    {
+     "name": "Mohamed Mooge Liibaan",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    },
+    {
+     "name": "Sahra Halgan",
+     "class": "sound",
+     "occupations": [
+      "singer",
+      "singer-songwriter"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Barawa",
+   "lon": 44.030277777,
+   "lat": 1.113333333,
+   "x_m": -330782.7,
+   "y_m": -539495.8,
+   "people": [
+    {
+     "name": "Abd al Aziz al-Amawi",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Dada Masiti",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Mohamed Al-Amin Mohamed Al-Hadi",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Sheikh Qasim Muhyiddin al-Barawi",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Berbera",
+   "lon": 45.01305,
+   "lat": 10.43953,
+   "x_m": -217704.5,
+   "y_m": 491338.0,
+   "people": [
+    {
+     "name": "Hudeidi",
+     "class": "sound",
+     "occupations": [
+      "composer"
+     ]
+    },
+    {
+     "name": "Mohamed Nuur Giriig",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Kismayo",
+   "lon": 42.548888888,
+   "lat": -0.360277777,
+   "x_m": -496111.4,
+   "y_m": -701482.8,
+   "people": [
+    {
+     "name": "Afdhere Jama",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Halima Godane",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Burao",
+   "lon": 45.5345,
+   "lat": 9.527889,
+   "x_m": -160976.9,
+   "y_m": 390347.2,
+   "people": [
+    {
+     "name": "Faarax Nuur Wacays",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Hadrawi",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Buuhoodle",
+   "lon": 46.328333333,
+   "lat": 8.254722222,
+   "x_m": -74014.6,
+   "y_m": 249385.2,
+   "people": [
+    {
+     "name": "Ismail Mire",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    },
+    {
+     "name": "Saado Ali Warsame",
+     "class": "sound",
+     "occupations": [
+      "poet",
+      "singer-songwriter"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Zeila",
+   "lon": 43.473888888,
+   "lat": 11.353888888,
+   "x_m": -385257.0,
+   "y_m": 593425.4,
+   "people": [
+    {
+     "name": "Hassan Sheikh Mumin",
+     "class": "sound",
+     "occupations": [
+      "composer",
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Dinsoor",
+   "lon": 42.976666666,
+   "lat": 2.410555555,
+   "x_m": -447601.4,
+   "y_m": -395471.8,
+   "people": [
+    {
+     "name": "Hasan Adan Samatar",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Baidoa",
+   "lon": 43.65,
+   "lat": 3.116666666,
+   "x_m": -372431.9,
+   "y_m": -317816.2,
+   "people": [
+    {
+     "name": "Khadija Abdullahi Daleys",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Beledweyne",
+   "lon": 45.203972222,
+   "lat": 4.735972222,
+   "x_m": -199257.6,
+   "y_m": -139471.5,
+   "people": [
+    {
+     "name": "Magool",
+     "class": "sound",
+     "occupations": [
+      "musician",
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Jarahorato",
+   "lon": 43.330277777,
+   "lat": 9.843888888,
+   "x_m": -402696.7,
+   "y_m": 426588.3,
+   "people": [
+    {
+     "name": "Abdi Sinimo",
+     "class": "sound",
+     "occupations": [
+      "singer"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Dusmareb",
+   "lon": 46.3875,
+   "lat": 5.5375,
+   "x_m": -67867.2,
+   "y_m": -51108.8,
+   "people": [
+    {
+     "name": "Yamyam",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "Garowe",
+   "lon": 48.483333333,
+   "lat": 8.4,
+   "x_m": 163396.8,
+   "y_m": 265641.3,
+   "people": [
+    {
+     "name": "Abdi Farah",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    }
+   ]
+  },
+  {
+   "place": "El Hur",
+   "lon": 48.26666667,
+   "lat": 5.0,
+   "x_m": 140473.5,
+   "y_m": -110428.8,
+   "people": [
+    {
+     "name": "Osman Yusuf Kenadid",
+     "class": "poet",
+     "occupations": [
+      "poet"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_mapped": {
+  "Bannaanka Dabagorayaale (a plain)": 1,
+  "Gobalka Gabiley (region, point is not the town)": 2,
+  "Mudug (region only)": 1,
+  "Puntland (state only)": 1,
+  "Sahil (region only)": 1,
+  "Somalia (country only)": 11,
+  "Somaliland (state only)": 1,
+  "abroad: Abu Dhabi": 1,
+  "abroad: Djibouti": 2,
+  "abroad: London": 1,
+  "abroad: Nairobi": 1,
+  "abroad: Rome": 1,
+  "abroad: Verona": 1
+ },
+ "unnamed_on_wikidata": 1,
+ "people_with_birthplace": 62,
+ "people_mapped": 36,
+ "classes": {
+  "sound": 19,
+  "poet": 17
+ },
+ "sea_labels": {
+  "GULF OF ADEN": [
+   108837.8,
+   729701.7
+  ],
+  "INDIAN OCEAN": [
+   500290.2,
+   -329921.5
+  ]
+ }
+}

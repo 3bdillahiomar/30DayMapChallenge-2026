@@ -1,0 +1,1174 @@
+{
+  "built_on": "2026-11-27",
+  "challenge": "#30DayMapChallenge 2026, Day 27: New tool",
+  "title": "The climb from the sea to Hargeisa (3D, made in R with rayshader)",
+  "version": "v1 (a second Day 27 map; the QGIS map is in ../Relief_QGIS_Package/ and is untouched)",
+  "request": "the user asked why QGIS was the new tool and for other tools; from the list given they chose \"R with rayshader\" (\"use this\"), knowing R was not installed",
+  "what_it_is": "A strip of 110 x 195.3 km along the straight line from Berbera to Hargeisa, cells of 100 m from the Copernicus GLO-30 model, shown as a path-traced 3D block seen from above the sea end looking south-west (bearing 227.2 degrees), heights drawn 5 times too high. Hargeisa 1257.6 m (label: about 1,260 m), 142.31 km from Berbera on the ellipsoid.",
+  "tool": {
+    "R": {
+      "R": "4.5.3",
+      "rayshader": "0.41.2",
+      "rayrender": "0.42.0",
+      "rayimage": "0.27.1",
+      "rgl": "1.3.36"
+    },
+    "terra_gdal_proj": {
+      "terra": "1.9.50",
+      "gdal": "3.13.3",
+      "proj": {}
+    },
+    "environment": "a conda environment in the series folder (../../.r-env, conda-forge, R 4.5): see r_env_conda_explicit.txt; packages compiled from CRAN source: r_packages_from_cran_source.csv",
+    "r_env_conda_explicit.txt": {
+      "sha256": "704c63f171fbdb4a18e497d224764f0797dd9bd153a33dcd2a17a8cf83605c53",
+      "bytes": 19015
+    },
+    "packages_from_cran_source": {
+      "rayshader": "0.41.2",
+      "rayrender": "0.42.0",
+      "rayimage": "0.27.1",
+      "rayvertex": "0.15.0",
+      "terrainmeshr": "1.0.1",
+      "libimath": "3.2.2-1",
+      "libopenexr": "3.4.12-6",
+      "skymodelr": "0.6.4",
+      "swephR": "0.3.2",
+      "tiff": "0.1-12",
+      "tinydng": "0.1.0-0",
+      "stbimageheaders": "0.1.0",
+      "RcppThread": "2.4.0",
+      "decido": "0.4.0"
+    },
+    "window": "none: rgl null device (options(rgl.useNULL = TRUE)); the picture is path traced by rayrender"
+  },
+  "sources": {
+    "copernicus_glo30": {
+      "tiles": {
+        "N09_E043": {
+          "sha256": "23f73ba4d7bd7119e42b48a449ab6063067968d2dddccdcc4bb4cef652b581a3",
+          "bytes": 35870757,
+          "from": "Day 5 package (read in place)"
+        },
+        "N09_E044": {
+          "sha256": "bb4d5df8db347ac6abb9b81e2231ee9d4c46627b8c017458277b5ec426084726",
+          "bytes": 36246922,
+          "from": "Day 5 package (read in place)"
+        },
+        "N09_E045": {
+          "sha256": "4aaae4534bfebb2b369f558baf986710aff7045837c0ca6e1bee7f3c03a2ff3b",
+          "bytes": 36579542,
+          "from": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N09_00_E045_00_DEM/Copernicus_DSM_COG_10_N09_00_E045_00_DEM.tif"
+        },
+        "N10_E043": {
+          "sha256": "e6fe4d78279a6ebb48978626ecb71bda7c13e6817cebfa9728ec2656f142adcc",
+          "bytes": 39716762,
+          "from": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N10_00_E043_00_DEM/Copernicus_DSM_COG_10_N10_00_E043_00_DEM.tif"
+        },
+        "N10_E044": {
+          "sha256": "c2a241d05b0da39006c6a18de73e789479ce898b0264e99baaa60cf6ff9ae9a9",
+          "bytes": 19719483,
+          "from": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N10_00_E044_00_DEM/Copernicus_DSM_COG_10_N10_00_E044_00_DEM.tif"
+        },
+        "N10_E045": {
+          "sha256": "b504cfc55ad5069911903278de5e0c9b46b99cce28a116c60484ce0e8677ba39",
+          "bytes": 31237352,
+          "from": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N10_00_E045_00_DEM/Copernicus_DSM_COG_10_N10_00_E045_00_DEM.tif"
+        }
+      },
+      "note": "the six tiles of the QGIS package (four there, two in the Day 5 package), read in place; nothing was downloaded for this map",
+      "credit": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    },
+    "natural_earth_places": {
+      "file": "../Relief_QGIS_Package/data/places.gpkg",
+      "sha256": "f36ec510f84acfc82e356abb5c123c364afc30e401b9e5c76c28648ac324dca7",
+      "bytes": 106496,
+      "use": "the points of Berbera and Hargeisa"
+    },
+    "fonts": "DejaVu Sans, the files shipped with matplotlib in ../../.venv (registered in R with systemfonts)"
+  },
+  "results": {
+    "terrain": {
+      "tiles": [
+        "N09_E043",
+        "N09_E044",
+        "N09_E045",
+        "N10_E043",
+        "N10_E044",
+        "N10_E045"
+      ],
+      "tiles_sha256_checked": 6,
+      "model_cells_30m": [
+        7200,
+        10800
+      ],
+      "averaged_cells": [
+        2400,
+        3600
+      ],
+      "strip_cells": [
+        1953,
+        1100
+      ],
+      "strip_km": [
+        195.3,
+        110
+      ],
+      "line_length_grid_km": 142.258490241884,
+      "sea_cells": 331138,
+      "sea_share_pct": 15.41,
+      "highest_m": 1998.8,
+      "land_median_m": 1048.9,
+      "land_mean_m": 893.1,
+      "places": [
+        {
+          "name": "Berbera",
+          "longitude": 45.016415,
+          "latitude": 10.43555,
+          "along_m": 0,
+          "across_m": 0,
+          "height_30m": 13.4733695340421,
+          "height_strip": 14.2296889038621
+        },
+        {
+          "name": "Hargeisa",
+          "longitude": 44.06531,
+          "latitude": 9.560022,
+          "along_m": 142258.490241884,
+          "across_m": -2.12452857134132e-12,
+          "height_30m": 1257.62783623789,
+          "height_strip": 1258.32697123866
+        }
+      ],
+      "versions": {
+        "R": "4.5.3",
+        "terra": "1.9.50",
+        "gdal": "3.13.3",
+        "proj": {}
+      }
+    },
+    "render": {
+      "scale": 1,
+      "mesh_step": 1,
+      "picture_px": [
+        7200,
+        6280
+      ],
+      "markers_px": [
+        1800,
+        1570
+      ],
+      "vertical_exaggeration": 5,
+      "camera": {
+        "theta": 0,
+        "phi": 42,
+        "fov": 25,
+        "zoom": 0.67,
+        "shift_vertical": -110
+      },
+      "light": {
+        "direction_in_the_scene": 250,
+        "altitude": 35,
+        "intensity": 380,
+        "sky": "#5A616B",
+        "true_bearing_of_the_lamp_deg": 117.2
+      },
+      "looking_towards_bearing_deg": 227.2,
+      "samples": 128,
+      "ramp": {
+        "0": "#EFE9D8",
+        "250": "#E6D9B8",
+        "500": "#DCC799",
+        "750": "#CFAE7C",
+        "1000": "#BF925F",
+        "1300": "#AB7650",
+        "1600": "#94583F",
+        "2000": "#7B3F34"
+      },
+      "sea_colour": "#C9DADD",
+      "north_arrow": {
+        "along": -14000,
+        "across": 36000,
+        "length": 12000
+      },
+      "seconds_picture": 485,
+      "versions": {
+        "R": "4.5.3",
+        "rayshader": "0.41.2",
+        "rayrender": "0.42.0",
+        "rayimage": "0.27.1",
+        "rgl": "1.3.36"
+      }
+    },
+    "key_numbers": {
+      "title": "The climb from the sea to Hargeisa (R, rayshader)",
+      "hargeisa_height_m": 1257.62783623789,
+      "hargeisa_height_label_m": 1260,
+      "berbera_height_m": 13.4733695340421,
+      "distance_km": 142.31,
+      "distance_label_km": 142,
+      "strip_km_wide_long": [
+        110,
+        195.3
+      ],
+      "vertical_exaggeration": 5,
+      "camera": {
+        "theta": 0,
+        "phi": 42,
+        "fov": 25,
+        "zoom": 0.67,
+        "shift_vertical": -110
+      },
+      "looking_towards_bearing_deg": 227.2,
+      "light": {
+        "direction_in_the_scene": 250,
+        "altitude": 35,
+        "intensity": 380,
+        "sky": "#5A616B",
+        "true_bearing_of_the_lamp_deg": 117.2
+      },
+      "ramp": {
+        "0": "#EFE9D8",
+        "250": "#E6D9B8",
+        "500": "#DCC799",
+        "750": "#CFAE7C",
+        "1000": "#BF925F",
+        "1300": "#AB7650",
+        "1600": "#94583F",
+        "2000": "#7B3F34"
+      },
+      "versions": {
+        "R": "4.5.3",
+        "rayshader": "0.41.2",
+        "rayrender": "0.42.0",
+        "rayimage": "0.27.1",
+        "rgl": "1.3.36"
+      },
+      "picture_px_600dpi": [
+        7200,
+        6280
+      ],
+      "label_positions_in": {
+        "Berbera": [
+          6.00116572148708,
+          4.41988027725268
+        ],
+        "Hargeisa": [
+          5.99730897009967,
+          11.1560022148394
+        ],
+        "arrow_tail": [
+          8.77636473429952,
+          3.62381642512078
+        ],
+        "arrow_head": [
+          9.50235431235431,
+          3.14592074592075
+        ],
+        "gulf": [
+          8.46,
+          5.53033333333333
+        ]
+      }
+    }
+  },
+  "validation_terrain": {
+    "checks_done": 5,
+    "passed": true,
+    "checks": {
+      "1": {
+        "name": "files and the geometry of the strip",
+        "tiles": 6,
+        "cells": [
+          1953,
+          1100
+        ],
+        "strip_km": [
+          195.3,
+          110.0
+        ]
+      },
+      "2": {
+        "name": "positions (Krüger series) and distance (Vincenty)",
+        "largest_position_difference_m": 0.0,
+        "berbera_to_hargeisa_ellipsoid_km": 142.31,
+        "on_the_utm_grid_km": 142.26
+      },
+      "3": {
+        "name": "heights against the QGIS map's raster",
+        "cells_compared": 20000,
+        "median_absolute_difference_m": 0.22,
+        "p95_m": 4.1,
+        "p99_m": 8.0,
+        "largest_m": 23.6,
+        "mean_difference_m": -0.055
+      },
+      "4": {
+        "name": "heights against single cells of the tiles",
+        "points": 400,
+        "median_absolute_difference_m": 0.38,
+        "p95_m": 5.2,
+        "largest_m": 12.0
+      },
+      "5": {
+        "name": "the sea and the places",
+        "sea_cells": 331138,
+        "sea_share_pct": 15.41,
+        "highest_m": 1998.8,
+        "places": {
+          "Berbera": {
+            "height_from_the_tiles_here_m": 13.5,
+            "height_in_R_m": 13.5,
+            "height_in_the_strip_cell_m": 14.2
+          },
+          "Hargeisa": {
+            "height_from_the_tiles_here_m": 1257.6,
+            "height_in_R_m": 1257.6,
+            "height_in_the_strip_cell_m": 1258.3
+          }
+        },
+        "qgis_map_heights_m": {
+          "Burco": 1036.7,
+          "Berbera": 13.9,
+          "Hargeisa": 1257.7
+        }
+      }
+    }
+  },
+  "validation_picture": {
+    "checks_done": 5,
+    "passed": true,
+    "checks": {
+      "1": {
+        "name": "the picture files",
+        "picture_px": [
+          7200,
+          6280
+        ],
+        "block_from_left_to_right": [
+          0.139,
+          0.86
+        ],
+        "block_from_top_to_bottom": [
+          0.045,
+          0.94
+        ],
+        "opaque_share_pct": 56.47,
+        "half_size_largest_colour_difference_of_255": 0.5,
+        "half_size_largest_opacity_difference_of_255": 0.5
+      },
+      "2": {
+        "name": "the six marks on the line fall on the vertical middle of the picture",
+        "x_as_fraction_of_the_width": {
+          "Berbera": 0.5001,
+          "Hargeisa": 0.49978,
+          "air_0": 0.50002,
+          "air_50": 0.50001,
+          "air_100": 0.49997,
+          "air_end": 0.50002
+        }
+      },
+      "3": {
+        "name": "cross-ratio of four points on a line",
+        "from_the_distances": 1.29705,
+        "from_the_picture": 1.29696,
+        "difference_pct": -0.007,
+        "y_as_fraction_of_the_height": [
+          0.72918,
+          0.48534,
+          0.27536,
+          0.11944
+        ]
+      },
+      "4": {
+        "name": "left and right, near and far",
+        "north_in_the_strip": {
+          "along_the_line": -0.6795,
+          "to_the_right": 0.7337
+        },
+        "arrow_tail": [
+          0.7314,
+          0.8672
+        ],
+        "arrow_head": [
+          0.7919,
+          0.9128
+        ],
+        "berbera_y": 0.7911,
+        "hargeisa_y": 0.1475
+      },
+      "5": {
+        "name": "what lies under the marks",
+        "arrow_tail": {
+          "sea_share": 1.0
+        },
+        "arrow_head": {
+          "sea_share": 1.0
+        },
+        "name_of_the_sea": {
+          "sea_share": 1.0
+        },
+        "Hargeisa": {
+          "land_share": 1.0
+        },
+        "Berbera": {
+          "sea_share": 0.077,
+          "land_share": 0.547
+        }
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_terrain_twice": {
+      "files_compared": 3,
+      "identical": true,
+      "strip_heights.bin": "8fccb2f949d39a183cc64b40ac86339d683e30b94e14077d0bc29789f0f83d46",
+      "strip.json": "d22629bae3fa541962b2419c03d10c3c0b3bc49cec0abeccd49086421b32d491",
+      "places.csv": "3ad72107077f05c0d68dedfddbdb4a6289a68aae7133e66151133478424756e9"
+    },
+    "render_scene_again": {
+      "files_compared": 5,
+      "identical": true,
+      "scene.png": "41a2f4c4c75df8870936b9a9a7327af81446a727f1965e207bb6b88a28f3278f",
+      "scene_half.png": "d81eb54578d2b7ca41a5a856d291afd16a01ee30a53e60c96c23aea40c871085",
+      "markers_1.png": "6fe96d083a4108b3b34fbb591186607ac96354a465d05a07f6fc3ec54d0d299a",
+      "markers_2.png": "f1c8210f5e787eb96bcc0fe79c0e12b3c6403b72fc49f6471a15fb4dc37a4796",
+      "scene_points.csv": "4fe6b1f24c5de29f523eb3266c73e65076d118937c351e5c31d9d8f73a8963db"
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "466517d769bccb6881a1b193d0ef7c86eac72f23b97e6c71d4467e065397bf99",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "a01663b44f3a47c290e4138d0010681987c3940d291e7b805f81736c95314c98",
+      "identical": true
+    }
+  },
+  "method": "see the header comments of prepare_terrain.R, render_scene.R, make_map.R and the docstrings of validate_terrain.py and check_scene.py",
+  "checks": [
+    "strip against the QGIS map's raster at 20,000 cells: median difference 0.22 m, 99th percentile 8.0 m",
+    "strip against single cells of the tiles at 400 points: median 0.38 m",
+    "positions by the Krüger series: 0.0 m; distance by Vincenty: 142.31 km",
+    "half-size picture equals the 2 x 2 mean: largest colour difference 0.5 of 255",
+    "six marks on the line fall on the middle of the picture; cross-ratio of four points on a line: -0.007 per cent off",
+    "north arrow direction, near and far, sea and land under the marks",
+    "make_map.R asserts the layout and that no country is named; check_post_numbers.py recomputes the post",
+    "prepare_terrain.R twice, render_scene.R again and make_map.R twice at 300 and 600 dpi gave identical files",
+    "posting copies byte-identical to the package outputs"
+  ],
+  "interpretation_limits": [
+    "heights are drawn 5 times too high",
+    "a perspective view has no single scale; distances cannot be measured on the picture",
+    "the light is placed to show form (a lamp 35 degrees up from the east-south-east and an even sky); it is not the sun at any hour",
+    "Copernicus GLO-30 is a surface model (roofs and tree tops count); cells of 100 m are averages",
+    "the sea is every cell at or under 0.5 m; low land can be drawn as sea",
+    "the colours of the key are before shading",
+    "the label height is the model at Natural Earth's point, rounded to 10 m; a town is not at one height",
+    "142 km is the straight line, not the road",
+    "Burco and the roads of the QGIS map are not on this one"
+  ],
+  "not_checked": [
+    "the camera was not rebuilt from first principles (positions rest on marker balls, the middle-line and cross-ratio checks)",
+    "the Copernicus licence document was not opened (wording as on the QGIS map)",
+    "display on LinkedIn and Facebook",
+    "a second elevation source"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    }
+  },
+  "scripts": {
+    "prepare_terrain.R": "3e9a3e5f0c8b0fe9e14ef5491e5e577b847ede65500163be66ffe9a42d80bfc0",
+    "validate_terrain.py": "3a499544b1facdc28ae2b47457bcd67cecde90b662dad13951706a3a5916f0b1",
+    "render_scene.R": "2632272c9fd6bda34123aeb2d4dfd94670857e12f56c9a9880917a8e2a5cd759",
+    "check_scene.py": "d781f2c81d459137c861357566d692ab637be227414a91f9bf18696368bf09e4",
+    "make_map.R": "30797064a31aafdcc2983542202f87cd493e7b866de74a9a442b4cfe7278c056",
+    "check_post_numbers.py": "a4c9428fc526ea72efa2b7a124ad03a502bc13a2e8110b5de3819c67c8edc1f6",
+    "package_outputs.py": "2b0dd9535a51ae2bebbab54698bf5cf1d06ad434f729a8187d77abd28e2376ce",
+    "repro_test.py": "a3fcf7db13f6c1a498a60671ca3a5242f5a36315127baab59798d80219a9b129",
+    "write_metadata.py": "3906a4cbe692dbdd4aaf26cbcdd21bf058fac15aa17f0e024645a77e52bfb4ba"
+  },
+  "data_files": {
+    "markers_1.png": {
+      "sha256": "6fe96d083a4108b3b34fbb591186607ac96354a465d05a07f6fc3ec54d0d299a",
+      "bytes": 24807
+    },
+    "markers_2.png": {
+      "sha256": "f1c8210f5e787eb96bcc0fe79c0e12b3c6403b72fc49f6471a15fb4dc37a4796",
+      "bytes": 24915
+    },
+    "places.csv": {
+      "sha256": "3ad72107077f05c0d68dedfddbdb4a6289a68aae7133e66151133478424756e9",
+      "bytes": 370
+    },
+    "render_log.json": {
+      "sha256": "b39f24f074258dae0f7f29ab3b020ebf78d9f7be97ea77dcc62d38bdb41cebb0",
+      "bytes": 924
+    },
+    "repro_log.json": {
+      "sha256": "1d2a87dfd789a58f13f4594296903d5fabcc2f1997ae66f2eea876554db53bb1",
+      "bytes": 1116
+    },
+    "scene.png": {
+      "sha256": "41a2f4c4c75df8870936b9a9a7327af81446a727f1965e207bb6b88a28f3278f",
+      "bytes": 27018858
+    },
+    "scene_check.json": {
+      "sha256": "03487df9134c23e78ee6201481aab32506ebf87e9befa47bf2a2cb9f0477bd2e",
+      "bytes": 1533
+    },
+    "scene_half.png": {
+      "sha256": "d81eb54578d2b7ca41a5a856d291afd16a01ee30a53e60c96c23aea40c871085",
+      "bytes": 7041250
+    },
+    "scene_points.csv": {
+      "sha256": "4fe6b1f24c5de29f523eb3266c73e65076d118937c351e5c31d9d8f73a8963db",
+      "bytes": 752
+    },
+    "strip.json": {
+      "sha256": "d22629bae3fa541962b2419c03d10c3c0b3bc49cec0abeccd49086421b32d491",
+      "bytes": 988
+    },
+    "strip_heights.bin": {
+      "sha256": "8fccb2f949d39a183cc64b40ac86339d683e30b94e14077d0bc29789f0f83d46",
+      "bytes": 8593200
+    },
+    "terrain_log.json": {
+      "sha256": "0de957a378426b1a93cd1a8abd9c7d7c38fd8aaf6db0e9f6d211540e7fe9cb43",
+      "bytes": 992
+    },
+    "validation_log.json": {
+      "sha256": "31aa0b4197a58c928531a51bf9fdc88427fc130b1aaae1cbad98ac5ba8257973",
+      "bytes": 1328
+    }
+  },
+  "post_text": {
+    "Post_Day27_Relief_Rayshader_LinkedIn.txt": "cba7d6d5474438aa576b4ab4bed853e7272bb7f5939876fe1153aaa54aeb2db1"
+  },
+  "outputs": {
+    "Relief_Rayshader_Day27_NewTool_film_v1.mp4": {
+      "sha256": "03d8d0bf6a03bf14216002306f2470d68f1bd56fb3c4ba3cc3edecb79628fc74",
+      "bytes": 4990119
+    },
+    "Relief_Rayshader_Day27_NewTool_film_v1_keyframes.png": {
+      "sha256": "afde9696b8976a9bb094e2fb88494c85aa851b1a9a1fc95e4a56af8059ace03b",
+      "bytes": 586075
+    },
+    "Relief_Rayshader_Day27_NewTool_v1.png": {
+      "sha256": "466517d769bccb6881a1b193d0ef7c86eac72f23b97e6c71d4467e065397bf99",
+      "bytes": 6461117
+    },
+    "Relief_Rayshader_Day27_NewTool_v1_600dpi.png": {
+      "sha256": "a01663b44f3a47c290e4138d0010681987c3940d291e7b805f81736c95314c98",
+      "bytes": 24796310
+    },
+    "Relief_Rayshader_Day27_NewTool_v1_facebook.jpg": {
+      "sha256": "fec07224a5cd2edc998652d2c5d289dcbe4efc115b17902b9161099d713a0b90",
+      "bytes": 476976
+    },
+    "Relief_Rayshader_Key_numbers.json": {
+      "sha256": "08b60c2ce96f1a15210955b538fc7828237c730a16b18b9703e9c1ea608216eb",
+      "bytes": 1270
+    },
+    "video_check.txt": {
+      "sha256": "31dd9f140d4c602333636ea13b09d5936c98894e6674f0342854f73279ed17f0",
+      "bytes": 1422
+    }
+  },
+  "posting_copies": {
+    "relief_rayshader_linkedin maps/Post_Day27_Relief_Rayshader_Film_LinkedIn.txt": {
+      "sha256": "6b51dafe71c81788ee5397bf2976917104569a8b16faf89ad52f6300b189713f",
+      "bytes": 839
+    },
+    "relief_rayshader_linkedin maps/Post_Day27_Relief_Rayshader_LinkedIn.txt": {
+      "sha256": "cba7d6d5474438aa576b4ab4bed853e7272bb7f5939876fe1153aaa54aeb2db1",
+      "bytes": 792
+    },
+    "relief_rayshader_linkedin maps/Relief_Rayshader_Day27_NewTool_film_v1.mp4": {
+      "sha256": "03d8d0bf6a03bf14216002306f2470d68f1bd56fb3c4ba3cc3edecb79628fc74",
+      "bytes": 4990119
+    },
+    "relief_rayshader_linkedin maps/Relief_Rayshader_Day27_NewTool_v1_600dpi.png": {
+      "sha256": "a01663b44f3a47c290e4138d0010681987c3940d291e7b805f81736c95314c98",
+      "bytes": 24796310
+    },
+    "relief_rayshader_facebook maps/Relief_Rayshader_Day27_NewTool_film_v1.mp4": {
+      "sha256": "03d8d0bf6a03bf14216002306f2470d68f1bd56fb3c4ba3cc3edecb79628fc74",
+      "bytes": 4990119
+    },
+    "relief_rayshader_facebook maps/Relief_Rayshader_Day27_NewTool_v1_facebook.jpg": {
+      "sha256": "fec07224a5cd2edc998652d2c5d289dcbe4efc115b17902b9161099d713a0b90",
+      "bytes": 476976
+    }
+  },
+  "film": {
+    "built_on": "2026-11-28",
+    "request": "the user approved the rayshader map (\"VERY GOOD AND approved this\") and asked for \"another version for mp4 video\"",
+    "file": {
+      "Relief_Rayshader_Day27_NewTool_film_v1.mp4": {
+        "sha256": "03d8d0bf6a03bf14216002306f2470d68f1bd56fb3c4ba3cc3edecb79628fc74",
+        "bytes": 4990119
+      }
+    },
+    "what_it_is": "21 seconds, 630 frames at 30 a second, 1080 x 1350 px, H.264, no sound: the block seen from straight above, a tilt down to the view of the still map, a swing of 15 degrees to each side, and a hold on the still map's view",
+    "pictures": {
+      "count": 451,
+      "sha256_of_all_sha256": "1422cff4a75b67f995512c3999a2a4ff8250d5f4d32056a2ee579cce029ef90d",
+      "pictures": 451,
+      "size_px": [
+        1080,
+        1000
+      ],
+      "samples": 128,
+      "mesh_cell_m": 200,
+      "tilt_pictures": 180,
+      "swing_pictures": 270,
+      "phi_from_to": [
+        89.5,
+        42
+      ],
+      "swing_degrees": 15,
+      "fit": {
+        "width": 0.9,
+        "height": 0.905,
+        "middle": 0.4885
+      },
+      "marks": [
+        {
+          "name": "Berbera",
+          "along_m": 0,
+          "across_m": 0,
+          "altitude_m": 14.2296889038621
+        },
+        {
+          "name": "Hargeisa",
+          "along_m": 142258.490241884,
+          "across_m": 0,
+          "altitude_m": 1258.32697123866
+        },
+        {
+          "name": "arrow_tail",
+          "along_m": -4000,
+          "across_m": 31000,
+          "altitude_m": 0
+        },
+        {
+          "name": "arrow_head",
+          "along_m": -10115.3671033294,
+          "across_m": 37603.2026465584,
+          "altitude_m": 0
+        },
+        {
+          "name": "gulf",
+          "along_m": 26000,
+          "across_m": 30000,
+          "altitude_m": 0
+        }
+      ],
+      "end_pose": {
+        "zoom": 0.675954034842604,
+        "shift": -109.672652733936
+      },
+      "versions": {
+        "R": "4.5.3",
+        "rayshader": "0.41.2",
+        "rayrender": "0.42.0",
+        "rayimage": "0.27.1",
+        "rgl": "1.3.36"
+      }
+    },
+    "frames_drawn": {
+      "count": 630,
+      "sha256_of_all_sha256": "76dfd7f6b5ac6e1b25dd839d0449445e935db40301c09544676d353695a6144a",
+      "frames": 630,
+      "fps": 30,
+      "seconds": 21,
+      "size_px": [
+        1080,
+        1350
+      ],
+      "picture_top_px": 170,
+      "hold_first": 60,
+      "hold_last": 120,
+      "fade_from_frame": 511,
+      "fade_frames": 30,
+      "smallest_gap_between_labels_px": 25.2,
+      "smallest_gap_from_the_dashed_line_px": 14,
+      "labels_inside_the_block_by_at_least_px": 6,
+      "labels": {
+        "hargeisa_height_m": 1260,
+        "distance_km": 142,
+        "exaggeration": 5
+      }
+    },
+    "camera_check": {
+      "checks_done": 4,
+      "passed": true,
+      "checks": {
+        "1": {
+          "name": "the scene built again gives the table's numbers",
+          "pictures": 451,
+          "largest_difference": 1.11022302462516e-15
+        },
+        "2": {
+          "name": "ball centres in the rendered pictures against the formulas",
+          "comparisons": 30,
+          "largest_dx_px": 0.14,
+          "largest_dy_px": 0.11,
+          "mean_abs_px": 0.07,
+          "table": [
+            {
+              "picture": 1,
+              "theta": 0,
+              "phi": 89.5,
+              "name": "Berbera",
+              "pixels": 105,
+              "dx_px": 0.08,
+              "dy_px": -0.1
+            },
+            {
+              "picture": 1,
+              "theta": 0,
+              "phi": 89.5,
+              "name": "Hargeisa",
+              "pixels": 107,
+              "dx_px": 0.03,
+              "dy_px": 0.01
+            },
+            {
+              "picture": 1,
+              "theta": 0,
+              "phi": 89.5,
+              "name": "arrow_tail",
+              "pixels": 105,
+              "dx_px": 0.1,
+              "dy_px": -0.01
+            },
+            {
+              "picture": 1,
+              "theta": 0,
+              "phi": 89.5,
+              "name": "arrow_head",
+              "pixels": 106,
+              "dx_px": -0.02,
+              "dy_px": 0
+            },
+            {
+              "picture": 1,
+              "theta": 0,
+              "phi": 89.5,
+              "name": "gulf",
+              "pixels": 103,
+              "dx_px": -0.1,
+              "dy_px": 0
+            },
+            {
+              "picture": 90,
+              "theta": 0,
+              "phi": 66.24,
+              "name": "Berbera",
+              "pixels": 134,
+              "dx_px": 0,
+              "dy_px": -0.08
+            },
+            {
+              "picture": 90,
+              "theta": 0,
+              "phi": 66.24,
+              "name": "Hargeisa",
+              "pixels": 110,
+              "dx_px": 0,
+              "dy_px": -0.03
+            },
+            {
+              "picture": 90,
+              "theta": 0,
+              "phi": 66.24,
+              "name": "arrow_tail",
+              "pixels": 137,
+              "dx_px": 0.14,
+              "dy_px": 0
+            },
+            {
+              "picture": 90,
+              "theta": 0,
+              "phi": 66.24,
+              "name": "arrow_head",
+              "pixels": 138,
+              "dx_px": -0.13,
+              "dy_px": 0.09
+            },
+            {
+              "picture": 90,
+              "theta": 0,
+              "phi": 66.24,
+              "name": "gulf",
+              "pixels": 131,
+              "dx_px": 0.03,
+              "dy_px": 0.01
+            },
+            {
+              "picture": 181,
+              "theta": 0,
+              "phi": 42,
+              "name": "Berbera",
+              "pixels": 250,
+              "dx_px": -0.01,
+              "dy_px": 0.03
+            },
+            {
+              "picture": 181,
+              "theta": 0,
+              "phi": 42,
+              "name": "Hargeisa",
+              "pixels": 169,
+              "dx_px": 0,
+              "dy_px": 0.04
+            },
+            {
+              "picture": 181,
+              "theta": 0,
+              "phi": 42,
+              "name": "arrow_tail",
+              "pixels": 251,
+              "dx_px": -0.05,
+              "dy_px": -0.03
+            },
+            {
+              "picture": 181,
+              "theta": 0,
+              "phi": 42,
+              "name": "arrow_head",
+              "pixels": 257,
+              "dx_px": 0.05,
+              "dy_px": -0.11
+            },
+            {
+              "picture": 181,
+              "theta": 0,
+              "phi": 42,
+              "name": "gulf",
+              "pixels": 228,
+              "dx_px": -0.08,
+              "dy_px": -0.02
+            },
+            {
+              "picture": 269,
+              "theta": 15,
+              "phi": 42,
+              "name": "Berbera",
+              "pixels": 172,
+              "dx_px": 0.02,
+              "dy_px": -0.04
+            },
+            {
+              "picture": 269,
+              "theta": 15,
+              "phi": 42,
+              "name": "Hargeisa",
+              "pixels": 118,
+              "dx_px": 0.08,
+              "dy_px": -0.06
+            },
+            {
+              "picture": 269,
+              "theta": 15,
+              "phi": 42,
+              "name": "arrow_tail",
+              "pixels": 181,
+              "dx_px": 0.08,
+              "dy_px": 0.03
+            },
+            {
+              "picture": 269,
+              "theta": 15,
+              "phi": 42,
+              "name": "arrow_head",
+              "pixels": 186,
+              "dx_px": 0.02,
+              "dy_px": 0.08
+            },
+            {
+              "picture": 269,
+              "theta": 15,
+              "phi": 42,
+              "name": "gulf",
+              "pixels": 165,
+              "dx_px": 0,
+              "dy_px": -0.07
+            },
+            {
+              "picture": 363,
+              "theta": -15,
+              "phi": 42,
+              "name": "Berbera",
+              "pixels": 173,
+              "dx_px": -0.01,
+              "dy_px": -0.09
+            },
+            {
+              "picture": 363,
+              "theta": -15,
+              "phi": 42,
+              "name": "Hargeisa",
+              "pixels": 118,
+              "dx_px": -0.11,
+              "dy_px": 0.01
+            },
+            {
+              "picture": 363,
+              "theta": -15,
+              "phi": 42,
+              "name": "arrow_tail",
+              "pixels": 172,
+              "dx_px": 0.02,
+              "dy_px": 0.02
+            },
+            {
+              "picture": 363,
+              "theta": -15,
+              "phi": 42,
+              "name": "arrow_head",
+              "pixels": 176,
+              "dx_px": 0.03,
+              "dy_px": -0.07
+            },
+            {
+              "picture": 363,
+              "theta": -15,
+              "phi": 42,
+              "name": "gulf",
+              "pixels": 158,
+              "dx_px": -0.03,
+              "dy_px": 0
+            },
+            {
+              "picture": 451,
+              "theta": 0,
+              "phi": 42,
+              "name": "Berbera",
+              "pixels": 245,
+              "dx_px": 0,
+              "dy_px": 0.03
+            },
+            {
+              "picture": 451,
+              "theta": 0,
+              "phi": 42,
+              "name": "Hargeisa",
+              "pixels": 167,
+              "dx_px": 0.03,
+              "dy_px": -0.01
+            },
+            {
+              "picture": 451,
+              "theta": 0,
+              "phi": 42,
+              "name": "arrow_tail",
+              "pixels": 251,
+              "dx_px": -0.05,
+              "dy_px": 0
+            },
+            {
+              "picture": 451,
+              "theta": 0,
+              "phi": 42,
+              "name": "arrow_head",
+              "pixels": 256,
+              "dx_px": -0.09,
+              "dy_px": -0.01
+            },
+            {
+              "picture": 451,
+              "theta": 0,
+              "phi": 42,
+              "name": "gulf",
+              "pixels": 226,
+              "dx_px": -0.03,
+              "dy_px": 0.03
+            }
+          ]
+        },
+        "3": {
+          "name": "the towns are not hidden: half-buried balls still show",
+          "smallest_share": 0.74,
+          "table": [
+            {
+              "picture": 1,
+              "name": "Berbera",
+              "pixels_at_ground": 107,
+              "pixels_on_surface": 105,
+              "share": 1.02
+            },
+            {
+              "picture": 1,
+              "name": "Hargeisa",
+              "pixels_at_ground": 108,
+              "pixels_on_surface": 107,
+              "share": 1.01
+            },
+            {
+              "picture": 90,
+              "name": "Berbera",
+              "pixels_at_ground": 131,
+              "pixels_on_surface": 134,
+              "share": 0.98
+            },
+            {
+              "picture": 90,
+              "name": "Hargeisa",
+              "pixels_at_ground": 100,
+              "pixels_on_surface": 110,
+              "share": 0.91
+            },
+            {
+              "picture": 181,
+              "name": "Berbera",
+              "pixels_at_ground": 217,
+              "pixels_on_surface": 250,
+              "share": 0.87
+            },
+            {
+              "picture": 181,
+              "name": "Hargeisa",
+              "pixels_at_ground": 125,
+              "pixels_on_surface": 169,
+              "share": 0.74
+            },
+            {
+              "picture": 269,
+              "name": "Berbera",
+              "pixels_at_ground": 152,
+              "pixels_on_surface": 172,
+              "share": 0.88
+            },
+            {
+              "picture": 269,
+              "name": "Hargeisa",
+              "pixels_at_ground": 88,
+              "pixels_on_surface": 118,
+              "share": 0.75
+            },
+            {
+              "picture": 363,
+              "name": "Berbera",
+              "pixels_at_ground": 148,
+              "pixels_on_surface": 173,
+              "share": 0.86
+            },
+            {
+              "picture": 363,
+              "name": "Hargeisa",
+              "pixels_at_ground": 90,
+              "pixels_on_surface": 118,
+              "share": 0.76
+            },
+            {
+              "picture": 451,
+              "name": "Berbera",
+              "pixels_at_ground": 215,
+              "pixels_on_surface": 245,
+              "share": 0.88
+            },
+            {
+              "picture": 451,
+              "name": "Hargeisa",
+              "pixels_at_ground": 125,
+              "pixels_on_surface": 167,
+              "share": 0.75
+            }
+          ]
+        },
+        "4": {
+          "name": "all pictures: the block lies inside the box of the formulas; where the near face is seen, its bottom edge is where the formulas put it",
+          "pictures": 451,
+          "pictures_with_the_near_face_seen": 389,
+          "first_such_picture": 63,
+          "largest_difference_of_the_bottom_edge_px": 0.66,
+          "largest_overshoot_of_the_box_px": 0.5,
+          "pictures_from_nearly_straight_above": 62,
+          "their_bottom_edge_above_the_box_corner_px": [
+            -0.48,
+            6
+          ]
+        }
+      }
+    },
+    "video_check": [
+      "file: Relief_Rayshader_Day27_NewTool_film_v1.mp4 (4990119 bytes)",
+      "ffmpeg: 9.0",
+      "stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 1897 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+      "frames counted: 630; duration 21.00 s; sound: none",
+      "decoded vs drawn key frames (frame, mean abs difference, maximum): 1: 1.79 / 95; 60: 1.79 / 65; 150: 1.83 / 65; 240: 1.84 / 65; 330: 1.80 / 60; 420: 1.82 / 60; 510: 1.77 / 60; 630: 1.79 / 60",
+      "change between neighbouring frames (mean over 270 x 338 grey pixels): largest 2.01 between frames 383 and 384; mean 0.48; in the first hold at most 0.009, in the last hold after the fade at most 0.001",
+      "last picture against the still map: zoom ratio 0.9912; mean colour difference 3.90 of 255 where both are opaque (100.0 per cent of the block)",
+      "",
+      "PASS  codec is H.264",
+      "PASS  pixel format is yuv420p",
+      "PASS  size is 1080x1350",
+      "PASS  30 frames per second",
+      "PASS  630 frames",
+      "PASS  duration 21.00 s",
+      "PASS  no sound track",
+      "PASS  eight decoded key frames close to the drawn frames (mean difference under 3 of 255)",
+      "PASS  no jump between two neighbouring frames (mean change under 3 of 255 at 270 x 338 px)",
+      "PASS  the first two seconds do not move (change under 0.2)",
+      "PASS  the last three seconds do not move (change under 0.2)",
+      "PASS  the last picture shows the view of the still map (zooms within 2 per cent; colours within 6 of 255 over at least 95 per cent of the block)"
+    ],
+    "camera_path.csv": {
+      "sha256": "39b4932cbcd7f47a0eae24883b764b74af92e08114a0c07ac2ef9e762c0017ee",
+      "bytes": 197330
+    },
+    "post_text": {
+      "Post_Day27_Relief_Rayshader_Film_LinkedIn.txt": "6b51dafe71c81788ee5397bf2976917104569a8b16faf89ad52f6300b189713f"
+    },
+    "scripts": {
+      "camera_math.R": "8d4b0f6afe3b2855500f0fef9d6e078caf330fe77642365ec09ff2c07af6c39d",
+      "render_frames.R": "a230cbe668c938e303a1d1ee6ae672e30e7a93cdc835bcdf27488baa7673d836",
+      "check_camera.R": "16af9d0b98e0a8a006a0b020d065f3c6efd78135e37417ddb4832eba96ccdc0a",
+      "compose_frames.R": "c68a07e97c2426b9b5fccffb7ea52368a5d98c7c71a1a7bc51cd8220aea02897",
+      "encode_video.py": "0e4f37e41b2422caf9c829c8027575b74e9b8a1a617a5c645c001be4326ef228",
+      "check_video.py": "063ffe1179dc44e3f479a9ac68ec55254a30a33fdb7b4127e981c4d74d878ee7",
+      "check_film_post.py": "da7888438af9927fb3bf65ad69a7f34a3ffd769cd5432f9af4d300bb28d86f6f",
+      "package_film.py": "57fcd01dbeb64fefc407260c8e027cb3de6d7e804cb27091051456d0c220b97f",
+      "repro_film.py": "a8f558c1ec7cfab9d60a2eb923d78bea376ac8120d8dd1b4584f48f7e7de6f00"
+    },
+    "reproducibility": {
+      "pictures_made_again": {
+        "pictures": [
+          1,
+          60,
+          181,
+          269,
+          363,
+          451
+        ],
+        "identical": true,
+        "camera_path_identical": true
+      },
+      "frames_drawn_again": {
+        "frames": 630,
+        "identical": true
+      },
+      "mp4_encoded_again": {
+        "identical": true,
+        "mp4_sha256": "03d8d0bf6a03bf14216002306f2470d68f1bd56fb3c4ba3cc3edecb79628fc74"
+      }
+    },
+    "encoder": "libx264 (crf 17, preset medium, yuv420p, +faststart) through the ffmpeg bundled with imageio-ffmpeg",
+    "limits": [
+      "the film surface has cells of 200 m (the still map: 100 m)",
+      "labels are placed by camera formulas tested against rendered balls (within 1.5 px)",
+      "H.264 is lossy",
+      "no sound"
+    ],
+    "not_checked": [
+      "display and autoplay on LinkedIn and Facebook",
+      "playback on a phone"
+    ]
+  }
+}

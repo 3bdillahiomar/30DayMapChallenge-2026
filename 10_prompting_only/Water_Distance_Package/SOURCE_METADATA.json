@@ -1,0 +1,116 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, Day 10: Prompting only",
+  "title": "Distance to water: every mapped building in Somalia",
+  "prompt": "README.md holds the prompt this map was made from",
+  "sources": {
+    "osm": {
+      "publisher": "OpenStreetMap contributors via Geofabrik",
+      "licence": "ODbL 1.0",
+      "file": "downloads/geofabrik_somalia/somalia-261109.osm.pbf (the Geofabrik extract of 9 November 2026, 164,781,513 bytes)",
+      "sha256": "e95a125a7b7f207ba41524a6722b89d5c783e738ac13866cb244c1c8a8ad0142",
+      "request": "downloads/geofabrik_somalia/request.txt; server headers beside it"
+    }
+  },
+  "method": "see the docstring of water_distance_map.py: building centroids, water points (wells, taps, boreholes, springs, drinking-water and water-point tags, pump tags), coastline; EPSG:32638; exact nearest distance; five quantile classes; one pixel grid with the dominant class and a brightness that grows with the count; each pixel drawn 5 x 5 pixels large",
+  "results": {
+    "buildings": 1380916,
+    "water_points": 1836,
+    "water_point_kinds": {
+      "water_well": 1572,
+      "natural=spring": 220,
+      "amenity=water_point": 19,
+      "amenity=drinking_water": 22,
+      "water_tap": 3
+    },
+    "coastline_ways": 693,
+    "class_edges_m": [
+      1816.1,
+      3070.1,
+      5217.4,
+      13094.7
+    ],
+    "buildings_per_class": [
+      276184,
+      276183,
+      276183,
+      276183,
+      276183
+    ],
+    "median_distance_m": 3993.9,
+    "max_distance_m": 90467.1,
+    "km_per_inch": 124.41,
+    "m_per_pixel": 414.7
+  },
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON (SHA-256 compared)",
+    "the PNG was opened and criticised twice; the first render had overlapping legend, scale bar and attribution, dim muddy building colours and water-point dots that outshone the buildings; all were fixed and re-rendered",
+    "the five classes hold equal numbers of buildings (276,184 and four times 276,183)"
+  ],
+  "interpretation_limits": [
+    "OpenStreetMap is mapped unevenly: an empty area may be unmapped, not empty, and a building far from a mapped water point may simply have no water point mapped near it",
+    "the water points are only those tagged in OSM (1,836 in all, 1,572 of them wells); rivers, lakes, berkads, boreholes without a tag and other water sources are not counted",
+    "distances are straight lines in UTM zone 38N; Somalia reaches about 6.4 degrees east of that zone, where distances are stretched by about 0.6 per cent",
+    "a building is one point (the centroid of its footprint); at this scale the picture shows density and class, not individual footprints, and each occupied pixel is enlarged to about 2 km",
+    "the quantile classes depend on where the mapped buildings are (mostly in and around towns), so \"up to 1.8 km\" is not a standard of access"
+  ],
+  "deviations_from_the_prompt": [
+    "the prompt said to download the data with osmnx; osmnx is not installed here and cannot fetch a whole country from the Overpass API, and installing it would change the project dependencies, so the same OpenStreetMap data was read from the Geofabrik extract with the GDAL command-line tools",
+    "the prompt named Djibouti City in its example text and Somalia in the version that was run; the run is for Somalia"
+  ],
+  "not_checked": [
+    "the OSM water points against another source",
+    "building coverage against another source",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 command-line tools"
+  },
+  "scripts": {
+    "package_outputs.py": "b35ad920070bf0829ede2f5c3a00376f25a956c323ed0465c60ae2bc71256ca0",
+    "water_distance_map.py": "4bdd6cc352a27f353250b028a54210ebae78d8fc4c6382b0cb974a64bc45f235"
+  },
+  "outputs": {
+    "Somalia_Water_Distance_Classes.csv": {
+      "sha256": "cc292303988ee237bd5879ed20a00b5c61707b89e556ea623977ceefe40ac7d3",
+      "bytes": 264
+    },
+    "Somalia_Water_Distance_Day10_Prompting_v1.png": {
+      "sha256": "3a688575cb6edfe4fea5644f9f0df3fa5f9b2cd7281eb9350badaaa44e5b864c",
+      "bytes": 643873
+    },
+    "Somalia_Water_Distance_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "21de0d9a8a908816f8eb0f41b7f162c761dbaf43efaba8ae2502cc22846ecff2",
+      "bytes": 420973
+    },
+    "Somalia_Water_Distance_Key_numbers.json": {
+      "sha256": "bd2e11bf1bbc7a2c533551cf011895ff2c277003724aedfda7c76ab639ca3dc2",
+      "bytes": 693
+    }
+  },
+  "posting_copies": {
+    "water_distance_linkedin maps/Somalia_Water_Distance_Day10_Prompting_v1.png": {
+      "sha256": "3a688575cb6edfe4fea5644f9f0df3fa5f9b2cd7281eb9350badaaa44e5b864c",
+      "bytes": 643873
+    },
+    "water_distance_linkedin maps/caption.txt": {
+      "sha256": "c94ae832f92af20f92e97fd0109dcc0a7514f4ce2907f5a431c9bfa060a80690",
+      "bytes": 377
+    },
+    "water_distance_facebook maps/Somalia_Water_Distance_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "21de0d9a8a908816f8eb0f41b7f162c761dbaf43efaba8ae2502cc22846ecff2",
+      "bytes": 420973
+    },
+    "water_distance_facebook maps/caption.txt": {
+      "sha256": "c94ae832f92af20f92e97fd0109dcc0a7514f4ce2907f5a431c9bfa060a80690",
+      "bytes": 377
+    }
+  }
+}

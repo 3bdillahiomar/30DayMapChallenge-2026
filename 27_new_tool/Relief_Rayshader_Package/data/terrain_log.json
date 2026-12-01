@@ -1,0 +1,40 @@
+{
+  "tiles": ["N09_E043", "N09_E044", "N09_E045", "N10_E043", "N10_E044", "N10_E045"],
+  "tiles_sha256_checked": 6,
+  "model_cells_30m": [7200, 10800],
+  "averaged_cells": [2400, 3600],
+  "strip_cells": [1953, 1100],
+  "strip_km": [195.3, 110],
+  "line_length_grid_km": 142.258490241884,
+  "sea_cells": 331138,
+  "sea_share_pct": 15.41,
+  "highest_m": 1998.8,
+  "land_median_m": 1048.9,
+  "land_mean_m": 893.1,
+  "places": [
+    {
+      "name": "Berbera",
+      "longitude": 45.016415,
+      "latitude": 10.43555,
+      "along_m": 0,
+      "across_m": 0,
+      "height_30m": 13.4733695340421,
+      "height_strip": 14.2296889038621
+    },
+    {
+      "name": "Hargeisa",
+      "longitude": 44.06531,
+      "latitude": 9.560022,
+      "along_m": 142258.490241884,
+      "across_m": -2.12452857134132e-12,
+      "height_30m": 1257.62783623789,
+      "height_strip": 1258.32697123866
+    }
+  ],
+  "versions": {
+    "R": "4.5.3",
+    "terra": "1.9.50",
+    "gdal": "3.13.3",
+    "proj": {}
+  }
+}

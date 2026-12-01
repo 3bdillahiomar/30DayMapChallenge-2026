@@ -1,0 +1,16 @@
+{
+ "prepare_lst_twice": {
+  "files_compared": 2,
+  "identical": true,
+  "lst_log.json": "e05a9f81429dd37b8acc70538bd93d58bf6860c0a45d325ced5d9d89b6eae44c",
+  "lst.npz(content)": "aa77187499dcbdb83e1d13b761e719e1f2b68e1777c4b64ef6715611511ff048"
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "dd8dee2e7ed85b24523398037f490fb3b4a870519604ec6a931d55098b3d3d0d",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "276aa0f149ffc7368813856da9d7c090aa3fe6318c08170803e34f7158bf737b",
+  "identical": true
+ }
+}

@@ -1,0 +1,11 @@
+Day 12: Power ⚡ | #30DayMapChallenge
+
+Wind power in East Africa.
+
+The colours show how much power the wind carries on average, about 100 m above the ground. The Horn and northern Kenya stand out. Most of the interior, from South Sudan to Tanzania, has far less.
+
+Cautions: this is a computer model of the average wind, not measurements, and strong wind alone does not mean a wind farm would work there.
+
+Data: Global Wind Atlas 4.0 (DTU Wind and Energy Systems). Map: Natural Earth.
+
+#30DayMapChallenge #Power #WindEnergy #EastAfrica #DataViz

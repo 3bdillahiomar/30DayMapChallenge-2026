@@ -1,0 +1,18 @@
+{
+ "1_tiles": true,
+ "2_decoder": true,
+ "3_counts": true,
+ "4_blanks": true,
+ "5_frame": true,
+ "6_grid": true,
+ "7_units": true,
+ "8_tables": true
+}
+1_tiles {"tiles_on_disk": 42, "sha_differences": 0, "tiles_asked_again": 8, "tiles_that_differ": 0, "squares_compared": 12415, "equal": true}
+2_decoder {"tiles": 8, "squares_compared": 15308, "tiles_that_differ": 0, "tiles_with_another_feature_count": 0, "equal": true}
+3_counts {"squares_asked": 150, "exactly_equal": 146, "share_exact_pct": 97.33333333333333, "largest_difference": 7, "largest_relative_difference": 0.15, "squares_that_differ": [[20, 17, 2432, 994], [51, 44, 2432, 1072], [67, 66, 2432, 1124], [3328, 3322, 2472, 1024]], "differ_by_more_than_20_per_cent": [], "equal": true}
+4_blanks {"blank_squares_asked": 150, "with_a_record_present_no_issue": 0, "records_in_them": 0, "with_a_record_when_no_filter_is_used": 8, "records_in_them_with_no_filter": 15, "equal": true}
+5_frame {"records_from_the_tiles": 14221825, "records_from_the_search_api": 14228257, "relative_difference": -0.0004520581825306902, "kingdom_1": "Animalia", "kingdom_6": "Plantae", "animalia_share_of_the_records_pct": 87.26241731506536, "plantae_share_of_the_records_pct": 8.67169464256936, "records_without_a_kingdom_pct": 0.8676818249768736, "equal": true}
+6_grid {"squares_checked": 60, "squares_that_differ": 0, "equal": true}
+7_units {"squares_tested": 2920, "unit_differences": 0, "lake_differences": 0, "units_with_squares": ["BDI", "DJI", "ERI", "ETH", "KEN", "RWA", "SDS", "SOL", "SOM", "TZA", "UGA"], "equal": true}
+8_tables {"counted_squares": 45055, "blank_squares": 20732, "blank_share_pct": 46.0148707135723, "area_km2_simpson": 4266596.089413333, "blank_area_km2_simpson": 1961209.0924254877, "largest_difference_of_a_square_area": 3.552713678800501e-14, "largest_blank_patch_km2_union_find": 674305.9654683976, "patches_union_find": 1605, "classes_add_up": 45055, "units_add_up": 45055, "in_the_log": {"counted": 45055, "blank": 20732, "area_km2": 4266596.089413332, "blank_area_km2": 1961209.0924254877, "largest_patch_km2": 674305.9654684039, "patches": 1605}, "equal": true}

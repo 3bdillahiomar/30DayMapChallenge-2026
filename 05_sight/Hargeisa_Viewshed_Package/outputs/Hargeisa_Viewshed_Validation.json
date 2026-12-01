@@ -1,0 +1,48 @@
+{
+  "random_cells": {
+    "2": {
+      "cells": 600,
+      "agreement": 0.99,
+      "gdal_visible_share": 0.475,
+      "own_visible_share": 0.472,
+      "disagreements": 6,
+      "own_visible_gdal_hidden": 2,
+      "own_hidden_gdal_visible": 4
+    },
+    "20": {
+      "cells": 600,
+      "agreement": 0.99,
+      "gdal_visible_share": 0.538,
+      "own_visible_share": 0.538,
+      "disagreements": 6,
+      "own_visible_gdal_hidden": 3,
+      "own_hidden_gdal_visible": 3
+    },
+    "100": {
+      "cells": 600,
+      "agreement": 0.9917,
+      "gdal_visible_share": 0.668,
+      "own_visible_share": 0.667,
+      "disagreements": 5,
+      "own_visible_gdal_hidden": 2,
+      "own_hidden_gdal_visible": 3
+    }
+  },
+  "seed": 20261105,
+  "checks": {
+    "observer_cell_visible": {
+      "2": true,
+      "20": true,
+      "100": true
+    },
+    "nested": true,
+    "dem_at_the_osm_point_m": 1414.2,
+    "highest_dem_cell_within_500_m_m": 1415.8,
+    "highest_cell_distance_from_osm_point_m": 30,
+    "dem_window_highest_m": 1522.4,
+    "dem_window_km": [
+      46,
+      40
+    ]
+  }
+}

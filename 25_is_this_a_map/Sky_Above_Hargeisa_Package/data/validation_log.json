@@ -1,0 +1,379 @@
+{
+ "checked_at_utc": "2026-11-18T14:11:33Z",
+ "1_files": {
+  "done": true,
+  "files_checked": 12,
+  "files_that_differ": [],
+  "stars": 5044,
+  "constellation_records": 89,
+  "constellations": 88,
+  "boundary_polygons": 89,
+  "readme_says_j2000": true,
+  "equal": true
+ },
+ "2_textbook": {
+  "done": true,
+  "differences_from_the_published_values": {
+   "jd_2000": 0.0,
+   "jd_7a": 0.0,
+   "jd_12b": 0.0,
+   "gmst_12b_deg": -2e-07,
+   "alt_13b_deg": 7.4e-05,
+   "azimuth_from_south_13b_deg": -0.0001042,
+   "ra_21b_deg": -1.4e-06,
+   "dec_21b_deg": -9e-07
+  },
+  "equal": true
+ },
+ "3_independent": {
+  "done": true,
+  "sidereal_time_deg_prepare": 3.716673497134309,
+  "sidereal_time_deg_iau2006": 3.7166568152719037,
+  "stars_above_horizon_csv": 2453,
+  "stars_above_horizon_other_models": 2453,
+  "stars_that_flip": [],
+  "altitude_of_the_flips_deg": [],
+  "max_altitude_difference_deg": 6e-05,
+  "max_azimuth_difference_deg_times_cos_altitude": 5e-05,
+  "equal": true
+ },
+ "4_projection": {
+  "done": true,
+  "points": 5453,
+  "max_difference_formula_vs_proj": 4.284080064381688e-15,
+  "max_difference_csv_vs_proj_in_horizon_radii": 1.3755443328545439e-06,
+  "equal": true
+ },
+ "5_hyg": {
+  "done": true,
+  "stars_matched": 5041,
+  "stars_missing_under_that_hip_number": [
+   {
+    "hip": 55203,
+    "mag": 3.79,
+    "hyg_components_within_0.02_deg": 2,
+    "hyg_combined_mag": 3.79
+   },
+   {
+    "hip": 78727,
+    "mag": 4.16,
+    "hyg_components_within_0.02_deg": 3,
+    "hyg_combined_mag": 4.11
+   },
+   {
+    "hip": 115125,
+    "mag": 5.19,
+    "hyg_components_within_0.02_deg": 2,
+    "hyg_combined_mag": 5.09
+   }
+  ],
+  "count_only_in_hyg_to_6": 0,
+  "max_separation_deg": 0.00457,
+  "share_separation_under_0.005_deg_pct": 100.0,
+  "max_magnitude_difference": 0.0,
+  "share_magnitude_difference_under_0.15_pct": 100.0,
+  "only_in_hyg_max_distance_from_the_limit_mag": 0.0,
+  "equal": true
+ },
+ "6_boundaries": {
+  "done": true,
+  "stars": 5044,
+  "in_no_constellation": 0,
+  "in_two_or_more": 0,
+  "share_of_sky_inside_each_polygon_pct_min_max": [
+   0.15,
+   3.23
+  ],
+  "agree_with_hyg": 5005,
+  "compared_with_hyg": 5041,
+  "disagree_with_hyg": [
+   [
+    11072,
+    "Cet",
+    "For",
+    0.165
+   ],
+   [
+    12072,
+    "Tri",
+    "And",
+    0.009
+   ],
+   [
+    15479,
+    "Eri",
+    "For",
+    0.03
+   ],
+   [
+    15547,
+    "Cas",
+    "Cep",
+    0.138
+   ],
+   [
+    27249,
+    "Aur",
+    "Cam",
+    0.215
+   ],
+   [
+    32494,
+    "Pup",
+    "Car",
+    0.521
+   ],
+   [
+    33779,
+    "Pup",
+    "Car",
+    0.494
+   ],
+   [
+    34301,
+    "Mon",
+    "CMa",
+    0.015
+   ],
+   [
+    34888,
+    "Mon",
+    "CMa",
+    0.05
+   ],
+   [
+    36114,
+    "Pup",
+    "Car",
+    0.808
+   ],
+   [
+    41321,
+    "Car",
+    "Vol",
+    0.578
+   ],
+   [
+    42172,
+    "Hya",
+    "Cnc",
+    0.024
+   ],
+   [
+    45448,
+    "Pyx",
+    "Vel",
+    0.001
+   ],
+   [
+    45496,
+    "Vel",
+    "Car",
+    0.099
+   ],
+   [
+    47479,
+    "Vel",
+    "Car",
+    0.069
+   ],
+   [
+    47498,
+    "Vel",
+    "Car",
+    0.795
+   ],
+   [
+    49934,
+    "Vel",
+    "Car",
+    0.085
+   ],
+   [
+    51192,
+    "Vel",
+    "Car",
+    0.372
+   ],
+   [
+    51849,
+    "Vel",
+    "Car",
+    0.334
+   ],
+   [
+    52043,
+    "Vel",
+    "Car",
+    0.591
+   ],
+   [
+    53154,
+    "Vel",
+    "Car",
+    0.297
+   ],
+   [
+    56675,
+    "Mus",
+    "Cha",
+    0.095
+   ],
+   [
+    73199,
+    "Dra",
+    "UMi",
+    0.068
+   ],
+   [
+    73540,
+    "Aps",
+    "Oct",
+    0.615
+   ],
+   [
+    73771,
+    "Aps",
+    "Oct",
+    0.819
+   ],
+   [
+    78045,
+    "Nor",
+    "TrA",
+    0.129
+   ],
+   [
+    80008,
+    "CrB",
+    "Her",
+    0.027
+   ],
+   [
+    85389,
+    "Sco",
+    "Ara",
+    0.236
+   ],
+   [
+    87212,
+    "Her",
+    "Dra",
+    0.027
+   ],
+   [
+    90133,
+    "Pav",
+    "Oct",
+    0.091
+   ],
+   [
+    93174,
+    "Sgr",
+    "CrA",
+    0.043
+   ],
+   [
+    96178,
+    "Sgr",
+    "Tel",
+    0.184
+   ],
+   [
+    96516,
+    "Aql",
+    "Sge",
+    0.068
+   ],
+   [
+    100751,
+    "Tel",
+    "Pav",
+    0.012
+   ],
+   [
+    104750,
+    "Cap",
+    "Mic",
+    0.016
+   ],
+   [
+    114924,
+    "And",
+    "Cas",
+    0.014
+   ]
+  ],
+  "largest_distance_of_a_disagreeing_star_from_a_boundary_deg": 0.819,
+  "agree_with_starnames": 3184,
+  "compared_with_starnames": 3237,
+  "equal": true
+ },
+ "7_culmination": {
+  "done": true,
+  "stars": 40,
+  "max_difference_deg": 0.00135,
+  "polaris_altitude_range_deg": [
+   8.935,
+   10.185
+  ],
+  "polaris_expected_range_deg": [
+   8.935,
+   10.185
+  ],
+  "equal": true
+ },
+ "8_sun": {
+  "done": true,
+  "sun_altitude_at_the_moment_deg": -33.48,
+  "sun_altitude_three_hours_earlier_deg": 8.25,
+  "sun_distance_from_the_ecliptic_deg": 0.0019,
+  "sun_declination_deg": -20.841,
+  "obliquity_of_the_sun_code_true_deg": 23.43788,
+  "obliquity_of_prepare_mean_deg": 23.435792986848835,
+  "obliquity_iau2006_deg": 23.43577970978558,
+  "equal": true
+ },
+ "9_geometry": {
+  "done": true,
+  "line": {
+   "runs": 83,
+   "points": 4397,
+   "lowest_altitude_deg": 0.0,
+   "largest_gap_deg": 0.5,
+   "run_ends_at_the_horizon": 20
+  },
+  "bound": {
+   "runs": 72,
+   "points": 5018,
+   "lowest_altitude_deg": 0.0,
+   "largest_gap_deg": 1.0,
+   "run_ends_at_the_horizon": 60
+  },
+  "equator": {
+   "runs": 2,
+   "points": 363,
+   "lowest_altitude_deg": 0.0,
+   "largest_gap_deg": 0.5,
+   "run_ends_at_the_horizon": 2
+  },
+  "ecliptic": {
+   "runs": 2,
+   "points": 363,
+   "lowest_altitude_deg": 0.0,
+   "largest_gap_deg": 0.5,
+   "run_ends_at_the_horizon": 2
+  },
+  "stars_in_the_csv_with_altitude_not_above_0": 0,
+  "equal": true
+ },
+ "10_vizier": {
+  "done": false,
+  "reason": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "checks_done": 9,
+ "checks_not_done": [
+  "10_vizier"
+ ],
+ "passed": true
+}

@@ -1,0 +1,572 @@
+{
+  "built_on": "2026-11-28",
+  "challenge": "#30DayMapChallenge 2026, Day 29: Raster",
+  "title": "The Kalqoray dam, month by month",
+  "version": "v1",
+  "request": "the user chose the \"Day 29 dam grid\" from the plan (2 km window, red outline, large how-often picture, 20 monthly panels, 5 x 5 layout, chart strip) after the Kalqoray film; a second Day 29 candidate beside \"How green the land was after the rains\"",
+  "what_it_is": "20 Sentinel-2 true-colour pictures (one clear day for each month April 2025 to November 2026) of the same 2 x 2 km square round the Kalqoray reservoir with the water outlined in red, and one picture of how often each pixel was water in the 117 clear pictures from 13 May 2025 to 27 November 2026; water area 0.18 to 0.30 km2 in the 19 pictures after 23 April 2025.",
+  "sources": {
+    "sentinel2_l2a": {
+      "catalogue": "https://earth-search.aws.element84.com/v1 (collection sentinel-2-l2a), files in the public sentinel-cogs archive, no login",
+      "tile": "38PLR",
+      "crs": "EPSG:32638",
+      "windows": "read in place from the film package (27_new_tool/Kalqoray_Dam_Package/downloads/s2/, list with URLs and SHA-256: files.csv); nothing downloaded again",
+      "files_used": 514,
+      "files_used_list_sha256": "7367d05f0831221293349468cfdd03fab5ed03fefb4b6105546671739ffb215c",
+      "credit": "Contains modified Copernicus Sentinel data 2025-2026"
+    },
+    "water_series": {
+      "file": "27_new_tool/Kalqoray_Dam_Package/data/water_timeseries.csv",
+      "sha256": "f1d87537ab62c872110e246ca7d331281027dc350ffe46c71d2c2bae5b738727",
+      "rows": 237,
+      "used": 187
+    },
+    "hargeisa_water_agency": {
+      "page": "27_new_tool/Kalqoray_Dam_Package/downloads/pages/largest-dam-in-somaliland-kalqoray-reaches-full-capacity.html",
+      "fact_used": "22 May 2025: the agency announces the successful filling of the dam"
+    }
+  },
+  "results": {
+    "crop": {
+      "columns": [
+        306,
+        505
+      ],
+      "rows": [
+        300,
+        499
+      ],
+      "corner_E_N_epsg32638": [
+        390460,
+        1081800
+      ],
+      "size_m": 2000
+    },
+    "zone_px": [
+      330,
+      330,
+      150
+    ],
+    "rule": {
+      "nir_below_x10000": 1500,
+      "ndwi_above": -0.05
+    },
+    "pictures_since_first_water": {
+      "count": 117,
+      "first": "2025-05-13",
+      "last": "2026-11-27"
+    },
+    "pictures_with_pixels_without_value": [
+      {
+        "scene": "S2A_38PLR_20250930_0_L2A",
+        "date": "2025-09-30",
+        "pixels_without_value_in_the_square": 4
+      },
+      {
+        "scene": "S2B_38PLR_20251023_0_L2A",
+        "date": "2025-10-23",
+        "pixels_without_value_in_the_square": 3
+      },
+      {
+        "scene": "S2A_38PLR_20260418_0_L2A",
+        "date": "2026-04-18",
+        "pixels_without_value_in_the_square": 3
+      }
+    ],
+    "frequency": {
+      "pixels_ever_water": 3308,
+      "km2_ever_water": 0.3308,
+      "pixels_always_water": 1679,
+      "km2_always_water": 0.1679,
+      "km2_at_least_95_pct": 0.1907,
+      "km2_at_least_50_pct": 0.2454,
+      "km2_between_1_and_94_pct": 0.1401,
+      "max_share": 1.0
+    },
+    "pictures": [
+      {
+        "panel": "1",
+        "date": "2025-04-23",
+        "scene": "S2A_38PLR_20250423_0_L2A",
+        "platform": "sentinel-2a",
+        "used_scenes_that_month": "5",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "0",
+        "water_km2_zone": "0.0"
+      },
+      {
+        "panel": "2",
+        "date": "2025-05-16",
+        "scene": "S2B_38PLR_20250516_0_L2A",
+        "platform": "sentinel-2b",
+        "used_scenes_that_month": "5",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "3001",
+        "water_km2_zone": "0.3001"
+      },
+      {
+        "panel": "3",
+        "date": "2025-06-10",
+        "scene": "S2C_38PLR_20250610_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "7",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2692",
+        "water_km2_zone": "0.2692"
+      },
+      {
+        "panel": "4",
+        "date": "2025-07-15",
+        "scene": "S2B_38PLR_20250715_0_L2A",
+        "platform": "sentinel-2b",
+        "used_scenes_that_month": "9",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2378",
+        "water_km2_zone": "0.2378"
+      },
+      {
+        "panel": "5",
+        "date": "2025-08-11",
+        "scene": "S2A_38PLR_20250811_0_L2A",
+        "platform": "sentinel-2a",
+        "used_scenes_that_month": "4",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2032",
+        "water_km2_zone": "0.2032"
+      },
+      {
+        "panel": "6",
+        "date": "2025-09-18",
+        "scene": "S2C_38PLR_20250918_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "5",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2535",
+        "water_km2_zone": "0.2535"
+      },
+      {
+        "panel": "7",
+        "date": "2025-10-13",
+        "scene": "S2B_38PLR_20251013_0_L2A",
+        "platform": "sentinel-2b",
+        "used_scenes_that_month": "7",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2910",
+        "water_km2_zone": "0.291"
+      },
+      {
+        "panel": "8",
+        "date": "2025-11-17",
+        "scene": "S2C_38PLR_20251117_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "8",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2627",
+        "water_km2_zone": "0.2627"
+      },
+      {
+        "panel": "9",
+        "date": "2025-12-17",
+        "scene": "S2C_38PLR_20251217_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "7",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2432",
+        "water_km2_zone": "0.2432"
+      },
+      {
+        "panel": "10",
+        "date": "2026-01-16",
+        "scene": "S2C_38PLR_20260116_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "6",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2236",
+        "water_km2_zone": "0.2236"
+      },
+      {
+        "panel": "11",
+        "date": "2026-02-15",
+        "scene": "S2C_38PLR_20260215_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "5",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "1961",
+        "water_km2_zone": "0.1961"
+      },
+      {
+        "panel": "12",
+        "date": "2026-03-17",
+        "scene": "S2C_38PLR_20260317_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "2",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "1765",
+        "water_km2_zone": "0.1765"
+      },
+      {
+        "panel": "13",
+        "date": "2026-04-16",
+        "scene": "S2C_38PLR_20260416_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "3",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2940",
+        "water_km2_zone": "0.294"
+      },
+      {
+        "panel": "14",
+        "date": "2026-05-16",
+        "scene": "S2C_38PLR_20260516_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "7",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2853",
+        "water_km2_zone": "0.2853"
+      },
+      {
+        "panel": "15",
+        "date": "2026-06-15",
+        "scene": "S2C_38PLR_20260615_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "8",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2666",
+        "water_km2_zone": "0.2666"
+      },
+      {
+        "panel": "16",
+        "date": "2026-07-15",
+        "scene": "S2C_38PLR_20260715_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "9",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2287",
+        "water_km2_zone": "0.2287"
+      },
+      {
+        "panel": "17",
+        "date": "2026-08-16",
+        "scene": "S2A_38PLR_20260816_0_L2A",
+        "platform": "sentinel-2a",
+        "used_scenes_that_month": "8",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2417",
+        "water_km2_zone": "0.2417"
+      },
+      {
+        "panel": "18",
+        "date": "2026-09-13",
+        "scene": "S2C_38PLR_20260913_0_L2A",
+        "platform": "sentinel-2c",
+        "used_scenes_that_month": "6",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2419",
+        "water_km2_zone": "0.2419"
+      },
+      {
+        "panel": "19",
+        "date": "2026-10-15",
+        "scene": "S2A_38PLR_20261015_0_L2A",
+        "platform": "sentinel-2a",
+        "used_scenes_that_month": "4",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2350",
+        "water_km2_zone": "0.235"
+      },
+      {
+        "panel": "20",
+        "date": "2026-11-14",
+        "scene": "S2A_38PLR_20261114_0_L2A",
+        "platform": "sentinel-2a",
+        "used_scenes_that_month": "7",
+        "cloud_share_in_the_2km_square": "0.0",
+        "water_px_zone": "2278",
+        "water_km2_zone": "0.2278"
+      }
+    ],
+    "outline_pixel_edges_per_picture": [
+      0,
+      604,
+      528,
+      492,
+      470,
+      502,
+      570,
+      510,
+      422,
+      388,
+      372,
+      324,
+      510,
+      498,
+      460,
+      382,
+      454,
+      450,
+      370,
+      342
+    ]
+  },
+  "key_numbers_file": "outputs/Kalqoray_Dam_Trend_Key_numbers.json",
+  "validation": {
+    "checks_done": 7,
+    "passed": true,
+    "checks": {
+      "1": {
+        "name": "files",
+        "files_checked": 378,
+        "series_rows": 237,
+        "series_used": 187,
+        "series_sha256": "f1d87537ab62c872110e246ca7d331281027dc350ffe46c71d2c2bae5b738727",
+        "film_package_checks": "7 of 7 passed"
+      },
+      "2": {
+        "name": "the pick of each month recomputed",
+        "months": 20,
+        "largest_cloud_share_of_a_pick": 0.0,
+        "ties_beyond_the_tie_rules": 0
+      },
+      "3": {
+        "name": "water masks and areas by whole numbers equal the files and the series",
+        "pictures": 20,
+        "water_pixels": [
+          0,
+          3001,
+          2692,
+          2378,
+          2032,
+          2535,
+          2910,
+          2627,
+          2432,
+          2236,
+          1961,
+          1765,
+          2940,
+          2853,
+          2666,
+          2287,
+          2417,
+          2419,
+          2350,
+          2278
+        ],
+        "largest_difference_px": 0
+      },
+      "4": {
+        "name": "pixel edges of the red lines counted two ways",
+        "edges": [
+          0,
+          604,
+          528,
+          492,
+          470,
+          502,
+          570,
+          510,
+          422,
+          388,
+          372,
+          324,
+          510,
+          498,
+          460,
+          382,
+          454,
+          450,
+          370,
+          342
+        ]
+      },
+      "5": {
+        "name": "frequency counts by whole numbers equal the file",
+        "pictures": 117,
+        "first": "2025-05-13",
+        "last": "2026-11-27",
+        "pictures_with_single_pixels_without_value": [
+          [
+            "S2A_38PLR_20250930_0_L2A",
+            4
+          ],
+          [
+            "S2B_38PLR_20251023_0_L2A",
+            3
+          ],
+          [
+            "S2A_38PLR_20260418_0_L2A",
+            3
+          ]
+        ],
+        "km2_ever_water": 0.3308,
+        "km2_always_water": 0.1679,
+        "km2_at_least_95_pct": 0.1907,
+        "km2_at_least_50_pct": 0.2454,
+        "km2_between_1_and_94_pct": 0.1401,
+        "clear_pictures_before_13_May_2025": 5
+      },
+      "6": {
+        "name": "geometry, true colour and dam centre",
+        "grid": "EPSG:32638, 10 m, window 800 x 800 from E 387,400 N 1,084,800",
+        "square_corner_E_N": [
+          390460,
+          1081800
+        ],
+        "tci_squares_equal": 20,
+        "centre_of_half_pictures_lon_lat": [
+          44.0102,
+          9.776
+        ]
+      },
+      "7": {
+        "name": "chart series and the Agency date",
+        "chart_points": 122,
+        "distinct_dates": 121,
+        "picks_in_series": 20,
+        "agency_page_says": "22 May 2025, successful filling"
+      }
+    },
+    "data_sha256": {
+      "panels.npz": "b7c9cff031ae0998a0db18716b451962220341f02a37bd1aece9d072ece375f0",
+      "picks.csv": "0d73b08414a7a5a0d2d2952895e71df5368adc169fa356ce052359eb647336a1",
+      "trend_log.json": "bf808ef5b8451317d369b73c1f54a210b56d3f73a137538eb0c79b0f8ca417fa"
+    },
+    "validated_utc": "2026-11-28T20:08:24Z"
+  },
+  "reproducibility": {
+    "prepare_trend_twice": {
+      "files_compared": 3,
+      "identical": true,
+      "picks.csv": "0d73b08414a7a5a0d2d2952895e71df5368adc169fa356ce052359eb647336a1",
+      "trend_log.json": "bf808ef5b8451317d369b73c1f54a210b56d3f73a137538eb0c79b0f8ca417fa",
+      "panels.npz(content)": "859fd07b58b1c16d557ea171729d7a66b29ca7dab4af90d790cce6435b63cb0e"
+    },
+    "validate_trend_after_rerun": {
+      "checks_done": 7,
+      "passed": true
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "a49e0d183ef67edda79263a84aba4b41d14b9ce87c63147ab03f52f3df1b9901",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "ac33163cc5d5426841dfabdc6c3d3372ac08e7dbc3c86d07896b0294221e3b3c",
+      "identical": true
+    },
+    "make_map_twice_1200dpi": {
+      "png_sha256": "8a81b7ac91b1c2667338ca928e52f00d5015e449beede0f05b2adb12f6ca939e",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of prepare_trend.py, validate_trend.py and make_map.py, and the Method section of README.md",
+  "checks": [
+    "7 checks of validate_trend.py by another route (PNG read with Pillow; whole-number water rule), all passed, on the data that make_map.py reads (its SHA-256 are in the validation log)",
+    "make_map.py asserts the layout (texts inside their pictures, no overlaps, 600 px and 1,200 px pictures) and that no country is named",
+    "check_post_numbers.py recomputes every number of the post and the outline counts",
+    "two runs of prepare_trend.py and of make_map.py (300, 600 and 1200 dpi) gave identical files",
+    "posting copies byte-identical to the package outputs",
+    "whole page, crops, a 600 dpi panel and 1200 dpi crops looked at by eye; at 1200 dpi every satellite pixel is a block of exactly 12 x 12 screen pixels in the small pictures and 24 x 24 in the large one, with the colour of the pixel (tested on clear areas)"
+  ],
+  "interpretation_limits": [
+    "the water is a two-band rule on 10 m pixels, not a measurement: edges uncertain by a pixel, muddy or vegetated margins can be missed; an area, not a depth or a volume",
+    "one picture a month hides changes inside the month; day-to-day changes of 0.02 km2 and a rise of 0.07 km2 (30 July to 4 August 2026) are in the series and were not examined",
+    "no rainfall or water-level data was read: no cause is given for the rise between March and April 2026",
+    "the first water date is the first clear picture; a cloudy picture of 11 May 2025 (not used) already shows 0.31 km2",
+    "three pictures have 3 or 4 single pixels without value in the square: shares there are counted over the pictures that have a value",
+    "the Agency date is as written on its page; its volumes were not checked",
+    "no country or area is named on the image or in the post"
+  ],
+  "not_checked": [
+    "a second water product (Landsat, Sentinel-2 SCL is known to miss this water, Sentinel-1 radar)",
+    "the Agency's own water-level records",
+    "the two dates thought to be thin cloud in the film package were left out there; other thin haze may remain in single pictures",
+    "the Copernicus legal notice (not re-read)",
+    "display on LinkedIn and Facebook"
+  ],
+  "process_note": "the first draft showed rainbow stripes: the true-colour GeoTIFF is pixel-interleaved and the ENVI copy was read as band-sequential (fixed with -co INTERLEAVE=BSQ; check 6 compares all 20 squares with a second read); check 5 first failed because three pictures have single pixels without value (shares are now counted over the pictures with a value; pixels that were water every time went from 1,669 to 1,679)",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01",
+    "other": "GDAL command-line tools (gdal_translate, gdalinfo, gdaltransform)"
+  },
+  "scripts": {
+    "prepare_trend.py": "48c0808c94f5f3b0ebd5f6120c1901300d23192c5a194b3df798eb44311a3bf7",
+    "validate_trend.py": "9a60679cd634d70536fc65fc237a2e209ac6c08bc2de6e227112de95109b0d1c",
+    "make_map.py": "1487cb98bfabb5a6509fe52efec5f21690d70a76dbbc10abbeaf1e818ba24e8f",
+    "check_post_numbers.py": "4ea39b864095e09542247071f04e0ba638bad0da7ab467356b479982ad2efe62",
+    "package_outputs.py": "d6b0aac972dd0223f44837aa51f83f35800cbc02d9d77acc05e4298d085c7fc9",
+    "repro_test.py": "09adf40e68a8f1af9a4d65415036567e78768dcb550205b316f4dddf86daac26",
+    "write_metadata.py": "148eb6aba91e45317a67e5c5686035343552bf29f11f115141bfa77534485944"
+  },
+  "data_files": {
+    "panels.npz": {
+      "sha256": "b7c9cff031ae0998a0db18716b451962220341f02a37bd1aece9d072ece375f0",
+      "bytes": 2002504
+    },
+    "picks.csv": {
+      "sha256": "0d73b08414a7a5a0d2d2952895e71df5368adc169fa356ce052359eb647336a1",
+      "bytes": 1929
+    },
+    "repro_log.json": {
+      "sha256": "3d59431ec70c527f41d858aa6287775eb511d66c7b264158d4b4741a6b25aaca",
+      "bytes": 823
+    },
+    "trend_log.json": {
+      "sha256": "bf808ef5b8451317d369b73c1f54a210b56d3f73a137538eb0c79b0f8ca417fa",
+      "bytes": 7973
+    },
+    "validation_log.json": {
+      "sha256": "19046722f7a475ee4049c4fb33dad802f963be1426ed343fba02087869f33898",
+      "bytes": 2460
+    }
+  },
+  "post_text": {
+    "Post_Day29_Kalqoray_Month_by_Month_LinkedIn.txt": "b909b85573d48ff1841636190ecaa0baefa2dadda23750335d4a33c1be6bb1e5"
+  },
+  "outputs": {
+    "Kalqoray_Dam_Trend_Day29_Raster_v1.png": {
+      "sha256": "a49e0d183ef67edda79263a84aba4b41d14b9ce87c63147ab03f52f3df1b9901",
+      "bytes": 3256397
+    },
+    "Kalqoray_Dam_Trend_Day29_Raster_v1_1200dpi.png": {
+      "sha256": "8a81b7ac91b1c2667338ca928e52f00d5015e449beede0f05b2adb12f6ca939e",
+      "bytes": 6480117
+    },
+    "Kalqoray_Dam_Trend_Day29_Raster_v1_600dpi.png": {
+      "sha256": "ac33163cc5d5426841dfabdc6c3d3372ac08e7dbc3c86d07896b0294221e3b3c",
+      "bytes": 4315185
+    },
+    "Kalqoray_Dam_Trend_Day29_Raster_v1_facebook.jpg": {
+      "sha256": "021892dbe84f3619af68c3092e3dc8edb8a8e9025b2d16a7b5895cae8fcd33b3",
+      "bytes": 1159093
+    },
+    "Kalqoray_Dam_Trend_Key_numbers.json": {
+      "sha256": "a65d3697936bec1c6a28c3f3469a2c722661587a717658a81aaf369a9f61c54a",
+      "bytes": 2893
+    }
+  },
+  "posting_copies": {
+    "kalqoray_trend_linkedin maps/Kalqoray_Dam_Trend_Day29_Raster_v1_600dpi.png": {
+      "sha256": "ac33163cc5d5426841dfabdc6c3d3372ac08e7dbc3c86d07896b0294221e3b3c",
+      "bytes": 4315185
+    },
+    "kalqoray_trend_linkedin maps/Post_Day29_Kalqoray_Month_by_Month_LinkedIn.txt": {
+      "sha256": "b909b85573d48ff1841636190ecaa0baefa2dadda23750335d4a33c1be6bb1e5",
+      "bytes": 815
+    },
+    "kalqoray_trend_facebook maps/Kalqoray_Dam_Trend_Day29_Raster_v1_facebook.jpg": {
+      "sha256": "021892dbe84f3619af68c3092e3dc8edb8a8e9025b2d16a7b5895cae8fcd33b3",
+      "bytes": 1159093
+    },
+    "kalqoray_trend_highres maps/Kalqoray_Dam_Trend_Day29_Raster_v1_1200dpi.png": {
+      "sha256": "8a81b7ac91b1c2667338ca928e52f00d5015e449beede0f05b2adb12f6ca939e",
+      "bytes": 6480117
+    }
+  }
+}

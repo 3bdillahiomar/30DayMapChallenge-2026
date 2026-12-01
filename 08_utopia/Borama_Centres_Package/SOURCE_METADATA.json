@@ -1,0 +1,177 @@
+{
+  "built_on": "2026-11-06",
+  "challenge": "#30DayMapChallenge 2026, Day 8: Utopia",
+  "title": "The 15 centres of Borama",
+  "idea": "a thought experiment: if every neighbourhood of Borama had a centre (a school, a clinic and a market), where would 15 centres go so that almost everyone lives close to one? The centres are imaginary; nothing on the map is a real facility or a plan",
+  "source": {
+    "publisher": "Google Research, Open Buildings v3",
+    "tile": "S2 level-4 tile 163 (https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/163_buildings.csv.gz, 327.8 MB), the file downloaded on 2026-11-06 for the Day 6 Berbera package; it is not copied here: prepare_data.py reads it from ../../06_vintage/Berbera_Plan_Package/downloads/google_open_buildings_163/ and asserts its SHA-256",
+    "tile_sha256": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf",
+    "tile_found_with": "https://openbuildings-public-dot-gweb-research.uw.r.appspot.com/public/tiles.geojson (tile 163 contains 43.18 E 9.94 N)",
+    "command": "ogr2ogr -f GeoJSON area.geojson /vsigzip/163_buildings.csv.gz -oo GEOM_POSSIBLE_NAMES=geometry -oo KEEP_GEOM_COLUMNS=NO -s_srs EPSG:4326 -t_srs EPSG:32638 -spat 43.05 9.80 43.35 10.05 -select area_in_meters,confidence,full_plus_code -lco COORDINATE_PRECISION=1 -lco WRITE_BBOX=NO; then gzip (mtime 0)",
+    "changes_from_source": "cut to a 33 x 28 km box, reprojected to EPSG:32638, coordinates rounded to 0.1 m; no footprint added, removed or edited",
+    "footprints_in_cutout": 42388,
+    "repeated_plus_codes": 0,
+    "imagery_date": "not in the file; unknown",
+    "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing",
+    "which_town": "identified by its coordinates only: the largest group of footprints in the box centres on 9.9373 N, 43.1846 E; not checked against a place list or a boundary"
+  },
+  "town": {
+    "definition": "the largest group of footprint centres linked within 150 m: 30,145 footprints; the next largest group has 274",
+    "extent_e_m": [
+      297492,
+      303986
+    ],
+    "extent_n_m": [
+      1095841,
+      1102261
+    ],
+    "footprints_outside_the_town_in_the_frame": 1894
+  },
+  "method": {
+    "centres": "k-means (k = 15, k-means++ starts, 30 iterations) on the 30,145 town building positions (centre of each footprint's bounding box); best of 12 starts by within-cluster sum of squares; seed 20261107 + 1000 k + start; each centre is then moved to the nearest building, so a centre sits at a building",
+    "walk": "straight-line distance from each building to its nearest centre; 80 m a minute, so 5 minutes = 400 m and 10 minutes = 800 m; streets, walls, hills and land ownership are ignored",
+    "curve": "the same method for 1 to 40 centres, best of 3 starts each (outputs/Borama_Centres_Curve.csv)",
+    "glass": "a raster of 8 m cells: each cell belongs to its nearest centre; the glass is cut to the built-up area (cells within about 90 to 150 m of a town building, from a blur of the occupied cells); brightness 1.0 within 400 m, 0.62 within 800 m, 0.30 beyond; neighbouring cells get different colours from a six-colour palette by greedy graph colouring; lead lines are the cell borders",
+    "frame": {
+      "crs": "EPSG:32638",
+      "e_m": [
+        296775.0,
+        305175.0
+      ],
+      "n_m": [
+        1095446.0,
+        1102600.0
+      ],
+      "width_m": 8400,
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    },
+    "numbering": "centres are numbered 1 to 15 by the number of buildings they serve, most first"
+  },
+  "results": {
+    "town_buildings": 30145,
+    "centres": 15,
+    "mean_walk_m": 365.7,
+    "median_walk_m": 351.4,
+    "p90_walk_m": 584.7,
+    "max_walk_m": 1404.5,
+    "share_within_400m_pct": 61.8,
+    "share_within_800m_pct": 97.7,
+    "share_beyond_800m_pct": 2.3,
+    "one_centre_mean_walk_m": 1377.5,
+    "buildings_per_centre": [
+      2926,
+      2845,
+      2492,
+      2492,
+      2461,
+      2385,
+      2173,
+      2159,
+      2042,
+      2031,
+      1492,
+      1464,
+      1411,
+      1104,
+      668
+    ]
+  },
+  "earlier_quick_test": "the numbers quoted when the idea was proposed (98% within 800 m, 57% within 400 m, mean 373 m) came from a quick k-means test with centres at the cluster means and one start; the final centres are moved onto buildings and the best of 12 starts is kept, giving 97.7% within 800 m, 61.8% within 400 m and a mean of 366 m",
+  "checks": [
+    "the whole town lies inside the frame (asserted)",
+    "every town building is assigned to exactly one centre; the buildings per centre add up to the town total",
+    "the chart and the number box cover 192 town buildings (stated on the map)",
+    "two consecutive runs gave byte-identical PNGs, CSVs and JSON; prepare_data.py reproduced the footprint file byte for byte"
+  ],
+  "interpretation_limits": [
+    "the centres are imaginary and are not a plan: a real plan would use roads, land ownership, existing facilities and where people actually live",
+    "distances are straight lines and ignore streets, walls, hills and rivers; real walks are longer",
+    "buildings stand for people: a building is counted once whatever its size or use, so the shares are shares of buildings, not of residents",
+    "footprints are machine-detected from satellite imagery, not a survey or a cadastre; small ones may be sheds, and the imagery date is unknown",
+    "k-means gives a good answer, not the best possible one; other starts give slightly different centres",
+    "the glass is cut to the built-up area, so the empty ground between the neighbourhoods carries no colour; the cell of centre 11 is a thin sliver on the edge of town because its centre is an outlying building"
+  ],
+  "not_checked": [
+    "that the cluster is Borama beyond its coordinates",
+    "self-intersections and overlaps between footprints (no geometry library available)",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "ogr2ogr and gdaltransform from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 and size of all six files compared)",
+  "scripts": {
+    "make_map.py": "d896a6304fb44ba88f3586ec845e6a9c53822db2dc89069ebbdbee268f87d2c6",
+    "package_outputs.py": "73262ccf8f9f36e57042a83b71d8fb08733ef3ce4edc19832b129337f5ce3e81",
+    "prepare_data.py": "d7cdb59e8c453e1efecba6bf6c34abeb0a28c576351e5ceb20b130206b7e0898",
+    "write_metadata.py": "8ddda98b53ba9b6e03f518608617195fd4bdf153cbe345d4afada55c54d99555"
+  },
+  "data_files": {
+    "borama_buildings.geojson.gz": {
+      "sha256": "f22f0f89f890c7ecc1a08b6a27147434bcc5e34fd6e9396e1529e04a14435017",
+      "bytes": 2182578
+    },
+    "prepare_log.json": {
+      "sha256": "da5bc2887ffb6ac9e692e1c2e969a076d7f4a73682b5f461955dc41c942a8707",
+      "bytes": 599
+    },
+    "town.npz": {
+      "sha256": "d03e59ac37f3328a2fba60cdc79821505fed7d968a0d24d620b817d550652eb9",
+      "bytes": 7103
+    }
+  },
+  "outputs": {
+    "Borama_Centres_Centres.csv": {
+      "sha256": "7ae35315b22ca66fbc96f5e0920e1c28dadf61c7cba0af08e92228c7a5463f52",
+      "bytes": 483
+    },
+    "Borama_Centres_Curve.csv": {
+      "sha256": "58f0848ab0ee7da75bc56d8db41d01a7f660b0a43751093bbf1dbebc4974b038",
+      "bytes": 788
+    },
+    "Borama_Centres_Day08_Utopia_v1.png": {
+      "sha256": "8076c9a791e9331526706affea638ee103aac64fd775254edc4f53918c256b63",
+      "bytes": 3130191
+    },
+    "Borama_Centres_Day08_Utopia_v1_600dpi.png": {
+      "sha256": "da5c89917370a11cda6ee39633c429f9e1ce332e0700be65b8b6e99a4c659437",
+      "bytes": 8216511
+    },
+    "Borama_Centres_Day08_Utopia_v1_facebook.jpg": {
+      "sha256": "230668069877d69f9be18ec32051e42d6c30fb5736c4dc7b6ce357e17e7cfb63",
+      "bytes": 686046
+    },
+    "Borama_Centres_Key_numbers.json": {
+      "sha256": "450aca96a012a645a1b36bba976629b9d74b35b6418a85b8967aba0a5b933e6c",
+      "bytes": 892
+    },
+    "Borama_Centres_Stats.csv": {
+      "sha256": "12ea18f1a8b72b76b2b35e830623f51c8c23b6095b6f4a877ff2e4681cfb858f",
+      "bytes": 231
+    }
+  },
+  "posting_copies": {
+    "day8_linkedin maps/Borama_Centres_Day08_Utopia_v1.png": {
+      "sha256": "8076c9a791e9331526706affea638ee103aac64fd775254edc4f53918c256b63",
+      "bytes": 3130191
+    },
+    "day8_linkedin maps/Borama_Centres_Day08_Utopia_v1_600dpi.png": {
+      "sha256": "da5c89917370a11cda6ee39633c429f9e1ce332e0700be65b8b6e99a4c659437",
+      "bytes": 8216511
+    },
+    "day8_facebook maps/Borama_Centres_Day08_Utopia_v1_facebook.jpg": {
+      "sha256": "230668069877d69f9be18ec32051e42d6c30fb5736c4dc7b6ce357e17e7cfb63",
+      "bytes": 686046
+    }
+  }
+}

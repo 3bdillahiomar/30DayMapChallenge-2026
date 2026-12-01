@@ -1,0 +1,244 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 9: Urban-rural",
+  "title": "The built land",
+  "idea": "how much of the country's built-up area lies inside its 39 GHSL urban centres and how much lies everywhere else, and how far from a centre the rest is. 'Everywhere else' is not 'rural': it is whatever lies outside the 39 centres (smaller towns, villages, scattered buildings)",
+  "why": "Days 3 to 8 were mostly building footprints and the user asked for other kinds of maps; this one uses a national 100 m raster and a layer of urban centres, no footprints. Chosen as the Day 9 plan from 2026-11-06 (urban-rural), changed from the earlier 'density ridge lines' idea.",
+  "sources": {
+    "built_up": {
+      "product": "GHS-BUILT-S R2023A, built-up surface, epoch 2025, 100 m, World Mollweide (ESRI:54009), UInt16, NoData 65535; values are m2 of built-up surface per 100 m cell (largest value 9,553, which fits one cell of 10,000 m2)",
+      "file": "inputs/ghs_built_s_e2025_r2023a_54009_100_v1_0_som.tif (a copy of Downloads/ghs_built_s_e2025_r2023a_54009_100_v1_0_som.tif, which is not changed); it holds only the national territory, the rest is NoData",
+      "sha256": "be15ec872b7c4a50aff3bbb87599156294548b91d74e9f029a13e9e2827f62e5",
+      "publisher": "European Commission, Joint Research Centre, Global Human Settlement Layer (GHSL)",
+      "citation": "Pesaresi, M. and Politis, P. (2023): GHS-BUILT-S R2023A, GHS built-up surface grid, derived from Sentinel2 composite and Landsat, multitemporal (1975-2030). European Commission, JRC. doi:10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA (citation found by web search on 2026-11-07; the product page was not opened)",
+      "epoch_note": "the Earth Engine catalogue entry describes the series 1975 to 2030 as spatially-temporally interpolated or extrapolated, so the 2025 layer is modelled, not observed; the GHSL methods paper (Pesaresi et al. 2024, doi:10.1080/17538947.2024.2390454) was not opened",
+      "licence": "not confirmed: the GHSL pages found describe the data as free and open but none of them named a licence; check the JRC data catalogue before republishing"
+    },
+    "urban_centres": {
+      "file": "inputs/som_ghs_2025_urban_centres.(shp, shx, dbf, prj, cst) (a copy of Somalia_Business_Employment_Cluster/ghsl/..., which is not changed): 41 polygons, WGS 84; fields id_uc_g0, gc_ucn_mai (name), gc_cnt_gad (country), gc_uca_km2 (area), gc_pop_tot (population), gc_ucb_yob, gc_dev_wig",
+      "sha256": {
+        "som_ghs_2025_urban_centres.shp": "cac4c99a2839023b5740937b73a2680297c69df5edde5efa7956d271143489b9",
+        "som_ghs_2025_urban_centres.shx": "8761a4309281a10a457ca8d7a36eea4a0a0e994fa4c2131c817c42a96e8b7ed3",
+        "som_ghs_2025_urban_centres.dbf": "1dcc8da96b081045351e958f7adead7129e5d8d724832d02e6c0076733eaf73c",
+        "som_ghs_2025_urban_centres.prj": "de5c1395a1ffc517ee2112b217c89595d01a7944eb65374c06547d4771b29167",
+        "som_ghs_2025_urban_centres.cst": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+      },
+      "definition": "a GHSL urban centre is a cluster of contiguous dense cells (at least 1,500 inhabitants per km2 or at least 0.5 km2 built up) that together hold at least 50,000 people, with smoothed boundaries (GHS-UCDB R2024A documentation, as summarised by a web search on 2026-11-07)",
+      "provenance": "the layer's source and download date are not recorded in the file or the folder; its field names resemble the GHS-UCDB R2024A (2025 epoch) but this was not checked against the original release",
+      "kept": "the 39 centres whose country field is Somalia; dropped the centres whose country field is not Somalia (Mandera, Kenya; Togechane, Ethiopia)",
+      "licence": "not confirmed (see above)"
+    }
+  },
+  "method": {
+    "grid": "the raster's own 100 m grid (9946 x 16842 cells, origin E 4105100 N 1477100, ESRI:54009); every cell is 1 ha, so sums of the values are areas in m2",
+    "inside": "a cell is inside an urban centre if its centre lies in the centre polygon (gdal_rasterize, default rule); the centres are not reshaped",
+    "bands": "distance bands are buffers of the centre polygons (5, 20 and 50 km) made in an azimuthal equidistant projection centred on 46 E, 5 N (distance error under 0.4% within 1,000 km of the centre; World Mollweide is 10 to 20% off in distance here), moved to ESRI:54009 and burned onto the grid so that the nearer band overwrites the further one; a cell belongs to the band of its nearest centre by distance from the edge; distances are straight lines, not travel",
+    "counting": "built-up area and land area are the sums over valid cells (not NoData) of the values and of 1 ha per cell, per band and per centre; shares are of the national totals",
+    "display": "100 m cells are summed in blocks of 600 m; land is tinted by the band of the block's central cell; a block is 'inside' if at least half of its built-up area is inside a centre; brightness is (built share of the block / reference) ** 0.5 with the reference 0.02 outside and 0.40 inside, so thin settlement shows and the glow is not linear; rings (radius = radius of a circle of the layer's area + 7 km) are drawn larger than the centres so that they can be seen",
+    "labels": "the eight centres with the most built-up area, names exactly as in the layer; placed at the first free spot (right, left, above, below)",
+    "frame": {
+      "crs": "ESRI:54009",
+      "e_m": [
+        4043500,
+        6155500
+      ],
+      "n_m": [
+        -233560,
+        1503560
+      ],
+      "km_per_inch": 176.0,
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    }
+  },
+  "results": {
+    "land_km2": 640819.2,
+    "built_km2": 251.44,
+    "centres": 39,
+    "built_inside_centres_pct": 51.47,
+    "built_outside_centres_pct": 48.53,
+    "land_inside_centres_pct": 0.098,
+    "land_inside_centres_km2": 627.6,
+    "built_pct_by_band": {
+      "Inside an urban centre": 51.47,
+      "Within 5 km of one": 6.97,
+      "5 to 20 km away": 8.96,
+      "20 to 50 km away": 15.04,
+      "Over 50 km away": 17.56
+    },
+    "land_pct_by_band": {
+      "Inside an urban centre": 0.1,
+      "Within 5 km of one": 0.87,
+      "5 to 20 km away": 7.06,
+      "20 to 50 km away": 27.13,
+      "Over 50 km away": 64.84
+    },
+    "top8": [
+      [
+        "Mogadishu",
+        48.9,
+        19.45
+      ],
+      [
+        "Hargeisa",
+        18.66,
+        7.42
+      ],
+      [
+        "Burao",
+        5.88,
+        2.34
+      ],
+      [
+        "Galkayo",
+        5.35,
+        2.13
+      ],
+      [
+        "Baidoa",
+        5.33,
+        2.12
+      ],
+      [
+        "Beledweyne",
+        4.06,
+        1.61
+      ],
+      [
+        "Bosaso",
+        4.01,
+        1.6
+      ],
+      [
+        "Garoowe",
+        2.84,
+        1.13
+      ]
+    ],
+    "top8_pct": 37.79
+  },
+  "checks": [
+    "the raster is UInt16 with NoData 65535, 100 m cells and ESRI:54009, and no value exceeds 10,000 (asserted in prepare_data.py)",
+    "every cell inside a centre has class 1; the per-centre sums add up to the inside total; the band shares add up to 100% (asserted)",
+    "the layer's centre areas add up to 675 km2 (integers, rounded per centre) and the 100 m grid gives 627.6 km2 for the same centres; 1,617 of the 64,377 cells inside the polygons fall on NoData (sea or outside the national territory) and are not counted",
+    "the per-centre shares in outputs/Built_Land_Urban_Centres.csv add up to 51.5%, equal to the headline 51.5%",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSVs and JSON",
+    "the 300 dpi and 600 dpi versions use the same 600 m display blocks, so they look alike (an earlier 600 dpi draft with 300 m blocks looked fainter and was replaced before anything was posted)"
+  ],
+  "interpretation_limits": [
+    "'everywhere else' is not 'rural': it holds every town smaller than the 50,000-people threshold, villages, camps and scattered buildings; built-up area is not population",
+    "the 2025 layer is modelled, and how well it picks out thin settlement (huts, tents, bare-earth buildings) in this country was not assessed here; the 0.01% built share over 50 km away is therefore uncertain",
+    "built-up surface here means buildings, not roads or other paved ground",
+    "the centre polygons are smoothed GHSL shapes, not municipal boundaries; a few are drawn partly over sea or NoData",
+    "distances are straight lines from the edge of a centre, not travel time",
+    "the national land area (640,819 km2) is the raster's valid area, not checked against an official figure",
+    "'Luuq ???' appears in the layer's name field with damaged characters; it is kept as written in the CSV and never drawn on the map",
+    "the layer includes populations (gc_pop_tot, GHSL estimates); they are only copied to the CSV and not used on the map"
+  ],
+  "not_checked": [
+    "the built-up raster or the urban-centre boundaries against imagery, a second dataset or the ground",
+    "the urban-centre layer's source release and its licence; the GHS-BUILT-S licence",
+    "the GHSL documentation for the 2025 epoch (only a catalogue description was read)",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "gdalinfo, ogr2ogr, gdal_rasterize and gdal_translate from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 of all five files compared); prepare_data.py was run once and its outputs were not re-run for a byte comparison",
+  "scripts": {
+    "make_map.py": "b250e05f25b70826095d13853f82da04c2b35f5f281d3b5edd3ce16ab2f3a569",
+    "package_outputs.py": "a6f13efe36b936d6687cd1f2d3029ee6ad5773f3bb73ba75aba1c4e1b53e7beb",
+    "prepare_data.py": "167b28ca8a96042e12fa67172cfcc4538c1839037768846fa66337063709d5c3",
+    "write_metadata.py": "ad41832893c57a84d7e9d3787fef01670aa8c97790818d3fc4a6bc6338551726"
+  },
+  "inputs": {
+    "ghs_built_s_e2025_r2023a_54009_100_v1_0_som.tif": {
+      "sha256": "be15ec872b7c4a50aff3bbb87599156294548b91d74e9f029a13e9e2827f62e5",
+      "bytes": 6809181
+    },
+    "som_ghs_2025_urban_centres.cst": {
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "bytes": 5
+    },
+    "som_ghs_2025_urban_centres.dbf": {
+      "sha256": "1dcc8da96b081045351e958f7adead7129e5d8d724832d02e6c0076733eaf73c",
+      "bytes": 83292
+    },
+    "som_ghs_2025_urban_centres.prj": {
+      "sha256": "de5c1395a1ffc517ee2112b217c89595d01a7944eb65374c06547d4771b29167",
+      "bytes": 335
+    },
+    "som_ghs_2025_urban_centres.shp": {
+      "sha256": "cac4c99a2839023b5740937b73a2680297c69df5edde5efa7956d271143489b9",
+      "bytes": 20892
+    },
+    "som_ghs_2025_urban_centres.shx": {
+      "sha256": "8761a4309281a10a457ca8d7a36eea4a0a0e994fa4c2131c817c42a96e8b7ed3",
+      "bytes": 428
+    }
+  },
+  "data_files": {
+    "grid_100m.npz": {
+      "sha256": "4637f7ffb72fc69a6863d5b727ba87b3507c933603eda027ef5a19179aad38b2",
+      "bytes": 2918682
+    },
+    "prepare_log.json": {
+      "sha256": "e27af800ee30f827f04502be75095ef0a0922a3628faded4327f75ed064d6e6b",
+      "bytes": 2165
+    },
+    "urban_centres_mollweide.geojson": {
+      "sha256": "c47951a923e048d470ba84b48d205d5f8d3085c15fa77054c320cfaae3aa9224",
+      "bytes": 29340
+    }
+  },
+  "outputs": {
+    "Built_Land_By_Distance.csv": {
+      "sha256": "e8048e9d76207841ef7e545049c3c259ae12c6ff5ddd9a7ec24bba6a768f69b4",
+      "bytes": 353
+    },
+    "Built_Land_Day09_UrbanRural_v1.png": {
+      "sha256": "5976424f984fad8c9250556b31ab829d466a37efb2c3d1135906f2af164afe00",
+      "bytes": 2418432
+    },
+    "Built_Land_Day09_UrbanRural_v1_600dpi.png": {
+      "sha256": "481de16a3b3cf58373824b609061f405d4369c775e1ddb072a7c23d4a5c2cd41",
+      "bytes": 7387679
+    },
+    "Built_Land_Day09_UrbanRural_v1_facebook.jpg": {
+      "sha256": "cf926dc4cc84322ec356a11853b8b86adc5bfdb3798ac3387ff934cc080ba258",
+      "bytes": 468746
+    },
+    "Built_Land_Key_numbers.json": {
+      "sha256": "96c7fc967e0f590f773c592b939ad6bf011a27f423be2ef8c9ea35b2b721e0f6",
+      "bytes": 1255
+    },
+    "Built_Land_Urban_Centres.csv": {
+      "sha256": "756b246ce7256cde8ddcc5643ce22d45d5d7f13d1e7b4dd8beecc4afa9d6a9bd",
+      "bytes": 1714
+    }
+  },
+  "posting_copies": {},
+  "posting_copies_removed": {
+    "day9_linkedin maps/Built_Land_Day09_UrbanRural_v1.png": {
+      "sha256": "5976424f984fad8c9250556b31ab829d466a37efb2c3d1135906f2af164afe00",
+      "bytes": 2418432
+    },
+    "day9_linkedin maps/Built_Land_Day09_UrbanRural_v1_600dpi.png": {
+      "sha256": "481de16a3b3cf58373824b609061f405d4369c775e1ddb072a7c23d4a5c2cd41",
+      "bytes": 7387679
+    },
+    "day9_facebook maps/Built_Land_Day09_UrbanRural_v1_facebook.jpg": {
+      "sha256": "cf926dc4cc84322ec356a11853b8b86adc5bfdb3798ac3387ff934cc080ba258",
+      "bytes": 468746
+    }
+  },
+  "cleanup_2026_11_07": "On 2026-11-07 the user asked to keep only two Day 9 photos: City_Edge_Day09_UrbanRural_v4_600dpi.png (LinkedIn) and City_Edge_Day09_UrbanRural_v4_facebook.jpg (Facebook). Every other posting copy of the Day 9 maps was deleted from day9_linkedin maps, day9_facebook maps, city_edge_linkedin maps and city_edge_facebook maps (the first two folders, now empty, were removed). Each deleted copy was byte-identical to the original in a package outputs/ folder (checked before deleting) and the originals were kept, so the checksums listed under posting_copies_removed still match the files in outputs/. Running a package_outputs script again would copy files back into the posting folders."
+}

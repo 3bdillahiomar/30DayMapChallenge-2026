@@ -1,0 +1,336 @@
+id,time_utc,magnitude,longitude,latitude,place,felt_in_the_list,source_of_squares,answers_in_squares,answers_in_frame,city_table_answers_in_frame,farthest_square_in_frame_km
+us6000phrk,2025-01-04T00:52:21Z,5.7,40.1219,9.4591,"52 km N of Āwash, Ethiopia",211,squares (GeoJSON),209,209,209,446.0
+usp000fgey,2007-07-17T14:10:42Z,5.9,36.362,-2.734,"37 km W of Longido, Tanzania",199,squares (GeoJSON),189,189,197,704.0
+us10006nkx,2016-09-10T12:27:33Z,5.9,31.6181,-1.0355,"27 km ENE of Nsunga, Tanzania",182,squares (GeoJSON),179,178,181,994.0
+us7000mzmk,2024-07-16T17:32:54Z,4.6,36.2298,-1.8615,"7 km NW of Magadi, Kenya",170,squares (GeoJSON),166,166,167,315.0
+us1000jl0h,2019-03-24T16:21:15Z,4.7,38.162,-3.0654,"41 km S of Mtito Andei, Kenya",148,squares (GeoJSON),147,147,148,382.0
+us6000nwx4,2024-10-06T17:10:04Z,5.2,40.1774,9.2414,"28 km N of Āwash, Ethiopia",150,squares (GeoJSON),146,146,148,181.0
+usp000fgfb,2007-07-17T18:27:51Z,5.3,36.19,-2.782,"56 km W of Longido, Tanzania",62,squares (GeoJSON),60,59,61,526.0
+usp000fh56,2007-07-26T18:54:37Z,5.2,36.012,-2.677,"76 km W of Longido, Tanzania",53,squares (GeoJSON),50,50,53,255.0
+us7000pfpk,2025-02-23T23:44:50Z,5.3,40.4938,9.4634,"58 km NW of Āsbe Teferī, Ethiopia",50,squares (GeoJSON),49,49,48,219.0
+usp000hx9x,2011-03-15T03:25:19Z,5,31.231,1.746,"16 km NNW of Kigorobya, Uganda",67,squares (GeoJSON),47,47,66,282.0
+usb000i67t,2013-07-03T19:21:45Z,5.7,30.894,1.537,"46 km W of Kigorobya, Uganda",55,squares (GeoJSON),46,46,51,496.0
+us6000pz7g,2025-03-16T18:53:08Z,5.4,40.0784,9.379,"44 km NNW of Āwash, Ethiopia",46,squares (GeoJSON),46,46,46,229.0
+us6000lbab,2023-09-28T01:22:05Z,4.6,43.1605,11.7134,"13 km N of Djibouti, Djibouti",45,squares (GeoJSON),45,45,43,606.0
+usp000e5jx,2005-12-05T12:19:56Z,6.8,29.83,-6.224,"76 km ESE of Kalemie, Democratic Republic of the Congo",66,squares (GeoJSON),60,44,47,945.0
+usp000fe2y,2007-06-15T18:49:53Z,5.9,30.834,1.719,"54 km WNW of Kigorobya, Uganda",59,squares (GeoJSON),44,44,59,587.0
+us2000a2mp,2017-07-30T07:02:29Z,5.3,29.7824,-0.22,"52 km SSW of Kilembe, Uganda",41,squares (GeoJSON),40,40,41,330.0
+usp000hz64,2011-04-03T04:37:59Z,4.7,29.601,-3.635,"17 km SW of Mwaro, Burundi",39,squares (GeoJSON),36,36,36,194.0
+usp000f54h,2007-02-19T02:33:43Z,5.6,30.758,1.75,"60 km ENE of Bunia, Democratic Republic of the Congo",48,squares (GeoJSON),34,34,47,509.0
+us7000kxts,2023-09-24T14:21:54Z,4.5,29.4757,-2.351,"16 km NNW of Nzega, Rwanda",35,squares (GeoJSON),34,34,34,143.0
+usp000fg9a,2007-07-15T20:42:11Z,5.4,36.161,-2.88,"56 km NW of Monduli, Tanzania",32,squares (GeoJSON),31,31,32,187.0
+us6000bdg8,2020-08-12T17:13:16Z,6,39.8126,-7.3327,"66 km NNE of Kilindoni, Tanzania",213,squares (GeoJSON),209,30,30,758.0
+usb000g7x7,2013-04-16T10:44:20Z,7.7,61.996,28.033,"79 km ESE of Kh?sh, Iran",642,squares (GeoJSON),578,29,32,643.0
+us7000edwz,2021-06-17T17:49:08Z,4.6,33.406,-0.6614,"102 km NNW of Musoma, Tanzania",29,squares (GeoJSON),28,28,25,790.0
+usp000fk3n,2007-08-18T07:44:02Z,5.2,36.207,-2.825,"55 km W of Longido, Tanzania",28,squares (GeoJSON),27,27,27,688.0
+usp000fk8b,2007-08-20T02:56:48Z,5.4,36.292,-2.71,"45 km W of Longido, Tanzania",27,squares (GeoJSON),27,27,27,382.0
+usp000fgjs,2007-07-18T17:25:52Z,5.2,36.094,-2.774,"67 km W of Longido, Tanzania",26,squares (GeoJSON),26,26,26,518.0
+us7000sppn,2026-05-31T18:19:09Z,4.4,32.4735,1.5529,"27 km N of Nakasongola, Uganda",28,squares (GeoJSON),26,26,28,314.0
+usp000gte5,2009-02-03T15:48:53Z,5.1,34.853,-3.895,"58 km NNW of Basotu, Tanzania",51,squares (GeoJSON),38,25,32,535.0
+us60008f7y,2020-03-13T18:37:43Z,4.9,38.5887,-4.8695,"20 km N of Maramba, Tanzania",29,squares (GeoJSON),28,25,25,166.0
+us6000ph1c,2025-01-02T07:41:30Z,5.1,40.1383,9.2824,"33 km N of Āwash, Ethiopia",25,squares (GeoJSON),25,25,24,161.0
+usp000fy21,2008-02-03T07:34:12Z,5.9,28.9,-2.296,"20 km N of Cyangugu, Rwanda",26,squares (GeoJSON),24,24,26,171.0
+us2000j0ip,2019-01-05T18:13:45Z,4.8,31.4019,3.0909,"44 km SSE of Yumbe, Uganda",25,squares (GeoJSON),24,24,25,385.0
+us10002zzn,2015-08-07T01:25:02Z,5.8,28.8973,-2.1412,"37 km N of Cyangugu, Rwanda",23,squares (GeoJSON),22,22,23,148.0
+us6000k03l,2023-03-27T18:20:35Z,4.7,29.3042,-0.6618,"Lake Edward region, Congo-Uganda",21,squares (GeoJSON),21,21,21,382.0
+us6000phl5,2025-01-03T14:27:16Z,5.2,39.7855,9.0119,"19 km NW of Metahāra, Ethiopia",22,squares (GeoJSON),21,21,22,122.0
+us7000p9p0,2025-01-28T20:22:52Z,4.5,40.1475,9.1844,"22 km N of Āwash, Ethiopia",21,squares (GeoJSON),21,21,21,162.0
+usp000jvvy,2012-11-20T16:23:49Z,4.8,29.928,-0.379,"51 km N of Rukungiri, Uganda",20,city table only,20,20,20,311.0
+us6000nyds,2024-10-13T04:37:52Z,4.6,39.9608,9.0816,"20 km NNE of Metahāra, Ethiopia",20,squares (GeoJSON),20,20,20,349.0
+us6000phw1,2025-01-04T20:05:45Z,5,40.1365,9.2988,"35 km N of Āwash, Ethiopia",20,squares (GeoJSON),20,20,20,165.0
+usp000j002,2011-04-15T08:49:33Z,4.9,35.735,-4.249,"3 km SSW of Babati, Tanzania",20,squares (GeoJSON),20,19,19,438.0
+us700061cc,2019-10-30T20:55:27Z,5.1,28.4691,-2.7816,"47 km SW of Kabare, Democratic Republic of the Congo",19,squares (GeoJSON),19,19,19,203.0
+us7000di0h,2021-03-11T01:47:13Z,4.8,34.2551,-1.5683,"27 km SSW of Tarime, Tanzania",22,squares (GeoJSON),19,19,22,300.0
+us7000larp,2023-11-13T18:54:20Z,4.9,31.4148,3.9481,"46 km NW of Moyo, Uganda",19,squares (GeoJSON),19,19,19,422.0
+us6000phnz,2025-01-03T17:01:46Z,5.5,40.3457,9.3575,"45 km NNE of Āwash, Ethiopia",20,squares (GeoJSON),19,19,20,196.0
+us6000pjby,2025-01-11T00:19:00Z,5.2,40.0117,9.3085,"39 km NNW of Āwash, Ethiopia",19,squares (GeoJSON),19,19,19,168.0
+us20002khe,2015-05-30T06:48:28Z,4.7,43.1616,11.6874,"11 km N of Djibouti, Djibouti",19,squares (GeoJSON),18,18,19,28.0
+us10008hgt,2017-04-14T05:53:17Z,4.7,43.3797,11.7919,"21 km SSE of Obock, Djibouti",18,squares (GeoJSON),18,18,18,40.0
+us7000e622,2021-05-25T09:03:00Z,4.7,29.4806,-1.5761,"19 km WSW of Musanze, Rwanda",18,squares (GeoJSON),18,18,18,201.0
+us6000pgct,2024-12-29T22:20:41Z,5.1,40.0491,9.2754,"34 km NNW of Āwash, Ethiopia",18,squares (GeoJSON),18,18,17,156.0
+us6000qvm7,2025-07-28T13:38:20Z,5.2,29.2421,-3.7409,"33 km NW of Rumonge, Burundi",18,squares (GeoJSON),18,18,18,570.0
+us7000tw76,2026-11-05T09:22:32Z,5.1,32.149,-3.4641,"19 km NNW of Masumbwe, Tanzania",20,squares (text table),18,18,19,573.0
+usp000h6r2,2010-01-28T23:52:30Z,4.9,29.198,-0.901,"50 km W of Ntungamo, Uganda",20,squares (GeoJSON),17,17,20,151.0
+us600051g7,2019-08-06T16:58:31Z,4.6,30.1201,0.0359,"16 km SSE of Kasese, Uganda",17,squares (GeoJSON),17,17,17,348.0
+us6000pmiy,2025-01-27T07:38:27Z,4.7,40.2425,9.3051,"36 km NNE of Āwash, Ethiopia",20,squares (GeoJSON),17,17,18,295.0
+us60009bt6,2020-04-24T21:07:53Z,4.4,32.3319,-3.3882,"31 km NNE of Masumbwe, Tanzania",16,squares (GeoJSON),16,16,16,292.0
+us7000l6dp,2023-10-25T22:51:03Z,4.4,43.0741,11.7874,"20 km E of Tadjourah, Djibouti",17,squares (GeoJSON),16,16,9,78.0
+us6000nz6e,2024-10-16T20:11:28Z,4.6,40.1287,9.148,"18 km NNW of Āwash, Ethiopia",16,squares (GeoJSON),16,16,16,151.0
+us6000rjiv,2025-10-26T05:24:17Z,4.9,39.7979,9.6107,"26 km S of Debre Sīna, Ethiopia",16,squares (GeoJSON),16,16,16,145.0
+usb000i6hl,2013-07-03T22:22:18Z,5.1,30.818,1.548,"55 km W of Kigorobya, Uganda",28,squares (GeoJSON),15,15,19,394.0
+us1000d8q5,2018-03-24T21:18:39Z,4.7,32.3906,-3.4273,"32 km NE of Masumbwe, Tanzania",15,squares (GeoJSON),15,15,15,313.0
+us6000qz8q,2025-08-08T22:18:31Z,4.6,40.0981,9.4054,"47 km N of Āwash, Ethiopia",15,squares (GeoJSON),15,15,15,164.0
+usb000i4t5,2013-07-02T13:33:17Z,5.2,30.907,1.606,"44 km W of Kigorobya, Uganda",23,squares (GeoJSON),14,14,22,236.0
+us7000d2xs,2021-01-24T17:07:04Z,4.5,29.5045,-3.4673,"18 km ESE of Bujumbura, Burundi",14,squares (GeoJSON),14,14,14,80.0
+us6000lbb5,2023-09-28T05:53:12Z,4.6,43.23,11.6384,"10 km ENE of Djibouti, Djibouti",14,squares (GeoJSON),14,14,14,617.0
+us7000mtvm,2024-06-22T00:20:47Z,4.4,39.1603,-2.2896,"119 km ENE of Mtito Andei, Kenya",15,squares (GeoJSON),14,14,14,405.0
+us6000pjsw,2025-01-13T20:24:35Z,4.8,40.0888,9.1389,"19 km NNW of Āwash, Ethiopia",13,squares (GeoJSON),13,13,13,155.0
+us6000rgl9,2025-10-11T16:01:59Z,5.2,39.9344,13.8273,"61 km NE of Mek'ele, Ethiopia",13,squares (GeoJSON),13,13,13,372.0
+usp000fg7m,2007-07-15T11:24:21Z,5.3,36.241,-2.933,"46 km NNW of Monduli, Tanzania",13,squares (GeoJSON),12,12,13,627.0
+us10002zzr,2015-08-07T01:28:37Z,5.5,28.9515,-2.0913,"43 km N of Cyangugu, Rwanda",13,squares (GeoJSON),13,12,12,136.0
+us2000anhd,2017-09-15T17:45:46Z,5,28.8046,-2.72,"24 km S of Kabare, Democratic Republic of the Congo",12,squares (GeoJSON),12,12,12,166.0
+us1000bjky,2017-11-30T21:48:35Z,5,28.7075,-2.6188,"16 km SW of Kabare, Democratic Republic of the Congo",12,squares (GeoJSON),12,12,10,171.0
+us7000e6aq,2021-05-26T03:46:31Z,4.7,29.4006,-1.7237,"16 km E of Gisenyi, Rwanda",13,squares (GeoJSON),12,12,13,344.0
+us7000lts5,2024-01-25T17:00:43Z,5.4,43.3724,11.7346,"27 km SSE of Obock, Djibouti",12,squares (GeoJSON),12,12,12,214.0
+us6000pgpw,2024-12-31T19:18:38Z,4.8,40.0771,9.0825,"14 km NW of Āwash, Ethiopia",12,squares (GeoJSON),12,12,12,154.0
+us7000pdcx,2025-02-13T11:16:10Z,4.7,29.6923,-0.2079,"57 km SW of Kilembe, Uganda",14,squares (GeoJSON),12,12,12,328.0
+usp000fyva,2008-02-14T02:07:46Z,5.3,28.918,-2.404,"8 km N of Cyangugu, Rwanda",12,squares (GeoJSON),11,11,12,193.0
+us6000fv2x,2021-10-16T00:23:26Z,4.7,29.7956,-0.3396,"57 km NNW of Rukungiri, Uganda",11,squares (GeoJSON),11,11,11,320.0
+us6000pihw,2025-01-08T00:53:28Z,5.3,40.0639,9.0271,"12 km WNW of Āwash, Ethiopia",11,squares (GeoJSON),11,11,11,143.0
+us7000px4g,2025-05-04T18:11:37Z,4.5,29.4792,-0.5706,"39 km NNW of Ntungamo, Uganda",11,squares (GeoJSON),11,11,11,175.0
+us6000rglb,2025-10-11T16:18:25Z,5.6,39.8822,13.8064,"55 km NE of Mek'ele, Ethiopia",11,squares (GeoJSON),11,11,11,65.0
+usp000fv2v,2007-12-23T12:56:13Z,4.9,39.253,-4.043,"12 km NNW of Kinango, Kenya",10,squares (GeoJSON),10,10,10,407.0
+us1000bkbx,2017-12-02T17:20:26Z,4.8,28.6601,-2.6951,"26 km SSW of Kabare, Democratic Republic of the Congo",10,squares (GeoJSON),10,10,10,187.0
+us1000jjp9,2019-03-21T09:15:40Z,5.5,32.1088,-7.9143,"54 km E of Sumbawanga, Tanzania",26,squares (GeoJSON),24,10,10,1119.0
+us6000kx3e,2023-08-01T17:15:25Z,5.6,39.5264,15.2211,Eritrea,10,squares (GeoJSON),10,10,10,278.0
+us6000pgbj,2024-12-29T17:10:44Z,4.9,40.1109,9.0898,"13 km NNW of Āwash, Ethiopia",10,squares (GeoJSON),10,10,10,157.0
+us6000pjfb,2025-01-11T15:19:44Z,5.2,39.9906,9.0553,"19 km NNE of Metahāra, Ethiopia",10,squares (GeoJSON),10,10,10,176.0
+usp000hb0j,2010-04-08T23:57:43Z,5.1,35.193,-4.18,"23 km NNE of Basotu, Tanzania",12,squares (GeoJSON),11,9,9,364.0
+usp000j5vv,2011-08-02T23:24:32Z,5,43.087,9.979,"34 km WNW of Baki, Somalia",9,city table only,9,9,9,187.0
+usp000js0s,2012-09-08T21:11:39Z,4.4,43.289,11.712,"20 km NE of Djibouti, Djibouti",9,city table only,9,9,9,81.0
+us10008v9j,2017-05-25T09:55:35Z,4.4,32.8881,-3.0434,"22 km WSW of Misasi, Tanzania",9,squares (GeoJSON),9,9,9,202.0
+us7000apfj,2020-07-16T01:23:20Z,4.4,29.1019,-2.6865,"22 km N of Cibitoke, Burundi",10,squares (GeoJSON),9,9,10,128.0
+us7000gkpj,2022-02-14T05:28:00Z,4.9,30.2271,0.5587,"12 km SSW of Fort Portal, Uganda",12,squares (GeoJSON),9,9,9,265.0
+us7000pdu6,2025-02-14T20:28:25Z,5.9,39.9058,8.9453,"5 km NNW of Metahāra, Ethiopia",9,squares (GeoJSON),9,9,9,137.0
+usp000fv2y,2007-12-23T13:45:27Z,5.3,36.201,-2.777,"55 km W of Longido, Tanzania",8,squares (GeoJSON),8,8,8,175.0
+us2000jf4q,2019-02-07T08:52:38Z,3.7,37.3751,-3.3005,"7 km NE of Moshi, Tanzania",8,squares (GeoJSON),8,8,8,75.0
+us700099fc,2020-05-03T19:36:55Z,5,36.0596,2.8543,"59 km ESE of Lodwar, Kenya",9,squares (GeoJSON),8,8,9,328.0
+us6000lh3y,2023-10-21T06:00:36Z,4.9,59.7778,22.6691,"27 km ENE of Sur, Oman",8,squares (GeoJSON),8,8,8,192.0
+us7000nh6y,2024-09-30T02:44:33Z,4.5,40.0807,9.1058,"16 km NW of Āwash, Ethiopia",8,squares (GeoJSON),8,8,8,155.0
+us6000pg8c,2024-12-29T03:57:23Z,4.8,40.0245,9.2031,"28 km NNW of Āwash, Ethiopia",8,squares (GeoJSON),8,8,8,141.0
+us6000phb3,2025-01-02T21:18:26Z,5.4,40.2761,9.4426,"52 km NNE of Āwash, Ethiopia",8,squares (GeoJSON),8,8,8,205.0
+us6000pi33,2025-01-06T00:01:19Z,4.5,40.1161,9.2432,"29 km N of Āwash, Ethiopia",8,squares (GeoJSON),8,8,8,162.0
+us6000pvs4,2025-02-27T08:27:48Z,4.7,40.2896,9.2088,"28 km NNE of Āwash, Ethiopia",8,squares (GeoJSON),8,8,8,168.0
+us6000q49k,2025-04-05T15:13:06Z,4.3,29.1022,-2.0202,"27 km W of Kibuye, Rwanda",8,squares (GeoJSON),8,8,8,150.0
+us7000pxnv,2025-05-07T07:35:59Z,4.4,35.988,-2.5975,"80 km W of Longido, Tanzania",8,squares (GeoJSON),8,8,8,202.0
+usp000h343,2009-10-18T00:39:43Z,4.9,30.145,0.563,"18 km SW of Fort Portal, Uganda",9,squares (GeoJSON),7,7,9,274.0
+usp000hdxv,2010-06-13T12:13:24Z,5,34.489,-0.201,"32 km WSW of Kisumu, Kenya",20,squares (GeoJSON),7,7,19,285.0
+usp000htb4,2011-01-18T20:23:23Z,7.2,63.951,28.777,"46 km WSW of Dalbandin, Pakistan",987,squares (GeoJSON),547,7,9,803.0
+usp000j32y,2011-06-12T21:03:23Z,5.4,41.641,13.53,"44 km S of Edd, Eritrea",16,squares (GeoJSON),7,7,16,378.0
+us20008mew,2017-02-25T17:19:35Z,4.7,31.1166,1.4127,"26 km W of Hoima, Uganda",7,squares (GeoJSON),7,7,7,221.0
+us10008hit,2017-04-14T10:44:55Z,4.7,43.2572,11.823,"16 km SSW of Obock, Djibouti",7,squares (GeoJSON),7,7,7,53.0
+us7000ebng,2021-06-10T08:54:17Z,5,28.2745,-3.1003,"88 km SW of Kabare, Democratic Republic of the Congo",7,squares (GeoJSON),7,7,7,229.0
+us6000fuzi,2021-10-15T17:42:25Z,4.5,41.614,9.9993,"52 km NNW of Dire Dawa, Ethiopia",7,squares (GeoJSON),7,7,7,215.0
+us6000mvnr,2024-05-02T08:27:09Z,4.8,29.4774,-4.8683,"16 km W of Kigoma, Tanzania",7,squares (GeoJSON),7,7,7,23.0
+us6000pgjh,2024-12-30T20:48:47Z,4.4,40.0794,9.377,"44 km NNW of Āwash, Ethiopia",7,squares (GeoJSON),7,7,7,159.0
+usp000fhj7,2007-07-31T21:09:21Z,4.7,36.292,-2.898,"47 km NNW of Monduli, Tanzania",6,squares (GeoJSON),6,6,6,184.0
+usp000gj2x,2008-10-01T14:15:53Z,4.7,33.743,-0.806,"77 km N of Musoma, Tanzania",7,squares (GeoJSON),6,6,7,179.0
+us10007vra,2017-01-27T16:29:22Z,5.3,38.6682,7.671,"29 km S of Ziway, Ethiopia",6,squares (GeoJSON),6,6,6,143.0
+us1000g5if,2018-08-08T16:51:11Z,3.4,37.6557,-2.0577,"28 km S of Makueni Boma, Kenya",6,squares (GeoJSON),6,6,6,289.0
+us2000k9xr,2019-04-03T19:40:51Z,4.5,31.1843,1.7749,"22 km NW of Kigorobya, Uganda",6,squares (GeoJSON),6,6,6,223.0
+us70005dj8,2019-09-09T00:38:46Z,5.4,30.7391,-6.4714,"39 km WSW of Mpanda, Tanzania",10,squares (GeoJSON),10,6,6,778.0
+us60007ik2,2020-01-28T22:32:06Z,4.6,29.7646,-0.2431,"56 km SSW of Kilembe, Uganda",6,squares (GeoJSON),6,6,6,321.0
+us7000e5l6,2021-05-23T20:38:56Z,4.5,29.2368,-1.6519,"2 km NNE of Goma, Democratic Republic of the Congo",6,squares (GeoJSON),6,6,6,109.0
+us7000f60h,2021-08-31T02:35:17Z,4.8,32.3119,-3.359,"33 km NNE of Masumbwe, Tanzania",6,squares (GeoJSON),6,6,6,293.0
+us7000gkkh,2022-02-13T16:28:35Z,4.7,30.2209,0.5647,"12 km SSW of Fort Portal, Uganda",7,squares (GeoJSON),6,6,6,256.0
+us7000npfn,2024-11-01T18:55:29Z,4.6,40.1166,8.9786,"5 km W of Āwash, Ethiopia",6,squares (GeoJSON),6,6,6,148.0
+us6000pgjz,2024-12-30T22:13:14Z,4.8,40.0367,9.1373,"22 km NW of Āwash, Ethiopia",6,squares (GeoJSON),6,6,6,164.0
+us6000pkjx,2025-01-17T01:46:17Z,4.7,40.0545,9.4483,"52 km NNW of Āwash, Ethiopia",6,squares (GeoJSON),6,6,6,156.0
+us7000pfq1,2025-02-24T00:52:18Z,4.5,40.2869,9.5356,"59 km SE of Abomsa, Ethiopia",6,squares (GeoJSON),6,6,6,176.0
+usp000fy26,2008-02-03T10:56:09Z,5,28.973,-2.403,"11 km NE of Cyangugu, Rwanda",5,squares (GeoJSON),5,5,5,153.0
+usp000hbxj,2010-04-26T11:54:34Z,5,35.877,-5.44,"60 km S of Kondoa, Tanzania",15,squares (GeoJSON),7,5,6,286.0
+usp000hpm2,2010-11-14T14:33:19Z,5.3,43.821,11.948,"58 km E of Obock, Djibouti",10,squares (GeoJSON),5,5,5,228.0
+usb000gcf0,2013-04-20T00:30:27Z,4.8,30.867,1.504,"50 km WSW of Kigorobya, Uganda",6,squares (GeoJSON),5,5,6,233.0
+usb000m6ni,2014-01-23T15:00:41Z,4.5,42.8044,17.315,"26 km NE of ?aby?, Saudi Arabia",11,squares (GeoJSON),5,5,11,162.0
+us10006361,2016-07-13T03:01:14Z,5.1,35.966,-5.5088,"60 km N of Msanga, Tanzania",6,squares (GeoJSON),6,5,5,471.0
+us10006s1p,2016-09-23T16:11:56Z,4.8,29.0598,-2.6498,"24 km SE of Cyangugu, Rwanda",5,squares (GeoJSON),5,5,5,71.0
+us600057pe,2019-08-20T06:54:58Z,4.8,36.872,-4.2194,"7 km WSW of Naberera, Tanzania",5,squares (GeoJSON),5,5,5,326.0
+us7000e685,2021-05-25T20:38:11Z,4.3,29.4184,-1.6688,"18 km ENE of Gisenyi, Rwanda",5,squares (GeoJSON),5,5,5,89.0
+us6000eexu,2021-05-26T23:19:33Z,4.5,29.3238,-1.7819,"11 km SE of Gisenyi, Rwanda",5,squares (GeoJSON),5,5,5,86.0
+us7000f8r0,2021-09-07T01:48:21Z,4.5,28.8862,-2.1446,"37 km N of Cyangugu, Rwanda",5,squares (GeoJSON),5,5,5,179.0
+us7000i3yv,2022-08-31T08:04:38Z,4.2,33.276,0.7332,"14 km NE of Buwenge, Uganda",5,squares (GeoJSON),5,5,5,210.0
+us7000ngr4,2024-09-27T04:36:19Z,4.9,39.9797,8.8728,"7 km ESE of Metahāra, Ethiopia",5,squares (GeoJSON),5,5,5,133.0
+us6000pfqt,2024-12-26T16:28:59Z,4.4,40.0547,9.0888,"16 km NW of Āwash, Ethiopia",5,squares (GeoJSON),5,5,5,152.0
+us6000pghr,2024-12-30T14:26:55Z,4.5,40.03,8.9504,"13 km ENE of Metahāra, Ethiopia",5,squares (GeoJSON),5,5,4,148.0
+us6000pgkb,2024-12-30T23:30:59Z,4.7,39.9276,9.1189,"24 km N of Metahāra, Ethiopia",5,squares (GeoJSON),5,5,5,137.0
+us6000ph9m,2025-01-02T17:28:58Z,4.9,40.1455,9.0379,"6 km NNW of Āwash, Ethiopia",6,squares (GeoJSON),5,5,5,151.0
+us6000pli7,2025-01-21T21:44:48Z,5.1,40.0616,9.1223,"19 km NW of Āwash, Ethiopia",5,squares (GeoJSON),5,5,5,142.0
+us7000pc2k,2025-02-07T09:57:24Z,4.8,40.0897,9.1359,"18 km NNW of Āwash, Ethiopia",5,squares (GeoJSON),5,5,5,145.0
+usp000fy2a,2008-02-03T11:37:48Z,4.8,28.981,-2.503,"8 km ESE of Cyangugu, Rwanda",4,squares (GeoJSON),4,4,4,137.0
+usp000gu2f,2009-02-16T08:24:21Z,5,34.843,-3.949,"53 km NNW of Basotu, Tanzania",5,squares (GeoJSON),4,4,5,363.0
+usp000jdux,2012-01-22T21:03:35Z,5.2,36.091,3.678,"82 km NE of Lodwar, Kenya",4,city table only,4,4,4,550.0
+usb000ivf2,2013-08-05T07:33:56Z,4.7,31.0489,1.6318,"28 km W of Kigorobya, Uganda",4,squares (GeoJSON),4,4,4,225.0
+us10003iyn,2015-09-29T05:31:26Z,4.6,43.3135,11.5672,"13 km NNE of Loyada, Djibouti",4,squares (GeoJSON),4,4,4,31.0
+us100041ch,2015-11-25T09:38:12Z,4.7,29.7271,-0.1635,"51 km SW of Kilembe, Uganda",4,squares (GeoJSON),4,4,4,325.0
+us1000bl7t,2017-12-05T00:22:49Z,4.6,28.967,-2.6583,"20 km SSE of Cyangugu, Rwanda",4,squares (GeoJSON),4,4,4,147.0
+us6000bjrj,2020-08-24T14:13:13Z,5,29.2579,-3.7469,"32 km NW of Rumonge, Burundi",4,squares (GeoJSON),4,4,4,43.0
+us7000e5ke,2021-05-23T16:52:25Z,4.3,29.4389,-1.828,"24 km SE of Gisenyi, Rwanda",4,squares (GeoJSON),4,4,4,83.0
+us6000jjdl,2023-01-26T13:05:39Z,4.8,43.9274,11.6466,"76 km ENE of Loyada, Djibouti",5,squares (GeoJSON),4,4,4,177.0
+us6000kxz5,2023-08-04T22:06:16Z,4.8,29.6299,-5.1108,"25 km S of Kigoma, Tanzania",4,squares (GeoJSON),4,4,4,352.0
+us7000npla,2024-11-02T21:04:13Z,4.7,40.1179,9.2356,"28 km N of Āwash, Ethiopia",4,squares (GeoJSON),4,4,4,160.0
+us6000pfc3,2024-12-23T19:41:24Z,4.9,39.9298,8.9768,"8 km N of Metahāra, Ethiopia",4,squares (GeoJSON),4,4,4,128.0
+us6000pfu2,2024-12-27T02:00:50Z,4.9,39.917,9.1692,"29 km N of Metahāra, Ethiopia",4,squares (GeoJSON),4,4,4,127.0
+us6000phcx,2025-01-03T02:52:35Z,4.5,39.9821,9.3289,"43 km NNW of Āwash, Ethiopia",4,squares (GeoJSON),4,4,4,138.0
+us6000phzf,2025-01-05T12:30:15Z,4.5,39.9971,9.2306,"33 km NW of Āwash, Ethiopia",4,squares (GeoJSON),4,4,4,137.0
+us6000pihu,2025-01-08T00:49:47Z,4.7,40.0431,9.2331,"30 km NNW of Āwash, Ethiopia",4,squares (GeoJSON),4,4,4,142.0
+us6000pir6,2025-01-08T22:07:41Z,4.9,40.0417,9.1826,"25 km NNW of Āwash, Ethiopia",4,squares (GeoJSON),4,4,4,141.0
+us6000qvkg,2025-07-28T05:30:50Z,4.5,42.7636,11.6265,"14 km NW of Arta, Djibouti",4,squares (GeoJSON),4,4,4,38.0
+usp000hpnj,2010-11-15T00:06:06Z,4.6,43.818,11.906,"58 km E of Obock, Djibouti",3,squares (GeoJSON),3,3,3,232.0
+usp000hppr,2010-11-15T11:12:19Z,4.6,43.468,11.764,"29 km SE of Obock, Djibouti",4,squares (GeoJSON),3,3,3,206.0
+usp000hqv8,2010-12-12T20:34:20Z,4.9,29.67,0.804,"40 km NNE of Beni, Democratic Republic of the Congo",3,squares (GeoJSON),3,3,3,330.0
+usp000ht8t,2011-01-17T08:22:27Z,4.8,30.768,1.6,"57 km E of Bunia, Democratic Republic of the Congo",4,squares (GeoJSON),3,3,4,230.0
+usp000hxyv,2011-03-19T20:08:10Z,5,38.521,6.659,"13 km ENE of Wendo, Ethiopia",4,squares (GeoJSON),3,3,4,260.0
+usp000hyhv,2011-03-25T05:21:33Z,4.8,39.736,15.289,"45 km SE of Massawa, Eritrea",3,squares (GeoJSON),3,3,3,157.0
+usb000fi66,2013-03-10T03:00:17Z,4.5,29.123,-4.348,"54 km SW of Rumonge, Burundi",4,squares (GeoJSON),3,3,4,286.0
+usb000j81h,2013-08-21T08:30:25Z,4.6,36.3428,-3.2716,Tanzania,3,squares (GeoJSON),3,3,3,45.0
+us20004x2l,2016-02-04T12:43:59Z,5.1,28.4181,-1.5703,"69 km W of Sake, Democratic Republic of the Congo",3,squares (GeoJSON),3,3,3,191.0
+us1000ayre,2017-10-30T12:14:33Z,4.5,35.8673,-5.4845,"65 km NNW of Msanga, Tanzania",4,squares (GeoJSON),4,3,3,473.0
+us2000g5mh,2018-07-15T13:09:16Z,6,51.717,13.8484,"192 km NNW of Kilmia, Yemen",3,squares (GeoJSON),3,3,2,730.0
+us1000gf6m,2018-08-22T05:30:34Z,4.6,34.8912,-4.7772,"12 km SSE of Ilongero, Tanzania",3,squares (GeoJSON),3,3,3,438.0
+us6000c7g9,2020-10-10T16:38:55Z,3.9,32.1276,4.9332,"61 km E of Juba, South Sudan",3,squares (GeoJSON),3,3,3,80.0
+us7000ddss,2021-02-26T03:08:00Z,3.2,31.7932,-0.4099,"10 km SE of Masaka, Uganda",3,squares (GeoJSON),3,3,3,209.0
+us7000e625,2021-05-25T09:41:17Z,4.4,29.3197,-1.7569,"9 km SE of Gisenyi, Rwanda",3,squares (GeoJSON),3,3,3,87.0
+us7000fu12,2021-11-14T12:08:38Z,6.4,56.0716,27.7266,"63 km NNW of Bandar Abbas, Iran",207,squares (GeoJSON),204,3,1,1201.0
+us6000gf1c,2021-12-24T10:57:42Z,5.3,52.1551,14.858,"149 km S of Al Ghayz?ah, Yemen",3,squares (GeoJSON),3,3,2,156.0
+us7000gkp1,2022-02-14T04:04:51Z,4.7,29.3112,-4.3271,"41 km SSW of Rumonge, Burundi",3,squares (GeoJSON),3,3,3,630.0
+us7000i3ql,2022-08-30T16:09:35Z,4.6,35.6078,-3.7406,"14 km NE of Mbulu, Tanzania",3,squares (GeoJSON),3,3,3,128.0
+us6000j92t,2022-12-13T08:44:48Z,4.5,35.9288,-2.8622,"54 km N of Mto wa Mbu, Tanzania",3,squares (GeoJSON),3,3,3,197.0
+us7000j5wu,2023-01-20T21:30:51Z,4.6,34.3521,-3.9917,"30 km N of Kiomboi, Tanzania",3,squares (GeoJSON),3,3,3,164.0
+us6000jpl6,2023-02-17T09:26:09Z,5,35.2169,-5.6106,"30 km N of Kintinku, Tanzania",5,squares (GeoJSON),5,3,4,524.0
+us6000kc4a,2023-05-15T19:05:12Z,4.6,39.411,15.1044,"28 km N of Adi Keyh, Eritrea",3,squares (GeoJSON),3,3,3,735.0
+us7000k679,2023-06-04T04:14:47Z,4.7,39.8828,14.5343,"53 km ENE of Ādīgrat, Ethiopia",3,squares (GeoJSON),3,3,3,119.0
+us7000kqt1,2023-08-24T22:01:04Z,4.6,29.7329,-0.3355,"60 km NNW of Rukungiri, Uganda",3,squares (GeoJSON),3,3,3,963.0
+us7000l7uj,2023-10-31T15:35:49Z,4.8,32.0335,4.7901,"50 km E of Juba, South Sudan",4,squares (GeoJSON),3,3,3,51.0
+us7000leee,2023-11-28T21:05:57Z,4.8,55.2419,18.4187,"197 km NE of Şalālah, Oman",3,squares (GeoJSON),3,3,3,200.0
+us6000pgu4,2025-01-01T09:56:05Z,4.6,40.0226,9.1468,"24 km NW of Āwash, Ethiopia",3,squares (GeoJSON),3,3,3,140.0
+us6000pgw3,2025-01-01T15:26:08Z,4.8,39.9902,9.1006,"23 km WNW of Āwash, Ethiopia",3,squares (GeoJSON),3,3,3,145.0
+us6000phtf,2025-01-04T07:00:22Z,4.7,40.012,9.1219,"22 km NW of Āwash, Ethiopia",3,squares (GeoJSON),3,3,3,152.0
+us6000phuy,2025-01-04T14:51:49Z,4.5,29.2209,-3.0587,"19 km W of Bubanza, Burundi",3,squares (GeoJSON),3,3,3,156.0
+us6000phvc,2025-01-04T16:36:44Z,4.9,40.1183,8.4667,"52 km SSE of Metahāra, Ethiopia",3,squares (GeoJSON),3,3,3,173.0
+us6000pkih,2025-01-16T20:24:27Z,4.7,40.1118,8.9655,"6 km WSW of Āwash, Ethiopia",3,squares (GeoJSON),3,3,3,148.0
+us7000qbp5,2025-07-09T22:12:56Z,5,35.1204,-4.528,"18 km SSE of Basotu, Tanzania",3,squares (GeoJSON),3,3,3,224.0
+us7000rmgt,2026-01-04T20:05:37Z,4.5,39.985,13.8575,"68 km NE of Mek'ele, Ethiopia",3,squares (GeoJSON),3,3,3,143.0
+usp000fmq1,2007-09-08T14:15:33Z,4.9,36.109,-2.644,"66 km W of Longido, Tanzania",2,squares (GeoJSON),2,2,2,106.0
+usp000hcb4,2010-05-05T00:03:14Z,4.5,35.909,-5.305,"46 km SSE of Kondoa, Tanzania",3,squares (GeoJSON),3,2,2,229.0
+usb000g8ga,2013-04-16T20:43:17Z,4.7,61.92,27.871,"79 km ESE of Kh?sh, Iran",2,squares (GeoJSON),2,2,2,603.0
+us100029ys,2015-05-17T11:16:53Z,5.1,61.2598,24.0405,"122 km SSW of Jiwani, Pakistan",2,squares (GeoJSON),2,2,2,320.0
+us10005iwf,2016-05-14T17:25:12Z,4.3,42.8759,11.6018,"8 km NNE of Arta, Djibouti",2,squares (GeoJSON),2,2,2,27.0
+us10005jn7,2016-05-24T17:43:28Z,4.9,45.3292,14.0889,"28 km WNW of Al Bayda, Yemen",2,squares (GeoJSON),2,2,2,278.0
+us10008m3k,2017-04-29T22:28:30Z,4.3,31.5973,-1.1579,"22 km ENE of Kyaka, Tanzania",2,squares (GeoJSON),2,2,2,211.0
+us1000g5sz,2018-08-05T10:58:27Z,4.5,35.5791,-2.9203,"36 km NNE of Ngorongoro, Tanzania",3,squares (GeoJSON),2,2,2,136.0
+us2000h6yb,2018-09-02T05:52:22Z,3.8,29.5004,-0.5439,"41 km NNW of Ntungamo, Uganda",2,squares (GeoJSON),2,2,2,164.0
+us70003ilh,2019-05-08T15:00:22Z,4.2,35.7741,-3.8483,"18 km N of Magugu, Tanzania",3,squares (GeoJSON),2,2,3,106.0
+us6000510l,2019-08-05T09:37:13Z,4.4,29.479,-0.8645,"19 km W of Ntungamo, Uganda",2,squares (GeoJSON),2,2,2,135.0
+us70005ch2,2019-09-05T18:50:05Z,5,26.9571,-1.9391,"159 km NE of Kindu, Democratic Republic of the Congo",5,squares (GeoJSON),4,2,2,387.0
+us6000ag4b,2020-06-21T13:56:49Z,4.2,28.549,-1.5756,"55 km W of Sake, Democratic Republic of the Congo",2,squares (GeoJSON),2,2,2,251.0
+us7000dld3,2021-03-20T17:07:27Z,4.2,31.1874,2.4985,"11 km ENE of Nebbi, Uganda",2,squares (GeoJSON),2,2,2,287.0
+us6000ef10,2021-05-27T09:33:54Z,4.5,29.3823,-1.7149,"14 km E of Gisenyi, Rwanda",2,squares (GeoJSON),2,2,2,85.0
+us7000ehyp,2021-06-26T21:11:40Z,4.4,31.2114,4.1011,"59 km E of Yei, South Sudan",2,squares (GeoJSON),2,2,2,92.0
+us6000h2ih,2022-03-06T08:59:49Z,4.6,29.8078,-0.1771,"47 km SSW of Kilembe, Uganda",2,squares (GeoJSON),2,2,2,196.0
+us6000kynh,2023-08-08T15:31:18Z,5.5,34.9505,-5.4436,"39 km SSE of Ikungi, Tanzania",4,squares (GeoJSON),4,2,2,547.0
+us7000ngx8,2024-09-27T23:45:24Z,4.5,40.077,8.8155,"19 km ESE of Metahāra, Ethiopia",2,squares (GeoJSON),2,2,2,145.0
+us7000npg7,2024-11-01T21:13:22Z,4.6,40.1009,9.2572,"31 km NNW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,1,398.0
+us6000pfxq,2024-12-27T15:26:27Z,4.7,39.937,9.1922,"32 km N of Metahāra, Ethiopia",2,squares (GeoJSON),2,2,2,122.0
+us6000pges,2024-12-30T05:11:57Z,4.4,40.003,9.1018,"22 km NW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,2,137.0
+us6000pgj9,2024-12-30T20:27:35Z,4.7,40.098,9.1221,"17 km NNW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,2,146.0
+us6000pgp7,2024-12-31T16:28:34Z,4.3,39.977,8.9233,"7 km ENE of Metahāra, Ethiopia",2,squares (GeoJSON),2,2,2,133.0
+us6000phc7,2025-01-03T01:34:22Z,4.6,40.0835,9.0558,"12 km NW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,2,144.0
+us6000phv2,2025-01-04T15:29:13Z,4.6,39.9723,9.1294,"26 km NNE of Metahāra, Ethiopia",2,squares (GeoJSON),2,2,1,140.0
+us6000pi9f,2025-01-06T23:22:57Z,4.5,39.9932,9.2364,"33 km NW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,2,137.0
+us6000pidb,2025-01-07T08:25:52Z,4.9,39.9514,8.9514,"6 km NE of Metahāra, Ethiopia",2,squares (GeoJSON),2,2,2,130.0
+us6000piqw,2025-01-08T21:35:43Z,4.4,40.044,9.0381,"14 km WNW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,2,130.0
+us6000pm1j,2025-01-24T14:06:28Z,4.3,40.0669,9.162,"22 km NNW of Āwash, Ethiopia",2,squares (GeoJSON),2,2,1,143.0
+us6000pwew,2025-03-02T08:14:58Z,5.2,39.9337,14.1721,"52 km ESE of Ādīgrat, Ethiopia",2,squares (GeoJSON),2,2,2,90.0
+us6000rglu,2025-10-11T18:38:22Z,4.8,39.7515,13.961,"46 km SE of Ādīgrat, Ethiopia",3,squares (GeoJSON),2,2,0,42.0
+us6000rgmj,2025-10-11T21:23:13Z,4.3,39.803,13.8938,"56 km SE of Ādīgrat, Ethiopia",2,squares (GeoJSON),2,2,2,57.0
+us6000rq2q,2025-11-24T12:22:10Z,4.6,28.6544,-2.6593,"23 km SW of Kabare, Democratic Republic of the Congo",2,squares (GeoJSON),2,2,2,30.0
+us7000rzuc,2026-02-23T20:52:32Z,4.4,35.2158,-5.1219,"40 km ESE of Mungaa, Tanzania",2,squares (GeoJSON),2,2,2,391.0
+us7000tx42,2026-11-08T22:07:19Z,4.1,32.3057,-3.6055,"13 km ENE of Masumbwe, Tanzania",3,squares (GeoJSON),2,2,2,138.0
+us7000tz32,2026-11-18T18:07:31Z,4.3,35.0796,-5.4699,"44 km NNE of Kilimatinde, Tanzania",2,squares (GeoJSON),2,2,2,411.0
+us7000tz2w,2026-11-18T18:08:01Z,4.8,35.082,-5.4134,"46 km SE of Ikungi, Tanzania",3,squares (GeoJSON),2,2,2,153.0
+us6000ubxa,2026-11-19T01:29:33Z,4.8,35.0903,-5.5109,"40 km NNE of Kilimatinde, Tanzania",2,squares (GeoJSON),2,2,2,272.0
+usp000gqjy,2008-12-14T09:43:10Z,5.2,30.128,-7.346,"52 km W of Kirando, Tanzania",2,squares (GeoJSON),2,1,1,617.0
+usp000gzhc,2009-07-22T03:53:03Z,5.3,55.79,26.77,"51 km WSW of Qeshm, Iran",30,squares (GeoJSON),6,1,1,442.0
+usp000j3ap,2011-06-17T09:16:12Z,5.6,41.732,13.303,"69 km S of Edd, Eritrea",4,squares (GeoJSON),1,1,4,374.0
+usc000sw6h,2014-11-11T03:20:49Z,4.8,29.4305,-4.9202,"22 km WSW of Kigoma, Tanzania",5,squares (GeoJSON),1,1,5,169.0
+usb000tqcl,2015-02-13T08:35:23Z,4.4,29.6975,-0.2766,"63 km SW of Kilembe, Uganda",1,squares (GeoJSON),1,1,1,329.0
+us100034pp,2015-08-07T01:50:26Z,4.3,28.8493,-2.2754,"23 km N of Bukavu, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,139.0
+us20003npt,2015-09-12T12:32:04Z,4.5,29.664,0.3971,"23 km ESE of Beni, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,53.0
+us20005bph,2016-03-22T10:56:17Z,4.8,35.9659,-4.3984,"19 km SE of Galappo, Tanzania",1,squares (GeoJSON),1,1,1,144.0
+us20007gih,2016-10-24T23:30:00Z,4.7,29.0218,-2.6056,"18 km SE of Cyangugu, Rwanda",1,squares (GeoJSON),1,1,1,25.0
+us20008kgz,2017-02-05T09:54:40Z,4.5,39.2566,-5.0291,"18 km ENE of Tanga, Tanzania",1,squares (GeoJSON),1,1,1,105.0
+us10008m05,2017-04-29T10:53:21Z,5.3,29.9229,-6.1338,"83 km ESE of Kalemie, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,617.0
+us1000avii,2017-10-22T06:05:12Z,5.1,30.7397,-6.0932,"45 km NW of Mpanda, Tanzania",3,squares (GeoJSON),2,1,2,754.0
+us1000evi0,2018-06-19T14:06:27Z,4.6,39.7051,15.7639,"30 km NE of Massawa, Eritrea",1,squares (GeoJSON),1,1,1,102.0
+us2000g5b4,2018-07-15T01:57:19Z,6,51.7365,14.0625,"214 km NNW of Kilmia, Yemen",1,squares (GeoJSON),1,1,1,289.0
+us1000g4fb,2018-08-06T21:07:47Z,4.4,30.4413,-7.5473,"22 km SW of Kirando, Tanzania",3,squares (GeoJSON),3,1,1,998.0
+us1000hgb8,2018-10-23T22:26:58Z,4.7,48.1971,13.652,"140 km SW of Mukalla, Yemen",1,squares (GeoJSON),1,1,1,151.0
+us2000j3n9,2019-01-14T06:36:13Z,4.7,64.4653,23.8628,"150 km S of Ormara, Pakistan",2,squares (GeoJSON),2,1,1,596.0
+us2000jfx7,2019-02-10T10:54:48Z,5.4,55.5458,27.0899,"73 km WNW of Qeshm, Iran",86,squares (GeoJSON),80,1,0,375.0
+us2000jgyp,2019-02-12T17:38:47Z,3.9,29.7241,-0.0206,"40 km SW of Kilembe, Uganda",1,squares (GeoJSON),1,1,1,52.0
+us70005cqd,2019-09-06T06:15:35Z,4.6,30.2972,1.0589,"Lake Albert region, Congo-Uganda",1,squares (GeoJSON),1,1,1,266.0
+us600068q0,2019-10-30T20:57:51Z,4.9,28.598,-2.9338,"52 km SSW of Kabare, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,101.0
+us6000a4pm,2020-06-02T05:44:13Z,4.6,35.8795,-4.632,"31 km NNE of Kondoa, Tanzania",1,squares (GeoJSON),1,1,1,165.0
+us6000bdc0,2020-08-06T02:17:46Z,4.4,29.9632,0.1063,"11 km SSW of Kilembe, Uganda",1,squares (GeoJSON),1,1,1,71.0
+us7000bfhf,2020-08-31T21:39:23Z,4.4,43.9174,11.5438,"73 km E of Loyada, Djibouti",1,squares (GeoJSON),1,1,1,145.0
+us6000d3kx,2020-12-28T05:46:46Z,5.4,56.78,14.2272,Owen Fracture Zone region,1,squares (GeoJSON),1,1,1,421.0
+us7000d0gn,2021-01-15T21:31:04Z,5.5,55.1967,26.9417,"52 km NE of Bandar-e Lengeh, Iran",41,squares (GeoJSON),38,1,0,347.0
+us6000dg2e,2021-02-09T23:25:47Z,4.5,28.6712,-1.1904,"59 km NW of Sake, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,80.0
+us7000ddi4,2021-02-25T05:46:50Z,4.1,35.8905,-3.5752,"25 km S of Mto wa Mbu, Tanzania",1,squares (GeoJSON),1,1,1,1095.0
+us6000e39d,2021-04-14T02:20:28Z,4.6,30.3849,1.1719,"45 km SSE of Bunia, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,109.0
+us7000e4rg,2021-05-15T06:13:34Z,4,39.6144,9.1826,"45 km NW of Metah?ra, Ethiopia",1,squares (GeoJSON),1,1,1,95.0
+us6000efk6,2021-05-25T12:16:27Z,4.4,29.2667,-1.756,"5 km S of Gisenyi, Rwanda",1,squares (GeoJSON),1,1,1,93.0
+us6000eew7,2021-05-26T07:01:18Z,4.2,29.4858,-1.8137,"28 km ESE of Gisenyi, Rwanda",1,squares (GeoJSON),1,1,1,68.0
+us6000egkc,2021-05-26T11:41:18Z,4.4,29.3085,-1.6522,"8 km NE of Gisenyi, Rwanda",1,squares (GeoJSON),1,1,1,15.0
+us7000ean5,2021-06-07T07:39:33Z,4.5,50.7375,13.2689,"144 km N of Caluula, Somalia",1,squares (GeoJSON),1,1,0,455.0
+us7000ecuh,2021-06-14T02:44:59Z,5.5,48.6009,12.8213,"181 km NNW of Bosaso, Somalia",1,squares (GeoJSON),1,1,1,194.0
+us6000f3wc,2021-08-10T15:25:12Z,5.2,49.625,13.3056,Gulf of Aden,1,squares (GeoJSON),1,1,1,1334.0
+us7000fph3,2021-10-23T14:20:24Z,4.3,39.6016,15.9647,"41 km NNE of Massawa, Eritrea",1,squares (GeoJSON),1,1,1,99.0
+us7000fpq4,2021-10-29T10:06:24Z,4.6,54.9113,14.8891,"251 km SSE of ?al?lah, Oman",1,squares (GeoJSON),1,1,1,1042.0
+us6000h1em,2022-02-25T01:51:17Z,4.5,32.2789,5.0833,"80 km NNW of Torit, South Sudan",1,squares (GeoJSON),1,1,1,80.0
+us6000h58x,2022-03-16T23:15:47Z,5.9,54.5843,27.0219,"59 km NNW of Bandar-e Lengeh, Iran",64,squares (GeoJSON),63,1,0,348.0
+us7000hets,2022-06-04T01:28:03Z,4.4,47.972,28.9103,"21 km SSW of Al A?mad?, Kuwait",190,squares (GeoJSON),186,1,0,1439.0
+us7000hhhc,2022-06-15T06:06:02Z,5.5,54.212,26.6789,"23 km NE of K?sh, Iran",45,squares (GeoJSON),44,1,0,308.0
+us6000hz8x,2022-07-01T21:32:07Z,6,55.2389,26.9061,"52 km NE of Bandar-e Lengeh, Iran",489,squares (GeoJSON),474,1,0,347.0
+us6000hz9h,2022-07-01T22:43:49Z,4.4,55.2013,26.8557,"45 km NE of Bandar-e Lengeh, Iran",8,squares (GeoJSON),8,1,0,341.0
+us7000hszl,2022-07-23T16:09:06Z,5.6,55.3932,26.9783,"69 km NE of Bandar-e Lengeh, Iran",42,squares (GeoJSON),41,1,0,357.0
+us6000i9v7,2022-08-11T03:28:20Z,3.6,30.2671,0.6362,"2 km SSW of Fort Portal, Uganda",1,squares (GeoJSON),1,1,1,11.0
+us6000jmiw,2023-02-08T15:32:40Z,4.7,39.3912,-4.914,Kenya,3,squares (GeoJSON),3,1,1,342.0
+us7000k8m5,2023-06-15T09:04:04Z,4.6,29.254,-1.0046,"46 km WSW of Ntungamo, Uganda",1,squares (GeoJSON),1,1,1,70.0
+us7000kfqb,2023-07-07T22:00:33Z,4.4,28.9431,-2.1729,"34 km N of Cyangugu, Rwanda",1,squares (GeoJSON),1,1,1,119.0
+us6000kx90,2023-08-02T05:13:30Z,4.7,39.3303,15.2157,"34 km ENE of Dek’emhāre, Eritrea",1,squares (GeoJSON),1,1,1,388.0
+us6000kyqp,2023-08-08T20:28:13Z,4.8,34.8895,-5.3107,"23 km SE of Ikungi, Tanzania",1,squares (GeoJSON),1,1,1,210.0
+us7000ktfe,2023-09-05T15:42:20Z,5.1,34.9283,-5.4349,"37 km SSE of Ikungi, Tanzania",1,squares (GeoJSON),1,1,1,72.0
+us6000m593,2024-01-19T05:24:28Z,4.5,29.6423,-0.0016,"42 km ESE of Butembo, Democratic Republic of the Congo",1,squares (GeoJSON),1,1,1,90.0
+us7000lxdm,2024-02-06T18:24:45Z,4.4,43.3534,11.6183,"20 km NNE of Loyada, Djibouti",1,squares (GeoJSON),1,1,1,29.0
+us7000lyc4,2024-02-10T17:13:21Z,4.3,43.1953,11.7795,"21 km NNE of Djibouti, Djibouti",1,squares (GeoJSON),1,1,1,29.0
+us6000mjkm,2024-03-18T13:14:20Z,4.5,39.3449,-7.3443,"29 km SSE of Mkuranga, Tanzania",2,squares (GeoJSON),2,1,1,531.0
+us7000nd8h,2024-09-12T07:39:32Z,4.4,40.1517,17.8004,"222 km W of Ad Darb, Saudi Arabia",1,squares (GeoJSON),1,1,1,670.0
+us7000nnhu,2024-10-26T12:22:02Z,4.8,39.9217,9.0897,"20 km N of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,14.0
+us7000p0tm,2024-12-23T01:13:53Z,4.6,39.9761,8.9408,"7 km NE of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,122.0
+us6000pg2n,2024-12-28T01:32:55Z,4.4,39.9662,9.359,"47 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,118.0
+us6000pg9h,2024-12-28T17:30:10Z,4.3,40.0015,9.1042,"22 km NW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,126.0
+us6000pizj,2024-12-29T04:02:06Z,4.1,40.0392,8.838,"15 km ESE of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,140.0
+us6000pg9d,2024-12-29T07:19:14Z,4.4,40.0536,9.2866,"35 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,156.0
+us6000pgbg,2024-12-29T16:21:36Z,4.4,40.1801,9.1374,"17 km N of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,135.0
+us6000pj6y,2024-12-30T21:20:58Z,4.2,40.1066,9.5054,"53 km SE of Debre Sīna, Ethiopia",1,squares (GeoJSON),1,1,1,179.0
+us6000pgku,2024-12-31T01:38:40Z,4.5,40.028,9.2066,"29 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,128.0
+us6000pgll,2024-12-31T05:44:31Z,4.5,39.8541,9.1637,"29 km NNW of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,120.0
+us6000pglz,2024-12-31T07:20:04Z,4.3,39.9524,9.0513,"17 km NNE of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,129.0
+us6000pgt2,2025-01-01T06:45:48Z,4.4,40.0111,9.0684,"19 km WNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,140.0
+us6000pjrk,2025-01-01T10:12:22Z,4.3,39.6278,8.8427,"32 km WSW of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,84.0
+us6000pjzf,2025-01-02T01:23:08Z,4.4,40.1199,9.2102,"25 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,16.0
+us6000ph8u,2025-01-02T16:26:07Z,4.6,40.0993,9.1272,"17 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,202.0
+us6000phu8,2025-01-04T09:40:31Z,4.6,40.0986,8.9617,"7 km WSW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,146.0
+us6000phzd,2025-01-05T12:14:59Z,4.5,39.9963,9.1928,"29 km NW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,138.0
+us6000pirb,2025-01-08T22:15:31Z,4.4,40.0819,9.1109,"16 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,144.0
+us6000pir9,2025-01-08T22:17:08Z,4.6,39.9447,9.1666,"29 km N of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,120.0
+us6000pit5,2025-01-09T04:38:39Z,4.5,40.0863,9.1258,"18 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,136.0
+us6000plmb,2025-01-10T07:48:59Z,4.2,40.0741,9.1716,"23 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,134.0
+us6000pjbe,2025-01-10T23:42:57Z,4.6,40.0564,9.0825,"16 km NW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,16.0
+us6000pjjs,2025-01-12T11:55:43Z,4.5,39.9015,9.1322,"25 km N of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,125.0
+us6000pm2m,2025-01-14T15:17:58Z,4.4,40.0508,9.1593,"23 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,141.0
+us6000plr5,2025-01-23T02:18:06Z,4.5,39.8248,8.9384,"10 km WNW of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,117.0
+us6000plrr,2025-01-23T05:22:53Z,5,39.9173,9.0286,"14 km N of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,116.0
+us6000pm1e,2025-01-24T13:54:26Z,4.7,40.163,9.1373,"17 km N of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,1456.0
+us7000pc2b,2025-02-07T08:19:43Z,4.6,40.108,9.0947,"13 km NNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,144.0
+us6000px1g,2025-02-24T00:33:03Z,4.5,39.8634,8.9314,"6 km WNW of Metahāra, Ethiopia",1,squares (GeoJSON),1,1,1,120.0
+us6000pz82,2025-03-16T21:20:15Z,4.2,39.9008,9.4384,"47 km SSE of Debre Sīna, Ethiopia",1,squares (GeoJSON),1,1,1,133.0
+us7000pvp0,2025-04-28T22:13:12Z,4.3,46.0523,11.9245,"145 km SE of Aden, Yemen",1,squares (GeoJSON),1,1,1,160.0
+us6000r184,2025-07-30T15:03:58Z,4.6,35.1531,-4.3852,"8 km ESE of Basotu, Tanzania",1,squares (GeoJSON),1,1,1,34.0
+us6000rfn5,2025-09-15T18:03:06Z,4.2,40.4906,10.5421,"44 km NNW of Gewanē, Ethiopia",1,squares (GeoJSON),1,1,1,174.0
+us7000s3fg,2026-02-25T03:06:52Z,4.6,37.8453,-3.8131,"15 km ESE of Kwakoa, Tanzania",1,squares (GeoJSON),1,1,1,109.0
+us6000spnl,2026-04-13T17:11:44Z,4.3,29.6303,-4.3617,"31 km SW of Makamba, Burundi",1,squares (GeoJSON),1,1,1,112.0
+us7000tcf3,2026-08-27T21:07:38Z,5.9,50.5603,13.2595,"144 km N of Caluula, Somalia",1,squares (GeoJSON),1,1,0,10.0
+us7000thts,2026-09-16T12:33:23Z,4.4,40.0911,9.0153,"9 km WNW of Āwash, Ethiopia",1,squares (GeoJSON),1,1,1,145.0
+us6000ubxg,2026-11-19T02:11:23Z,4.9,35.0812,-5.5431,"36 km NNE of Kilimatinde, Tanzania",1,squares (GeoJSON),1,1,1,418.0

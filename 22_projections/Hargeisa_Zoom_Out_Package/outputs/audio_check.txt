@@ -1,0 +1,8 @@
+file: Hargeisa_Zoom_Out_Day22_Projections_piano.mp4 (8308785 bytes)
+video: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 2354 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+audio: Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 192 kb/s (default)
+duration 26.00 s, 780 video frames; video packets MD5 MD5=8139936c9c3532a7122144dad9dc7cfa (same as the silent film)
+loudness: integrated -16.0 LUFS, true peak -1.1 dBTP, largest decoded sample 0.879; first 50 ms -41.9 dBFS, last 300 ms -65.1 dBFS, quietest of the first 24 seconds -23.8 dBFS
+notes: 91 of 91 looked for were found in the spectrum
+
+PASS  all six checks

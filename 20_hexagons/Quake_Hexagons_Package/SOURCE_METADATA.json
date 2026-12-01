@@ -1,0 +1,723 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 20: Hexagons (\"Hexagons, the good old bestagons.\")",
+  "title": "Earthquakes in the Horn of Africa and Arabia, 1973 to 2025",
+  "version": "v1",
+  "what_it_is": "A count of earthquakes of magnitude 4.5 or more, 1 January 1973 to 31 December 2025, from the USGS catalogue, in regular equal-area hexagons (6,495.2 km2, a side of 50 km) laid on a Lambert azimuthal equal-area projection; the colour of a hexagon is the number of earthquakes with their centre inside it. 3,152 earthquakes were counted (2,425 of them inside the frame). Nothing is smoothed, modelled or estimated; it shows where earthquakes were recorded, not how hazardous a place is.",
+  "sources": {
+    "earthquakes": {
+      "service": "USGS Earthquake Hazards Program, ComCat catalogue, FDSN event web service, https://earthquake.usgs.gov/fdsnws/event/1/ (open, no login)",
+      "service_version": "2.8.4",
+      "filters": {
+        "eventtype": "earthquake",
+        "minmagnitude": "4.5",
+        "minlatitude": "-8",
+        "maxlatitude": "27",
+        "minlongitude": "25",
+        "maxlongitude": "65"
+      },
+      "time": "1973-01-01 up to 2026-01-01 in windows of five years (the service documents a limit of 1,830 days for rectangle searches, not enforced yet)",
+      "windows": {
+        "1973-1978": {
+          "from": "1973-01-01",
+          "to": "1978-01-01",
+          "days": 1826,
+          "events": 210,
+          "count_before": 210,
+          "count_after": 210
+        },
+        "1978-1983": {
+          "from": "1978-01-01",
+          "to": "1983-01-01",
+          "days": 1826,
+          "events": 195,
+          "count_before": 195,
+          "count_after": 195
+        },
+        "1983-1988": {
+          "from": "1983-01-01",
+          "to": "1988-01-01",
+          "days": 1826,
+          "events": 182,
+          "count_before": 182,
+          "count_after": 182
+        },
+        "1988-1993": {
+          "from": "1988-01-01",
+          "to": "1993-01-01",
+          "days": 1827,
+          "events": 240,
+          "count_before": 240,
+          "count_after": 240
+        },
+        "1993-1998": {
+          "from": "1993-01-01",
+          "to": "1998-01-01",
+          "days": 1826,
+          "events": 241,
+          "count_before": 241,
+          "count_after": 241
+        },
+        "1998-2003": {
+          "from": "1998-01-01",
+          "to": "2003-01-01",
+          "days": 1826,
+          "events": 224,
+          "count_before": 224,
+          "count_after": 224
+        },
+        "2003-2008": {
+          "from": "2003-01-01",
+          "to": "2008-01-01",
+          "days": 1826,
+          "events": 389,
+          "count_before": 389,
+          "count_after": 389
+        },
+        "2008-2013": {
+          "from": "2008-01-01",
+          "to": "2013-01-01",
+          "days": 1827,
+          "events": 447,
+          "count_before": 447,
+          "count_after": 447
+        },
+        "2013-2018": {
+          "from": "2013-01-01",
+          "to": "2018-01-01",
+          "days": 1826,
+          "events": 320,
+          "count_before": 320,
+          "count_after": 320
+        },
+        "2018-2023": {
+          "from": "2018-01-01",
+          "to": "2023-01-01",
+          "days": 1826,
+          "events": 335,
+          "count_before": 335,
+          "count_after": 335
+        },
+        "2023-2026": {
+          "from": "2023-01-01",
+          "to": "2026-01-01",
+          "days": 1096,
+          "events": 369,
+          "count_before": 369,
+          "count_after": 369
+        }
+      },
+      "first_window_fetched": "2026-11-18T09:14:29Z",
+      "last_window_fetched": "2026-11-18T09:15:14Z",
+      "requests": 33,
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "raw_files_sha256": {
+        "events_1973_1978.csv": "46fb6d6b952e3569ecb237caaa43abd1bbac1b4275b3437a980f5d873e320548",
+        "events_1973_1978.json": "d9725547d917cf33f56dd16912f3437ab50fb31e731e9352ed8fd96942058390",
+        "events_1978_1983.csv": "2909d7870458631d197de5bf16ff41f8ea7a49e751f7a30410d36c2b2f807a2b",
+        "events_1978_1983.json": "6a01be24decc1c5b4c760c8fa77216093f9f2cce5cf39328428a874cf4f1a5f3",
+        "events_1983_1988.csv": "50ae83fa9262400e274d81c70ea98ce45e22c3c0e9b3f2973f911d6612d1059e",
+        "events_1983_1988.json": "6cd96c7e3224363601dd7f674684762817fad9aec43bea013ce38ddf5b61a759",
+        "events_1988_1993.csv": "955f44a675383db53e6e881a033917cd6bdfab5996a2b71c5fd6c793a598b147",
+        "events_1988_1993.json": "4bb05af3d6f3a14320fa0e21ce55b8281f73e80989060214e95fc3209f5ad191",
+        "events_1993_1998.csv": "8989bbc2f4d9347bbc977bf60034e6699e66d8e17d84a0d0ad4804877e1657b1",
+        "events_1993_1998.json": "2283c3ee31578b14c58e0ca78168d1764e7409654e91a8c241eda8d629b125fb",
+        "events_1998_2003.csv": "d4166e88fa2d9de5d2a26c2f211c581a02a96957ed4d4ab384d15c0f52b85cae",
+        "events_1998_2003.json": "5768700a46b71e69d562b4d09818e28990bd045f82fb207de3c844c76725a641",
+        "events_2003_2008.csv": "7078622d3fe5e334d1743482bbdc68db3e428146f91df6c4522f9cd525aec3dd",
+        "events_2003_2008.json": "f6065bdb371699da3318b03c45296893d6b221d7ebc22e0ac296e69997813c70",
+        "events_2008_2013.csv": "46a79ed6258e49b857dc66b9b35b93e9860b8ceeea9069522d1e68db7b8b6d42",
+        "events_2008_2013.json": "7bab5dc215b412ff0c8a44660b01058f822f691c8172175edc2239017c21a210",
+        "events_2013_2018.csv": "f01dccb7660bcaa129aba6697d5453c1bdea97c6cf9cfc9734c109ca1e72c408",
+        "events_2013_2018.json": "8ae301b0e22eb45342dc2e13dff6300b9c467e18bfea801626d48cf251165d5d",
+        "events_2018_2023.csv": "5b4e2498d276c9ab4280065bcbeb5fbc3398f35210165fa12827d0a26b58698a",
+        "events_2018_2023.json": "c41af45a9818bf1d0619aa884bc2f218fd4910a55cf6858d5d53cf5ccf22e01b",
+        "events_2023_2026.csv": "a863cb2b8c1c7742e9974ac8d68d79e9b93c6081917b8586cc4de86e702e4f51",
+        "events_2023_2026.json": "441f4bd0372a7159952fb386fcc1adf9b0a16b52940b20f9c5adfb1e5312516f",
+        "fetch_log.json": "81ece491e3205701a0016caf6bc227700d53ba87c224c2bf13f05532c565bb0a",
+        "service.json": "01e6351497bacd4d57c4f9cf6d1f7cc8e2a5d4c8afcefd1bc5c5154076cfda70"
+      },
+      "terms": "NOT READ: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits answered HTTP 202 with an empty body to my requests and to the fetch tool on 2026-11-18. The FDSN page (read) gives no citation rule; it says automated applications should use the real-time GeoJSON feeds for displaying earthquake information (this map is a one-off analysis of a historical catalogue, not a live display). The credit given is \"USGS Earthquake Hazards Program, ComCat catalogue\"."
+    },
+    "natural_earth": {
+      "publisher": "Natural Earth 1:10m countries, land boundary lines, lakes and populated places (files from Day 12) and marine areas (file from Day 15), read by path",
+      "sha256": {
+        "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+        "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+        "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+        "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+        "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+      },
+      "licence": "public domain as its terms are generally known; not re-read in this session"
+    }
+  },
+  "results": {
+    "events": 3152,
+    "events_inside_the_frame": 2425,
+    "first_event": "1973-01-07T12:17:12.600Z",
+    "last_event": "2025-12-29T09:51:40.385Z",
+    "by_decade": {
+      "1970": 308,
+      "1980": 371,
+      "1990": 461,
+      "2000": 692,
+      "2010": 749,
+      "2020": 571
+    },
+    "by_year": {
+      "1973": 37,
+      "1974": 22,
+      "1975": 96,
+      "1976": 17,
+      "1977": 38,
+      "1978": 39,
+      "1979": 59,
+      "1980": 42,
+      "1981": 24,
+      "1982": 31,
+      "1983": 52,
+      "1984": 40,
+      "1985": 28,
+      "1986": 32,
+      "1987": 30,
+      "1988": 38,
+      "1989": 54,
+      "1990": 76,
+      "1991": 34,
+      "1992": 38,
+      "1993": 79,
+      "1994": 52,
+      "1995": 42,
+      "1996": 30,
+      "1997": 38,
+      "1998": 32,
+      "1999": 40,
+      "2000": 35,
+      "2001": 39,
+      "2002": 78,
+      "2003": 46,
+      "2004": 47,
+      "2005": 144,
+      "2006": 73,
+      "2007": 79,
+      "2008": 78,
+      "2009": 73,
+      "2010": 139,
+      "2011": 89,
+      "2012": 68,
+      "2013": 91,
+      "2014": 93,
+      "2015": 56,
+      "2016": 37,
+      "2017": 43,
+      "2018": 51,
+      "2019": 82,
+      "2020": 47,
+      "2021": 63,
+      "2022": 92,
+      "2023": 114,
+      "2024": 95,
+      "2025": 160
+    },
+    "by_magnitude_band": {
+      "4.5-4.9": 2242,
+      "5.0-5.4": 713,
+      "5.5-5.9": 153,
+      "6.0-6.4": 32,
+      "6.5+": 12
+    },
+    "by_magnitude_type": {
+      "mb": 2508,
+      "mwc": 290,
+      "mww": 123,
+      "mw": 102,
+      "ms": 75,
+      "mwb": 39,
+      "ml": 12,
+      "m": 2,
+      "mblg": 1
+    },
+    "by_depth": {
+      "0-10 km": 2528,
+      "10-35 km": 593,
+      "35-70 km": 31
+    },
+    "by_status": {
+      "reviewed": 3150,
+      "automatic": 2
+    },
+    "largest_ten": [
+      {
+        "time": "1990-05-20T02:22:01.620Z",
+        "mag": 7.2,
+        "magType": "mw",
+        "depth_km": "14.9",
+        "latitude": 5.121,
+        "longitude": 32.145,
+        "place": "69 km ENE of Juba, South Sudan",
+        "id": "usp00049hf"
+      },
+      {
+        "time": "1990-05-24T20:00:08.190Z",
+        "mag": 7.1,
+        "magType": "mw",
+        "depth_km": "16",
+        "latitude": 5.358,
+        "longitude": 31.848,
+        "place": "63 km NNE of Juba, South Sudan",
+        "id": "usp00049qe"
+      },
+      {
+        "time": "2005-12-05T12:19:56.620Z",
+        "mag": 6.8,
+        "magType": "mwc",
+        "depth_km": "22",
+        "latitude": -6.224,
+        "longitude": 29.83,
+        "place": "76 km ESE of Kalemie, Democratic Republic of the Congo",
+        "id": "usp000e5jx"
+      },
+      {
+        "time": "1983-04-08T02:28:25.580Z",
+        "mag": 6.7,
+        "magType": "mw",
+        "depth_km": "10",
+        "latitude": 11.429,
+        "longitude": 57.52,
+        "place": "Owen Fracture Zone region",
+        "id": "usp0001u8x"
+      },
+      {
+        "time": "1977-12-28T02:45:36.700Z",
+        "mag": 6.6,
+        "magType": "ms",
+        "depth_km": "33",
+        "latitude": 16.659,
+        "longitude": 40.278,
+        "place": "144 km NE of Massawa, Eritrea",
+        "id": "usp0000s8t"
+      },
+      {
+        "time": "1990-07-09T15:11:20.380Z",
+        "mag": 6.6,
+        "magType": "mw",
+        "depth_km": "12.6",
+        "latitude": 5.395,
+        "longitude": 31.654,
+        "place": "60 km N of Juba, South Sudan",
+        "id": "usp0004bkr"
+      },
+      {
+        "time": "2006-12-30T08:30:49.790Z",
+        "mag": 6.6,
+        "magType": "mwc",
+        "depth_km": "15",
+        "latitude": 13.313,
+        "longitude": 51.365,
+        "place": "156 km NW of Kilmia, Yemen",
+        "id": "usp000f1ab"
+      },
+      {
+        "time": "1986-07-07T16:26:56.610Z",
+        "mag": 6.5,
+        "magType": "mw",
+        "depth_km": "7.8",
+        "latitude": 10.389,
+        "longitude": 56.832,
+        "place": "Carlsberg Ridge",
+        "id": "usp0002vss"
+      },
+      {
+        "time": "1989-08-20T11:16:56.510Z",
+        "mag": 6.5,
+        "magType": "mw",
+        "depth_km": "11.6",
+        "latitude": 11.766,
+        "longitude": 41.942,
+        "place": "12 km ENE of Gâlâfi, Djibouti",
+        "id": "usp0003ynm"
+      },
+      {
+        "time": "1990-05-24T19:34:44.240Z",
+        "mag": 6.5,
+        "magType": "mw",
+        "depth_km": "16.5",
+        "latitude": 5.277,
+        "longitude": 31.829,
+        "place": "54 km NNE of Juba, South Sudan",
+        "id": "usp00049q9"
+      }
+    ],
+    "hexagons": {
+      "side_km": 50.0,
+      "area_km2": 6495.2,
+      "cells_with_events": 402,
+      "events": 3152,
+      "most_events_in_one_cell": 126,
+      "cells_with_events_inside_the_frame_by_centre": 273,
+      "cells_in_the_frame_by_centre": 1825,
+      "independent_nearest_centre_assignment_identical": true,
+      "classes": [
+        {
+          "from": 1,
+          "to": 1,
+          "colour": "#F2DDB0",
+          "hexagons": 143,
+          "earthquakes": 143
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "colour": "#E8C06F",
+          "hexagons": 100,
+          "earthquakes": 242
+        },
+        {
+          "from": 4,
+          "to": 7,
+          "colour": "#DB9C3F",
+          "hexagons": 56,
+          "earthquakes": 300
+        },
+        {
+          "from": 8,
+          "to": 15,
+          "colour": "#CB7A34",
+          "hexagons": 42,
+          "earthquakes": 453
+        },
+        {
+          "from": 16,
+          "to": 31,
+          "colour": "#BC5436",
+          "hexagons": 38,
+          "earthquakes": 816
+        },
+        {
+          "from": 32,
+          "to": 63,
+          "colour": "#8A3A36",
+          "hexagons": 18,
+          "earthquakes": 736
+        },
+        {
+          "from": 64,
+          "to": null,
+          "colour": "#43232D",
+          "hexagons": 5,
+          "earthquakes": 462
+        }
+      ],
+      "count_distribution": {
+        "1": 143,
+        "2": 58,
+        "3": 42,
+        "4": 18,
+        "5": 10,
+        "6": 18,
+        "7": 10,
+        "8": 6,
+        "9": 6,
+        "10": 8,
+        "11": 6,
+        "12": 10,
+        "13": 1,
+        "14": 3,
+        "15": 2,
+        "16": 3,
+        "17": 4,
+        "18": 5,
+        "19": 5,
+        "20": 2,
+        "21": 1,
+        "22": 4,
+        "23": 2,
+        "24": 2,
+        "25": 2,
+        "26": 2,
+        "27": 3,
+        "29": 2,
+        "31": 1,
+        "32": 2,
+        "34": 3,
+        "35": 1,
+        "36": 2,
+        "38": 2,
+        "39": 1,
+        "40": 1,
+        "49": 2,
+        "51": 2,
+        "52": 1,
+        "56": 1,
+        "65": 1,
+        "68": 1,
+        "84": 1,
+        "119": 1,
+        "126": 1
+      }
+    },
+    "most_earthquakes_in_one_hexagon": {
+      "n": 126,
+      "centre_lonlat": [
+        40.223,
+        9.076
+      ]
+    },
+    "rings_magnitude_6_5_or_more_inside_the_frame": [
+      {
+        "time": "1977-12-28",
+        "mag": 6.6,
+        "place": "144 km NE of Massawa, Eritrea"
+      },
+      {
+        "time": "1983-04-08",
+        "mag": 6.7,
+        "place": "Owen Fracture Zone region"
+      },
+      {
+        "time": "1986-07-07",
+        "mag": 6.5,
+        "place": "Carlsberg Ridge"
+      },
+      {
+        "time": "1989-08-20",
+        "mag": 6.5,
+        "place": "12 km ENE of Gâlâfi, Djibouti"
+      },
+      {
+        "time": "1990-05-20",
+        "mag": 7.2,
+        "place": "69 km ENE of Juba, South Sudan"
+      },
+      {
+        "time": "1990-05-24",
+        "mag": 6.5,
+        "place": "54 km NNE of Juba, South Sudan"
+      },
+      {
+        "time": "1990-05-24",
+        "mag": 7.1,
+        "place": "63 km NNE of Juba, South Sudan"
+      },
+      {
+        "time": "1990-07-09",
+        "mag": 6.6,
+        "place": "60 km N of Juba, South Sudan"
+      },
+      {
+        "time": "1995-05-26",
+        "mag": 6.5,
+        "place": "Owen Fracture Zone region"
+      },
+      {
+        "time": "2006-12-30",
+        "mag": 6.6,
+        "place": "156 km NW of Kilmia, Yemen"
+      }
+    ],
+    "hargeisa": {
+      "within_100_km": 1,
+      "within_200_km": 11,
+      "within_300_km": 217,
+      "nearest_km": 94.3,
+      "note": "straight-line distance in the projected plane from the Natural Earth point for Hargeisa; the projection is not distance-true away from its centre"
+    },
+    "projection": "+proj=laea +lat_0=9.5 +lon_0=45 +datum=WGS84 +units=m",
+    "frame_km": [
+      3788,
+      3258
+    ],
+    "km_per_inch": 345.0,
+    "names_drawn": [
+      "RED SEA",
+      "GULF OF ADEN",
+      "ARABIAN SEA",
+      "INDIAN OCEAN",
+      "Hargeisa",
+      "Addis Ababa",
+      "Mogadishu",
+      "Nairobi",
+      "Khartoum",
+      "Sanaa",
+      "Salalah",
+      "Juba",
+      "M6.6, 1977",
+      "M6.7, 1983",
+      "M6.5, 1986",
+      "M6.5, 1989",
+      "M7.2, 7.1, 6.6, 6.5, 1990",
+      "M6.5, 1995",
+      "M6.6, 2006"
+    ]
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T09:20:02Z",
+    "fetched": [
+      "2026-11-18T09:14:29Z",
+      "2026-11-18T09:15:14Z"
+    ],
+    "1_calendar_years": {
+      "years": 53,
+      "sum_of_service_counts": 3152,
+      "events_in_table": 3152,
+      "mismatches": [],
+      "equal": true
+    },
+    "2_magnitude_thresholds": {
+      "at_or_above": {
+        "5.0": {
+          "service": 910,
+          "table": 910
+        },
+        "5.5": {
+          "service": 197,
+          "table": 197
+        },
+        "6.0": {
+          "service": 44,
+          "table": 44
+        },
+        "6.5": {
+          "service": 12,
+          "table": 12
+        }
+      },
+      "equal": true
+    },
+    "3_frame_box": {
+      "service": 2425,
+      "table": 2425,
+      "equal": true
+    },
+    "4_spot_check": {
+      "events_checked": 40,
+      "seed": 20,
+      "differences": [],
+      "equal": true
+    },
+    "5_hexagons_and_frame": {
+      "counts_add_up_to_all_events": true,
+      "independent_assignment_identical": true,
+      "cells_in_the_frame_by_centre": 1825,
+      "frame_area_over_cell_area": 1824.5,
+      "cells_within_1_percent": true,
+      "area_of_the_box_on_the_ellipsoid_km2": 11850210,
+      "area_of_the_projected_frame_km2": 11850208,
+      "frame_area_equal": true,
+      "equal": true
+    },
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_usgs.py, prepare_data.py, prepare_geometry.py and make_map.py",
+  "checks": [
+    "every event is an earthquake, of magnitude 4.5 or more, within the time and the box asked for, with a unique id; every window has as many rows as the service counted before and after (asserted in fetch_usgs.py and prepare_data.py)",
+    "the service's own count for each of the 53 calendar years equals the table's, exactly (sum 3,152); its counts at or above magnitudes 5.0, 5.5, 6.0 and 6.5 equal the table's; its count for the frame box (2,425) equals the table's",
+    "40 events drawn at random (seed 20) fetched one by one by id equal the table in time, position, depth and magnitude",
+    "every event is assigned to its hexagon by axial coordinates and, independently, to the nearest hexagon centre by brute force; the two assignments are identical for all events (asserted in prepare_geometry.py)",
+    "every cell has the area stated (6,495.2 km2, asserted in make_map.py); the counts of the hexagons add up to all 3,152 events; the number of hexagons whose centre is in the frame (1,825) is the frame area over the cell area within 1 per cent; the projected frame has the area of the box on the WGS84 ellipsoid (11,850,210 km2 against 11,850,208 km2)",
+    "the hand-placed sea names lie inside their Natural Earth areas (asserted in prepare_geometry.py); make_map.py asserts that the titles fit the page, no two names overlap, no name leaves the frame, and no legend text overlaps another",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py and prepare_geometry.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at; the 600 dpi PNG at full size in two crops (around Juba; the legend and sources); the Gulf of Aden crop at 300 dpi; and the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "a count of recorded earthquakes, not of hazard or of all earthquakes: smaller ones are missing, and the number recorded rises with better instruments (308 in 1973 to 1979, 749 in 2010 to 2019); below magnitude 4 the catalogue is thin in this region (a probe on 2026-11-18 found 4,117 events at magnitude 4 and above in the frame and only 4,288 at magnitude 3 and above)",
+    "a hexagon counts events, not independent earthquakes: swarms and aftershock sequences fill single hexagons (in the darkest hexagon, 125 of 126 events are from 2024 and 2025)",
+    "magnitudes are of mixed types (mb 2,508, mwc 290, mww 123, mw 102, and others) and are as the catalogue lists them; positions are the catalogue's, with error margins of kilometres that were not kept or drawn; depths are mostly shallow (2,528 of 3,152 at 10 km or less)",
+    "the earthquakes were asked for in a box larger than the frame (25 to 65 E, -8 to 27 N) so that every hexagon touching the frame is counted in full: hexagons at the edge of the frame include earthquakes just outside it (3,152 counted, 2,425 inside the frame)",
+    "the size (a side of 50 km) and orientation of the hexagons are a choice; another grid would move earthquakes between cells; the sensitivity of the picture to the grid was not tested",
+    "the statement that the dark belts follow plate boundaries (the Red Sea, the Gulf of Aden, the Ethiopian rift, the ridge in the Arabian Sea) is general knowledge, not something the data say; the post words it as such",
+    "two earthquakes of magnitude 6.5 or more (2000 and 2005, in Tanzania and the Democratic Republic of the Congo) lie south of the frame and have no ring",
+    "equal-area projection: cells are equal in area; shapes and distances are bent a little away from the centre of the projection; the 500 km scale bar is true at the centre only; distances from Hargeisa are measured in the projected plane, where Hargeisa is close to the centre"
+  ],
+  "not_checked": [
+    "the USGS credit and terms page (not read, HTTP 202 with an empty body)",
+    "the sensitivity of the picture to the hexagon size and orientation",
+    "the catalogue's completeness by magnitude and time (only one probe at magnitudes 3 and 4)",
+    "which events are aftershocks of others",
+    "the error margins of the positions",
+    "the plate-boundary explanation (general knowledge)",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_usgs.py": "eed662ca6294beec4a1d831b971ccf2a429075e001aa1e270cc413abb8ee9b9c",
+    "prepare_data.py": "e2dacca815341e732479ea5370ca4411bbaebfd77193bf2a1fd6ae90e62a2680",
+    "prepare_geometry.py": "11d7ec0965531b11481d61aad997c269c963ef3e8a71d1198da10f70dd0a82d3",
+    "validate_events.py": "e509cb76ba5f5557119aaf4471e4fdb3aa1751689b25e7c1fd305700827b0414",
+    "make_map.py": "223f78895640684e24a2653a0edf7bdc37496249d02203a8ebb9e3f67d3af93f",
+    "package_outputs.py": "9e92436ac82a44b3b54ea3d48a69837f6cfe49480f789a56b5a96adf01c03f46",
+    "write_metadata.py": "d4da9173457c4b504744f574218e5afba5afad2ae1dcc305eee2cf2a1e3a318c"
+  },
+  "data_files": {
+    "base.npz": {
+      "sha256": "1bac781d682a9f22dc5f41c2e438cfdf9cba1954d80039d0220c941f9b9a72e0",
+      "bytes": 479878
+    },
+    "events.csv": {
+      "sha256": "2478ef171912cf5bfdbdd572146b542e136848d06b2fdf9cce0d600e1eb2697c",
+      "bytes": 324689
+    },
+    "events_log.json": {
+      "sha256": "17fdb232acffa53426193aaa7af80e04e3a7085f84881f2141c913f616b4b148",
+      "bytes": 3997
+    },
+    "geometry_log.json": {
+      "sha256": "c45100de866ce460a783154f97f90e000d1318866ade5d61df38e5d4ec573e52",
+      "bytes": 3095
+    },
+    "validation_log.json": {
+      "sha256": "90beb6c987c0572fc9ca8f2aa26911d7f9d3ebe8705ab441e3cca82740899e6a",
+      "bytes": 1100
+    }
+  },
+  "post_text": {
+    "Post_Day20_LinkedIn.txt": "7262b7ec98c36df1cbda660100c22f14ce08f4a9afecf05f393c2a82accf85bb",
+    "Post_Day20_LinkedIn_v1_long.txt": "135c448978418c7f398843c6e7d7e79b7f62ac1cc9720742ff473014f5a30152"
+  },
+  "outputs": {
+    "Quake_Hexagons_Cells.csv": {
+      "sha256": "042346743360e0f135513c67bcffab1908080f65cae5f60cd103e70d45e04c3b",
+      "bytes": 20581
+    },
+    "Quake_Hexagons_Day20_Hexagons_v1.png": {
+      "sha256": "b8939acd19f52e450351dca57d2ebdfd58076c4dccc05112ba407375bf489596",
+      "bytes": 2005027
+    },
+    "Quake_Hexagons_Day20_Hexagons_v1_600dpi.png": {
+      "sha256": "c625c055a31138188384aa0220fb85b2adf98e4498aa35381a4e39beaa11052e",
+      "bytes": 4978553
+    },
+    "Quake_Hexagons_Day20_Hexagons_v1_facebook.jpg": {
+      "sha256": "6b247134e115c83b54ef70f674f542f5d6c433090a98a240d028c3cfdb936af8",
+      "bytes": 546301
+    },
+    "Quake_Hexagons_Key_numbers.json": {
+      "sha256": "c63835b2783c4b27ab6f24c5a17524420e194e575de4e6ecedabfe659340fcd7",
+      "bytes": 2936
+    }
+  },
+  "posting_copies": {
+    "quake_hexagons_linkedin maps/Post_Day20_LinkedIn.txt": {
+      "sha256": "7262b7ec98c36df1cbda660100c22f14ce08f4a9afecf05f393c2a82accf85bb",
+      "bytes": 1000
+    },
+    "quake_hexagons_linkedin maps/Quake_Hexagons_Day20_Hexagons_v1_600dpi.png": {
+      "sha256": "c625c055a31138188384aa0220fb85b2adf98e4498aa35381a4e39beaa11052e",
+      "bytes": 4978553
+    },
+    "quake_hexagons_facebook maps/Quake_Hexagons_Day20_Hexagons_v1_facebook.jpg": {
+      "sha256": "6b247134e115c83b54ef70f674f542f5d6c433090a98a240d028c3cfdb936af8",
+      "bytes": 546301
+    }
+  }
+}

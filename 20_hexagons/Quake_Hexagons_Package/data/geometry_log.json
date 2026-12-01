@@ -1,0 +1,169 @@
+{
+ "projection": "+proj=laea +lat_0=9.5 +lon_0=45 +datum=WGS84 +units=m",
+ "frame_box_lonlat": [
+  28.0,
+  62.0,
+  -5.0,
+  24.0
+ ],
+ "frame_points": 1260,
+ "frame_extent_m": {
+  "x": [
+   -1893980.6371198,
+   1893980.6371198
+  ],
+  "y": [
+   -1599235.63602076,
+   1659184.35895498
+  ]
+ },
+ "frame_extent_km": [
+  3788,
+  3258
+ ],
+ "land_rings": 149,
+ "lakes": 43,
+ "coast_lines": 110,
+ "border_lines_by_class_0_solid_1_2_dashed": {
+  "0": 871,
+  "1": 26,
+  "2": 3
+ },
+ "places": {
+  "Hargeisa": {
+   "country_unit": "Somaliland",
+   "pop_max": 477876,
+   "lat": 9.560022,
+   "lon": 44.06531
+  },
+  "Addis Ababa": {
+   "country_unit": "Ethiopia",
+   "pop_max": 3100000,
+   "lat": 9.035256,
+   "lon": 38.698059
+  },
+  "Mogadishu": {
+   "country_unit": "Somalia",
+   "pop_max": 1100000,
+   "lat": 2.068627,
+   "lon": 45.364732
+  },
+  "Nairobi": {
+   "country_unit": "Kenya",
+   "pop_max": 3010000,
+   "lat": -1.281401,
+   "lon": 36.814711
+  },
+  "Khartoum": {
+   "country_unit": "Sudan",
+   "pop_max": 4754000,
+   "lat": 15.590024,
+   "lon": 32.532233
+  },
+  "Sanaa": {
+   "country_unit": "Yemen",
+   "pop_max": 2008000,
+   "lat": 15.356679,
+   "lon": 44.204648
+  },
+  "Salalah": {
+   "country_unit": "Oman",
+   "pop_max": 203877,
+   "lat": 17.025458,
+   "lon": 54.085215
+  },
+  "Juba": {
+   "country_unit": "South Sudan",
+   "pop_max": 111975,
+   "lat": 4.829975,
+   "lon": 31.580026
+  }
+ },
+ "hexagons": {
+  "side_km": 50.0,
+  "area_km2": 6495.2,
+  "cells_with_events": 402,
+  "events": 3152,
+  "most_events_in_one_cell": 126,
+  "cells_with_events_inside_the_frame_by_centre": 273,
+  "cells_in_the_frame_by_centre": 1825,
+  "independent_nearest_centre_assignment_identical": true,
+  "count_distribution": {
+   "1": 143,
+   "2": 58,
+   "3": 42,
+   "4": 18,
+   "5": 10,
+   "6": 18,
+   "7": 10,
+   "8": 6,
+   "9": 6,
+   "10": 8,
+   "11": 6,
+   "12": 10,
+   "13": 1,
+   "14": 3,
+   "15": 2,
+   "16": 3,
+   "17": 4,
+   "18": 5,
+   "19": 5,
+   "20": 2,
+   "21": 1,
+   "22": 4,
+   "23": 2,
+   "24": 2,
+   "25": 2,
+   "26": 2,
+   "27": 3,
+   "29": 2,
+   "31": 1,
+   "32": 2,
+   "34": 3,
+   "35": 1,
+   "36": 2,
+   "38": 2,
+   "39": 1,
+   "40": 1,
+   "49": 2,
+   "51": 2,
+   "52": 1,
+   "56": 1,
+   "65": 1,
+   "68": 1,
+   "84": 1,
+   "119": 1,
+   "126": 1
+  }
+ },
+ "sea_name_points_lonlat": {
+  "Red Sea": [
+   38.8,
+   20.2
+  ],
+  "Gulf of Aden": [
+   47.2,
+   12.3
+  ],
+  "Arabian Sea": [
+   58.0,
+   14.0
+  ],
+  "INDIAN OCEAN": [
+   55.5,
+   -1.5
+  ]
+ },
+ "socotra_point_lonlat": [
+  54.0,
+  12.5
+ ],
+ "names_asserted_inside_their_natural_earth_area": true,
+ "inputs_sha256": {
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+  "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+  "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+  "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "series": {
+  "rows": 2876,
+  "first_date": "2019-01-01",
+  "last_date": "2026-11-15",
+  "days_between_inclusive": 2876,
+  "mean": 51.1067454798331,
+  "median": 52.0,
+  "min": 13,
+  "min_date": "2025-12-09",
+  "max": 99,
+  "max_date": "2023-06-02",
+  "n_total_is_the_sum_of_the_five_types_in_every_row": true,
+  "requested_at_utc": "2026-11-19T22:17:41Z"
+ },
+ "description_found": {
+  "48_hours": true,
+  "sum_sentence": true,
+  "transit_sentence": true
+ },
+ "point": {
+  "lat": 12.78859715,
+  "lon": 43.34954476,
+  "name": "Bab el-Mandeb Strait"
+ }
+}
+{2019: 53.5, 2020: 54.5, 2021: 58.8, 2022: 67.1, 2023: 74.0, 2024: 32.5, 2025: 33.5, 2026: 32.7}
+{'2022-05-12': {'n_total': 76, 'two_days_before_to_two_days_after': [58, 71, 76, 61, 55]}, '2023-02-14': {'n_total': 69, 'two_days_before_to_two_days_after': [64, 68, 69, 72, 73]}, '2024-01-09': {'n_total': 53, 'two_days_before_to_two_days_after': [43, 51, 53, 43, 55]}}

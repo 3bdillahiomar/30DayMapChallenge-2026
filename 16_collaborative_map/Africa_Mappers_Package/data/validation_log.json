@@ -1,0 +1,192 @@
+{
+ "cities_and_boxes": {
+  "cities": 50,
+  "every_box_is_40_km_by_40_km_within_0.1_km": true
+ },
+ "checked_cities": {
+  "Port Elizabeth": {
+   "mappers_ever_stored": 764,
+   "per_year_stored": [
+    32,
+    38,
+    48,
+    83,
+    160,
+    94,
+    78,
+    94,
+    99,
+    117
+   ],
+   "again": {
+    "ever": 764,
+    "per_year": [
+     32,
+     38,
+     48,
+     83,
+     160,
+     94,
+     78,
+     94,
+     99,
+     117
+    ],
+    "identical_to_stored": true
+   },
+   "nested": {
+    "box_10_km": [
+     25.5439,
+     -34.0133,
+     25.6522,
+     -33.9229
+    ],
+    "mappers_ever_in_the_10_km_box": 501,
+    "not_more_than_the_40_km_box": true
+   },
+   "other_service": {
+    "done": false,
+    "why": "HTTPError: HTTP Error 502: Bad Gateway"
+   }
+  },
+  "Huambo": {
+   "mappers_ever_stored": 543,
+   "per_year_stored": [
+    9,
+    7,
+    46,
+    36,
+    10,
+    71,
+    29,
+    127,
+    43,
+    184
+   ],
+   "again": {
+    "ever": 543,
+    "per_year": [
+     9,
+     7,
+     46,
+     36,
+     10,
+     71,
+     29,
+     127,
+     43,
+     184
+    ],
+    "identical_to_stored": true
+   },
+   "nested": {
+    "box_10_km": [
+     15.712,
+     -12.7933,
+     15.8041,
+     -12.7028
+    ],
+    "mappers_ever_in_the_10_km_box": 353,
+    "not_more_than_the_40_km_box": true
+   },
+   "other_service": {
+    "accounts_that_made_the_current_version_of_a_way_in_the_10_km_box": 310,
+    "not_more_than_the_ohsome_count_for_the_same_box": true,
+    "done": true
+   }
+  },
+  "Luanda": {
+   "mappers_ever_stored": 897,
+   "per_year_stored": [
+    78,
+    80,
+    120,
+    97,
+    55,
+    90,
+    92,
+    83,
+    125,
+    143
+   ],
+   "again": {
+    "ever": 897,
+    "per_year": [
+     78,
+     80,
+     120,
+     97,
+     55,
+     90,
+     92,
+     83,
+     125,
+     143
+    ],
+    "identical_to_stored": true
+   },
+   "nested": {
+    "box_10_km": [
+     13.187,
+     -8.8816,
+     13.2779,
+     -8.7911
+    ],
+    "mappers_ever_in_the_10_km_box": 494,
+    "not_more_than_the_40_km_box": true
+   },
+   "other_service": {
+    "done": false,
+    "why": "HTTPError: HTTP Error 502: Bad Gateway"
+   }
+  },
+  "Hargeisa": {
+   "mappers_ever_stored": 377,
+   "per_year_stored": [
+    20,
+    20,
+    27,
+    65,
+    21,
+    37,
+    50,
+    30,
+    73,
+    44
+   ],
+   "again": {
+    "ever": 377,
+    "per_year": [
+     20,
+     20,
+     27,
+     65,
+     21,
+     37,
+     50,
+     30,
+     73,
+     44
+    ],
+    "identical_to_stored": true
+   },
+   "nested": {
+    "box_10_km": [
+     44.0198,
+     9.5148,
+     44.1109,
+     9.6052
+    ],
+    "mappers_ever_in_the_10_km_box": 328,
+    "not_more_than_the_40_km_box": true
+   },
+   "other_service": {
+    "accounts_that_made_the_current_version_of_a_way_in_the_10_km_box": 217,
+    "not_more_than_the_ohsome_count_for_the_same_box": true,
+    "done": true
+   }
+  }
+ },
+ "other_service_checks_done": 2,
+ "passed": true
+}

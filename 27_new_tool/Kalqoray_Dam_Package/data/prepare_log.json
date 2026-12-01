@@ -1,0 +1,41 @@
+{
+ "scenes_read": 237,
+ "clear": 189,
+ "suspect": 2,
+ "used": 187,
+ "film_dates": 124,
+ "thresholds": {
+  "ndwi_above": -0.05,
+  "nir_reflectance_x10000_below": 1500
+ },
+ "zone_px": [
+  330,
+  330,
+  150
+ ],
+ "first_used_scene_with_water": {
+  "date": "2025-05-13",
+  "km2": 0.2949
+ },
+ "last_used_dry_scene_before": "2025-04-26",
+ "largest_used": {
+  "date": "2025-05-16",
+  "km2": 0.3001
+ },
+ "smallest_used_after_first_water": [
+  0.1765,
+  "2026-03-17"
+ ],
+ "suspect_dates": [
+  [
+   "2025-09-13",
+   0.1411
+  ],
+  [
+   "2025-09-20",
+   0.0088
+  ]
+ ],
+ "cloudy_dates_not_used": 48,
+ "frequency_pixels_ge_half": 2192
+}

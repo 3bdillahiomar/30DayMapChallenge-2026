@@ -1,0 +1,31 @@
+690 events in the list
+1 of 690
+26 of 690
+51 of 690
+76 of 690
+101 of 690
+126 of 690
+151 of 690
+176 of 690
+201 of 690
+226 of 690
+251 of 690
+276 of 690
+301 of 690
+326 of 690
+351 of 690
+376 of 690
+401 of 690
+426 of 690
+451 of 690
+476 of 690
+501 of 690
+526 of 690
+551 of 690
+576 of 690
+601 of 690
+626 of 690
+651 of 690
+676 of 690
+690 of 690
+done: 676 files, 14 events without a file

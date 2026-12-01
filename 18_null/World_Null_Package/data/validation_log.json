@@ -1,0 +1,356 @@
+{
+ "checked_at_utc": "2026-11-18T15:57:04Z",
+ "1_file": {
+  "done": true,
+  "local_bytes": 3733523740,
+  "server_bytes": 3733523740,
+  "pieces_asked_again": 40,
+  "pieces_that_differ": 0,
+  "equal": true
+ },
+ "2_placement": {
+  "done": true,
+  "windows": 48,
+  "cells_compared": 1728,
+  "cells_that_differ": 0,
+  "codes_seen_in_the_windows": [
+   0,
+   11,
+   12,
+   17,
+   40,
+   41,
+   44,
+   70
+  ],
+  "max_position_difference_degrees": 5.684341886080802e-14,
+  "equal": true
+ },
+ "3_codes": {
+  "done": true,
+  "codes_present": [
+   0,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   70,
+   71,
+   72
+  ],
+  "flag_values_of_the_file": [
+   0,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   70,
+   71,
+   72
+  ],
+  "codes_in_the_comment": [
+   0,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   70,
+   71,
+   72
+  ],
+  "present_not_in_flag_values": [],
+  "present_not_in_the_comment": [],
+  "cells_with_code_127": 0,
+  "equal": true
+ },
+ "4_blocks": {
+  "done": true,
+  "blocks_checked": 600,
+  "class_counts_that_differ": 0,
+  "strips_checked": 12,
+  "code_counts_that_differ": 0,
+  "equal": true
+ },
+ "5_areas": {
+  "done": true,
+  "max_relative_difference_of_a_cell_area": 1.9698020992109377e-11,
+  "sphere_area_over_4piR2": 1.0000000000000002,
+  "land_area_km2": 134013269.00412953,
+  "sea_coded_area_km2": 376051202.9056587,
+  "land_plus_sea_over_sphere": 0.9999999999999999,
+  "ocean_area_km2": 362753709.46013284,
+  "land_plus_non_land_outside_the_ocean_km2": 147310762.4496554,
+  "reference_ocean_km2": 361130000.0,
+  "reference_land_km2": 148940000.0,
+  "equal": true,
+  "ellipsoid": {
+   "largest_difference_between_integral_and_closed_form_over_the_largest_cell": 1.85440956994293e-11,
+   "ellipsoid_area_km2_from_the_integral": 510065621.7240883,
+   "sea_floor_area_km2": 362647626.8556602,
+   "measured_share_pct": 30.77908548111326,
+   "in_the_log_pct": 30.779085481113274,
+   "difference_from_the_sphere_in_share_points": 0.0014015114187273525
+  }
+ },
+ "6_ocean": {
+  "done": true,
+  "random_points": 3000,
+  "points_inside_the_polygon": 2162,
+  "inside_but_not_in_the_mask": 0,
+  "masked_but_outside_the_polygon": 13,
+  "of_them_within_0.1_degree_of_it": 13,
+  "lakes_and_depressions": {
+   "Caspian Sea": {
+    "grid_code_there": 70,
+    "in_ocean_mask": false
+   },
+   "Lake Superior": {
+    "grid_code_there": 70,
+    "in_ocean_mask": false
+   },
+   "Lake Baikal": {
+    "grid_code_there": 44,
+    "in_ocean_mask": false
+   },
+   "Dead Sea": {
+    "grid_code_there": 40,
+    "in_ocean_mask": false
+   },
+   "Qattara Depression": {
+    "grid_code_there": 40,
+    "in_ocean_mask": false
+   },
+   "Lake Eyre": {
+    "grid_code_there": 40,
+    "in_ocean_mask": false
+   }
+  },
+  "antarctic_ice_sheet_points": {
+   "West Antarctic ice sheet": {
+    "grid_code_there": 70,
+    "in_ocean_mask": false
+   },
+   "Dome A": {
+    "grid_code_there": 70,
+    "in_ocean_mask": false
+   },
+   "Vostok": {
+    "grid_code_there": 70,
+    "in_ocean_mask": false
+   }
+  },
+  "ice_shelf_points": {
+   "Ross Ice Shelf": {
+    "grid_code_there": 45,
+    "in_ocean_mask": true
+   },
+   "Ronne Ice Shelf": {
+    "grid_code_there": 41,
+    "in_ocean_mask": true
+   },
+   "Amery Ice Shelf": {
+    "grid_code_there": 70,
+    "in_ocean_mask": true
+   }
+  },
+  "open_ocean_points_in_the_mask": 8,
+  "outside_the_ocean_km2_from_blocks": {
+   "south_of_60S": 12114507.44613127,
+   "caspian_box": 627749.1710864203,
+   "other_lakes_and_basins": 555239.5168445939,
+   "all": 13297496.134062285
+  },
+  "outside_the_ocean_km2_in_the_log": {
+   "south_of_60S_km2": 12114507.449270494,
+   "caspian_box_km2": 627748.9607442485,
+   "other_lakes_and_basins_km2": 555237.0355111065,
+   "sea_coded_area_km2": 13297493.445525885
+  },
+  "outside_share_of_sea_coded_area_pct": 3.5360858688336316,
+  "other_share_of_sea_coded_area_pct": 0.14764931775803966,
+  "equal": true
+ },
+ "7_projection": {
+  "done": true,
+  "reference_sphere_radius_km": 6378.137,
+  "places_for_the_scale": 300,
+  "largest_areal_scale_deviation": 2.4587043820467613e-05,
+  "share_of_places_within_0.003": 1.0,
+  "domain_area_km2": 510861293.8004263,
+  "sphere_area_km2": 511207893.3958109,
+  "domain_over_sphere": 0.9993219987408992,
+  "random_pixels": 200000,
+  "pixels_in_the_domain": 146869,
+  "holes_in_alpha": 120,
+  "strays_in_alpha": 0,
+  "hole_and_stray_share_pct": 0.06,
+  "holes_and_strays_not_on_an_edge": 0,
+  "sea_area_blocks_km2": 363566907.33461964,
+  "sea_area_projected_km2": 363337676.91448677,
+  "relative_difference": -0.0006305040846907861,
+  "bands_of_10_degrees": [
+   {
+    "south": -90,
+    "blocks_km2": 440391.55359760363,
+    "projected_km2": 433661.0607106717,
+    "ratio": 0.9847170254925421
+   },
+   {
+    "south": -80,
+    "blocks_km2": 4365953.3650798295,
+    "projected_km2": 4382862.387032311,
+    "ratio": 1.0038729277522123
+   },
+   {
+    "south": -70,
+    "blocks_km2": 17289117.718534537,
+    "projected_km2": 17276629.328326344,
+    "ratio": 0.9992776733658998
+   },
+   {
+    "south": -60,
+    "blocks_km2": 25333198.200465187,
+    "projected_km2": 25289049.22504152,
+    "ratio": 0.9982572679898404
+   },
+   {
+    "south": -50,
+    "blocks_km2": 30510794.28470668,
+    "projected_km2": 30497136.251145694,
+    "ratio": 0.9995523540477663
+   },
+   {
+    "south": -40,
+    "blocks_km2": 32344268.877783034,
+    "projected_km2": 32332130.94197603,
+    "ratio": 0.9996247268456471
+   },
+   {
+    "south": -30,
+    "blocks_km2": 31031124.464134596,
+    "projected_km2": 31017981.352957573,
+    "ratio": 0.9995764539183163
+   },
+   {
+    "south": -20,
+    "blocks_km2": 33544837.621808343,
+    "projected_km2": 33531472.003043644,
+    "ratio": 0.9996015595927044
+   },
+   {
+    "south": -10,
+    "blocks_km2": 33884069.58503892,
+    "projected_km2": 33869932.692876235,
+    "ratio": 0.9995827864735312
+   },
+   {
+    "south": 0,
+    "blocks_km2": 34250523.286705926,
+    "projected_km2": 34229449.4791478,
+    "ratio": 0.9993847157492538
+   },
+   {
+    "south": 10,
+    "blocks_km2": 31717010.66284059,
+    "projected_km2": 31703080.67320452,
+    "ratio": 0.9995608038290824
+   },
+   {
+    "south": 20,
+    "blocks_km2": 25192087.93364054,
+    "projected_km2": 25179057.042345785,
+    "ratio": 0.9994827387341184
+   },
+   {
+    "south": 30,
+    "blocks_km2": 20839463.571572058,
+    "projected_km2": 20834223.72659306,
+    "ratio": 0.9997485614271691
+   },
+   {
+    "south": 40,
+    "blocks_km2": 15061554.18502061,
+    "projected_km2": 15056993.648844022,
+    "ratio": 0.9996972068008012
+   },
+   {
+    "south": 50,
+    "blocks_km2": 10936291.32720071,
+    "projected_km2": 10916395.303015225,
+    "ratio": 0.998180733889559
+   },
+   {
+    "south": 60,
+    "blocks_km2": 5405743.90957316,
+    "projected_km2": 5439305.079045197,
+    "ratio": 1.006208427560285
+   },
+   {
+    "south": 70,
+    "blocks_km2": 7941203.836618155,
+    "projected_km2": 7899810.079056762,
+    "ratio": 0.9947874707143872
+   },
+   {
+    "south": 80,
+    "blocks_km2": 3479272.950299162,
+    "projected_km2": 3448506.64012434,
+    "ratio": 0.9911572588255324
+   }
+  ],
+  "largest_band_difference": 0.008842741174467594,
+  "sea_blocks_checked": 3000,
+  "agreement_more_sea_than_land_pct": 99.36666666666667,
+  "equal": true
+ },
+ "8_shares": {
+  "done": true,
+  "sea_floor_area_km2": 362753709.4601329,
+  "measured_area_km2": 111647190.28598358,
+  "measured_share_pct": 30.777683969694525,
+  "in_the_log_pct": 30.777683969694532,
+  "classes_add_up_to_pct": 100.00000000000001,
+  "equal": true
+ },
+ "checks_done": 8,
+ "passed": true
+}

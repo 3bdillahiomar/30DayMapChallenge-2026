@@ -1,0 +1,66 @@
+{
+ "fao_item": "Raw milk of camel (1130)",
+ "year": 2024,
+ "countries": 29,
+ "world_t": 4187669.19,
+ "world_flag": "E",
+ "sum_of_countries_t": 4187669.19,
+ "flags": {
+  "A": 6,
+  "E": 6,
+  "I": 17
+ },
+ "official_countries": [
+  "Pakistan",
+  "Mali",
+  "Niger",
+  "Kazakhstan",
+  "Turkmenistan",
+  "Mongolia"
+ ],
+ "official_t": 1401691.89,
+ "official_share_pct": 33.5,
+ "two_largest": [
+  "Kenya",
+  "Somalia"
+ ],
+ "two_largest_t": 2098049.05,
+ "two_largest_share_pct": 50.1,
+ "two_largest_flags": [
+  "I",
+  "I"
+ ],
+ "not_drawn": [
+  "Russian Federation"
+ ],
+ "positions_by_label_point": [
+  "Somalia"
+ ],
+ "projection": {
+  "name": "Lambert azimuthal equal-area, sphere",
+  "radius_m": 6371007.181,
+  "lon0": 45.0,
+  "lat0": 20.0
+ },
+ "land_rings": 498,
+ "land_vertices": 24056,
+ "boundary_lines": 410,
+ "boundary_line_classes": {
+  "International boundary (verify)": 351,
+  "Disputed (please verify)": 30,
+  "Indefinite (please verify)": 9,
+  "Line of control (please verify)": 10,
+  "Unrecognized": 1,
+  "Indeterminant frontier": 2,
+  "Overlay limit": 6,
+  "Lease limit": 1
+ },
+ "somalia_somaliland_lines_not_drawn": 1,
+ "faostat_flags": {
+  "A": "Official figure",
+  "E": "Estimated value",
+  "I": "Value imputed by a receiving agency",
+  "M": "Missing value; data cannot exist",
+  "X": "Figure from external organization"
+ }
+}

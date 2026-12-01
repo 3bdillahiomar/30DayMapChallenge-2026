@@ -1,0 +1,237 @@
+{
+  "built_on": "2026-11-06",
+  "challenge": "#30DayMapChallenge 2026, Day 6: Vintage",
+  "title": "Berbera: a plan of the town in the manner of an old engraved plan",
+  "design": {
+    "idea": "old look, current data: parchment, sepia ink, double-rule border, compass rose, scale of metres and water-lining along the shore; every footprint in the frame is a block of ink (figure-ground plan), streets are thin sepia lines, piers and the breakwater are heavy strokes",
+    "honesty": "the page says 'The style is old; the data is not.'; nothing on it claims to be historical or surveyed",
+    "frame": {
+      "crs": "EPSG:32638",
+      "e_m": [
+        495500.0,
+        504500.0
+      ],
+      "n_m": [
+        1149325.7,
+        1157274.3
+      ],
+      "width_m": 9000,
+      "m_per_inch": 841.12,
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi",
+      "plan_window_in": "10.70 x 9.45 inches, lower left at (0.65, 1.55)"
+    },
+    "template": "not the Day 3 v4 charcoal template, on purpose: the Vintage theme asks for another look; page size, 300 and 600 dpi exports, credits and the checksum-backed package follow the series",
+    "colours": {
+      "paper": "#E8DCBE",
+      "ink": "#2A2017",
+      "ink_mid": "#6B573F",
+      "ink_light": "#A08B6B",
+      "red": "#9A3B28",
+      "sea_wash": "#B7C3BB",
+      "water_lining": "#4D6670"
+    },
+    "fonts": "DejaVu Serif (bundled with matplotlib)",
+    "paper_texture": "low-frequency noise, vignette and foxing spots from a fixed random seed (20261106), so the file is reproducible",
+    "sea": "the OSM coastline is rasterised at 10 m, the open water north of the spit is flood-filled (4-neighbour) from a seed point at E 497,000 N 1,157,000, and the water-lining is the contours (0.56 to 0.95) of that sea mask blurred by 280 m, drawn only in the sea",
+    "hand_typed_label": "'GULF OF ADEN' is typed by hand, not taken from the data"
+  },
+  "sources": {
+    "buildings": {
+      "publisher": "Google Research, Open Buildings v3",
+      "tiles": {
+        "3d9": {
+          "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/3d9_buildings.csv.gz",
+          "bytes": 47728534,
+          "note": "the same file as in 05_sight/Ceerigaabo_Viewshed_Package/downloads (copied, checksum equal to the one recorded there); the town lies east of 45.0 E in it"
+        },
+        "163": {
+          "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/163_buildings.csv.gz",
+          "bytes": 327760975,
+          "note": "downloaded 2026-11-06 because the town straddles the 45.0 E tile edge; gzip integrity checked with gzip -t; it adds 898 town footprints that tile 3d9 alone would have cut off at a straight line"
+        }
+      },
+      "tile_index": "https://openbuildings-public-dot-gweb-research.uw.r.appspot.com/public/tiles.geojson (used to find the tiles: 3d9 contains 45.01 E 10.44 N, 163 contains 44.95 E 10.44 N)",
+      "command": "ogr2ogr -f GeoJSON <tile>.geojson /vsigzip/<tile>_buildings.csv.gz -oo GEOM_POSSIBLE_NAMES=geometry -oo KEEP_GEOM_COLUMNS=NO -s_srs EPSG:4326 -t_srs EPSG:32638 -spat 44.88 10.37 45.12 10.52 -select area_in_meters,confidence,full_plus_code -lco COORDINATE_PRECISION=1 -lco WRITE_BBOX=NO; the two parts are joined in prepare_data.py",
+      "changes_from_source": "cut to a 24 x 17 km box, reprojected to EPSG:32638, coordinates rounded to 0.1 m; no footprint added, removed or edited",
+      "footprints_in_cutout": 18006,
+      "from_tile_3d9": 16185,
+      "from_tile_163": 1821,
+      "repeated_plus_codes": 0,
+      "imagery_date": "not in the file; unknown",
+      "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing"
+    },
+    "osm": {
+      "publisher": "OpenStreetMap contributors",
+      "licence": "ODbL 1.0 (credit printed on the map)",
+      "service": "Overpass API, server overpass-api.de (the main server was at capacity on the first try and a mirror timed out; the third attempt worked)",
+      "queried": "2026-11-06T22:41:38Z",
+      "query": "[out:json][timeout:120];(way[\"natural\"=\"coastline\"](10.34,44.86,10.54,45.14);way[\"highway\"](10.34,44.86,10.54,45.14);way[\"man_made\"~\"pier|breakwater|groyne|quay\"](10.34,44.86,10.54,45.14);way[\"harbour\"](10.34,44.86,10.54,45.14););out geom;",
+      "user_agent": "30DayMapChallenge-personal-script/1.0 (a browser-style user agent gets HTTP 406)",
+      "ways_drawn": {
+        "coastline": 9,
+        "pier": 6,
+        "breakwater": 1,
+        "harbour": 0,
+        "roads": {
+          "path": 2,
+          "residential": 743,
+          "service": 107,
+          "tertiary": 71,
+          "tertiary_link": 1,
+          "track": 79,
+          "trunk": 10,
+          "unclassified": 115
+        }
+      }
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "results": {
+    "footprints_in_cutout": 18006,
+    "footprints_in_frame": 17524,
+    "footprints_beyond_frame": 482,
+    "town_footprints": 15185,
+    "town_footprints_in_frame": 15185,
+    "footprint_area_km2_in_frame": 1.504,
+    "median_footprint_m2_in_frame": 39.9,
+    "sea_share_of_frame_pct": 35.2,
+    "footprint_centres_in_sea": 20,
+    "footprints_under_compass_rose": 0
+  },
+  "town": {
+    "definition": "the largest group of footprint centres linked within 150 m; next largest group has 946 footprints",
+    "centre_e_n_m": [
+      501440,
+      1153760
+    ],
+    "extent_e_m": [
+      497960,
+      503847
+    ],
+    "extent_n_m": [
+      1150644,
+      1155384
+    ],
+    "note": "used only for the counts; every footprint in the frame is drawn the same way"
+  },
+  "checks": [
+    "both tiles were cut and joined; no plus code occurs twice in the joined cut-out",
+    "tile 163 is a complete gzip (gzip -t); tile 3d9 equals the checksum recorded in the Ceerigaabo package",
+    "the sea mask was checked against the footprints: 20 footprint centres in the frame (of 17,524) fall in the sea, a median 121.5 m and at most 696.5 m from the nearest coastline, pier or breakwater, so they are in open water, not a shoreline mismatch; vessels or detection errors are plausible but were not checked",
+    "the compass rose covers no footprint centre",
+    "the plan window and the frame have the same scale in both directions (asserted)",
+    "prepare_data.py reproduced berbera_buildings.geojson.gz and osm_utm38n.json.gz byte for byte and town.npz in content when run twice"
+  ],
+  "interpretation_limits": [
+    "footprints are machine-detected from satellite imagery, not a survey or a cadastre; small ones may be sheds, and the date of the imagery is unknown",
+    "the plan shows what exists in the data now; the vintage look should not be read as a historical map",
+    "streets are drawn as OpenStreetMap lines (743 residential, 115 unclassified, 107 service, 79 track, 71 tertiary, 10 trunk ways in the box); OSM may lack streets or show planned ones, e.g. the grids of unbuilt streets north and south of the town are in OSM but have few or no footprints",
+    "about 20 footprints (0.1% of those drawn) lie in open water, up to 0.7 km offshore; they are drawn as detected (probably vessels or detection errors, not checked)",
+    "the frame is 9 x 7.9 km; the town and its harbour are inside it, scattered footprints further out are not drawn",
+    "no place names are drawn; the only label is the sea, typed by hand"
+  ],
+  "not_checked": [
+    "self-intersections and overlaps between footprints (no geometry library; the repeated-plus-code check found none)",
+    "whether the Berbera footprints are complete: the source gives no coverage statement",
+    "the Google Open Buildings licence text beyond the dataset page statement above",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Serif",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib; prepare_data.py also needs the GDAL command-line tools)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical PNGs, CSV and JSON (SHA-256 and size of all four compared); prepare_data.py reproduced the two derived data files byte for byte",
+  "scripts": {
+    "make_map.py": "d20f13fb0edb17860050bea0963f4e5ce157557919a1c6ebaa5faf057d997910",
+    "package_outputs.py": "dcce3582005690971adb7bb29415eb2988d70360f65d6e92c0ccc358d36acf86",
+    "prepare_data.py": "5e842992bd21b030b5108ab4905c45da2c4f835e5fb629b1930870001255ace5",
+    "write_metadata.py": "fe44df1e719c764f821cc491f32bce1421f0f6d43a8a167f07dfdea6141a01a4"
+  },
+  "downloads": {
+    "downloads/google_open_buildings/3d9_buildings.csv.gz": {
+      "sha256": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4",
+      "bytes": 47728534
+    },
+    "downloads/google_open_buildings_163/163_buildings.csv.gz": {
+      "sha256": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf",
+      "bytes": 327760975
+    },
+    "downloads/google_open_buildings_163/curl_163.log": {
+      "sha256": "76f6b3ee8214833ba9211ca820f14505db4ee14fb33146d7aacea0b231b19aa8",
+      "bytes": 39
+    },
+    "downloads/google_tiles_index/tiles.geojson": {
+      "sha256": "f63227f3da41a40381d16b5bf6a9a1101a3a462650a69ff3049c6d775e6f1e77",
+      "bytes": 250366
+    },
+    "downloads/osm_overpass/berbera_osm.json": {
+      "sha256": "6c8dc1ce5b482e8d928c59080404ea1958c737c947a4ee624fac3ba21395db76",
+      "bytes": 978521
+    },
+    "downloads/osm_overpass/source_server.txt": {
+      "sha256": "380079bdc773b8000c1233263c42af07bb2792aa5293f946c4f72238380ea937",
+      "bytes": 50
+    }
+  },
+  "data_files": {
+    "berbera_buildings.geojson.gz": {
+      "sha256": "faf0d3f6a2279b8abf968753ea25e1bd1b4986f5711301d76a27fbb3b834024f",
+      "bytes": 889278
+    },
+    "osm_utm38n.json.gz": {
+      "sha256": "ee609da84ca6e763eecd387e9900ed790097ae0568aa138915e27add1f70b547",
+      "bytes": 68676
+    },
+    "prepare_log.json": {
+      "sha256": "50638b73ea96759ce1af8551680efbc9a7cb732f991e8d128504939aad49d8fe",
+      "bytes": 793
+    },
+    "town.npz": {
+      "sha256": "df8700bbb9962e07ff7879e86828b5169f8be414c0265128642c37c98a1fb0a2",
+      "bytes": 2679
+    }
+  },
+  "outputs": {
+    "Berbera_Plan_Day06_Vintage_v1.png": {
+      "sha256": "a1a7468813ccb1e9f479e4c148d81dc64a7a69a7a5490daa15e42165a688cb63",
+      "bytes": 8040891
+    },
+    "Berbera_Plan_Day06_Vintage_v1_600dpi.png": {
+      "sha256": "78de391cb31e833197e494884f64fa6ae48eb51d054efcef06ea520c559d3c2d",
+      "bytes": 19856454
+    },
+    "Berbera_Plan_Day06_Vintage_v1_facebook.jpg": {
+      "sha256": "842fe7d45bdab1a9896b17a7f0be25f81e11207af49b80deaa55c5377d3c33da",
+      "bytes": 757290
+    },
+    "Berbera_Plan_Key_numbers.json": {
+      "sha256": "20b0fb1107f1051c2325dae01ccf6de3301135e72e0a36b93ed22dbf721a8954",
+      "bytes": 790
+    },
+    "Berbera_Plan_Stats.csv": {
+      "sha256": "05d282179a369bb1e17ca72912789503591b82e12a88fa0def979abe1625240d",
+      "bytes": 316
+    }
+  },
+  "posting_copies": {
+    "day6_linkedin maps/Berbera_Plan_Day06_Vintage_v1.png": {
+      "sha256": "a1a7468813ccb1e9f479e4c148d81dc64a7a69a7a5490daa15e42165a688cb63",
+      "bytes": 8040891
+    },
+    "day6_linkedin maps/Berbera_Plan_Day06_Vintage_v1_600dpi.png": {
+      "sha256": "78de391cb31e833197e494884f64fa6ae48eb51d054efcef06ea520c559d3c2d",
+      "bytes": 19856454
+    },
+    "day6_facebook maps/Berbera_Plan_Day06_Vintage_v1_facebook.jpg": {
+      "sha256": "842fe7d45bdab1a9896b17a7f0be25f81e11207af49b80deaa55c5377d3c33da",
+      "bytes": 757290
+    }
+  }
+}

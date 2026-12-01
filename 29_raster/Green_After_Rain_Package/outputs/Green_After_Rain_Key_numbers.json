@@ -1,0 +1,242 @@
+{
+  "tile": "38PLR",
+  "crs": "EPSG:32638",
+  "extent_m": [
+    300000.0,
+    990240.0,
+    409800.0,
+    1100040.0
+  ],
+  "cell_m": 30.0,
+  "area_km2": 12056.039999999999,
+  "days": {
+    "june": {
+      "date": "2026-06-10",
+      "cells_from_the_wide_pass": 11905692,
+      "cells_from_the_filling_pass": 1489908,
+      "masked_share_pct": 0.681,
+      "overlap_of_the_two_passes": {
+        "cells": 2853819,
+        "mean_difference_ndvi": -0.00046,
+        "mean_absolute_difference_ndvi": 0.01085,
+        "p95_absolute_difference_ndvi": 0.02722
+      },
+      "scenes": [
+        "S2B_38PLR_20260610_0_L2A",
+        "S2A_38PLR_20260610_1_L2A"
+      ],
+      "times_utc": [
+        "2026-06-10T07:37:13.531000Z",
+        "2026-06-10T07:47:25.332000Z"
+      ]
+    },
+    "january": {
+      "date": "2026-01-11",
+      "cells_from_the_wide_pass": 11868601,
+      "cells_from_the_filling_pass": 1526999,
+      "masked_share_pct": 0.059,
+      "overlap_of_the_two_passes": {
+        "cells": 2711170,
+        "mean_difference_ndvi": -0.00439,
+        "mean_absolute_difference_ndvi": 0.00543,
+        "p95_absolute_difference_ndvi": 0.01354
+      },
+      "scenes": [
+        "S2B_38PLR_20260111_0_L2A",
+        "S2A_38PLR_20260111_1_L2A"
+      ],
+      "times_utc": [
+        "2026-01-11T07:37:13.051000Z",
+        "2026-01-11T07:47:31.960000Z"
+      ]
+    }
+  },
+  "share_of_the_tile_compared_pct": 99.259,
+  "whole_tile": {
+    "cells": 13296342,
+    "area_km2": 11966.7,
+    "green_share_pct_ndvi_20": {
+      "june": 45.61,
+      "january": 14.72
+    },
+    "green_share_pct_ndvi_30": {
+      "june": 19.3,
+      "january": 1.18
+    },
+    "green_share_pct_ndvi_40": {
+      "june": 8.56,
+      "january": 0.2
+    },
+    "median_ndvi": {
+      "june": 0.1897,
+      "january": 0.1571
+    },
+    "mean_ndvi": {
+      "june": 0.2219,
+      "january": 0.1629
+    },
+    "greened_by_0_1_or_more_pct": 21.03,
+    "less_green_by_0_1_or_more_pct": 0.05,
+    "green_area_km2_ndvi_30": {
+      "june": 2309.1,
+      "january": 141.7
+    }
+  },
+  "around_towns_15_km": {
+    "Tog Wajaale": {
+      "cells": 783510,
+      "area_km2": 705.2,
+      "green_share_pct_ndvi_20": {
+        "june": 61.53,
+        "january": 18.17
+      },
+      "green_share_pct_ndvi_30": {
+        "june": 23.54,
+        "january": 0.96
+      },
+      "green_share_pct_ndvi_40": {
+        "june": 8.82,
+        "january": 0.07
+      },
+      "median_ndvi": {
+        "june": 0.2214,
+        "january": 0.1732
+      },
+      "mean_ndvi": {
+        "june": 0.2501,
+        "january": 0.1806
+      },
+      "greened_by_0_1_or_more_pct": 26.4,
+      "less_green_by_0_1_or_more_pct": 0.06,
+      "green_area_km2_ndvi_30": {
+        "june": 166.0,
+        "january": 6.8
+      }
+    },
+    "Gabiley": {
+      "cells": 785329,
+      "area_km2": 706.8,
+      "green_share_pct_ndvi_20": {
+        "june": 40.58,
+        "january": 14.12
+      },
+      "green_share_pct_ndvi_30": {
+        "june": 10.08,
+        "january": 1.44
+      },
+      "green_share_pct_ndvi_40": {
+        "june": 2.29,
+        "january": 0.21
+      },
+      "median_ndvi": {
+        "june": 0.1839,
+        "january": 0.1587
+      },
+      "mean_ndvi": {
+        "june": 0.202,
+        "january": 0.1672
+      },
+      "greened_by_0_1_or_more_pct": 9.96,
+      "less_green_by_0_1_or_more_pct": 0.07,
+      "green_area_km2_ndvi_30": {
+        "june": 71.2,
+        "january": 10.2
+      }
+    },
+    "Borama": {
+      "cells": 217025,
+      "area_km2": 195.3,
+      "green_share_pct_ndvi_20": {
+        "june": 52.22,
+        "january": 24.74
+      },
+      "green_share_pct_ndvi_30": {
+        "june": 16.8,
+        "january": 2.87
+      },
+      "green_share_pct_ndvi_40": {
+        "june": 2.77,
+        "january": 0.18
+      },
+      "median_ndvi": {
+        "june": 0.2046,
+        "january": 0.1654
+      },
+      "mean_ndvi": {
+        "june": 0.218,
+        "january": 0.1755
+      },
+      "greened_by_0_1_or_more_pct": 13.89,
+      "less_green_by_0_1_or_more_pct": 0.32,
+      "green_area_km2_ndvi_30": {
+        "june": 32.8,
+        "january": 5.6
+      }
+    },
+    "Hargeisa": {
+      "cells": 758814,
+      "area_km2": 682.9,
+      "green_share_pct_ndvi_20": {
+        "june": 17.23,
+        "january": 7.53
+      },
+      "green_share_pct_ndvi_30": {
+        "june": 4.98,
+        "january": 1.37
+      },
+      "green_share_pct_ndvi_40": {
+        "june": 2.08,
+        "january": 0.36
+      },
+      "median_ndvi": {
+        "june": 0.1394,
+        "january": 0.1343
+      },
+      "mean_ndvi": {
+        "june": 0.1574,
+        "january": 0.1426
+      },
+      "greened_by_0_1_or_more_pct": 4.11,
+      "less_green_by_0_1_or_more_pct": 0.07,
+      "green_area_km2_ndvi_30": {
+        "june": 34.0,
+        "january": 9.4
+      }
+    }
+  },
+  "colour_stops": [
+    [
+      0.05,
+      "#EFE6D2"
+    ],
+    [
+      0.1,
+      "#E7DFC2"
+    ],
+    [
+      0.15,
+      "#D9DBA9"
+    ],
+    [
+      0.2,
+      "#BECD8C"
+    ],
+    [
+      0.3,
+      "#8DB66B"
+    ],
+    [
+      0.4,
+      "#5E9B52"
+    ],
+    [
+      0.5,
+      "#35803F"
+    ],
+    [
+      0.6,
+      "#1A5C31"
+    ]
+  ],
+  "km_per_inch": 10.558
+}

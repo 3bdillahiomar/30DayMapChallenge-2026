@@ -1,0 +1,495 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 7: 10-minute map (a global map after the London maps)",
+  "title": "Undersea cables",
+  "idea": "the world's undersea cable systems and landing points, and one narrow gate (the southern end of the Red Sea) that 16 of the systems share, with a zoom on it",
+  "licence_decision": "THE CABLE DATA IS NOT OPEN. The user asked for open data; a search found no dataset of undersea cables under CC BY, ODbL or CC0 (OpenStreetMap holds only 195 submarine-cable ways, Wikidata has 179 cable items of which one has a coordinate, and TeleGeography's data is non-commercial). Asked to choose, the user decided to use TeleGeography's data anyway, for a personal, non-commercial post, with credit. That is what this map does; the licence terms were not found in the files and were not confirmed.",
+  "sources": {
+    "cables_and_landing_points": {
+      "publisher": "TeleGeography, Submarine Cable Map (https://www.submarinecablemap.com/)",
+      "licence": "non-commercial use only; terms not confirmed (no licence text in the files or on the pages fetched); NOT open data",
+      "files": "downloads/telegeography/cable-geo.json, landing-point-geo.json and all.json, fetched 2026-11-07 from the site's public api/v3 endpoints (see request.txt there; the files were last modified on the server 2026-11-05)",
+      "sha256": {
+        "cable-geo.json": "6f78d85c8b77f0a2e4f215f6b49aa174440e94fc2a8a4b800027e1f674372d57",
+        "landing-point-geo.json": "2c73906d7d3e47d50ef6a5cfd0f6089e3c17793876281a47a5ad2bc9dfa55af3",
+        "all.json": "0a91ea63059dbe3dfc20684b63dffe22dd2eb6e35cb91c2c6dbe8e70d03414bf"
+      },
+      "content": "713 cable systems as 734 line features (1951 parts, 14,463 vertices) and 1,928 landing points (2 marked to be determined); the routes are stylised and the data includes cables not yet in service (the files carry no in-service status)",
+      "redistribution": "do not redistribute downloads/telegeography/ or the data/ arrays derived from it"
+    },
+    "land": {
+      "publisher": "Natural Earth",
+      "licence": "public domain (from general knowledge; the terms page was not fetched)",
+      "file": "downloads/natural_earth/ne_50m_land.geojson",
+      "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson, fetched 2026-11-07"
+    }
+  },
+  "method": {
+    "projection": "Equal Earth (Savric, Patterson and Jenny 2018; formula implemented in make_map.py), cropped to 58 degrees south to 84 degrees north; the zoom is an equirectangular window (27 to 71 E, 4 to 26.4 N) true to scale along 15.2 degrees north",
+    "gate": "a cable system counts as passing through the gate if at least one vertex of its drawn route lies inside the box [42.5, 12.0, 44.0, 13.5] (lon_min, lat_min, lon_max, lat_max); 16 systems do; no landing point lies inside the box",
+    "gate_systems": [
+      "2Africa",
+      "Africa-1",
+      "Asia Africa Europe-1 (AAE-1)",
+      "Eastern Africa Submarine System (EASSy)",
+      "Europe India Gateway (EIG)",
+      "FALCON",
+      "FEA",
+      "IMEWE",
+      "India Europe Xpress (IEX)",
+      "Middle East North Africa (MENA) Cable System/Gulf Bridge International",
+      "PEACE Cable",
+      "Raman",
+      "SEACOM/Tata TGN-Eurasia",
+      "SeaMeWe-4",
+      "SeaMeWe-5",
+      "SeaMeWe-6"
+    ],
+    "boxes_checked": {
+      "gate": 16,
+      "red_sea": 28,
+      "gulf_of_aden": 19,
+      "mediterranean": 94,
+      "english_channel": 34,
+      "strait_of_malacca": 60
+    },
+    "frame": {
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    },
+    "labels": "the only typed labels are the sea names 'Red Sea', 'Gulf of Aden' and 'Arabian Sea' in the zoom; no country or place names are drawn; no borders are drawn"
+  },
+  "results": {
+    "cable_systems": 713,
+    "landing_points": 1928,
+    "gate_systems": 16,
+    "gate_system_names": [
+      "2Africa",
+      "Africa-1",
+      "Asia Africa Europe-1 (AAE-1)",
+      "Eastern Africa Submarine System (EASSy)",
+      "Europe India Gateway (EIG)",
+      "FALCON",
+      "FEA",
+      "IMEWE",
+      "India Europe Xpress (IEX)",
+      "Middle East North Africa (MENA) Cable System/Gulf Bridge International",
+      "PEACE Cable",
+      "Raman",
+      "SEACOM/Tata TGN-Eurasia",
+      "SeaMeWe-4",
+      "SeaMeWe-5",
+      "SeaMeWe-6"
+    ],
+    "systems_with_a_route_point_inside_box": {
+      "gate": 16,
+      "red_sea": 28,
+      "gulf_of_aden": 19,
+      "mediterranean": 94,
+      "english_channel": 34,
+      "strait_of_malacca": 60
+    }
+  },
+  "checks": [
+    "the geometry and the list hold the same 713 cable ids (asserted); no line jumps across the antimeridian (asserted)",
+    "the 16 gate systems are well-known Red Sea routes by their names (2Africa, SeaMeWe-4/5/6, EIG, AAE-1, FALCON, IMEWE, EASSy, SEACOM and others); no landing point lies inside the gate box (open sea)",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs and JSON, and equal the posting copies; prepare_data.py reproduced its four data files byte for byte"
+  ],
+  "interpretation_limits": [
+    "the routes are stylised: they show which seas a cable crosses, not its exact path; the gate count is therefore 'about 16'",
+    "the data includes planned and under-construction cables; 713 is not a count of cables in service",
+    "a cable system is counted once however many line parts it has; systems differ greatly in length and capacity, so counts say nothing about traffic",
+    "16 of 713 is about 2% of systems: the gate is notable for being narrow and shared, not for holding most cables"
+  ],
+  "not_checked": [
+    "the cable list against the operators' lists or another map",
+    "TeleGeography's licence terms",
+    "the Natural Earth terms",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib); prepare_data.py needs only numpy and no GDAL"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 compared); prepare_data.py reproduced its data files byte for byte",
+  "scripts": {
+    "add_version2_metadata.py": "8d973cc2ed0b5abf5ef02c5bbaea075de45b192e4db646dcc64ed4087059bd91",
+    "add_version3_metadata.py": "3764eba00db7f0eb303b95ce9acb5401da9bae3eb48143bdc1f4cc80e7b6b29a",
+    "make_map.py": "2e08cb86d66f0a95a5ce02bea44713dda596010986691a44701a3e6d77a98243",
+    "make_map_v2.py": "a705887f8424b4fc3a5c7c8c2f5df51f3d8b33f78e163e0394669a02a60c332c",
+    "make_map_v3.py": "70b2fde376d85708f6b3be05e06099aa28fc9bc7a48c93ddefb374f42cb2c689",
+    "package_outputs.py": "5678d7a0f9ff3673aed08474aa94d3881e50e730a6acfea5f555578582b9dcbe",
+    "package_outputs_v2.py": "9670e56649f0657a8be29088d5df1350baece750d8fac094acd5567264fdf9b6",
+    "package_outputs_v3.py": "91c879204e1fca22bbb8f67791adf17de61453c9aba9d8004134e84b8a79f636",
+    "prepare_data.py": "97d6dcc5067501116996c182b1113ba44c519ae40bdf0bab955e2d8ea9333075",
+    "write_metadata.py": "919d3777389998719a35bb601f1e7f534d18733065329e010dc2d6f39e7dbc3b"
+  },
+  "downloads": {
+    "natural_earth/ne_50m_land.geojson": {
+      "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+      "bytes": 1636166
+    },
+    "natural_earth/source.txt": {
+      "sha256": "63b021245fc392613cdaef4ecb398912c313a832de8eef3ef19d17e7a82d8631",
+      "bytes": 351
+    },
+    "telegeography/NOTICE.txt": {
+      "sha256": "3791cfaf365c288f33102dfdbf5c773ee7011a8b99e95a88124f67afcbd019e3",
+      "bytes": 582
+    },
+    "telegeography/all.json": {
+      "sha256": "0a91ea63059dbe3dfc20684b63dffe22dd2eb6e35cb91c2c6dbe8e70d03414bf",
+      "bytes": 41176
+    },
+    "telegeography/cable-geo.json": {
+      "sha256": "6f78d85c8b77f0a2e4f215f6b49aa174440e94fc2a8a4b800027e1f674372d57",
+      "bytes": 755391
+    },
+    "telegeography/landing-point-geo.json": {
+      "sha256": "2c73906d7d3e47d50ef6a5cfd0f6089e3c17793876281a47a5ad2bc9dfa55af3",
+      "bytes": 361387
+    },
+    "telegeography/request.txt": {
+      "sha256": "0db91b6da061565ba85902b6a8b6077dabf30e15e3ddfd7cc6155b642941460b",
+      "bytes": 606
+    }
+  },
+  "data_files": {
+    "cables.npz": {
+      "sha256": "80bc3a78d72e6039b62e093b97922413e1185cb6c824a9411e8ebfcdb540828c",
+      "bytes": 183522
+    },
+    "land.npz": {
+      "sha256": "1f45593f1d034fe099cfa3b320ec33917d27ecd1e89267d053f710ff6c333328",
+      "bytes": 507966
+    },
+    "landing.npz": {
+      "sha256": "048006a39e9e4ed456d7349b89b0f88809309b59677ed672925fc90e5a56a90f",
+      "bytes": 54649
+    },
+    "prepare_log.json": {
+      "sha256": "7233e165ca86ef1ee1b52bd5613e48acc2a2024033a6834ecbcf2b52f1c52bac",
+      "bytes": 2353
+    }
+  },
+  "outputs": {
+    "Undersea_Cables_Day07_10MinuteMap_v1.png": {
+      "sha256": "9001c52a6b92ce06d9cc87cf1ed9a9af28e956f2b887bc74fdf29cbcd671f4e3",
+      "bytes": 2531716
+    },
+    "Undersea_Cables_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "cfb6c4e5bc6176a5946333304f4c5763f0eeb4d9ee5bd0d2cb0d0e0df6ae0cf8",
+      "bytes": 6092201
+    },
+    "Undersea_Cables_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "9bf7ae2e02d3058483db4c1861b75fb37768864491a875a9544bde4983b23af4",
+      "bytes": 625211
+    },
+    "Undersea_Cables_Key_numbers.json": {
+      "sha256": "eee32f8645f8a4d09be5a40bba1b9898fecb06127aead553e36c2992051bb930",
+      "bytes": 867
+    }
+  },
+  "posting_copies": {
+    "undersea_cables_linkedin maps/older versions/Undersea_Cables_Day07_10MinuteMap_v1.png": {
+      "sha256": "9001c52a6b92ce06d9cc87cf1ed9a9af28e956f2b887bc74fdf29cbcd671f4e3",
+      "bytes": 2531716
+    },
+    "undersea_cables_linkedin maps/older versions/Undersea_Cables_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "cfb6c4e5bc6176a5946333304f4c5763f0eeb4d9ee5bd0d2cb0d0e0df6ae0cf8",
+      "bytes": 6092201
+    },
+    "undersea_cables_facebook maps/older versions/Undersea_Cables_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "9bf7ae2e02d3058483db4c1861b75fb37768864491a875a9544bde4983b23af4",
+      "bytes": 625211
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "the user asked to remove the two number boxes (the 713 / 16 panel) and to zoom another region. Version 2 therefore has no number boxes, no amber highlight of the 16 gate systems (it would have had nothing to explain it), and two zooms instead of the one on the Red Sea: north-western Europe and South-East Asia. The counts 713 and 1,928 moved into the subtitle. Version 1 and its posting copies are kept unchanged",
+    "licence_decision": "THE CABLE DATA IS NOT OPEN. The user asked for open data; a search found no dataset of undersea cables under CC BY, ODbL or CC0 (OpenStreetMap holds only 195 submarine-cable ways, Wikidata has 179 cable items of which one has a coordinate, and TeleGeography's data is non-commercial). Asked to choose, the user decided to use TeleGeography's data anyway, for a personal, non-commercial post, with credit. That is what this map does; the licence terms were not found in the files and were not confirmed.",
+    "zooms": {
+      "North-western Europe": {
+        "window_lon_lat": [
+          -28.0,
+          44.82,
+          16.0,
+          60.18
+        ],
+        "systems_with_a_route_point_inside": 115,
+        "landing_points_inside": 232
+      },
+      "South-East Asia": {
+        "window_lon_lat": [
+          93.0,
+          -1.66,
+          127.0,
+          17.66
+        ],
+        "systems_with_a_route_point_inside": 98,
+        "landing_points_inside": 154
+      }
+    },
+    "method": "the same data and projections as version 1; each zoom is an equirectangular window true to scale along its centre latitude (north-western Europe centred on 52.5 N, 44 degrees of longitude; South-East Asia on 8 N, 34 degrees), its latitude span set by the panel shape; a system counts in a zoom if at least one vertex of its drawn route lies inside the window; the zoom names are typed by hand",
+    "checks": [
+      "all 28 checksums recorded for version 1 (scripts, downloads, data files, outputs, posting copies) were re-verified unchanged before this block was written",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical v2 PNGs and JSON, and equal the posting copies; the version 1 outputs were hashed before and after the runs and did not change"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply (stylised routes, non-open non-commercial data, planned cables included)",
+      "the zoom counts are approximate: they count systems by route vertices inside a rectangle, and the routes are stylised"
+    ],
+    "not_checked": [
+      "the user's review of version 2",
+      "TeleGeography's licence terms",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "scripts": {
+      "make_map_v2.py": "a705887f8424b4fc3a5c7c8c2f5df51f3d8b33f78e163e0394669a02a60c332c",
+      "package_outputs_v2.py": "9670e56649f0657a8be29088d5df1350baece750d8fac094acd5567264fdf9b6",
+      "add_version2_metadata.py": "8d973cc2ed0b5abf5ef02c5bbaea075de45b192e4db646dcc64ed4087059bd91"
+    },
+    "outputs": {
+      "Undersea_Cables_Day07_10MinuteMap_v2.png": {
+        "sha256": "ce3d00501bbd6fbadb7fce35ee561de002173ae1b4fa8358b76f64241bfc01a6",
+        "bytes": 2976856
+      },
+      "Undersea_Cables_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "e1a63ff25d58cf81fb2e0bee104ed7794e1863113c24bc20a4607de99f826c8e",
+        "bytes": 7220617
+      },
+      "Undersea_Cables_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "43525c196aec7d26b6c72971890a01ceb3e122fd69864e0794de7aeb040bfdcd",
+        "bytes": 702076
+      },
+      "Undersea_Cables_Key_numbers_v2.json": {
+        "sha256": "b554584e40a11b7a3a656f92693e1f034f064adcb04abd45c053ac0a8931ca1d",
+        "bytes": 613
+      }
+    },
+    "posting_copies": {
+      "undersea_cables_linkedin maps/older versions/Undersea_Cables_Day07_10MinuteMap_v2.png": {
+        "sha256": "ce3d00501bbd6fbadb7fce35ee561de002173ae1b4fa8358b76f64241bfc01a6",
+        "bytes": 2976856
+      },
+      "undersea_cables_linkedin maps/older versions/Undersea_Cables_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "e1a63ff25d58cf81fb2e0bee104ed7794e1863113c24bc20a4607de99f826c8e",
+        "bytes": 7220617
+      },
+      "undersea_cables_facebook maps/older versions/Undersea_Cables_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "43525c196aec7d26b6c72971890a01ceb3e122fd69864e0794de7aeb040bfdcd",
+        "bytes": 702076
+      }
+    }
+  },
+  "version_3": {
+    "built_on": "2026-11-07",
+    "what_changed": "the user asked for one of the two zooms to be on a different region from north-western Europe. Version 3 replaces the zoom on north-western Europe with a zoom on the Gulf of Aden (window 40.5 to 51.5 E, 7.4 to 13.6 N) and keeps the South-East Asia zoom; one landing point in the window, Berbera, is labelled. Earlier builds of version 3 carried an extra regional outline and a regional name; the user asked for both to be removed, and version 3 was EDITED IN PLACE: those builds' files, and the outline inputs, data files and script they needed, were deleted and the map rebuilt from the version 2 script without them. No region other than the two zoom names is named on the map. Versions 1 and 2 and their posting copies are kept unchanged",
+    "licence_decision": "THE CABLE DATA IS NOT OPEN. The user asked for open data; a search found no dataset of undersea cables under CC BY, ODbL or CC0 (OpenStreetMap holds only 195 submarine-cable ways, Wikidata has 179 cable items of which one has a coordinate, and TeleGeography's data is non-commercial). Asked to choose, the user decided to use TeleGeography's data anyway, for a personal, non-commercial post, with credit. That is what this map does; the licence terms were not found in the files and were not confirmed.",
+    "zooms": {
+      "Gulf of Aden": {
+        "window_lon_lat": [
+          40.5,
+          7.4,
+          51.5,
+          13.6
+        ],
+        "systems_with_a_route_point_inside": 19,
+        "landing_points_inside": 5
+      },
+      "South-East Asia": {
+        "window_lon_lat": [
+          93.0,
+          -1.66,
+          127.0,
+          17.66
+        ],
+        "systems_with_a_route_point_inside": 98,
+        "landing_points_inside": 154
+      }
+    },
+    "typed_labels": "the two zoom names ('Gulf of Aden', 'South-East Asia') and the label 'Berbera', which names the one landing point in the data whose identifier begins with 'berbera' (asserted in make_map_v3.py)",
+    "checks": [
+      "all 38 checksums recorded for versions 1 and 2 were re-verified unchanged before this block was written",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v3.py gave byte-identical v3 PNGs and JSON, and equal the posting copies; the version 1 and 2 outputs were hashed before and after and did not change"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply (stylised routes, non-open non-commercial data, planned cables included)",
+      "the 19 systems that cross the Gulf of Aden window pass through it; they do not necessarily land on its shores",
+      "the window counts are approximate: a system counts if one vertex of its stylised route lies inside the rectangle"
+    ],
+    "not_checked": [
+      "the user's review of this build",
+      "TeleGeography's licence terms",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "scripts": {
+      "make_map_v3.py": "70b2fde376d85708f6b3be05e06099aa28fc9bc7a48c93ddefb374f42cb2c689",
+      "package_outputs_v3.py": "91c879204e1fca22bbb8f67791adf17de61453c9aba9d8004134e84b8a79f636",
+      "add_version3_metadata.py": "3764eba00db7f0eb303b95ce9acb5401da9bae3eb48143bdc1f4cc80e7b6b29a"
+    },
+    "outputs": {
+      "Undersea_Cables_Day07_10MinuteMap_v3.png": {
+        "sha256": "dcb5eb2a614833a4132e5a5784653b6f4cec8104177b88b3db5fa0042dc703e2",
+        "bytes": 2805780
+      },
+      "Undersea_Cables_Day07_10MinuteMap_v3_600dpi.png": {
+        "sha256": "1ae602d2a5a79c9df72482a35356f10c1782e7c2abf7c2e2db12891e730db07c",
+        "bytes": 6829913
+      },
+      "Undersea_Cables_Day07_10MinuteMap_v3_facebook.jpg": {
+        "sha256": "30e375a0e927c1accf0e6e0a298a326906d6e9afd719d467f8d5ae861268de3f",
+        "bytes": 660062
+      },
+      "Undersea_Cables_Key_numbers_v3.json": {
+        "sha256": "a55d49daf3cf6707864437cb56efd211831aff0a49d7d3a881f78a016a0e86a6",
+        "bytes": 637
+      }
+    },
+    "posting_copies": {
+      "undersea_cables_linkedin maps/Undersea_Cables_Day07_10MinuteMap_v3.png": {
+        "sha256": "dcb5eb2a614833a4132e5a5784653b6f4cec8104177b88b3db5fa0042dc703e2",
+        "bytes": 2805780
+      },
+      "undersea_cables_linkedin maps/Undersea_Cables_Day07_10MinuteMap_v3_600dpi.png": {
+        "sha256": "1ae602d2a5a79c9df72482a35356f10c1782e7c2abf7c2e2db12891e730db07c",
+        "bytes": 6829913
+      },
+      "undersea_cables_facebook maps/Undersea_Cables_Day07_10MinuteMap_v3_facebook.jpg": {
+        "sha256": "30e375a0e927c1accf0e6e0a298a326906d6e9afd719d467f8d5ae861268de3f",
+        "bytes": 660062
+      }
+    }
+  },
+  "version_4": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 7 version 4 of the undersea cables map, which is version 3 recoloured: colours only, at the user's request ('can we do same for Day 7 and use such color palette?', after the Day 8 recolour): the light palette of Day 8 version 2, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data and every number are those of version 3; the sample maps' fonts and layouts were not used. Version 3 (dark) and its files are kept unchanged. Same two zooms (Gulf of Aden, South-East Asia), same typed labels, no borders and no region names beyond the two zoom names",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands": "#FBF8F1",
+        "sea": "#E2EAEC",
+        "land": "#D6D0BE",
+        "cable_systems": "#1E788A at 60 to 75% opacity",
+        "landing_points": "#182A36",
+        "berbera_point": "#C68A0C",
+        "zoom_outlines_text_scale_bars": "#182A36",
+        "graticule": "#182A36 at 15% opacity",
+        "small_notes": "#6F6A5B",
+        "headings": "#1E788A",
+        "rules": "#D8CFBC"
+      },
+      "not_from_the_samples": "the small-note grey #6F6A5B is the sample's grey-brown (#96907E, only 3.0:1 on the cream page) made darker so it reaches 5.1:1; the big-number ochre #AE7200 is the sample's darker ochre; the land colour #D6D0BE is a blend of the sample's land cream (#EDE7D7) and stone (#C6C3B4), made darker than the sample's land so the coast shows against the pale sea",
+      "contrast_on_page_cream": {
+        "navy_ink": 13.9,
+        "small_notes": 5.1,
+        "teal_headings": 4.8,
+        "big_number": 3.8
+      }
+    },
+    "results": {
+      "cable_systems": 713,
+      "landing_points": 1928
+    },
+    "checks": [
+      "all 48 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v4.py recomputes the numbers and stops unless the key numbers equal those of version 3; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v4.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full and in the zooms: cables, landing points, the Berbera point and the zoom outlines can be seen on the pale sea and the tan land"
+    ],
+    "interpretation_limits": [
+      "all version 1 to 3 limits apply unchanged (TeleGeography data: stylised routes, non-open, non-commercial use only, planned cables included)",
+      "land and sea are both light and differ mostly in hue (tan against pale blue-grey; a luminance contrast of only about 1.3:1), so the coast is clearer in colour than it would be in greyscale or print",
+      "the licence reminder of the earlier versions applies: do not use this map commercially"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v4.py and make_map_v4.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v4.py": "870810315ed60097677807ad9334d8732c4a1f0ee13412c5a941554180096352",
+      "package_outputs_v4.py": "bca18ec242b7d1f59914fa5906778de00b1be58d55b097d0089dd467f7e435b2",
+      "add_version4_metadata.py": "e01993be32644b6a9658e1ca64bbd22517f7fb96a7fbd72826db04e8fb6350d2"
+    },
+    "outputs": {
+      "Undersea_Cables_Day07_10MinuteMap_v4.png": {
+        "sha256": "d3bde2906849eb7139e26192155e340db974046b05e6aba1c431be88c44ad277",
+        "bytes": 2889443
+      },
+      "Undersea_Cables_Day07_10MinuteMap_v4_600dpi.png": {
+        "sha256": "4a254ed823bd772246ae34c7902819ee812b4c03d069c77c5d94a41aba6669f3",
+        "bytes": 7002747
+      },
+      "Undersea_Cables_Day07_10MinuteMap_v4_facebook.jpg": {
+        "sha256": "a8efb20cecd331589f873781f2b2b55d888e5a43dab26cce4acaa9ba1a5c7acc",
+        "bytes": 731860
+      },
+      "Undersea_Cables_Key_numbers_v4.json": {
+        "sha256": "2fad4614b9eac7bb271200b9c0de8a6ac2e69b553072e4b5c03ba3eaca887c34",
+        "bytes": 877
+      }
+    },
+    "posting_copies": {
+      "undersea_cables_linkedin maps/Undersea_Cables_Day07_10MinuteMap_v4.png": {
+        "sha256": "d3bde2906849eb7139e26192155e340db974046b05e6aba1c431be88c44ad277",
+        "bytes": 2889443
+      },
+      "undersea_cables_linkedin maps/Undersea_Cables_Day07_10MinuteMap_v4_600dpi.png": {
+        "sha256": "4a254ed823bd772246ae34c7902819ee812b4c03d069c77c5d94a41aba6669f3",
+        "bytes": 7002747
+      },
+      "undersea_cables_facebook maps/Undersea_Cables_Day07_10MinuteMap_v4_facebook.jpg": {
+        "sha256": "a8efb20cecd331589f873781f2b2b55d888e5a43dab26cce4acaa9ba1a5c7acc",
+        "bytes": 731860
+      }
+    }
+  }
+}

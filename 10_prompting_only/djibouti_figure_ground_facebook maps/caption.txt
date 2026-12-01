@@ -1,0 +1,1 @@
+A figure-ground map of Djibouti City: about 130,000 buildings mapped in OpenStreetMap in black on white, with the port (the old port, the Doraleh terminals, their piers, cranes and the buildings inside them) in orange-red against the shape of the peninsula. Made by prompting only: one written prompt, no manual drawing.

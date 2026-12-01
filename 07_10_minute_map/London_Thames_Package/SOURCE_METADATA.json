@@ -1,0 +1,285 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 7: 10-minute map (a second Day 7 map, made for London after the Berbera sea map)",
+  "title": "The Thames",
+  "idea": "one layer: the River Thames alone, inside the Greater London outline; the user picked it from a short list of London ideas (the Thames, as the simplest and safest)",
+  "sources": {
+    "river": {
+      "publisher": "OpenStreetMap contributors via the Overpass API",
+      "licence": "ODbL 1.0 (credit printed on the map)",
+      "file": "downloads/osm_overpass/thames.json",
+      "sha256": "14670f7117214542abb91f136eae86f7121de8817ff5b5adb7b03a87c3a7fa04",
+      "request": "downloads/osm_overpass/request.txt and query.txt: all ways with a waterway tag and the name \"River Thames\" in a box around the outline (south 51.259, west -0.536, north 51.718, east 0.361); server overpass-api.de",
+      "result": "149 ways, all waterway=river, 3457 vertices; OSM base timestamp 2026-11-07T18:07:06Z"
+    },
+    "outline": {
+      "publisher": "Greater London Authority",
+      "files": "inputs/London_GLA_Boundary.(shp|shx|dbf|prj), a copy of Downloads/London GIS (not changed); one polygon in EPSG:27700, 10,921 vertices, extent E 503,568 to 561,958, N 155,851 to 200,934",
+      "sha256": {
+        "London_GLA_Boundary.shp": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+        "London_GLA_Boundary.shx": "40986fff03e794c0dd6c6b6e82a5b821ee354b114bd99bf896320d1a67b2e676",
+        "London_GLA_Boundary.dbf": "9face085fbb13de0acd8a052004846a42444555a9f39b120508a3306cf7730a0",
+        "London_GLA_Boundary.prj": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89"
+      },
+      "origin": "the file metadata names the working path of a GLA team and Ordnance Survey Boundary-Line, October 2019; the credit printed on the map (\"contains OS data © Crown copyright and database right\") is the usual one for that product but was not read from the file",
+      "licence": "not stated in the file; Ordnance Survey Boundary-Line is published under the Open Government Licence, to be checked before reuse"
+    }
+  },
+  "method": {
+    "projection": "all vertices were converted from lon/lat to British National Grid (EPSG:27700) with gdaltransform",
+    "graph": "the 149 ways were joined into one graph by their OpenStreetMap node ids (one connected network, asserted)",
+    "main_channel": "the shortest path from the westmost to the eastmost vertex; where the river splits around islands only the shorter channel is kept",
+    "through_london": "the part of the main channel between the first and the last vertex that lies inside the outline (point-in-polygon test on vertices); the river lies within a few tens of metres of the outline boundary in places, so the strict inside-only length (66.5 km) is not used",
+    "numbers": "the length is the sum of straight segments between vertices; the straight line is between the entry and exit vertices",
+    "frame": {
+      "crs": "EPSG:27700",
+      "km_per_inch": 6.3,
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    }
+  },
+  "results": {
+    "river_km_through_london": 70.13,
+    "straight_line_km": 42.64,
+    "ratio": 1.645,
+    "entry": [
+      -0.37812,
+      51.40789
+    ],
+    "exit": [
+      0.22368,
+      51.48227
+    ],
+    "max_m_outside_the_polygon": 66,
+    "km_with_an_end_outside_the_polygon": 3.66,
+    "strict_inside_only_main_channel_km": 66.5,
+    "all_ways_inside_outline_km_incl_side_channels": 74.5
+  },
+  "comparison": {
+    "figure": "about 42 miles (= 67.59 km, my conversion) through Greater London from Hampton to Dartford Creek, from a web search on 2026-11-07 that returned a London Biodiversity Partnership tidal Thames document (https://www.lbp.org.uk/02audit_pdfs/11_tidalthames.pdf); the document itself was not opened",
+    "difference": "the map's 70.13 km is 3.8% higher",
+    "other_figure": "an older Britannica kids article gave 25 miles (40 km); it is not used because its stretch is not defined"
+  },
+  "checks": [
+    "the river is one connected network and the drawn line has the logged length (asserted)",
+    "between entry and exit the river lies at most 66 m outside the outline polygon, and 3.66 km of the path has a vertex outside it",
+    "the entry (-0.378 E, 51.408 N) and exit (0.224 E, 51.482 N) were read as being near Hampton and Dartford Creek from their coordinates only; not checked on a map",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs and JSON, and equal the posting copies; prepare_data.py reproduced its three data files byte for byte"
+  ],
+  "interpretation_limits": [
+    "the length is the centreline of OpenStreetMap lines, which generalise curves; it is not the navigable channel or an official measurement",
+    "the entry and exit depend on a vertex test against the outline, which follows the river closely",
+    "side channels around islands are left out; the shortest path may pick a side channel in places",
+    "the river outside the outline (upstream of the entry, downstream of the exit) is not drawn",
+    "OpenStreetMap is edited continuously: a later query may give a slightly different length"
+  ],
+  "not_checked": [
+    "the length against an official source (one web-found figure only, not opened)",
+    "the licence of the outline file",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "gdaltransform and ogr2ogr from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 compared); prepare_data.py reproduced its data files byte for byte",
+  "scripts": {
+    "make_map.py": "45b7def8dd18d444e7eb48470357052f5ad97e2ac629eaf1362282c45a0f8ff5",
+    "package_outputs.py": "ad3dd43ff50d154a6937d3f0433e8f17bb0f01a0a15e5e5abb8714dc8e8719d5",
+    "prepare_data.py": "45891f8466a9996cb15c58aa654384cac253f621cddcb639854d65a175c6da8e",
+    "write_metadata.py": "7abf51212498d415027382a324e8de9f49e829e4ee9d75ca399552ac05695d38"
+  },
+  "inputs": {
+    "London_GLA_Boundary.dbf": {
+      "sha256": "9face085fbb13de0acd8a052004846a42444555a9f39b120508a3306cf7730a0",
+      "bytes": 222
+    },
+    "London_GLA_Boundary.prj": {
+      "sha256": "d97d276680377a05a19a8b8030ae04c4a87e883a9e5c07d0c646e5402e773a89",
+      "bytes": 417
+    },
+    "London_GLA_Boundary.shp": {
+      "sha256": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+      "bytes": 174892
+    },
+    "London_GLA_Boundary.shx": {
+      "sha256": "40986fff03e794c0dd6c6b6e82a5b821ee354b114bd99bf896320d1a67b2e676",
+      "bytes": 108
+    }
+  },
+  "downloads": {
+    "osm_overpass/query.txt": {
+      "sha256": "146a817137afde7c5ce08c1a5df98b9a0eb52aa457d02901fdbc53a8c00aa8f2",
+      "bytes": 104
+    },
+    "osm_overpass/request.txt": {
+      "sha256": "89a14e512f85c45fce6aa7266497a0590d2fea950e3b657443d71391e36f6126",
+      "bytes": 593
+    },
+    "osm_overpass/source_server.txt": {
+      "sha256": "c9cf74afbca4b3a1af4af8147050992cd0c5666e3536859ec3765f4adc392e3f",
+      "bytes": 40
+    },
+    "osm_overpass/thames.json": {
+      "sha256": "14670f7117214542abb91f136eae86f7121de8817ff5b5adb7b03a87c3a7fa04",
+      "bytes": 403796
+    }
+  },
+  "data_files": {
+    "prepare_log.json": {
+      "sha256": "b2b5ce05bba21212dfd5351d00203133c41e176466680912acec204530db6a63",
+      "bytes": 1324
+    },
+    "thames_london_epsg27700.geojson": {
+      "sha256": "2c6e425227219bbb8899eae824027287824a3422e196f31c058f5b8c9b135c64",
+      "bytes": 47814
+    },
+    "thames_main_channel.npz": {
+      "sha256": "1ac3e64ee6c3b042329ef1b1739c8e81c4f9082802d16d90ea7a4520b8e15ec2",
+      "bytes": 102617
+    }
+  },
+  "outputs": {
+    "London_Thames_Day07_10MinuteMap_v1.png": {
+      "sha256": "2fba47324a4cdd26bc0977b620f614999afd389c2e5742fdde469a180ae8daab",
+      "bytes": 643552
+    },
+    "London_Thames_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "b5d42dc7aa0c590fe8656661d3fa4df13c9eecdf7c963eb5b32b7328801368eb",
+      "bytes": 1448056
+    },
+    "London_Thames_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "ecccb482d6ea23c033e18e5df76f63cf7635c5489958b04deac855543b9e3baa",
+      "bytes": 281800
+    },
+    "London_Thames_Key_numbers.json": {
+      "sha256": "acf46ee4c05204e40c4ecf2ca6eb3ba8b788308b25cf56fa9bc83d0bff8cdf97",
+      "bytes": 358
+    }
+  },
+  "posting_copies": {
+    "day7_linkedin maps/London_Thames_Day07_10MinuteMap_v1.png": {
+      "sha256": "2fba47324a4cdd26bc0977b620f614999afd389c2e5742fdde469a180ae8daab",
+      "bytes": 643552
+    },
+    "day7_linkedin maps/London_Thames_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "b5d42dc7aa0c590fe8656661d3fa4df13c9eecdf7c963eb5b32b7328801368eb",
+      "bytes": 1448056
+    },
+    "day7_facebook maps/London_Thames_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "ecccb482d6ea23c033e18e5df76f63cf7635c5489958b04deac855543b9e3baa",
+      "bytes": 281800
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 7 version 2 of the Thames map: colours only, at the user's request ('can we do same for Day 7 and use such color palette?', after the Day 8 recolour): the light palette of Day 8 version 2, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data and every number are those of version 1; the sample maps' fonts and layouts were not used. Version 1 (dark) and its files are kept unchanged",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands_and_number_box": "#FBF8F1",
+        "london_outline_fill": "#F0E9DF",
+        "london_outline_edge": "#96907E",
+        "river_and_headings": "#1E788A",
+        "river_glow": "#1E788A at 10 to 18% opacity",
+        "text_dashed_line_scale_station_outlines": "#182A36",
+        "small_notes": "#6F6A5B",
+        "big_number": "#AE7200",
+        "rules": "#D8CFBC"
+      },
+      "not_from_the_samples": "the small-note grey #6F6A5B is the sample's grey-brown (#96907E, only 3.0:1 on the cream page) made darker so it reaches 5.1:1; the big-number ochre #AE7200 is the sample's darker ochre",
+      "contrast_on_page_cream": {
+        "navy_ink": 13.9,
+        "small_notes": 5.1,
+        "teal_headings": 4.8,
+        "big_number": 3.8
+      }
+    },
+    "results": {
+      "river_km": 70.13,
+      "straight_km": 42.64,
+      "ratio": 1.645
+    },
+    "checks": [
+      "all 22 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v2.py recomputes the numbers and stops unless the key numbers equal those of version 1; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full, and the entry and exit markers, the dashed line and the labels were found legible"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply unchanged (OpenStreetMap generalises the river; main channel only; outline licence not stated)",
+      "the London outline is a slightly darker cream on a cream page, separated by a grey-brown edge line; the contrast between fill and page is low by design"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v2.py and make_map_v2.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v2.py": "df7401daa2caf3c720fcec175363b87e895f3b326207656fb69b6ba2487976aa",
+      "package_outputs_v2.py": "dc3868553e791d162f9d8f513f36aa504a886a68611580bf35299f1e697d6c45",
+      "add_version2_metadata.py": "123f832ea826458f5f168163dbe4bf2b97d8f1ba479795ab681c775695d8acea"
+    },
+    "outputs": {
+      "London_Thames_Day07_10MinuteMap_v2.png": {
+        "sha256": "cc5c962c9f27514e8074018ad42fc0bd5ccc3cfd5d27442c1add6a860aa0efe4",
+        "bytes": 689122
+      },
+      "London_Thames_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "398123811104294c624e178f6100bc44995da7b244b7df8b7031157a71190272",
+        "bytes": 1535342
+      },
+      "London_Thames_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "223e06d7033ab5e3329cfcc56c8227de68836bc6cf11333f5271443a1e6f8039",
+        "bytes": 309428
+      },
+      "London_Thames_Key_numbers_v2.json": {
+        "sha256": "56e7bf585cf3ee52afbfad7ad924db96a29e31b2dfee9d0d27025c1cacf61b3b",
+        "bytes": 628
+      }
+    },
+    "posting_copies": {
+      "day7_linkedin maps/London_Thames_Day07_10MinuteMap_v2.png": {
+        "sha256": "cc5c962c9f27514e8074018ad42fc0bd5ccc3cfd5d27442c1add6a860aa0efe4",
+        "bytes": 689122
+      },
+      "day7_linkedin maps/London_Thames_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "398123811104294c624e178f6100bc44995da7b244b7df8b7031157a71190272",
+        "bytes": 1535342
+      },
+      "day7_facebook maps/London_Thames_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "223e06d7033ab5e3329cfcc56c8227de68836bc6cf11333f5271443a1e6f8039",
+        "bytes": 309428
+      }
+    }
+  }
+}

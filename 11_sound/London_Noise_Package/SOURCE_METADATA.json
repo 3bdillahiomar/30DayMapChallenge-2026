@@ -1,0 +1,190 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, Day 11: Senses: Sound",
+  "title": "Road and rail noise in London (v1 and v2 were titled \"The hum of London\")",
+  "version": "v3 (the picture is the same as v2 except the title: \"hum\" was a vague metaphor, so it now says what is mapped; v2 =  same data, bands and shares as v1; v2 removes the headline number, replaces the five note paragraphs by a short source list, drops the unverified WHO figure from the image and makes the map about 6% larger; v1 files kept in outputs/)",
+  "v2_built_on": "2026-11-12",
+  "sources": {
+    "road_noise": {
+      "publisher": "Greater London Authority, London Datastore, \"Noise Pollution in London\", Road_Lden_London",
+      "file": "downloads/gla_noise/Road_Lden_London/Road_Lden_London.zip (13,022,338 bytes)",
+      "sha256": "5e6737745c28df16138eeb76e77ea2b7f544e0a8207479364070e00f7ca31995",
+      "request": "downloads/gla_noise/request.txt",
+      "content": "218,164 polygons in EPSG:27700, one field NoiseClass with five bands of Lden: 55.0-59.9, 60.0-64.9, 65.0-69.9, 70.0-74.9, >=75.0",
+      "licence": "the catalogue record shows \"Not set\" / no licence; the data appear to come from Defra's strategic noise mapping (Defra terms not read in this session). Reuse is not confirmed"
+    },
+    "rail_noise": {
+      "publisher": "Greater London Authority, London Datastore, \"Noise Pollution in London\", Rail_Lden_London",
+      "file": "downloads/gla_noise/Rail_Lden_London/Rail_Lden_London.zip (3,841,311 bytes)",
+      "sha256": "a0c5d4f559adab88638276eac2c7cafc58d768e63e33000176801efbc8af123c",
+      "request": "downloads/gla_noise/request.txt",
+      "content": "68,871 polygons in EPSG:27700, same field and bands as the road file",
+      "licence": "as for the road file"
+    },
+    "outline": {
+      "publisher": "Greater London Authority boundary, the copy used for the Day 7 London maps (07_10_minute_map/London_Thames_Package/inputs/London_GLA_Boundary.shp)",
+      "sha256": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+      "content": "one polygon in EPSG:27700; extent E 503,568.2-561,957.5, N 155,850.8-200,933.9; HECTARES field 159,469.7 (1,594.7 km2, which includes the Thames)",
+      "licence": "made from Ordnance Survey Boundary-Line (October 2019), contains OS data (c) Crown copyright and database right; the file itself does not state a licence"
+    },
+    "not_used": "the other four files in downloads/gla_noise (LAeq,16h and Lnight for road and rail) are downloaded but not drawn"
+  },
+  "dates_and_vintage": "the files carry an internal metadata date of 29 March 2018 and are listed on the catalogue with an upload date of 21 October 2025; they appear to be the London cut of Defra's 2017 strategic noise map (not confirmed against Defra's own files)",
+  "results": {
+    "london_area_km2": 1594.7,
+    "share_of_london_pct_55_plus": {
+      "road": 27.09,
+      "rail": 5.96,
+      "loud": 31.07
+    },
+    "share_of_london_pct_65_plus": {
+      "road": 8.58,
+      "rail": 2.3,
+      "loud": 10.66
+    },
+    "area_km2_by_band": {
+      "road": [
+        190.35,
+        104.91,
+        61.6,
+        50.3,
+        24.84
+      ],
+      "rail": [
+        34.86,
+        23.46,
+        18.77,
+        10.56,
+        7.43
+      ],
+      "loud": [
+        204.88,
+        120.59,
+        77.79,
+        60.12,
+        32.04
+      ]
+    },
+    "bands": [
+      "55 to 59.9",
+      "60 to 64.9",
+      "65 to 69.9",
+      "70 to 74.9",
+      "75 and over"
+    ],
+    "km_per_inch": 5.09
+  },
+  "grid": {
+    "origin_e_n_m": [
+      502560.0,
+      154850.0
+    ],
+    "cell_m": 10.0,
+    "size": [
+      6040,
+      4709
+    ]
+  },
+  "cells_with_noise_outside_the_outline": 1,
+  "method": "see the docstrings of prepare_data.py and make_map.py: each source rasterised by gdal_rasterize on a 10 m lattice (EPSG:27700), the louder band of road and rail kept per cell, cells counted as London when their centre is inside the outline",
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256 compared); the CSV and JSON are the same at both resolutions; the Facebook JPEG was made twice with identical bytes",
+    "the PNG was opened and criticised three times: the first render was upside down (the raster's first row is the northern edge; caught because the outline and the filled area did not match); after the fix the raster mask and the outline polygon agree at 99.97% on 400,000 random points; the headline number overlapped the map in the south-west and was moved to the empty north-east corner; the bottom note touched the legend and the band was made taller",
+    "a full-resolution crop of central London shows thin streets and the Thames bends intact",
+    "London area from the grid (1,594.7 km2) equals the outline's own HECTARES field (159,469.7 ha)",
+    "bands, shares and areas in the legend are the same numbers as London_Noise_Classes.csv",
+    "v2: two consecutive runs of make_map.py gave byte-identical PNG at 300 dpi and at 600 dpi; the class table is byte-identical to v1 (same SHA-256); the key-numbers JSON differs from v1 only in km_per_inch (5.09 instead of 5.39, because the map is larger; rebuilt v1 JSON with the old value reproduces the recorded v1 SHA-256); the render was checked for overlap and for the source lines clearing the bottom edge"
+  ],
+  "interpretation_limits": [
+    "modelled annual averages (Lden, 24 hours with evening +5 dB and night +10 dB), not measurements",
+    "road and rail traffic only; aircraft (Heathrow is in the west of the map), nightlife, building work and neighbours are not included",
+    "bands start at 55 dB, so white means below 55 dB or not mapped, not quiet; the WHO 2018 guideline for road traffic noise is 53 dB Lden (taken from search summaries, the WHO report was not opened; v1 printed this on the image, v2 does not)",
+    "percentages are shares of the outline's area, which includes the Thames and other water, not of land only",
+    "about 1.66 km2 (0.10%) of the outline lies beyond the extent of the noise files (east of E 560,822 or south of N 156,481) and shows as white",
+    "where road and rail overlap, the louder band is drawn; the two are not added together",
+    "the files date from 2018, so later roads and traffic changes are not in them"
+  ],
+  "not_checked": [
+    "the polygons against Defra's own files, and the \"2017 Round 3\" origin",
+    "how many small streets the model covers",
+    "the licence terms of the noise files and of the outline",
+    "the WHO 2018 guideline value against the WHO report",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_data.py": "71a7e2a170b27ab4375b67c6bd26a7fe1dcb11fcd2f84b0c803b2bd5e2f33a91",
+    "make_map.py": "2e1f49af89619593cc0f61a8fdf5201b34146afd1621f5c8b69208c3bcecb235",
+    "package_outputs.py": "db917cbf4e0f31bb8d81f89ddd5afda9d493e7b6531f035a4d378fbdb723ee8b",
+    "write_metadata.py": "8f1c119756d7e4a78214b4c24b988383e3cc29540225e17ab688f824dff7ccc9"
+  },
+  "outputs": {
+    "London_Noise_Classes.csv": {
+      "sha256": "c152298c80c7f271616cd4ea280b4e100a940a275734738d6a6c68edb86ab353",
+      "bytes": 284
+    },
+    "London_Noise_Day11_Sound_v1.png": {
+      "sha256": "8e7437fac0aac49e23638281ca67bf65edfe8b11c578b6582bd877d466fbefdc",
+      "bytes": 4547387
+    },
+    "London_Noise_Day11_Sound_v1_600dpi.png": {
+      "sha256": "b64e8ab47bbb5b7431c3e20040367806af2e68960a245e2649bb98e2634097af",
+      "bytes": 8999704
+    },
+    "London_Noise_Day11_Sound_v1_facebook.jpg": {
+      "sha256": "ab37a7ec206bab123b5186da795a26d0ffc2cd9c5e05c64b0320334391e0951f",
+      "bytes": 947394
+    },
+    "London_Noise_Day11_Sound_v2.png": {
+      "sha256": "0daa36aca316acb22948a3ed8bbfaca60f74a3c1c8c46fd0015e3dc953358903",
+      "bytes": 4692435
+    },
+    "London_Noise_Day11_Sound_v2_600dpi.png": {
+      "sha256": "2f4a1214e9355659540ec8d6cb4f741913ad7ea445872017986ee54693409e1b",
+      "bytes": 9183013
+    },
+    "London_Noise_Day11_Sound_v2_facebook.jpg": {
+      "sha256": "a69038a30fe9218a5324bd10b83371da6b01250fcf9e553c68cec88428fb627a",
+      "bytes": 928758
+    },
+    "London_Noise_Day11_Sound_v3.png": {
+      "sha256": "8a4843d43b53861e7e56ecabe9f9063c1ea0f160ef59ccdbb962f3c165b9f78a",
+      "bytes": 4704456
+    },
+    "London_Noise_Day11_Sound_v3_600dpi.png": {
+      "sha256": "a79dd84a37400ef381faa165a13aad3a82c5822d216f747a2913f788ff98bf83",
+      "bytes": 9207593
+    },
+    "London_Noise_Day11_Sound_v3_facebook.jpg": {
+      "sha256": "02ae6d83ebffd31bfa76d682f1bde531acad508a2f994b6fd95664978fd8c128",
+      "bytes": 935845
+    },
+    "London_Noise_Key_numbers.json": {
+      "sha256": "1d0688b031636fc22cf09db96b8ea71ed603e096e502ec5094742052eab23d13",
+      "bytes": 680
+    }
+  },
+  "posting_copies": {
+    "london_noise_linkedin maps/London_Noise_Day11_Sound_v3_600dpi.png": {
+      "sha256": "a79dd84a37400ef381faa165a13aad3a82c5822d216f747a2913f788ff98bf83",
+      "bytes": 9207593
+    },
+    "london_noise_linkedin maps/Post_Day11_LinkedIn.txt": {
+      "sha256": "00e346988e6aaed5de6c95956ab43d3ea07521ed9958ef6ebd443058c286f227",
+      "bytes": 966
+    },
+    "london_noise_facebook maps/London_Noise_Day11_Sound_v3_facebook.jpg": {
+      "sha256": "02ae6d83ebffd31bfa76d682f1bde531acad508a2f994b6fd95664978fd8c128",
+      "bytes": 935845
+    }
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "built_on": "2026-11-22",
+  "challenge": "#30DayMapChallenge 2026, Day 22: Projections",
+  "title": "Zooming out from Hargeisa (video)",
+  "version": "v1 (a film of the Day 22 map, ../World_From_Hargeisa_Package/)",
+  "request": "the user pasted a LinkedIn link to another mapper's Day 22 post (an azimuthal equidistant map zooming out to the whole planet) and asked for such an mp4 for Hargeisa; the video itself could not be seen, only the post text; made in the series' own look, nothing of the other post copied",
+  "what_it_is": "A 26-second film (1080 x 1350 px, 30 fps, H.264, no sound) of the Day 22 azimuthal equidistant map centred on Hargeisa (9.560022 N, 44.065310 E, sphere of radius 6,371.007 km): the view starts 800 km wide and zooms out to the whole Earth (rim 20,015 km); rings of true distance, 14 cities (my selection) with their shortest routes, the two poles, and seven circles of 500 km radius on the Earth that the projection stretches (the last, 17,500 km out, 7.073 times).",
+  "inputs": {
+    "land.npz": {
+      "sha256": "11fb2d3846c5167446466372bf7acfde39c2112d8a9566e348a9165354182498",
+      "bytes": 501360,
+      "origin": "../World_From_Hargeisa_Package/data/land.npz"
+    },
+    "cities.csv": {
+      "sha256": "ce61167b30f55d2056e72dfa76d84cf293908909f891fe5cf26cd492d68a7a27",
+      "bytes": 1288,
+      "origin": "../World_From_Hargeisa_Package/data/cities.csv"
+    },
+    "projection_log.json": {
+      "sha256": "db6a245b85b660c87f80542746ecc406c90ec17dbdce4c7ecb530f5f21d269a6",
+      "bytes": 636,
+      "origin": "../World_From_Hargeisa_Package/data/projection_log.json"
+    },
+    "validation_log.json": {
+      "sha256": "b615887c0e32598b613a6724480e1ced1fcbba3bf51e639b58dce1663e270e0e",
+      "bytes": 1336,
+      "origin": "../World_From_Hargeisa_Package/data/validation_log.json"
+    }
+  },
+  "sources": {
+    "natural_earth": "Natural Earth 1:50m land and 1:10m populated places 5.1.2 (public domain; \"Made with Natural Earth.\"), through the Day 22 package; nothing new was downloaded"
+  },
+  "results": {
+    "frames": 780,
+    "seconds": 26.0,
+    "zoom_seconds": [
+      2.0,
+      20.0
+    ],
+    "ring_spacings_km": [
+      50,
+      100,
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "circles": [
+      {
+        "distance_km": 2500.0,
+        "bearing_deg": 157.5,
+        "stretch": 1.026
+      },
+      {
+        "distance_km": 5000.0,
+        "bearing_deg": 295.0,
+        "stretch": 1.111
+      },
+      {
+        "distance_km": 7500.0,
+        "bearing_deg": 72.5,
+        "stretch": 1.275
+      },
+      {
+        "distance_km": 10000.0,
+        "bearing_deg": 210.0,
+        "stretch": 1.57
+      },
+      {
+        "distance_km": 12500.0,
+        "bearing_deg": 347.5,
+        "stretch": 2.123
+      },
+      {
+        "distance_km": 15000.0,
+        "bearing_deg": 125.0,
+        "stretch": 3.326
+      },
+      {
+        "distance_km": 17500.0,
+        "bearing_deg": 262.5,
+        "stretch": 7.073
+      }
+    ],
+    "seconds_when_a_city_is_fully_visible": {
+      "Nairobi": 8.17,
+      "Cairo": 10.83,
+      "Dubai": 9.97,
+      "Mumbai": 12.47,
+      "Johannesburg": 13.2,
+      "Lagos": 14.0,
+      "London": 14.23,
+      "Moscow": 14.27,
+      "Beijing": 14.87,
+      "Tokyo": 16.5,
+      "Sydney": 17.8,
+      "São Paulo": 17.7,
+      "Toronto": 16.83,
+      "Los Angeles": 18.9,
+      "North Pole": 16.33,
+      "South Pole": 17.37
+    },
+    "captions": [
+      {
+        "from_s": 0.3,
+        "to_s": 5.5,
+        "text": "Rings mark true distance from Hargeisa."
+      },
+      {
+        "from_s": 5.9,
+        "to_s": 11.1,
+        "text": "A straight line from the centre is the shortest route."
+      },
+      {
+        "from_s": 11.5,
+        "to_s": 16.2,
+        "text": "Each teal shape is the same circle: a radius of 500 km on the Earth."
+      },
+      {
+        "from_s": 16.6,
+        "to_s": 20.2,
+        "text": "The farther from Hargeisa, the more a shape stretches."
+      },
+      {
+        "from_s": 20.6,
+        "to_s": 26.0,
+        "text": "The edge of the circle is one point: the opposite side of the Earth."
+      }
+    ]
+  },
+  "validation": {
+    "passed": true,
+    "checks_done": 5,
+    "results": {
+      "1_cities_vs_proj": {
+        "cities": 14,
+        "largest_difference_m": 0.0495
+      },
+      "2_circles_vs_proj": {
+        "circles": 7,
+        "points_each": 361,
+        "largest_difference_m": 0.0
+      },
+      "3_circles_on_the_earth": {
+        "largest_radius_error_m": 0.5748,
+        "largest_centre_distance_error_m": 0.4208
+      },
+      "4_stretch": {
+        "largest_relative_difference_to_c_over_sin_c": 0.00967,
+        "largest_relative_radial_difference": 0.0118,
+        "largest_stretch": 7.073
+      },
+      "5_land": {
+        "vertices": 70708,
+        "farthest_vertex_km": 19703.934,
+        "rim_km": 20015.109
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_video_data_twice": {
+      "files_compared": 3,
+      "identical": true
+    },
+    "make_video_twice": {
+      "files_compared": 5,
+      "identical": true,
+      "mp4_sha256": "79088f0f528352ddaa888ed71c1d018cfdd7949ad8ad4469f00b662c0fe97dad"
+    }
+  },
+  "method": "see the docstrings of prepare_video_data.py, validate_video_data.py, make_video.py, check_video.py and repro_test.py",
+  "checks": [
+    "14 cities against PROJ aeqd (largest difference 0.0495 m); 7 x 361 circle points against PROJ (0.0 m)",
+    "circles are circles on the Earth: radius error 0.5748 m, centre distance error 0.4208 m",
+    "measured stretch within 0.97 per cent of c / sin(c) (largest 7.073); land inside the rim (farthest vertex 19703.934 km)",
+    "make_video.py checks every one of the 780 frames: labels inside the view, none touching, text inside the page margins",
+    "check_video.py: H.264 yuv420p 1080 x 1350 30 fps 780 frames 26.00 s; nine decoded key frames close to the drawn frames; no jump between neighbouring frames (limit 3 of 255 is mine)",
+    "two runs of prepare_video_data.py and two runs of make_video.py gave identical files (the MP4 byte for byte)",
+    "check_post_numbers.py recomputes the numbers of the post",
+    "posting copies byte-identical to the MP4 (SHA-256)",
+    "frames pulled out of the finished MP4 and the key-frame sheet were looked at"
+  ],
+  "interpretation_limits": [
+    "only distances and directions from Hargeisa are true; shapes and sizes stretch towards the edge",
+    "distances are on a sphere of 6,371 km, rounded to 100 km; at most 0.4 per cent different on the WGS 84 ellipsoid",
+    "Natural Earth 1:50m is a generalised coast, visible at 800 km across",
+    "the 14 cities and the places of the seven circles are my choices",
+    "the film is silent and small text on a phone is untested in the LinkedIn and Facebook players"
+  ],
+  "not_checked": [
+    "how the film plays and reads on LinkedIn and Facebook",
+    "a check of the coast against another source (Day 22 checks stand)",
+    "whether a rotating globe or a morphing-projection film was meant"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "imageio-ffmpeg": "0.8.1"
+    },
+    "ffmpeg": "9.0",
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_video_data.py": "74425f1d2948a87804a6c1cd11a6d45c457a4bb7fa17e81094fc0a28deee32fa",
+    "validate_video_data.py": "5cf8edec16528e674087dcf937d664cb3ce3ba753f50ad15294291f5f30c0a60",
+    "make_video.py": "31810b5ea39dc90d7ccad7a93bfe33953424071868ec2d9765863f34100930e7",
+    "check_video.py": "6a834974410c30f9794f3829c81b60d4f6cc19d2685163adb75937e46387b76d",
+    "check_post_numbers.py": "c821de5fe3c9a6dc049f146e8b547f67aea3f06cc0c5c7030333b806091444a0",
+    "package_outputs.py": "3061c76c7682b8be4fc08700734e90388b6a62f70e5651154940a6cc98b3a1e6",
+    "repro_test.py": "90c507e2385b2dce9f428455c179a3535fe382ab2800f542b9e373750db26a4c",
+    "make_music.py": "f718b2f1b4a0bb04a6443242917568886d3047ed8b641735f7849362f4d1beab",
+    "add_music.py": "f9698e0d6f628d92e415369d6e84303bdbbacf32e99b8e250a8044a6210df612",
+    "check_audio.py": "5e345114f6da60f3504f1323f352868af8db5bfd2f6d248ef7cef3fb9f8ae5fc",
+    "repro_test_music.py": "74f6492cdddc4e375dc37899154ed57ef781f02c7eb46770c315bd65b57cc275",
+    "write_metadata.py": "1c921bfb2d777979142f572341fee4bb2c7fb2f595e8058e77863ae990366661"
+  },
+  "data_files": {
+    "check_frames.npz": {
+      "sha256": "a64dc04ed09e2fb16cfffc0ad87d782a1863c57ff697f6468806e502bbf5fdf4",
+      "bytes": 2153329
+    },
+    "circles.csv": {
+      "sha256": "5ab70f8c1f63adb84b0da43c7e50e3a5e40da45d993b5ef7397940d81b934ca5",
+      "bytes": 629
+    },
+    "circles.npz": {
+      "sha256": "b8dce688fa1ca5524fa069c84e9c3d1e8858e7b0641b6c5c2d0abe37b9544313",
+      "bytes": 69889
+    },
+    "piano_check.json": {
+      "sha256": "e7e8debd37bb258672bb47fc2e70f8492cc9e3b5ea139b76c20634cc88813caa",
+      "bytes": 1055
+    },
+    "piano_log.json": {
+      "sha256": "8f43614d7434c46bde63e15c2fc8384af74bf5aee0f19341b19ce64ff7a1fb5c",
+      "bytes": 400
+    },
+    "piano_notes.csv": {
+      "sha256": "ffea698ef5d5b1b61f0b5e745ee98e7b55adc3cc6f8befec7858400b081ec301",
+      "bytes": 2907
+    },
+    "repro_log.json": {
+      "sha256": "d782c0bc795c4b82177c8d7f9b34fa048a80a60f3b91deefd371986f78ed3c72",
+      "bytes": 235
+    },
+    "repro_music_log.json": {
+      "sha256": "a54b9f3b87eabf65056b6bc7b21b2aea67be054ed855368119da8220f10ef2d5",
+      "bytes": 421
+    },
+    "video_data_log.json": {
+      "sha256": "ea7253b583c48229cf28a94daa42dd7f30a49602227048cfde1722f1f5f86b82",
+      "bytes": 879
+    },
+    "video_validation_log.json": {
+      "sha256": "f510e456e7c22c8c1820fa8f9c753bac431a9968ac9d6354cf66e902682a4a33",
+      "bytes": 612
+    }
+  },
+  "post_text": {
+    "Post_Day22_Zoom_Out_LinkedIn.txt": "a150b7028678d12a3aa6b11dcce910b05fcb277fe5eff0c28a88d9fe43b191d4"
+  },
+  "outputs": {
+    "Hargeisa_Zoom_Out_Camera.csv": {
+      "sha256": "32d299249af39a0f8dc59477bff902ee901e963f4fcb99345f6906b9093a271a",
+      "bytes": 1300
+    },
+    "Hargeisa_Zoom_Out_Day22_Projections.mp4": {
+      "sha256": "79088f0f528352ddaa888ed71c1d018cfdd7949ad8ad4469f00b662c0fe97dad",
+      "bytes": 7663277
+    },
+    "Hargeisa_Zoom_Out_Day22_Projections_keyframes.png": {
+      "sha256": "dca6f7d29cb1e5fbac845c778722109ec0d877a835c576d4aae5e3fcbef223b5",
+      "bytes": 1070243
+    },
+    "Hargeisa_Zoom_Out_Day22_Projections_last_frame.png": {
+      "sha256": "c39a685852cef5c150112402248964f891a68e4248478e1bd8b2ea6d9e654c8a",
+      "bytes": 386323
+    },
+    "Hargeisa_Zoom_Out_Day22_Projections_piano.mp4": {
+      "sha256": "93d03bab887d42be25e0ce8cc71c1742d7cebd1ec9d4efa92891f9e29bcde07a",
+      "bytes": 8308785
+    },
+    "Hargeisa_Zoom_Out_Key_numbers.json": {
+      "sha256": "ce1f627c53467162fb36c7a6f25284c180ce7be9c2e0c6880c0b4b50b2e635db",
+      "bytes": 2239
+    },
+    "Hargeisa_Zoom_Out_Piano_26s.wav": {
+      "sha256": "de1cac2bf701a6caf8e8e19e22f951ed2325f4c9fdfda61c9ea9565ff6e54e9c",
+      "bytes": 4586444
+    },
+    "audio_check.txt": {
+      "sha256": "05ad908b266275497d9dabfda09fb89e4d8be97595fc00a78948ebbecd25cff9",
+      "bytes": 697
+    },
+    "video_check.txt": {
+      "sha256": "5e4c1d6dc52eab0b96e1727ac0937f76e2d13b040afc7a6758bede8c73842e41",
+      "bytes": 951
+    }
+  },
+  "posting_copies": {
+    "hargeisa_zoom_out_linkedin maps/Hargeisa_Zoom_Out_Day22_Projections.mp4": {
+      "sha256": "79088f0f528352ddaa888ed71c1d018cfdd7949ad8ad4469f00b662c0fe97dad",
+      "bytes": 7663277
+    },
+    "hargeisa_zoom_out_linkedin maps/Hargeisa_Zoom_Out_Day22_Projections_piano.mp4": {
+      "sha256": "93d03bab887d42be25e0ce8cc71c1742d7cebd1ec9d4efa92891f9e29bcde07a",
+      "bytes": 8308785
+    },
+    "hargeisa_zoom_out_linkedin maps/Post_Day22_Zoom_Out_LinkedIn.txt": {
+      "sha256": "a150b7028678d12a3aa6b11dcce910b05fcb277fe5eff0c28a88d9fe43b191d4",
+      "bytes": 722
+    },
+    "hargeisa_zoom_out_facebook maps/Hargeisa_Zoom_Out_Day22_Projections.mp4": {
+      "sha256": "79088f0f528352ddaa888ed71c1d018cfdd7949ad8ad4469f00b662c0fe97dad",
+      "bytes": 7663277
+    },
+    "hargeisa_zoom_out_facebook maps/Hargeisa_Zoom_Out_Day22_Projections_piano.mp4": {
+      "sha256": "93d03bab887d42be25e0ce8cc71c1742d7cebd1ec9d4efa92891f9e29bcde07a",
+      "bytes": 8308785
+    }
+  },
+  "music": {
+    "request": "the user asked for \"simple free music piano\" and then \"with nocopy rights\"",
+    "what_it_is": "an original solo-piano piece of 26.0 s (72 notes, C major, chords C Am F G C in bars of 4 s, 60 bpm) written and synthesised in make_music.py (additive synthesis); no sample, no recording, no melody of anyone else's: nothing to license or credit",
+    "files": {
+      "video_with_music": "Hargeisa_Zoom_Out_Day22_Projections_piano.mp4",
+      "audio": "Hargeisa_Zoom_Out_Piano_26s.wav",
+      "notes": "data/piano_notes.csv"
+    },
+    "loudness_lufs": -16.0,
+    "true_peak_dbtp": -1.1,
+    "video_stream": "copied from the silent film (same MD5 of the video packets)",
+    "validation": {
+      "passed": true,
+      "checks_done": 6,
+      "results": {
+        "1_container": {
+          "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 2354 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+          "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 192 kb/s (default)",
+          "seconds": 26.0,
+          "frames": 780
+        },
+        "2_video_stream_unchanged": {
+          "md5_of_video_packets": "MD5=8139936c9c3532a7122144dad9dc7cfa"
+        },
+        "3_loudness": {
+          "integrated_lufs": -16.0,
+          "true_peak_dbtp": -1.1,
+          "largest_sample": 0.8785
+        },
+        "4_start_end_dropouts": {
+          "first_sample": 0.0,
+          "first_50ms_rms_dbfs": -41.9,
+          "last_300ms_rms_dbfs": -65.1,
+          "quietest_of_the_first_24_seconds_dbfs": -23.8
+        },
+        "5_notes_in_the_spectrum": {
+          "moments": 60,
+          "notes_looked_for": 91,
+          "notes_found": 91,
+          "not_found": []
+        },
+        "6_score": {
+          "notes": 72,
+          "key": "C major",
+          "bass_pitch_classes_by_bar": [
+            0,
+            9,
+            5,
+            7,
+            0
+          ],
+          "meaning": "C A F G C"
+        }
+      }
+    },
+    "reproducibility": {
+      "make_music_and_add_music_twice": {
+        "files_compared": 3,
+        "identical": true,
+        "sha256": {
+          "Hargeisa_Zoom_Out_Piano_26s.wav": "de1cac2bf701a6caf8e8e19e22f951ed2325f4c9fdfda61c9ea9565ff6e54e9c",
+          "piano_notes.csv": "ffea698ef5d5b1b61f0b5e745ee98e7b55adc3cc6f8befec7858400b081ec301",
+          "Hargeisa_Zoom_Out_Day22_Projections_piano.mp4": "93d03bab887d42be25e0ce8cc71c1742d7cebd1ec9d4efa92891f9e29bcde07a"
+        }
+      }
+    },
+    "not_checked": [
+      "how it sounds (the maker cannot hear it; the checks show notes, loudness and timing, not taste)",
+      "platform audio matching on LinkedIn and Facebook (not tried; not expected for an original piece)",
+      "playback with sound on LinkedIn and Facebook"
+    ]
+  }
+}

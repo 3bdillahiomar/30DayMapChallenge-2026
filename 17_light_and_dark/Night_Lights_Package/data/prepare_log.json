@@ -1,0 +1,1520 @@
+{
+ "inputs_sha256": {
+  "2026-11-07/night.png": "7df7f8882b4f452ee1c2d738694cf6e4eb7f2c51a385802bf6fc4cb637d3a08c",
+  "2026-11-08/night.png": "a2e45dd919adef5eba4cfeb2244dc8b3a466ea32546368750ac005c465f4c284",
+  "2026-11-09/night.png": "483ebbd37e380e1a9d75b5046e38ba0390de358e74fcff63020ffa405a30d4b4",
+  "2026-11-10/night.png": "6fa9bd2ea1e646f93c56b15292388243cb0c75fefab23bbfcfcaeb004c31b9fa",
+  "2026-11-11/night.png": "699c18656084d3ccbad6cc6f735d2e64cc3bc15ed5194dfb8857668511c8dccf",
+  "2026-11-12/night.png": "fe19f1a2b1985cf71404f99181980e22245f43dc2cfd606f2f24669f44fbede5",
+  "VIIRS_DayNightBand_At_Sensor_Radiance.xml": "ee7d4269eef5006e2206e12d74b5b00bccefee960e96e4ca4eac88f3fdd08cf0",
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+  "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+  "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+ },
+ "layer": "VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance",
+ "grid": {
+  "degrees_per_pixel": 0.00439453125,
+  "columns_from_180W": [
+   49624,
+   52776
+  ],
+  "rows_from_90N": [
+   17380,
+   21031
+  ],
+  "size_px": [
+   3152,
+   3651
+  ],
+  "bbox_lon_lat": [
+   38.07421875,
+   -2.42138671875,
+   51.92578125,
+   13.623046875
+  ]
+ },
+ "window_lon_lat": {
+  "west": 38.24121,
+  "south": -2.3,
+  "east": 51.75879,
+  "north": 13.5,
+  "true_scale_latitude": 5.6,
+  "km_per_inch_on_a_12_x_14_inch_page": 124.803,
+  "metres_per_degree_at_that_latitude": {
+   "latitude": 110584.9,
+   "longitude": 110791.7
+  }
+ },
+ "radiance_units": "nW/(cm2 sr)",
+ "top_coded_at": 38.2,
+ "tones_in_the_colour_map": 180,
+ "nights": {
+  "2026-11-07": {
+   "pct_in_the_darkest_tone": 30.2,
+   "pixels_in_the_top_tone": 673,
+   "pct_at_1_or_more": 0.304
+  },
+  "2026-11-08": {
+   "pct_in_the_darkest_tone": 61.47,
+   "pixels_in_the_top_tone": 615,
+   "pct_at_1_or_more": 0.193
+  },
+  "2026-11-09": {
+   "pct_in_the_darkest_tone": 72.55,
+   "pixels_in_the_top_tone": 200,
+   "pct_at_1_or_more": 0.205
+  },
+  "2026-11-10": {
+   "pct_in_the_darkest_tone": 62.58,
+   "pixels_in_the_top_tone": 1129,
+   "pct_at_1_or_more": 0.318
+  },
+  "2026-11-11": {
+   "pct_in_the_darkest_tone": 33.25,
+   "pixels_in_the_top_tone": 2254,
+   "pct_at_1_or_more": 0.316
+  },
+  "2026-11-12": {
+   "pct_in_the_darkest_tone": 33.42,
+   "pixels_in_the_top_tone": 406,
+   "pct_at_1_or_more": 0.198
+  }
+ },
+ "combined": {
+  "rule": "median of the six nights (mean of the two middle values) of the radiance at the middle of each tone",
+  "in_the_window": {
+   "pct_of_pixels_at_0_5_or_more": 0.4,
+   "pct_at_1_or_more": 0.206,
+   "pct_at_5_or_more": 0.0599,
+   "pixels_at_the_top": 312,
+   "pct_of_land_pixels_at_0_5_or_more": 0.605,
+   "pct_of_sea_pixels_at_0_5_or_more": 0.079
+  },
+  "dark_places_for_reference": {
+   "open ocean, 47 to 51 E, 2 S to 1 N": {
+    "median": 0.1,
+    "pct_99": 0.2,
+    "pct_99_9": 0.25,
+    "highest": 0.4
+   },
+   "inland, 46.5 to 48.5 E, 5.2 to 6.2 N": {
+    "median": 0.15,
+    "pct_99": 0.25,
+    "pct_99_9": 0.35,
+    "highest": 3.05
+   }
+  }
+ },
+ "sea_names": {
+  "Gulf of Aden": {
+   "typed_lon_lat": [
+    47.6,
+    12.7
+   ],
+   "inside_the_natural_earth_area_of_that_name": true
+  },
+  "INDIAN OCEAN": {
+   "typed_lon_lat": [
+    49.6,
+    5.4
+   ],
+   "inside_the_natural_earth_area_of_that_name": true
+  }
+ },
+ "coast_lines": 5,
+ "boundary_lines": {
+  "International boundary (verify)": 49,
+  "Disputed (please verify)": 1,
+  "Indefinite (please verify)": 3
+ },
+ "places": [
+  {
+   "name": "Addis Ababa",
+   "nameascii": "Addis Ababa",
+   "adm0name": "Ethiopia",
+   "pop_max": 3100000,
+   "lon": 38.69806,
+   "lat": 9.03526,
+   "median_within_3_km": 31.45,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 5.23,
+   "middle_of_the_light_lon_lat": [
+    38.74912,
+    9.01183
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    30.75,
+    19.85,
+    38.2,
+    32.15,
+    10.05
+   ]
+  },
+  {
+   "name": "Mogadishu",
+   "nameascii": "Mogadishu",
+   "adm0name": "Somalia",
+   "pop_max": 1100000,
+   "lon": 45.36473,
+   "lat": 2.06863,
+   "median_within_3_km": 21.48,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 7.05,
+   "middle_of_the_light_lon_lat": [
+    45.32222,
+    2.03009
+   ],
+   "each_night_within_3_km": [
+    24.2,
+    18.45,
+    20.5,
+    17.6,
+    22.45,
+    26.5
+   ]
+  },
+  {
+   "name": "Aden",
+   "nameascii": "Aden",
+   "adm0name": "Yemen",
+   "pop_max": 1000000,
+   "lon": 45.00949,
+   "lat": 12.77972,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 5.89,
+   "middle_of_the_light_lon_lat": [
+    45.01506,
+    12.81787
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Djibouti",
+   "nameascii": "Djibouti",
+   "adm0name": "Djibouti",
+   "pop_max": 923000,
+   "lon": 43.148,
+   "lat": 11.59501,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 1.52,
+   "middle_of_the_light_lon_lat": [
+    43.12602,
+    11.56919
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Hargeisa",
+   "nameascii": "Hargeysa",
+   "adm0name": "Somaliland",
+   "pop_max": 477876,
+   "lon": 44.06531,
+   "lat": 9.56002,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 4.84,
+   "middle_of_the_light_lon_lat": [
+    44.05982,
+    9.55516
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Nazret",
+   "nameascii": "Nazret",
+   "adm0name": "Ethiopia",
+   "pop_max": 476892,
+   "lon": 39.27,
+   "lat": 8.54998,
+   "median_within_3_km": 17.0,
+   "median_within_10_km": 19.22,
+   "brightest_pixel_km_from_the_point": 4.36,
+   "middle_of_the_light_lon_lat": [
+    39.27154,
+    8.53862
+   ],
+   "each_night_within_3_km": [
+    20.85,
+    1.15,
+    21.15,
+    18.7,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Dire Dawa",
+   "nameascii": "Dire Dawa",
+   "adm0name": "Ethiopia",
+   "pop_max": 252279,
+   "lon": 41.86002,
+   "lat": 9.58999,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 1.65,
+   "middle_of_the_light_lon_lat": [
+    41.85328,
+    9.60072
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    21.75,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Berbera",
+   "nameascii": "Berbera",
+   "adm0name": "Somaliland",
+   "pop_max": 242344,
+   "lon": 45.01641,
+   "lat": 10.43555,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 2.04,
+   "middle_of_the_light_lon_lat": [
+    44.99585,
+    10.42469
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Kismaayo",
+   "nameascii": "Kismaayo",
+   "adm0name": "Somalia",
+   "pop_max": 234852,
+   "lon": 42.51832,
+   "lat": -0.35663,
+   "median_within_3_km": 5.95,
+   "median_within_10_km": 12.4,
+   "brightest_pixel_km_from_the_point": 4.18,
+   "middle_of_the_light_lon_lat": [
+    42.55269,
+    -0.35788
+   ],
+   "each_night_within_3_km": [
+    7.05,
+    7.35,
+    6.45,
+    7.25,
+    1.35,
+    0.65
+   ]
+  },
+  {
+   "name": "Jamaame",
+   "nameascii": "Jamaame",
+   "adm0name": "Somalia",
+   "pop_max": 185270,
+   "lon": 42.75056,
+   "lat": 0.07218,
+   "median_within_3_km": 0.25,
+   "median_within_10_km": 0.25,
+   "brightest_pixel_km_from_the_point": 8.86,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.45,
+    0.15,
+    0.15,
+    0.15,
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "name": "Dese",
+   "nameascii": "Dese",
+   "adm0name": "Ethiopia",
+   "pop_max": 183802,
+   "lon": 39.63003,
+   "lat": 11.12998,
+   "median_within_3_km": 5.52,
+   "median_within_10_km": 5.52,
+   "brightest_pixel_km_from_the_point": 1.81,
+   "middle_of_the_light_lon_lat": [
+    39.63777,
+    11.13602
+   ],
+   "each_night_within_3_km": [
+    17.6,
+    8.7,
+    2.35,
+    15.55,
+    0.45,
+    1.45
+   ]
+  },
+  {
+   "name": "Ceerigaabo",
+   "nameascii": "Ceerigaabo",
+   "adm0name": "Somaliland",
+   "pop_max": 180000,
+   "lon": 47.3333,
+   "lat": 10.5833,
+   "median_within_3_km": 1.0,
+   "median_within_10_km": 9.02,
+   "brightest_pixel_km_from_the_point": 5.04,
+   "middle_of_the_light_lon_lat": [
+    47.36901,
+    10.61173
+   ],
+   "each_night_within_3_km": [
+    0.85,
+    0.35,
+    1.35,
+    3.45,
+    2.75,
+    0.95
+   ]
+  },
+  {
+   "name": "Harar",
+   "nameascii": "Harar",
+   "adm0name": "Ethiopia",
+   "pop_max": 174994,
+   "lon": 42.15003,
+   "lat": 9.31996,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 2.95,
+   "middle_of_the_light_lon_lat": [
+    42.13032,
+    9.30598
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Awasa",
+   "nameascii": "Awasa",
+   "adm0name": "Ethiopia",
+   "pop_max": 133097,
+   "lon": 38.477,
+   "lat": 7.06,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 0.76,
+   "middle_of_the_light_lon_lat": [
+    38.48117,
+    7.05621
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    18.7,
+    13.1
+   ]
+  },
+  {
+   "name": "Baydhabo",
+   "nameascii": "Baydhabo",
+   "adm0name": "Somalia",
+   "pop_max": 129839,
+   "lon": 43.64999,
+   "lat": 3.11998,
+   "median_within_3_km": 5.85,
+   "median_within_10_km": 5.85,
+   "brightest_pixel_km_from_the_point": 0.41,
+   "middle_of_the_light_lon_lat": [
+    43.65366,
+    3.11837
+   ],
+   "each_night_within_3_km": [
+    5.35,
+    0.55,
+    8.15,
+    6.35,
+    16.05,
+    1.65
+   ]
+  },
+  {
+   "name": "Shashemene",
+   "nameascii": "Shashemene",
+   "adm0name": "Ethiopia",
+   "pop_max": 114350,
+   "lon": 38.59004,
+   "lat": 7.2004,
+   "median_within_3_km": 30.07,
+   "median_within_10_km": 30.07,
+   "brightest_pixel_km_from_the_point": 1.8,
+   "middle_of_the_light_lon_lat": [
+    38.60592,
+    7.19508
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    7.35,
+    22.8,
+    3.95
+   ]
+  },
+  {
+   "name": "Jawhar",
+   "nameascii": "Jawhar",
+   "adm0name": "Somalia",
+   "pop_max": 111308,
+   "lon": 45.51659,
+   "lat": 2.767,
+   "median_within_3_km": 4.25,
+   "median_within_10_km": 4.25,
+   "brightest_pixel_km_from_the_point": 2.18,
+   "middle_of_the_light_lon_lat": [
+    45.50036,
+    2.77612
+   ],
+   "each_night_within_3_km": [
+    5.85,
+    0.35,
+    3.35,
+    5.45,
+    5.85,
+    4.15
+   ]
+  },
+  {
+   "name": "Burco",
+   "nameascii": "Burco",
+   "adm0name": "Somaliland",
+   "pop_max": 106593,
+   "lon": 45.54,
+   "lat": 9.52039,
+   "median_within_3_km": 26.58,
+   "median_within_10_km": 26.58,
+   "brightest_pixel_km_from_the_point": 0.19,
+   "middle_of_the_light_lon_lat": [
+    45.53864,
+    9.52064
+   ],
+   "each_night_within_3_km": [
+    12.3,
+    6.9,
+    24.6,
+    31.25,
+    38.2,
+    28.55
+   ]
+  },
+  {
+   "name": "Assab",
+   "nameascii": "Assab",
+   "adm0name": "Eritrea",
+   "pop_max": 105496,
+   "lon": 42.72999,
+   "lat": 13.01002,
+   "median_within_3_km": 0.9,
+   "median_within_10_km": 0.9,
+   "brightest_pixel_km_from_the_point": 1.46,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    1.35,
+    0.75,
+    0.75,
+    1.65,
+    0.45,
+    1.15
+   ]
+  },
+  {
+   "name": "Mekele",
+   "nameascii": "Mekele",
+   "adm0name": "Ethiopia",
+   "pop_max": 95856,
+   "lon": 39.46998,
+   "lat": 13.49999,
+   "median_within_3_km": 16.67,
+   "median_within_10_km": 16.67,
+   "brightest_pixel_km_from_the_point": 1.03,
+   "middle_of_the_light_lon_lat": [
+    39.46546,
+    13.49502
+   ],
+   "each_night_within_3_km": [
+    19.85,
+    26.9,
+    25.7,
+    0.65,
+    0.65,
+    29.85
+   ]
+  },
+  {
+   "name": "Asela",
+   "nameascii": "Asela",
+   "adm0name": "Ethiopia",
+   "pop_max": 82240,
+   "lon": 39.13993,
+   "lat": 7.9504,
+   "median_within_3_km": 5.92,
+   "median_within_10_km": 5.92,
+   "brightest_pixel_km_from_the_point": 0.81,
+   "middle_of_the_light_lon_lat": [
+    39.13374,
+    7.95813
+   ],
+   "each_night_within_3_km": [
+    15.3,
+    0.55,
+    1.95,
+    10.9,
+    18.95,
+    1.55
+   ]
+  },
+  {
+   "name": "Gode",
+   "nameascii": "Gode",
+   "adm0name": "Ethiopia",
+   "pop_max": 75000,
+   "lon": 43.45,
+   "lat": 5.95001,
+   "median_within_3_km": 0.25,
+   "median_within_10_km": 1.0,
+   "brightest_pixel_km_from_the_point": 9.98,
+   "middle_of_the_light_lon_lat": [
+    43.53882,
+    5.96558
+   ],
+   "each_night_within_3_km": [
+    0.35,
+    0.25,
+    0.15,
+    0.35,
+    0.75,
+    0.35
+   ]
+  },
+  {
+   "name": "Garissa",
+   "nameascii": "Garissa",
+   "adm0name": "Kenya",
+   "pop_max": 67861,
+   "lon": 39.67002,
+   "lat": -0.43963,
+   "median_within_3_km": 14.7,
+   "median_within_10_km": 15.23,
+   "brightest_pixel_km_from_the_point": 3.23,
+   "middle_of_the_light_lon_lat": [
+    39.65207,
+    -0.44695
+   ],
+   "each_night_within_3_km": [
+    20.85,
+    18.7,
+    8.0,
+    28.55,
+    12.3,
+    1.75
+   ]
+  },
+  {
+   "name": "Boorama",
+   "nameascii": "Boorama",
+   "adm0name": "Somaliland",
+   "pop_max": 67664,
+   "lon": 43.18004,
+   "lat": 9.94041,
+   "median_within_3_km": 28.0,
+   "median_within_10_km": 28.0,
+   "brightest_pixel_km_from_the_point": 0.39,
+   "middle_of_the_light_lon_lat": [
+    43.18462,
+    9.93324
+   ],
+   "each_night_within_3_km": [
+    36.8,
+    32.15,
+    23.5,
+    38.2,
+    25.3,
+    38.2
+   ]
+  },
+  {
+   "name": "Lahij",
+   "nameascii": "Lahij",
+   "adm0name": "Yemen",
+   "pop_max": 66288,
+   "lon": 44.88376,
+   "lat": 13.05818,
+   "median_within_3_km": 14.75,
+   "median_within_10_km": 14.75,
+   "brightest_pixel_km_from_the_point": 0.95,
+   "middle_of_the_light_lon_lat": [
+    44.88853,
+    13.04104
+   ],
+   "each_night_within_3_km": [
+    16.8,
+    12.7,
+    28.1,
+    18.7,
+    0.75,
+    27.3
+   ]
+  },
+  {
+   "name": "Debre Birhan",
+   "nameascii": "Debre Birhan",
+   "adm0name": "Ethiopia",
+   "pop_max": 65231,
+   "lon": 39.53003,
+   "lat": 9.68038,
+   "median_within_3_km": 12.8,
+   "median_within_10_km": 16.02,
+   "brightest_pixel_km_from_the_point": 4.88,
+   "middle_of_the_light_lon_lat": [
+    39.52316,
+    9.66286
+   ],
+   "each_night_within_3_km": [
+    23.5,
+    1.95,
+    2.55,
+    38.2,
+    6.75,
+    34.15
+   ]
+  },
+  {
+   "name": "Beledweyne",
+   "nameascii": "Beledweyne",
+   "adm0name": "Somalia",
+   "pop_max": 62945,
+   "lon": 45.20002,
+   "lat": 4.73998,
+   "median_within_3_km": 4.8,
+   "median_within_10_km": 4.8,
+   "brightest_pixel_km_from_the_point": 1.11,
+   "middle_of_the_light_lon_lat": [
+    45.21448,
+    4.73958
+   ],
+   "each_night_within_3_km": [
+    3.75,
+    6.75,
+    2.95,
+    7.05,
+    3.55,
+    8.7
+   ]
+  },
+  {
+   "name": "Gaalkacyo",
+   "nameascii": "Gaalkacyo",
+   "adm0name": "Somalia",
+   "pop_max": 61200,
+   "lon": 47.43001,
+   "lat": 6.76996,
+   "median_within_3_km": 6.15,
+   "median_within_10_km": 6.15,
+   "brightest_pixel_km_from_the_point": 1.03,
+   "middle_of_the_light_lon_lat": [
+    47.43053,
+    6.76266
+   ],
+   "each_night_within_3_km": [
+    6.9,
+    6.25,
+    7.25,
+    2.15,
+    4.45,
+    12.9
+   ]
+  },
+  {
+   "name": "Laascaanood",
+   "nameascii": "Laascaanood",
+   "adm0name": "Somaliland",
+   "pop_max": 60100,
+   "lon": 47.3167,
+   "lat": 8.4333,
+   "median_within_3_km": 0.4,
+   "median_within_10_km": 5.85,
+   "brightest_pixel_km_from_the_point": 6.1,
+   "middle_of_the_light_lon_lat": [
+    47.3621,
+    8.47367
+   ],
+   "each_night_within_3_km": [
+    0.75,
+    0.35,
+    0.55,
+    0.45,
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "name": "Jijiga",
+   "nameascii": "Jijiga",
+   "adm0name": "Ethiopia",
+   "pop_max": 56821,
+   "lon": 42.78999,
+   "lat": 9.35042,
+   "median_within_3_km": 38.2,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 0.77,
+   "middle_of_the_light_lon_lat": [
+    42.80853,
+    9.34857
+   ],
+   "each_night_within_3_km": [
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2,
+    38.2
+   ]
+  },
+  {
+   "name": "Mandera",
+   "nameascii": "Mandera",
+   "adm0name": "Somalia",
+   "pop_max": 52885,
+   "lon": 41.86002,
+   "lat": 3.94044,
+   "median_within_3_km": 7.65,
+   "median_within_10_km": 7.65,
+   "brightest_pixel_km_from_the_point": 0.57,
+   "middle_of_the_light_lon_lat": [
+    41.85903,
+    3.93409
+   ],
+   "each_night_within_3_km": [
+    8.4,
+    3.05,
+    4.25,
+    8.95,
+    9.7,
+    8.7
+   ]
+  },
+  {
+   "name": "Dila",
+   "nameascii": "Dila",
+   "adm0name": "Ethiopia",
+   "pop_max": 47021,
+   "lon": 38.31,
+   "lat": 6.41042,
+   "median_within_3_km": 9.2,
+   "median_within_10_km": 9.2,
+   "brightest_pixel_km_from_the_point": 1.36,
+   "middle_of_the_light_lon_lat": [
+    38.29842,
+    6.41835
+   ],
+   "each_night_within_3_km": [
+    19.55,
+    17.85,
+    36.8,
+    1.15,
+    0.85,
+    0.55
+   ]
+  },
+  {
+   "name": "Boosaaso",
+   "nameascii": "Boosaaso",
+   "adm0name": "Somalia",
+   "pop_max": 46969,
+   "lon": 49.17998,
+   "lat": 11.28002,
+   "median_within_3_km": 34.68,
+   "median_within_10_km": 34.68,
+   "brightest_pixel_km_from_the_point": 0.36,
+   "middle_of_the_light_lon_lat": [
+    49.18173,
+    11.27678
+   ],
+   "each_night_within_3_km": [
+    34.15,
+    37.9,
+    26.1,
+    35.2,
+    38.2,
+    1.05
+   ]
+  },
+  {
+   "name": "Wajir",
+   "nameascii": "Wajir",
+   "adm0name": "Kenya",
+   "pop_max": 45771,
+   "lon": 40.05,
+   "lat": 1.75037,
+   "median_within_3_km": 13.5,
+   "median_within_10_km": 13.5,
+   "brightest_pixel_km_from_the_point": 1.43,
+   "middle_of_the_light_lon_lat": [
+    40.06075,
+    1.74524
+   ],
+   "each_night_within_3_km": [
+    0.75,
+    13.5,
+    14.4,
+    17.05,
+    20.15,
+    0.55
+   ]
+  },
+  {
+   "name": "Ali Sabih",
+   "nameascii": "Ali Sabih",
+   "adm0name": "Djibouti",
+   "pop_max": 40074,
+   "lon": 42.71252,
+   "lat": 11.15623,
+   "median_within_3_km": 22.62,
+   "median_within_10_km": 22.62,
+   "brightest_pixel_km_from_the_point": 0.47,
+   "middle_of_the_light_lon_lat": [
+    42.70711,
+    11.15172
+   ],
+   "each_night_within_3_km": [
+    19.55,
+    14.85,
+    38.2,
+    29.85,
+    3.05,
+    38.2
+   ]
+  },
+  {
+   "name": "Yirga Alem",
+   "nameascii": "Yirga Alem",
+   "adm0name": "Ethiopia",
+   "pop_max": 36292,
+   "lon": 38.41,
+   "lat": 6.75043,
+   "median_within_3_km": 1.3,
+   "median_within_10_km": 3.9,
+   "brightest_pixel_km_from_the_point": 7.92,
+   "middle_of_the_light_lon_lat": [
+    38.34668,
+    6.72144
+   ],
+   "each_night_within_3_km": [
+    5.05,
+    1.85,
+    4.75,
+    1.75,
+    0.75,
+    0.35
+   ]
+  },
+  {
+   "name": "Goba",
+   "nameascii": "Goba",
+   "adm0name": "Ethiopia",
+   "pop_max": 34369,
+   "lon": 39.97,
+   "lat": 7.01002,
+   "median_within_3_km": 2.3,
+   "median_within_10_km": 5.1,
+   "brightest_pixel_km_from_the_point": 9.85,
+   "middle_of_the_light_lon_lat": [
+    40.00052,
+    7.09251
+   ],
+   "each_night_within_3_km": [
+    6.55,
+    5.85,
+    0.35,
+    1.15,
+    1.35,
+    4.15
+   ]
+  },
+  {
+   "name": "Luuq",
+   "nameascii": "Luuq",
+   "adm0name": "Somalia",
+   "pop_max": 33820,
+   "lon": 42.55,
+   "lat": 3.80048,
+   "median_within_3_km": 0.95,
+   "median_within_10_km": 0.95,
+   "brightest_pixel_km_from_the_point": 0.51,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.85,
+    0.75,
+    0.45,
+    1.65,
+    1.15,
+    1.15
+   ]
+  },
+  {
+   "name": "Buurhakaba",
+   "nameascii": "Buurhakaba",
+   "adm0name": "Somalia",
+   "pop_max": 31267,
+   "lon": 44.08329,
+   "lat": 2.78372,
+   "median_within_3_km": 0.35,
+   "median_within_10_km": 0.35,
+   "brightest_pixel_km_from_the_point": 1.09,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.65,
+    0.25,
+    0.25,
+    0.45,
+    3.15,
+    0.65
+   ]
+  },
+  {
+   "name": "Maydh",
+   "nameascii": "Maydh",
+   "adm0name": "Somaliland",
+   "pop_max": 30000,
+   "lon": 47.09753,
+   "lat": 10.98009,
+   "median_within_3_km": 0.2,
+   "median_within_10_km": 2.85,
+   "brightest_pixel_km_from_the_point": 3.51,
+   "middle_of_the_light_lon_lat": [
+    47.11445,
+    11.0061
+   ],
+   "each_night_within_3_km": [
+    0.45,
+    0.15,
+    0.25,
+    0.85,
+    1.35,
+    0.35
+   ]
+  },
+  {
+   "name": "Moyale",
+   "nameascii": "Moyale",
+   "adm0name": "Kenya",
+   "pop_max": 24837,
+   "lon": 39.05001,
+   "lat": 3.51998,
+   "median_within_3_km": 1.3,
+   "median_within_10_km": 1.3,
+   "brightest_pixel_km_from_the_point": 1.7,
+   "middle_of_the_light_lon_lat": [
+    39.05907,
+    3.51725
+   ],
+   "each_night_within_3_km": [
+    3.75,
+    1.15,
+    4.45,
+    6.65,
+    0.65,
+    0.35
+   ]
+  },
+  {
+   "name": "Lamu",
+   "nameascii": "Lamu",
+   "adm0name": "Kenya",
+   "pop_max": 24525,
+   "lon": 40.91967,
+   "lat": -2.26204,
+   "median_within_3_km": 9.9,
+   "median_within_10_km": 38.2,
+   "brightest_pixel_km_from_the_point": 7.55,
+   "middle_of_the_light_lon_lat": [
+    40.93501,
+    -2.19942
+   ],
+   "each_night_within_3_km": [
+    12.9,
+    13.1,
+    9.25,
+    16.05,
+    15.55,
+    6.9
+   ]
+  },
+  {
+   "name": "Tadjoura",
+   "nameascii": "Tadjoura",
+   "adm0name": "Djibouti",
+   "pop_max": 22193,
+   "lon": 42.9,
+   "lat": 11.7833,
+   "median_within_3_km": 29.12,
+   "median_within_10_km": 29.12,
+   "brightest_pixel_km_from_the_point": 1.83,
+   "middle_of_the_light_lon_lat": [
+    42.88544,
+    11.78722
+   ],
+   "each_night_within_3_km": [
+    24.6,
+    6.45,
+    33.65,
+    38.2,
+    16.3,
+    34.65
+   ]
+  },
+  {
+   "name": "Bati",
+   "nameascii": "Bati",
+   "adm0name": "Ethiopia",
+   "pop_max": 19260,
+   "lon": 40.01656,
+   "lat": 11.18375,
+   "median_within_3_km": 2.75,
+   "median_within_10_km": 2.75,
+   "brightest_pixel_km_from_the_point": 0.37,
+   "middle_of_the_light_lon_lat": [
+    40.01392,
+    11.18667
+   ],
+   "each_night_within_3_km": [
+    7.15,
+    4.45,
+    2.85,
+    10.7,
+    0.45,
+    0.25
+   ]
+  },
+  {
+   "name": "Eyl",
+   "nameascii": "Eyl",
+   "adm0name": "Somalia",
+   "pop_max": 18904,
+   "lon": 49.83328,
+   "lat": 7.98335,
+   "median_within_3_km": 0.4,
+   "median_within_10_km": 0.4,
+   "brightest_pixel_km_from_the_point": 1.26,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.75,
+    0.35,
+    0.45,
+    0.25,
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "name": "Obock",
+   "nameascii": "Obock",
+   "adm0name": "Djibouti",
+   "pop_max": 17776,
+   "lon": 43.28556,
+   "lat": 11.97344,
+   "median_within_3_km": 19.55,
+   "median_within_10_km": 19.55,
+   "brightest_pixel_km_from_the_point": 1.71,
+   "middle_of_the_light_lon_lat": [
+    43.29275,
+    11.96356
+   ],
+   "each_night_within_3_km": [
+    24.2,
+    31.7,
+    21.75,
+    16.3,
+    3.85,
+    24.6
+   ]
+  },
+  {
+   "name": "Bandarbeyla",
+   "nameascii": "Bandarbeyla",
+   "adm0name": "Somalia",
+   "pop_max": 13753,
+   "lon": 50.81668,
+   "lat": 9.48331,
+   "median_within_3_km": 0.25,
+   "median_within_10_km": 0.25,
+   "brightest_pixel_km_from_the_point": 9.9,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.55,
+    0.35,
+    0.15,
+    0.25,
+    0.25,
+    0.55
+   ]
+  },
+  {
+   "name": "Garbahaarey",
+   "nameascii": "Garbahaarey",
+   "adm0name": "Somalia",
+   "pop_max": 12652,
+   "lon": 42.227,
+   "lat": 3.327,
+   "median_within_3_km": 0.65,
+   "median_within_10_km": 0.65,
+   "brightest_pixel_km_from_the_point": 0.78,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    1.45,
+    0.45,
+    0.45,
+    0.85,
+    0.95,
+    1.65
+   ]
+  },
+  {
+   "name": "Dikhil",
+   "nameascii": "Dikhil",
+   "adm0name": "Djibouti",
+   "pop_max": 12043,
+   "lon": 42.372,
+   "lat": 11.104,
+   "median_within_3_km": 29.08,
+   "median_within_10_km": 29.08,
+   "brightest_pixel_km_from_the_point": 0.27,
+   "middle_of_the_light_lon_lat": [
+    42.37317,
+    11.10316
+   ],
+   "each_night_within_3_km": [
+    25.3,
+    36.25,
+    31.25,
+    29.4,
+    26.1,
+    32.65
+   ]
+  },
+  {
+   "name": "Dolo Bay",
+   "nameascii": "Dolo Bay",
+   "adm0name": "Ethiopia",
+   "pop_max": 11810,
+   "lon": 42.08331,
+   "lat": 4.18335,
+   "median_within_3_km": 5.25,
+   "median_within_10_km": 5.25,
+   "brightest_pixel_km_from_the_point": 2.67,
+   "middle_of_the_light_lon_lat": [
+    42.08128,
+    4.15832
+   ],
+   "each_night_within_3_km": [
+    6.45,
+    0.35,
+    3.05,
+    5.35,
+    6.05,
+    5.15
+   ]
+  },
+  {
+   "name": "Negele Boran",
+   "nameascii": "Nagele",
+   "adm0name": "Ethiopia",
+   "pop_max": 11772,
+   "lon": 39.58331,
+   "lat": 5.31661,
+   "median_within_3_km": 7.38,
+   "median_within_10_km": 7.38,
+   "brightest_pixel_km_from_the_point": 1.84,
+   "middle_of_the_light_lon_lat": [
+    39.57527,
+    5.33276
+   ],
+   "each_night_within_3_km": [
+    10.7,
+    9.55,
+    8.0,
+    7.5,
+    0.75,
+    1.65
+   ]
+  },
+  {
+   "name": "Ferfer",
+   "nameascii": "Ferfer",
+   "adm0name": "Somalia",
+   "pop_max": 6000,
+   "lon": 45.16504,
+   "lat": 5.08541,
+   "median_within_3_km": 0.3,
+   "median_within_10_km": 0.75,
+   "brightest_pixel_km_from_the_point": 4.03,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.55,
+    0.25,
+    0.25,
+    0.25,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "name": "Buur Gaabo",
+   "nameascii": "Buur Gaabo",
+   "adm0name": "Somalia",
+   "pop_max": 3096,
+   "lon": 41.85196,
+   "lat": -1.20087,
+   "median_within_3_km": 0.2,
+   "median_within_10_km": 0.25,
+   "brightest_pixel_km_from_the_point": 7.25,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.45,
+    0.25,
+    0.15,
+    0.15,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "name": "Garoowe",
+   "nameascii": "Garoowe",
+   "adm0name": "Somalia",
+   "pop_max": 2568,
+   "lon": 48.50003,
+   "lat": 8.39999,
+   "median_within_3_km": 20.18,
+   "median_within_10_km": 20.18,
+   "brightest_pixel_km_from_the_point": 2.45,
+   "middle_of_the_light_lon_lat": [
+    48.48174,
+    8.40095
+   ],
+   "each_night_within_3_km": [
+    35.2,
+    0.65,
+    8.95,
+    38.2,
+    38.2,
+    0.95
+   ]
+  },
+  {
+   "name": "Marka",
+   "nameascii": "Marka",
+   "adm0name": "Somalia",
+   "pop_max": 1958,
+   "lon": 44.7689,
+   "lat": 1.71995,
+   "median_within_3_km": 4.55,
+   "median_within_10_km": 4.55,
+   "brightest_pixel_km_from_the_point": 1.06,
+   "middle_of_the_light_lon_lat": [
+    44.7717,
+    1.71363
+   ],
+   "each_night_within_3_km": [
+    5.65,
+    0.45,
+    3.55,
+    5.65,
+    5.55,
+    0.95
+   ]
+  },
+  {
+   "name": "Hudur",
+   "nameascii": "Hudur",
+   "adm0name": "Somalia",
+   "pop_max": 1639,
+   "lon": 43.8667,
+   "lat": 4.1833,
+   "median_within_3_km": 0.25,
+   "median_within_10_km": 1.15,
+   "brightest_pixel_km_from_the_point": 7.49,
+   "middle_of_the_light_lon_lat": [
+    43.88829,
+    4.11987
+   ],
+   "each_night_within_3_km": [
+    0.35,
+    0.25,
+    0.25,
+    0.25,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "name": "Bu'aale",
+   "nameascii": "Bu'aale",
+   "adm0name": "Somalia",
+   "pop_max": 1490,
+   "lon": 42.5833,
+   "lat": 1.0833,
+   "median_within_3_km": 0.35,
+   "median_within_10_km": 0.35,
+   "brightest_pixel_km_from_the_point": 0.7,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.45,
+    0.25,
+    0.15,
+    0.25,
+    0.75,
+    0.65
+   ]
+  },
+  {
+   "name": "Qardho",
+   "nameascii": "Qardho",
+   "adm0name": "Somalia",
+   "pop_max": 1341,
+   "lon": 49.16598,
+   "lat": 9.50041,
+   "median_within_3_km": 0.4,
+   "median_within_10_km": 16.78,
+   "brightest_pixel_km_from_the_point": 8.45,
+   "middle_of_the_light_lon_lat": [
+    49.09122,
+    9.5054
+   ],
+   "each_night_within_3_km": [
+    0.85,
+    0.55,
+    0.25,
+    0.35,
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "name": "Mereeg",
+   "nameascii": "Mereeg",
+   "adm0name": "Somalia",
+   "pop_max": 548,
+   "lon": 47.3,
+   "lat": 3.76658,
+   "median_within_3_km": 0.3,
+   "median_within_10_km": 0.35,
+   "brightest_pixel_km_from_the_point": 8.63,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.85,
+    0.25,
+    0.25,
+    0.25,
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "name": "Caluula",
+   "nameascii": "Caluula",
+   "adm0name": "Somalia",
+   "pop_max": 513,
+   "lon": 50.75002,
+   "lat": 11.96696,
+   "median_within_3_km": 0.15,
+   "median_within_10_km": 0.25,
+   "brightest_pixel_km_from_the_point": 9.51,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.45,
+    0.35,
+    0.25,
+    0.15,
+    0.25,
+    0.55
+   ]
+  },
+  {
+   "name": "Dhuusa Mareeb",
+   "nameascii": "Dhuusa Mareeb",
+   "adm0name": "Somalia",
+   "pop_max": 447,
+   "lon": 46.38217,
+   "lat": 5.53198,
+   "median_within_3_km": 5.8,
+   "median_within_10_km": 5.8,
+   "brightest_pixel_km_from_the_point": 0.58,
+   "middle_of_the_light_lon_lat": [
+    46.3839,
+    5.53532
+   ],
+   "each_night_within_3_km": [
+    0.75,
+    1.05,
+    6.9,
+    6.15,
+    11.2,
+    6.15
+   ]
+  },
+  {
+   "name": "Hurdiyo",
+   "nameascii": "Hurdiyo",
+   "adm0name": "Somalia",
+   "pop_max": 176,
+   "lon": 51.12333,
+   "lat": 10.58203,
+   "median_within_3_km": 0.25,
+   "median_within_10_km": 0.25,
+   "brightest_pixel_km_from_the_point": 8.44,
+   "middle_of_the_light_lon_lat": null,
+   "each_night_within_3_km": [
+    0.35,
+    0.45,
+    0.25,
+    0.15,
+    0.25,
+    0.55
+   ]
+  }
+ ]
+}

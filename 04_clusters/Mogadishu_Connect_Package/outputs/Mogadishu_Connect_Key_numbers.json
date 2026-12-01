@@ -1,0 +1,126 @@
+{
+  "buildings": 536960,
+  "delaunay_links_up_to_200m": 1606124,
+  "nearest_neighbour_distance": {
+    "median_m": 7.6,
+    "p90_m": 12.7,
+    "p99_m": 22.5,
+    "share_under_10m_pct": 74.6,
+    "share_under_30m_pct": 99.6
+  },
+  "tipping_point": {
+    "link_m": 25.984,
+    "joins_clusters_of": [
+      215238,
+      151450
+    ],
+    "into": 366688,
+    "share_pct": 68.29,
+    "link_midpoint_e_n_m": [
+      534417,
+      226141
+    ],
+    "the_two_clusters_before": [
+      {
+        "buildings": 151450,
+        "centroid_e_n_m": [
+          539548,
+          227436
+        ],
+        "extent_e_m": [
+          533996,
+          547032
+        ],
+        "extent_n_m": [
+          223410,
+          233187
+        ]
+      },
+      {
+        "buildings": 215238,
+        "centroid_e_n_m": [
+          534189,
+          226815
+        ],
+        "extent_e_m": [
+          528205,
+          541466
+        ],
+        "extent_n_m": [
+          221393,
+          233917
+        ]
+      }
+    ],
+    "biggest_clusters_just_before": [
+      215238,
+      151450,
+      16512,
+      14995,
+      14805,
+      8362
+    ],
+    "pairs_of_buildings_between_the_two_clusters_closer_than": {
+      "27 m": 7,
+      "28 m": 16,
+      "30 m": 42,
+      "40 m": 524,
+      "50 m": 2314,
+      "60 m": 6056
+    },
+    "second_closest_pair_m": 26.38,
+    "five_closest_pairs_between_the_two_clusters_m": [
+      25.98,
+      26.38,
+      26.43,
+      26.47,
+      26.6
+    ]
+  },
+  "at_20m": {
+    "clusters": 21650,
+    "largest": 34740,
+    "second": 34141,
+    "share": 6.469755661501788
+  },
+  "at_25m": {
+    "clusters": 10812,
+    "largest": 146942,
+    "second": 126569,
+    "share": 27.365539332538738
+  },
+  "at_card_distance": {
+    "link_m": 30,
+    "clusters": 6715,
+    "largest": 420021,
+    "second": 19463,
+    "share": 78.22202771156138,
+    "n10": 929,
+    "n100": 80,
+    "apart": 21.77797228843862
+  },
+  "at_60m": {
+    "clusters": 1525,
+    "largest": 507674,
+    "second": 11197,
+    "share": 94.54596245530394,
+    "n10": 299,
+    "n100": 21,
+    "apart": 5.454037544696064
+  },
+  "at_200m": {
+    "clusters": 175,
+    "largest": 530549,
+    "second": 887,
+    "share": 98.8060563170441,
+    "n10": 81,
+    "n100": 11,
+    "apart": 1.1939436829559043
+  },
+  "buildings_under_chart": 0,
+  "buildings_under_tipping_caption": 0,
+  "frames": 255,
+  "fps": 15,
+  "seconds": 17.0,
+  "tipping_frame": 90
+}

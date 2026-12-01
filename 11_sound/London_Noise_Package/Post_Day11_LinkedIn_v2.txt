@@ -1,0 +1,11 @@
+Day 11: Senses: Sound 🔊 | #30DayMapChallenge
+
+Road and rail noise in London.
+
+The colours show how loud London's roads and railways are, averaged over a year. The roads and railways themselves aren't drawn, yet the motorways round the edge and the railways fanning out from the centre still show.
+
+Cautions: modelled, not measured; road and rail only (no aircraft, nightlife or building work), so white isn't necessarily quiet; older data.
+
+Data: GLA London Datastore, "Noise Pollution in London" (road and rail). Outline: GLA boundary (contains OS data © Crown copyright and database right).
+
+#30DayMapChallenge #Sound #NoisePollution #London #DataViz

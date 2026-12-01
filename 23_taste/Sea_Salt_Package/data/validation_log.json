@@ -1,0 +1,97 @@
+{
+ "checked_at_utc": "2026-11-18T11:58:42Z",
+ "1_dap_squares": {
+  "done": true,
+  "sea_squares": 60,
+  "land_squares": 10,
+  "seed": 23,
+  "max_difference": 5e-05,
+  "sea_differences": [],
+  "land_differences": [],
+  "equal": true
+ },
+ "2_world_mean": {
+  "done": true,
+  "sea_squares": 41088,
+  "mean_by_opendap": 34.6007,
+  "mean_in_the_log": 34.601,
+  "squares_in_the_log": 41088,
+  "equal": true
+ },
+ "3_projection": {
+  "done": true,
+  "points": 3000,
+  "max_difference_m": 0.0,
+  "equal": true
+ },
+ "4_seas": {
+  "done": true,
+  "squares_compared": 23474,
+  "squares_named_differently": 0,
+  "counts_by_the_table": {
+   "Gulf of Aden": 322,
+   "Gulf of Oman": 145,
+   "Persian Gulf": 302,
+   "Red Sea": 556,
+   "Arabian Sea": 5496
+  },
+  "counts_by_ray_casting": {
+   "Gulf of Aden": 322,
+   "Gulf of Oman": 145,
+   "Persian Gulf": 302,
+   "Red Sea": 556,
+   "Arabian Sea": 5496
+  },
+  "equal": true
+ },
+ "5_statistics": {
+  "done": true,
+  "recomputed": {
+   "Gulf of Aden": {
+    "squares": 322,
+    "share_without_a_measurement_pct": 5.9,
+    "mean_analysed": 36.241,
+    "observations_total": 1555
+   },
+   "Gulf of Oman": {
+    "squares": 145,
+    "share_without_a_measurement_pct": 9.0,
+    "mean_analysed": 36.763,
+    "observations_total": 1359
+   },
+   "Persian Gulf": {
+    "squares": 302,
+    "share_without_a_measurement_pct": 89.7,
+    "mean_analysed": 39.299,
+    "observations_total": 39
+   },
+   "Red Sea": {
+    "squares": 556,
+    "share_without_a_measurement_pct": 90.6,
+    "mean_analysed": 38.662,
+    "observations_total": 89
+   },
+   "Arabian Sea": {
+    "squares": 5496,
+    "share_without_a_measurement_pct": 9.4,
+    "mean_analysed": 35.983,
+    "observations_total": 26032
+   }
+  },
+  "equal": true,
+  "salinity_bands_recomputed": {
+   "at_or_above": {
+    "squares": 711,
+    "share_without_a_measurement_pct": 90.4,
+    "observations_total": 103
+   },
+   "below": {
+    "squares": 13154,
+    "share_without_a_measurement_pct": 12.6,
+    "observations_total": 48523
+   }
+  }
+ },
+ "checks_done": 5,
+ "passed": true
+}

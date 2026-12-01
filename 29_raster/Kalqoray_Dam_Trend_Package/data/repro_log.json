@@ -1,0 +1,25 @@
+{
+ "prepare_trend_twice": {
+  "files_compared": 3,
+  "identical": true,
+  "picks.csv": "0d73b08414a7a5a0d2d2952895e71df5368adc169fa356ce052359eb647336a1",
+  "trend_log.json": "bf808ef5b8451317d369b73c1f54a210b56d3f73a137538eb0c79b0f8ca417fa",
+  "panels.npz(content)": "859fd07b58b1c16d557ea171729d7a66b29ca7dab4af90d790cce6435b63cb0e"
+ },
+ "validate_trend_after_rerun": {
+  "checks_done": 7,
+  "passed": true
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "a49e0d183ef67edda79263a84aba4b41d14b9ce87c63147ab03f52f3df1b9901",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "ac33163cc5d5426841dfabdc6c3d3372ac08e7dbc3c86d07896b0294221e3b3c",
+  "identical": true
+ },
+ "make_map_twice_1200dpi": {
+  "png_sha256": "8a81b7ac91b1c2667338ca928e52f00d5015e449beede0f05b2adb12f6ca939e",
+  "identical": true
+ }
+}

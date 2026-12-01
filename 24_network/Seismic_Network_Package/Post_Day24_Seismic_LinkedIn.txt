@@ -1,0 +1,13 @@
+Day 24: Network 🗺️ | #30DayMapChallenge
+
+Not one of the 2,497 seismometer sites in open catalogues is inside Somalia.
+
+I merged the station lists of four open data centres (EarthScope, GEOFON, EPOS-France and Raspberry Shake) for the Horn of Africa and the south of Arabia. Ethiopia has 648 station-years of listening, Kenya 236, Uganda 165. Somalia has none, and inside the frame neither do Sudan or South Sudan.
+
+The nearest site ever listed to Hargeisa is 187 km away, in Ethiopia, and it listened for 7 months in 2009. The nearest one listed as operating is Arta, in Djibouti, 256 km away. For Mogadishu it is 951 km, in Kenya. Across Somalia, the typical point is 345 km from the nearest site ever listed and 644 km from one listed as operating.
+
+Some caution. Most sites are short research deployments: 75 per cent listened for under a year, and 1,401 of Kenya's 1,469 sites, from one deployment in 2012 and 2013, for about two days. "None" means none in these catalogues, and in the International Seismological Centre's registry, which I checked for Somalia only. Instruments that are not shared would not show up. Two sites lie within 5 km of Somalia's border, and Natural Earth places them in Djibouti and Ethiopia.
+
+Data: EarthScope, GEOFON, EPOS-France, Raspberry Shake (data powered by Raspberry Shake, S.A., a citizen-science project, doi 10.7914/SN/AM) and the ISC International Seismograph Station Registry. Land: Natural Earth.
+
+#30DayMapChallenge #Seismology #Somalia #DataViz

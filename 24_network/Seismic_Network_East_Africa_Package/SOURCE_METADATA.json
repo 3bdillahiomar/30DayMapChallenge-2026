@@ -1,0 +1,2199 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 24: Network (\"Route network, transit network, human network or something completely different.\"), theme text read on 30daymapchallenge.com 2026-11-18",
+  "title": "The seismometers of East Africa",
+  "version": "v3",
+  "replaces": "v1, \"The seismometers around Somalia\" (../Seismic_Network_Package/, unchanged), was replaced at the user's request (\"whole East Africa, no need only Somalia\"; Natural Earth so that Somaliland is visible but not highlighted) by v2, which printed each country's name with its station-years (a first draft of it tinted Somalia, Somaliland and South Sudan; the user asked why, and the tint, the coloured text and that headline were removed). The user then asked for no country names (\"no need to mention country names ... and the rest\"), so v3 prints no country or area name on the image or in the post. v2's images stay in outputs/ (..._v2...), its script and README in superseded/, its post text in Post_Day24_East_Africa_v2_LinkedIn.txt.",
+  "what_it_is": "The 2,545 seismograph sites (a station code at one place) that five open data centres list in the box 23 to 52 E, 12.5 S to 18.8 N, one dot each, sized by the years the site was listed as listening; terracotta if listed as operating on 2026-11-18 (63 sites), teal if ended. The numbers on the image and in the post are for the whole frame: 1,828 of the 2,545 sites (71.8 per cent) listened for under a year, and 1,401 of them (one network, listed from 30 November 2012 to 30 January 2013) for a median of 2.36 days. No country or area is named on the image. The per-unit analysis (eleven Natural Earth units, Somaliland a unit of its own: 2,362 sites and 1,656.8 station-years in them, 183 sites elsewhere in the frame; station-years by unit ETH 648.09, TZA 385.94, KEN 235.71, UGA 186.52, RWA 99.79, DJI 70.97, ERI 16.25, BDI 13.56; 33 sites in the eleven listed as operating; Somaliland, Somalia and South Sudan hold no site) is kept in the README and the tables for later use. Nothing is estimated; the table is what the catalogues list.",
+  "drawing_rules": {
+    "names": "no country, area or place name and no per-country number is printed on the image or in the post (the user's instruction); nothing is printed inside the frame except the key and the scale bar (asserted in make_map.py); the title says East Africa",
+    "units": "one land colour for all land; no unit is tinted, coloured or named; Somaliland is visible only through Natural Earth's own lines, as on Day 12",
+    "boundary_lines": "Natural Earth's lines in one colour and one weight, solid for class International boundary, dashed for its other classes (Disputed, Indefinite); the image does not name the classes",
+    "dashed_pairs_in_the_frame": [
+      "SDS|ETH|Disputed (please verify)",
+      "SDS|KEN|Disputed (please verify)",
+      "SDS|SDN|Disputed (please verify)",
+      "SOL|SOM|Disputed (please verify)",
+      "SOM|ETH|Indefinite (please verify)",
+      "TZA|MWI|Disputed (please verify)"
+    ],
+    "frame": "the box that was queried (23 to 52 E, 12.5 S to 18.8 N) is exactly the frame; equirectangular projection, true scale at 3 N, lon0 37.5 E",
+    "key": "in the sea at the lower right, clear of every dot (asserted) and of the small islands there (looked at)"
+  },
+  "sources": {
+    "requests": {
+      "eposfr": {
+        "url": "http://ws.resif.fr/fdsnws/station/1/query?minlatitude=-12.5&maxlatitude=18.8&minlongitude=23.0&maxlongitude=52.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:36:11Z",
+        "file": "downloads/eposfr/stations.txt",
+        "bytes": 8452
+      },
+      "federator": {
+        "url": "https://service.iris.edu/irisws/fedcatalog/1/query?net=%2A&sta=%2A&minlat=-12.5&maxlat=18.8&minlon=23.0&maxlon=52.0&level=station&format=request&includeoverlaps=false&nodata=404",
+        "requested_at_utc": "2026-11-18T12:36:11Z",
+        "file": "downloads/federator/fedcatalog_request.txt",
+        "bytes": 143506
+      },
+      "geofon": {
+        "url": "http://geofon.gfz-potsdam.de/fdsnws/station/1/query?minlatitude=-12.5&maxlatitude=18.8&minlongitude=23.0&maxlongitude=52.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:36:12Z",
+        "file": "downloads/geofon/stations.txt",
+        "bytes": 12983
+      },
+      "ipgp": {
+        "url": "http://ws.ipgp.fr/fdsnws/station/1/query?minlatitude=-12.5&maxlatitude=18.8&minlongitude=23.0&maxlongitude=52.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:36:12Z",
+        "file": "downloads/ipgp/stations.txt",
+        "bytes": 343
+      },
+      "irisdmc": {
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?minlatitude=-12.5&maxlatitude=18.8&minlongitude=23.0&maxlongitude=52.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:36:13Z",
+        "file": "downloads/irisdmc/stations.txt",
+        "bytes": 218533
+      },
+      "isc_registry_somalia_and_somaliland": {
+        "url": "https://www.isc.ac.uk/cgi-bin/stations_iscb?stnsearch=RECT&stn_bot_lat=-2.0&stn_top_lat=12.5&stn_left_lon=40.5&stn_right_lon=52.0",
+        "requested_at_utc": "2026-11-18T12:36:14Z",
+        "file": "downloads/isc_registry_somalia_and_somaliland/result.html",
+        "bytes": 21573
+      },
+      "isc_registry_south_sudan": {
+        "url": "https://www.isc.ac.uk/cgi-bin/stations_iscb?stnsearch=RECT&stn_bot_lat=3.0&stn_top_lat=12.5&stn_left_lon=23.5&stn_right_lon=36.0",
+        "requested_at_utc": "2026-11-18T12:36:14Z",
+        "file": "downloads/isc_registry_south_sudan/result.html",
+        "bytes": 5766
+      },
+      "raspishake": {
+        "url": "https://data.raspberryshake.org/fdsnws/station/1/query?minlatitude=-12.5&maxlatitude=18.8&minlongitude=23.0&maxlongitude=52.0&level=station&format=text&nodata=404&network=AM",
+        "requested_at_utc": "2026-11-18T12:36:13Z",
+        "file": "downloads/raspishake/stations.txt",
+        "bytes": 13460
+      },
+      "natural_earth/boundary_lines": {
+        "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_boundary_lines_land.zip",
+        "fetched": "2026-11-12 for Day 12 (naciscdn.org); copied here from 12_power/East_Africa_Wind_Package/downloads/natural_earth/",
+        "file": "downloads/natural_earth/boundary_lines/ne_10m_admin_0_boundary_lines_land.zip",
+        "bytes": 1036202
+      },
+      "natural_earth/countries": {
+        "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+        "fetched": "2026-11-12 for Day 12 (naciscdn.org); copied here from 12_power/East_Africa_Wind_Package/downloads/natural_earth/",
+        "file": "downloads/natural_earth/countries/ne_10m_admin_0_countries.zip",
+        "bytes": 4930492
+      },
+      "natural_earth/lakes": {
+        "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_lakes.zip",
+        "fetched": "2026-11-12 for Day 12 (naciscdn.org); copied here from 12_power/East_Africa_Wind_Package/downloads/natural_earth/",
+        "file": "downloads/natural_earth/lakes/ne_10m_lakes.zip",
+        "bytes": 2349685
+      },
+      "natural_earth/populated_places_simple": {
+        "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places_simple.zip",
+        "fetched": "2026-11-12 for Day 12 (naciscdn.org); copied here from 12_power/East_Africa_Wind_Package/downloads/natural_earth/",
+        "file": "downloads/natural_earth/populated_places_simple/ne_10m_populated_places_simple.zip",
+        "bytes": 652145
+      }
+    },
+    "data_centres": {
+      "federator": "EarthScope FDSN federator, https://service.iris.edu/irisws/fedcatalog/1/query (format=request, net=* sta=*): names the data centres that hold stations in the box: IRISDMC (EarthScope), GEOFON (GFZ), EPOSFR (EPOS-France, RESIF), IPGP, RASPISHAKE (network AM)",
+      "station_services": "each centre's own FDSN station service (level=station, format=text), URLs in requests above",
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "login": "none",
+      "isc_registry": "ISC International Registry of Seismograph Stations, search form https://www.isc.ac.uk/cgi-bin/stations_iscb (stnsearch=RECT): 2 S to 12.5 N, 40.5 to 52 E (Somalia and Somaliland) and 3 to 12.5 N, 23.5 to 36 E (South Sudan), HTML saved as received; used only as a check"
+    },
+    "raw_files_sha256": {
+      "eposfr/stations.txt": "72c3bac2cd673ce764135f8f725200388d24424b6bfd5f2ad98f9f0a0520c722",
+      "federator/fedcatalog_request.txt": "238648e062fcbba9beef975ca2f14912242265109c69ee330b911f3ec11390d6",
+      "geofon/stations.txt": "006731416d76f5270754d76310d65dff9324d7ad63a21e989090c2676806f71a",
+      "ipgp/stations.txt": "f68504454556e02d1af69efcc5632ab4b43cf00fdc0eebdae6d5179254bc08f6",
+      "irisdmc/stations.txt": "4a910a808970eb6b3aff85b337cabde4a9547a83019ce448071d4c78296d2cf3",
+      "isc_registry_somalia_and_somaliland/result.html": "a1feb027f5849f9f3565b1606ff1b60169b2621140137f9a70ddcdafdc12c453",
+      "isc_registry_south_sudan/result.html": "e908a04f172cc1f3e4eacc7b091e0cfcf5f66c0480066bfd0e21fc6a67151af6",
+      "boundary_lines/ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+      "countries/ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "lakes/ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+      "populated_places_simple/ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+      "raspishake/stations.txt": "89e1391cf83ca022823fbeca447699a3aeb83e8972d121b807f6b061087b12cd"
+    },
+    "natural_earth": "Natural Earth 1:10m from naciscdn.org, fetched 2026-11-12 for Day 12: admin_0_countries 5.1.1, admin_0_boundary_lines_land 5.1.0, lakes 5.0.0, populated_places_simple 5.1.2; copied from 12_power/East_Africa_Wind_Package/downloads/natural_earth/ (SHA-256 asserted in prepare_data.py)",
+    "credit_and_terms_read_2026-11-18": {
+      "earthscope": "How to Cite (https://www.earthscope.org/how-to-cite/): \"If you utilized any of our services in conducting your research, please acknowledge us and our sponsors ... Example language: Data were accessed from the NSF NGF data archive operated by EarthScope Consortium (NSF award 2435260).\" Terms of Service (https://www.earthscope.org/terms-of-service/): the same duty to acknowledge; \"Non-Human Visitors\" are those of the Website and must not tax its resources beyond what is typical of a human visitor (the FDSN web services were used for a few list requests and 48 small re-reads). The page for network owners' own licences is the FDSN registry (https://fdsn.org/networks/), not read.",
+      "geofon": "Data citation page (https://geofon.gfz.de/citation/): to acknowledge use of the GE network (FDSN code GE) use the DOI https://doi.org/10.14470/TR560404; other networks hosted at GEOFON have their own DOIs (not individually cited).",
+      "epos_france_resif": "Citation guidelines (https://seismology.resif.fr/en/citation/): each network has a DOI; use it in acknowledgments; example for GEOSCOPE (code G) https://doi.org/10.18715/GEOSCOPE.G; the DOIs of the temporary networks were not looked up.",
+      "ipgp": "IPGP Data Center citations page (https://datacenter.ipgp.fr/citations.php) and data page (https://datacenter.ipgp.fr/data.php), read by a web-fetch subagent: acknowledgement \"Data is made available through the IPGP Data Center (re3data.org, 2021).\"; bibliography entry \"re3data.org (2021). IPGP Data Center. re3data.org - Registry of Research Data Repositories.\" https://doi.org/10.17616/R31NJN23; per-network DOIs on the data page (G 10.18715/GEOSCOPE.G, QM 10.18715/MAYOTTE.REVOSIMA, others); neither page states a licence or says whether the text covers station metadata; the image carries the acknowledgement.",
+      "raspberry_shake": "License page (https://raspberryshake.org/license/): when using the FDSN web services, include the attribution \"Data powered by Raspberry Shake, S.A., a citizen-science project ... DOI: https://doi.org/10.7914/SN/AM\"; the image carries it in a shorter form; waveform data are not used or redistributed; the positions of citizen stations are rounded to 0.1 degree in every table and on the map.",
+      "isc": "Citing the International Registry (https://www.isc.ac.uk/stations/citing.php): \"International Seismological Centre (2026), International Seismograph Station Registry (IR), https://doi.org/10.31905/EL3FQQ40\"; the image carries it.",
+      "natural_earth": "Natural Earth terms (https://www.naturalearthdata.com/about/terms-of-use/), read 2026-11-18: public domain; suggested citation \"Made with Natural Earth.\""
+    },
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), read 2026-11-18"
+  },
+  "results": {
+    "as_of_utc": "2026-11-18T12:36:11Z",
+    "box_lon_lat": [
+      23.0,
+      -12.5,
+      52.0,
+      18.8
+    ],
+    "lines_read": {
+      "irisdmc": 2335,
+      "geofon": 135,
+      "eposfr": 102,
+      "ipgp": 3,
+      "raspishake": 98
+    },
+    "synthetic_lines_left_out": 75,
+    "sites": 2545,
+    "units": {
+      "ERI": "Eritrea",
+      "DJI": "Djibouti",
+      "ETH": "Ethiopia",
+      "SOL": "Somaliland",
+      "SOM": "Somalia",
+      "SDS": "South Sudan",
+      "KEN": "Kenya",
+      "UGA": "Uganda",
+      "RWA": "Rwanda",
+      "BDI": "Burundi",
+      "TZA": "Tanzania"
+    },
+    "units_with_no_site": [
+      "SOL",
+      "SOM",
+      "SDS"
+    ],
+    "sites_in_the_eleven_units": 2362,
+    "station_years_in_the_eleven_units": 1656.8,
+    "sites_in_the_frame_outside_the_eleven_units": 183,
+    "by_country": {
+      "UGA": {
+        "sites": 97,
+        "sites_1yr_or_more": 75,
+        "sites_under_1yr": 22,
+        "station_years": 186.52,
+        "open_now": 2,
+        "first_year": 1999
+      },
+      "KEN": {
+        "sites": 1469,
+        "sites_1yr_or_more": 61,
+        "sites_under_1yr": 1408,
+        "station_years": 235.71,
+        "open_now": 8,
+        "first_year": 1995
+      },
+      "ETH": {
+        "sites": 474,
+        "sites_1yr_or_more": 261,
+        "sites_under_1yr": 213,
+        "station_years": 648.09,
+        "open_now": 8,
+        "first_year": 1994
+      },
+      "FRA": {
+        "sites": 1,
+        "sites_1yr_or_more": 0,
+        "sites_under_1yr": 1,
+        "station_years": 0.5,
+        "open_now": 0,
+        "first_year": 2020
+      },
+      "ERI": {
+        "sites": 15,
+        "sites_1yr_or_more": 13,
+        "sites_under_1yr": 2,
+        "station_years": 16.25,
+        "open_now": 0,
+        "first_year": 2011
+      },
+      "COD": {
+        "sites": 43,
+        "sites_1yr_or_more": 39,
+        "sites_under_1yr": 4,
+        "station_years": 228.0,
+        "open_now": 27,
+        "first_year": 1969
+      },
+      "DJI": {
+        "sites": 34,
+        "sites_1yr_or_more": 24,
+        "sites_under_1yr": 10,
+        "station_years": 70.97,
+        "open_now": 1,
+        "first_year": 1985
+      },
+      "RWA": {
+        "sites": 31,
+        "sites_1yr_or_more": 21,
+        "sites_under_1yr": 10,
+        "station_years": 99.79,
+        "open_now": 6,
+        "first_year": 2008
+      },
+      "TZA": {
+        "sites": 241,
+        "sites_1yr_or_more": 173,
+        "sites_under_1yr": 68,
+        "station_years": 385.94,
+        "open_now": 7,
+        "first_year": 1994
+      },
+      "MWI": {
+        "sites": 61,
+        "sites_1yr_or_more": 21,
+        "sites_under_1yr": 40,
+        "station_years": 60.12,
+        "open_now": 1,
+        "first_year": 2006
+      },
+      "SDN": {
+        "sites": 1,
+        "sites_1yr_or_more": 0,
+        "sites_under_1yr": 1,
+        "station_years": 0.01,
+        "open_now": 0,
+        "first_year": 2020
+      },
+      "sea": {
+        "sites": 1,
+        "sites_1yr_or_more": 0,
+        "sites_under_1yr": 1,
+        "station_years": 0.03,
+        "open_now": 0,
+        "first_year": 2022
+      },
+      "YEM": {
+        "sites": 47,
+        "sites_1yr_or_more": 6,
+        "sites_under_1yr": 41,
+        "station_years": 59.76,
+        "open_now": 1,
+        "first_year": 1999
+      },
+      "BDI": {
+        "sites": 1,
+        "sites_1yr_or_more": 1,
+        "sites_under_1yr": 0,
+        "station_years": 13.56,
+        "open_now": 1,
+        "first_year": 2013
+      },
+      "ATF": {
+        "sites": 2,
+        "sites_1yr_or_more": 2,
+        "sites_under_1yr": 0,
+        "station_years": 10.34,
+        "open_now": 1,
+        "first_year": 2011
+      },
+      "SAU": {
+        "sites": 1,
+        "sites_1yr_or_more": 1,
+        "sites_under_1yr": 0,
+        "station_years": 2.17,
+        "open_now": 0,
+        "first_year": 1995
+      },
+      "ZMB": {
+        "sites": 25,
+        "sites_1yr_or_more": 18,
+        "sites_under_1yr": 7,
+        "station_years": 43.73,
+        "open_now": 0,
+        "first_year": 2010
+      },
+      "MDG": {
+        "sites": 1,
+        "sites_1yr_or_more": 1,
+        "sites_under_1yr": 0,
+        "station_years": 2.26,
+        "open_now": 0,
+        "first_year": 2011
+      }
+    },
+    "country_names": {
+      "UGA": "Uganda",
+      "KEN": "Kenya",
+      "ETH": "Ethiopia",
+      "FRA": "France",
+      "ERI": "Eritrea",
+      "COD": "Democratic Republic of the Congo",
+      "DJI": "Djibouti",
+      "RWA": "Rwanda",
+      "TZA": "Tanzania",
+      "MWI": "Malawi",
+      "SDN": "Sudan",
+      "sea": "sea",
+      "YEM": "Yemen",
+      "BDI": "Burundi",
+      "ATF": "French Southern and Antarctic Lands",
+      "SAU": "Saudi Arabia",
+      "ZMB": "Zambia",
+      "MDG": "Madagascar"
+    },
+    "sites_listed_as_operating": 63,
+    "operating_by_country": {
+      "UGA": 2,
+      "KEN": 8,
+      "ETH": 8,
+      "COD": 27,
+      "DJI": 1,
+      "RWA": 6,
+      "TZA": 7,
+      "MWI": 1,
+      "YEM": 1,
+      "BDI": 1,
+      "ATF": 1
+    },
+    "operating_in_the_eleven_units": 33,
+    "station_years_total": 2063.8,
+    "sites_under_1_year": 1828,
+    "share_sites_under_1_year_pct": 71.8,
+    "sites_under_1_year_in_the_eleven_units": 1733,
+    "share_sites_under_1_year_in_the_eleven_units_pct": 73.4,
+    "sites_under_1_week": 1419,
+    "network_9B": {
+      "sites": 1401,
+      "median_days": 2.36,
+      "countries": [
+        "KEN"
+      ]
+    },
+    "raspberry_shake": {
+      "sites": 37,
+      "listed_as_operating": 9
+    },
+    "sites_at_sea": 1,
+    "sites_moved_to_nearest_country": 9,
+    "distance_to_nearest_site_by_unit": {
+      "ERI": {
+        "grid_points": 1028,
+        "any": {
+          "min_km": 1.5,
+          "median_km": 101.5,
+          "p90_km": 220.3,
+          "max_km": 302.8,
+          "share_over_100_km_pct": 50.4,
+          "share_over_200_km_pct": 16.0,
+          "share_over_300_km_pct": 0.1,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 102.8,
+          "median_km": 504.9,
+          "p90_km": 669.1,
+          "max_km": 732.9,
+          "share_over_100_km_pct": 100.0,
+          "share_over_200_km_pct": 94.4,
+          "share_over_300_km_pct": 88.6,
+          "share_over_500_km_pct": 51.5
+        }
+      },
+      "DJI": {
+        "grid_points": 179,
+        "any": {
+          "min_km": 0.9,
+          "median_km": 23.1,
+          "p90_km": 55.0,
+          "max_km": 70.9,
+          "share_over_100_km_pct": 0.0,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 2.2,
+          "median_km": 72.5,
+          "p90_km": 108.6,
+          "max_km": 128.8,
+          "share_over_100_km_pct": 17.9,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        }
+      },
+      "ETH": {
+        "grid_points": 9279,
+        "any": {
+          "min_km": 0.3,
+          "median_km": 46.2,
+          "p90_km": 224.5,
+          "max_km": 391.6,
+          "share_over_100_km_pct": 26.9,
+          "share_over_200_km_pct": 12.5,
+          "share_over_300_km_pct": 2.8,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 1.8,
+          "median_km": 305.9,
+          "p90_km": 528.7,
+          "max_km": 749.4,
+          "share_over_100_km_pct": 91.0,
+          "share_over_200_km_pct": 72.9,
+          "share_over_300_km_pct": 51.4,
+          "share_over_500_km_pct": 12.4
+        }
+      },
+      "SOL": {
+        "grid_points": 1372,
+        "any": {
+          "min_km": 5.1,
+          "median_km": 289.2,
+          "p90_km": 398.5,
+          "max_km": 472.2,
+          "share_over_100_km_pct": 92.6,
+          "share_over_200_km_pct": 80.6,
+          "share_over_300_km_pct": 45.1,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 44.9,
+          "median_km": 460.4,
+          "p90_km": 636.3,
+          "max_km": 699.8,
+          "share_over_100_km_pct": 97.0,
+          "share_over_200_km_pct": 89.1,
+          "share_over_300_km_pct": 77.5,
+          "share_over_500_km_pct": 41.8
+        }
+      },
+      "SOM": {
+        "grid_points": 3840,
+        "any": {
+          "min_km": 9.1,
+          "median_km": 380.0,
+          "p90_km": 514.0,
+          "max_km": 627.6,
+          "share_over_100_km_pct": 96.9,
+          "share_over_200_km_pct": 87.1,
+          "share_over_300_km_pct": 70.1,
+          "share_over_500_km_pct": 12.9
+        },
+        "open": {
+          "min_km": 369.1,
+          "median_km": 761.1,
+          "p90_km": 903.0,
+          "max_km": 1012.6,
+          "share_over_100_km_pct": 100.0,
+          "share_over_200_km_pct": 100.0,
+          "share_over_300_km_pct": 100.0,
+          "share_over_500_km_pct": 94.9
+        }
+      },
+      "SDS": {
+        "grid_points": 5134,
+        "any": {
+          "min_km": 9.7,
+          "median_km": 325.0,
+          "p90_km": 556.5,
+          "max_km": 654.9,
+          "share_over_100_km_pct": 94.3,
+          "share_over_200_km_pct": 78.9,
+          "share_over_300_km_pct": 55.8,
+          "share_over_500_km_pct": 19.1
+        },
+        "open": {
+          "min_km": 140.2,
+          "median_km": 696.0,
+          "p90_km": 1084.1,
+          "max_km": 1348.4,
+          "share_over_100_km_pct": 100.0,
+          "share_over_200_km_pct": 98.6,
+          "share_over_300_km_pct": 93.3,
+          "share_over_500_km_pct": 77.3
+        }
+      },
+      "KEN": {
+        "grid_points": 4766,
+        "any": {
+          "min_km": 0.5,
+          "median_km": 71.2,
+          "p90_km": 250.0,
+          "max_km": 383.8,
+          "share_over_100_km_pct": 41.0,
+          "share_over_200_km_pct": 18.0,
+          "share_over_300_km_pct": 4.5,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 1.3,
+          "median_km": 181.8,
+          "p90_km": 439.5,
+          "max_km": 635.1,
+          "share_over_100_km_pct": 74.8,
+          "share_over_200_km_pct": 45.5,
+          "share_over_300_km_pct": 26.0,
+          "share_over_500_km_pct": 6.1
+        }
+      },
+      "UGA": {
+        "grid_points": 1971,
+        "any": {
+          "min_km": 0.7,
+          "median_km": 34.9,
+          "p90_km": 65.5,
+          "max_km": 147.5,
+          "share_over_100_km_pct": 2.6,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 3.7,
+          "median_km": 153.8,
+          "p90_km": 303.1,
+          "max_km": 436.9,
+          "share_over_100_km_pct": 73.9,
+          "share_over_200_km_pct": 32.6,
+          "share_over_300_km_pct": 10.6,
+          "share_over_500_km_pct": 0.0
+        }
+      },
+      "RWA": {
+        "grid_points": 203,
+        "any": {
+          "min_km": 1.1,
+          "median_km": 22.1,
+          "p90_km": 53.6,
+          "max_km": 76.3,
+          "share_over_100_km_pct": 0.0,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 1.1,
+          "median_km": 45.1,
+          "p90_km": 78.9,
+          "max_km": 89.8,
+          "share_over_100_km_pct": 0.0,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        }
+      },
+      "BDI": {
+        "grid_points": 219,
+        "any": {
+          "min_km": 7.2,
+          "median_km": 56.1,
+          "p90_km": 73.7,
+          "max_km": 87.6,
+          "share_over_100_km_pct": 0.0,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 7.2,
+          "median_km": 72.8,
+          "p90_km": 113.1,
+          "max_km": 152.4,
+          "share_over_100_km_pct": 21.0,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        }
+      },
+      "TZA": {
+        "grid_points": 7709,
+        "any": {
+          "min_km": 0.2,
+          "median_km": 52.4,
+          "p90_km": 106.4,
+          "max_km": 197.9,
+          "share_over_100_km_pct": 12.7,
+          "share_over_200_km_pct": 0.0,
+          "share_over_300_km_pct": 0.0,
+          "share_over_500_km_pct": 0.0
+        },
+        "open": {
+          "min_km": 2.0,
+          "median_km": 180.0,
+          "p90_km": 310.5,
+          "max_km": 420.6,
+          "share_over_100_km_pct": 82.2,
+          "share_over_200_km_pct": 42.9,
+          "share_over_300_km_pct": 12.6,
+          "share_over_500_km_pct": 0.0
+        }
+      }
+    },
+    "distance_to_nearest_site_east_africa": {
+      "grid_points": 35700,
+      "any": {
+        "min_km": 0.2,
+        "median_km": 79.2,
+        "p90_km": 402.0,
+        "max_km": 654.9,
+        "share_over_100_km_pct": 44.3,
+        "share_over_200_km_pct": 29.9,
+        "share_over_300_km_pct": 18.6,
+        "share_over_500_km_pct": 4.1
+      },
+      "open": {
+        "min_km": 1.1,
+        "median_km": 298.8,
+        "p90_km": 779.9,
+        "max_km": 1348.4,
+        "share_over_100_km_pct": 87.4,
+        "share_over_200_km_pct": 67.1,
+        "share_over_300_km_pct": 49.8,
+        "share_over_500_km_pct": 28.4
+      }
+    },
+    "nearest_sites_to_the_boundary_of_units_with_no_site": {
+      "SOL": [
+        {
+          "site": "7C.ATA2",
+          "km_from_the_boundary": 1.53,
+          "country": "DJI",
+          "centres": [
+            "eposfr"
+          ],
+          "years": 0.35
+        },
+        {
+          "site": "ZF.BOBE",
+          "km_from_the_boundary": 20.91,
+          "country": "ETH",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 0.62
+        },
+        {
+          "site": "7C.MCH",
+          "km_from_the_boundary": 26.83,
+          "country": "DJI",
+          "centres": [
+            "eposfr"
+          ],
+          "years": 0.33
+        },
+        {
+          "site": "7C.ARTA",
+          "km_from_the_boundary": 38.5,
+          "country": "DJI",
+          "centres": [
+            "eposfr"
+          ],
+          "years": 0.32
+        }
+      ],
+      "SOM": [
+        {
+          "site": "AM.RE2F2",
+          "km_from_the_boundary": 3.46,
+          "country": "ETH",
+          "centres": [
+            "raspishake"
+          ],
+          "years": 0.7
+        },
+        {
+          "site": "6R.MOYE",
+          "km_from_the_boundary": 228.19,
+          "country": "ETH",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 0.79
+        },
+        {
+          "site": "YY.NGLE",
+          "km_from_the_boundary": 295.76,
+          "country": "ETH",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 2.61
+        },
+        {
+          "site": "Y1.TURK",
+          "km_from_the_boundary": 300.83,
+          "country": "KEN",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 2.37
+        }
+      ],
+      "SDS": [
+        {
+          "site": "Z5.DUFI",
+          "km_from_the_boundary": 3.53,
+          "country": "UGA",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 2.04
+        },
+        {
+          "site": "Z5.KOBK",
+          "km_from_the_boundary": 20.57,
+          "country": "UGA",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 2.05
+        },
+        {
+          "site": "Z5.LAMW",
+          "km_from_the_boundary": 22.71,
+          "country": "UGA",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 2.03
+        },
+        {
+          "site": "6R.OMOE",
+          "km_from_the_boundary": 24.66,
+          "country": "ETH",
+          "centres": [
+            "irisdmc"
+          ],
+          "years": 2.95
+        }
+      ]
+    },
+    "nearest_to_hargeisa_and_mogadishu": {
+      "Hargeisa": {
+        "any": [
+          {
+            "id": "ZF.BOBE",
+            "country": "ETH",
+            "km": 187.2,
+            "first_start": "2009-02-22",
+            "last_end": "2009-10-06",
+            "years": 0.62,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "ZF.HYNE",
+            "country": "ETH",
+            "km": 217.7,
+            "first_start": "2007-10-26",
+            "last_end": "2009-10-05",
+            "years": 1.94,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YR.ALE",
+            "country": "ETH",
+            "km": 223.2,
+            "first_start": "2000-03-24",
+            "last_end": "2002-11-07",
+            "years": 2.63,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "7C.ATA2",
+            "country": "DJI",
+            "km": 230.8,
+            "first_start": "2010-11-19",
+            "last_end": "2011-03-27",
+            "years": 0.35,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "7C.ARTA",
+            "country": "DJI",
+            "km": 256.0,
+            "first_start": "2010-11-30",
+            "last_end": "2011-03-27",
+            "years": 0.32,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "G.ATD",
+            "country": "DJI",
+            "km": 256.4,
+            "first_start": "1993-07-07",
+            "last_end": "open",
+            "years": 33.37,
+            "centres": [
+              "eposfr",
+              "ipgp",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "G.AGD",
+            "country": "DJI",
+            "km": 257.6,
+            "first_start": "1985-03-09",
+            "last_end": "1990-12-09",
+            "years": 5.75,
+            "centres": [
+              "eposfr",
+              "ipgp",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "7C.MCH",
+            "country": "DJI",
+            "km": 258.7,
+            "first_start": "2010-11-24",
+            "last_end": "2011-03-25",
+            "years": 0.33,
+            "centres": [
+              "eposfr"
+            ]
+          }
+        ],
+        "open": [
+          {
+            "id": "G.ATD",
+            "country": "DJI",
+            "km": 256.4,
+            "first_start": "1993-07-07",
+            "last_end": "open",
+            "years": 33.37,
+            "centres": [
+              "eposfr",
+              "ipgp",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AF.ANKE",
+            "country": "ETH",
+            "km": 474.1,
+            "first_start": "2009-05-07",
+            "last_end": "open",
+            "years": 17.53,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AF.DESE",
+            "country": "ETH",
+            "km": 514.6,
+            "first_start": "2006-07-27",
+            "last_end": "open",
+            "years": 20.31,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AM.R6957#2",
+            "country": "ETH",
+            "km": 545.7,
+            "first_start": "2023-03-21",
+            "last_end": "open",
+            "years": 3.66,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "GE.DAMY",
+            "country": "YEM",
+            "km": 558.5,
+            "first_start": "2008-09-17",
+            "last_end": "open",
+            "years": 18.17,
+            "centres": [
+              "geofon",
+              "irisdmc"
+            ]
+          }
+        ]
+      },
+      "Mogadishu": {
+        "any": [
+          {
+            "id": "AM.RE2F2",
+            "country": "ETH",
+            "km": 521.9,
+            "first_start": "2021-02-28",
+            "last_end": "2021-11-10",
+            "years": 0.7,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "AM.REB73",
+            "country": "sea",
+            "km": 655.9,
+            "first_start": "2022-10-28",
+            "last_end": "2022-11-09",
+            "years": 0.03,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "6R.MOYE",
+            "country": "ETH",
+            "km": 720.8,
+            "first_start": "2019-01-23",
+            "last_end": "2019-11-07",
+            "years": 0.79,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YY.NGLE",
+            "country": "ETH",
+            "km": 737.9,
+            "first_start": "2014-04-22",
+            "last_end": "2016-12-01",
+            "years": 2.61,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YY.GINR",
+            "country": "ETH",
+            "km": 763.0,
+            "first_start": "2014-04-18",
+            "last_end": "2016-12-01",
+            "years": 2.63,
+            "centres": [
+              "irisdmc"
+            ]
+          }
+        ],
+        "open": [
+          {
+            "id": "GE.KIBK",
+            "country": "KEN",
+            "km": 951.2,
+            "first_start": "2011-09-13",
+            "last_end": "open",
+            "years": 15.18,
+            "centres": [
+              "geofon"
+            ]
+          },
+          {
+            "id": "IU.KMBO",
+            "country": "KEN",
+            "km": 969.4,
+            "first_start": "1995-09-17",
+            "last_end": "open",
+            "years": 31.17,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "GE.KMBO",
+            "country": "KEN",
+            "km": 969.4,
+            "first_start": "1995-09-17",
+            "last_end": "open",
+            "years": 31.17,
+            "centres": [
+              "geofon",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AM.R6957#2",
+            "country": "ETH",
+            "km": 981.6,
+            "first_start": "2023-03-21",
+            "last_end": "open",
+            "years": 3.66,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "AM.R8A6C",
+            "country": "KEN",
+            "km": 1009.9,
+            "first_start": "2025-03-02",
+            "last_end": "open",
+            "years": 1.71,
+            "centres": [
+              "raspishake"
+            ]
+          }
+        ]
+      }
+    },
+    "isc_registry_check": {
+      "somalia_and_somaliland": {
+        "rows": 68,
+        "distinct_codes": 65,
+        "inside": {
+          "SOM": 0,
+          "SOL": 0
+        },
+        "lon_range": [
+          40.5346,
+          43.2917
+        ],
+        "lat_range": [
+          7.1298,
+          12.4948
+        ],
+        "nearest_to_the_units_km": 4.9
+      },
+      "south_sudan": {
+        "rows": 14,
+        "distinct_codes": 12,
+        "inside": {
+          "SDS": 0
+        },
+        "lon_range": [
+          24.9022,
+          35.96
+        ],
+        "lat_range": [
+          3.4219,
+          12.3962
+        ],
+        "nearest_to_the_units_km": 61.6
+      }
+    },
+    "boundary_line_classes_in_the_box": {
+      "Disputed (please verify)": 9,
+      "Indefinite (please verify)": 1,
+      "International boundary (verify)": 50
+    },
+    "projection": {
+      "name": "equirectangular, true scale at 3 N",
+      "radius_km": 6371.0,
+      "lon0": 37.5,
+      "lat0": 3.0
+    }
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T12:59:58Z",
+    "1_federator": {
+      "done": true,
+      "federator_codes": {
+        "irisdmc": 2352,
+        "geofon": 131,
+        "eposfr": 101,
+        "ipgp": 1,
+        "raspishake": 21
+      },
+      "list_codes": {
+        "irisdmc": 2355,
+        "geofon": 132,
+        "eposfr": 102,
+        "ipgp": 3,
+        "raspishake": 21
+      },
+      "in_federator_not_in_the_centres_list": {
+        "irisdmc": 0,
+        "geofon": 0,
+        "eposfr": 0,
+        "ipgp": 0,
+        "raspishake": 0
+      },
+      "examples": {
+        "irisdmc": [],
+        "geofon": [],
+        "eposfr": [],
+        "ipgp": [],
+        "raspishake": []
+      },
+      "in_the_lists_not_in_the_federator": 0,
+      "examples_in_lists_only": [],
+      "equal": true
+    },
+    "2_reread": {
+      "done": true,
+      "sites": 43,
+      "questions_asked": 48,
+      "answered": 48,
+      "seed": 24,
+      "ipgp_sites_included": 3,
+      "differences": [],
+      "equal": true
+    },
+    "3_country": {
+      "done": true,
+      "sites_in_two_polygons": 0,
+      "sites_in_a_polygon_whose_unit_differs_from_the_table": 0,
+      "sites_in_no_polygon": 10,
+      "sites_in_no_polygon_with_the_same_assignment_by_the_second_method": 10,
+      "sites_in_no_polygon_rows": [
+        [
+          "1T.MAH4A",
+          "FRA",
+          "FRA",
+          40.4
+        ],
+        [
+          "7C.MCH",
+          "DJI",
+          "DJI",
+          14.7
+        ],
+        [
+          "AF.MTVE",
+          "TZA",
+          "TZA",
+          0.7
+        ],
+        [
+          "AM.REB73",
+          "sea",
+          "sea",
+          349.6
+        ],
+        [
+          "QM.GGLO",
+          "ATF",
+          "ATF",
+          1.8
+        ],
+        [
+          "XV.DGOS",
+          "MDG",
+          "MDG",
+          1.0
+        ],
+        [
+          "XW.ADEN",
+          "YEM",
+          "YEM",
+          0.4
+        ],
+        [
+          "XW.UAYA",
+          "YEM",
+          "YEM",
+          0.2
+        ],
+        [
+          "YH.KIMA",
+          "TZA",
+          "TZA",
+          0.2
+        ],
+        [
+          "YV.GLOR",
+          "ATF",
+          "ATF",
+          1.8
+        ]
+      ],
+      "sites_in_each_unit_by_ray_casting": {
+        "ERI": 15,
+        "DJI": 33,
+        "ETH": 474,
+        "SOL": 0,
+        "SOM": 0,
+        "SDS": 0,
+        "KEN": 1469,
+        "UGA": 97,
+        "RWA": 31,
+        "BDI": 1,
+        "TZA": 239
+      },
+      "sites_in_each_unit_in_the_table": {
+        "ERI": 15,
+        "DJI": 34,
+        "ETH": 474,
+        "SOL": 0,
+        "SOM": 0,
+        "SDS": 0,
+        "KEN": 1469,
+        "UGA": 97,
+        "RWA": 31,
+        "BDI": 1,
+        "TZA": 241
+      },
+      "sites_in_no_polygon_assigned_to_a_unit": {
+        "DJI": 1,
+        "TZA": 2
+      },
+      "sites_in_the_units_with_no_site_by_ray_casting": {
+        "SOL": 0,
+        "SOM": 0,
+        "SDS": 0
+      },
+      "equal": true
+    },
+    "4_projection": {
+      "done": true,
+      "points": 5545,
+      "max_difference_m": 0.0,
+      "sites_in_geometry_file_max_difference_from_sites_csv_m": 0.0,
+      "equal": true
+    },
+    "5_distances": {
+      "done": true,
+      "places": [
+        "Hargeisa",
+        "Mogadishu"
+      ],
+      "rows": [
+        [
+          "Hargeisa",
+          "any",
+          "ZF.BOBE",
+          187.2,
+          187.1,
+          -0.032
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "ZF.HYNE",
+          217.7,
+          217.9,
+          0.111
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "YR.ALE",
+          223.2,
+          223.5,
+          0.118
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "7C.ATA2",
+          230.8,
+          229.8,
+          -0.417
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "7C.ARTA",
+          256.0,
+          255.1,
+          -0.349
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "G.ATD",
+          256.4,
+          255.6,
+          -0.349
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "G.AGD",
+          257.6,
+          256.7,
+          -0.344
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "7C.MCH",
+          258.7,
+          257.5,
+          -0.44
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "G.ATD",
+          256.4,
+          255.6,
+          -0.349
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "AF.ANKE",
+          474.1,
+          474.6,
+          0.121
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "AF.DESE",
+          514.6,
+          514.9,
+          0.05
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "AM.R6957#2",
+          549.7,
+          550.2,
+          0.084
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "GE.DAMY",
+          558.5,
+          555.6,
+          -0.511
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "AM.RE2F2",
+          519.3,
+          516.7,
+          -0.513
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "AM.REB73",
+          656.5,
+          657.0,
+          0.074
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "6R.MOYE",
+          720.8,
+          721.4,
+          0.078
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "YY.NGLE",
+          737.9,
+          737.5,
+          -0.047
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "YY.GINR",
+          763.0,
+          761.1,
+          -0.247
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "GE.KIBK",
+          951.2,
+          950.6,
+          -0.067
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "IU.KMBO",
+          969.4,
+          969.6,
+          0.022
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "GE.KMBO",
+          969.4,
+          969.6,
+          0.022
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "AM.R6957#2",
+          980.4,
+          978.2,
+          -0.227
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "AM.R8A6C",
+          1008.8,
+          1009.1,
+          0.025
+        ]
+      ],
+      "max_abs_difference_pct": 0.513,
+      "equal": true
+    },
+    "7_rebuild": {
+      "done": true,
+      "sites_rebuilt": 2545,
+      "sites_in_the_table": 2545,
+      "same_site_codes": true,
+      "max_difference_in_years_listened": 0.0,
+      "operating_flags_that_differ": 0,
+      "published_positions_that_differ": 0,
+      "sites": 2545,
+      "station_years": 2063.8,
+      "listed_as_operating": 63,
+      "sites_under_1_year": 1828,
+      "sites_in_the_eleven_units": 2362,
+      "station_years_in_the_eleven_units": 1656.8,
+      "operating_in_the_eleven_units": 33,
+      "sites_under_1_year_in_the_eleven_units": 1733,
+      "by_country": {
+        "UGA": 97,
+        "KEN": 1469,
+        "ETH": 474,
+        "FRA": 1,
+        "ERI": 15,
+        "COD": 43,
+        "DJI": 34,
+        "RWA": 31,
+        "TZA": 241,
+        "MWI": 61,
+        "SDN": 1,
+        "sea": 1,
+        "YEM": 47,
+        "BDI": 1,
+        "ATF": 2,
+        "SAU": 1,
+        "ZMB": 25,
+        "MDG": 1
+      },
+      "equal": true
+    },
+    "6_units": {
+      "done": true,
+      "largest_difference_in_a_median_km": 3.77,
+      "largest_difference_in_a_share_points": 0.48,
+      "units": {
+        "ERI": {
+          "grid_points_log": 1028,
+          "grid_points_0.05": 4127,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 100.5,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 1.0,
+            "difference_share_points": 0.1
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 101.2,
+            "share_over_300_km_pct": 0.1,
+            "difference_median_km": 0.3,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 101.5,
+            "share_over_300_km_pct": 0.1
+          },
+          "open_grid_0.05": {
+            "median_km": 505.0,
+            "share_over_300_km_pct": 88.8,
+            "difference_median_km": 0.1,
+            "difference_share_points": 0.2
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 505.6,
+            "share_over_300_km_pct": 89.1,
+            "difference_median_km": 0.7,
+            "difference_share_points": 0.5
+          },
+          "open_log": {
+            "median_km": 504.9,
+            "share_over_300_km_pct": 88.6
+          }
+        },
+        "DJI": {
+          "grid_points_log": 179,
+          "grid_points_0.05": 723,
+          "tolerance_km_and_points": [
+            3.0,
+            4.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 23.3,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.2,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 24.4,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 1.3,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 23.1,
+            "share_over_300_km_pct": 0.0
+          },
+          "open_grid_0.05": {
+            "median_km": 73.9,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 1.4,
+            "difference_share_points": 0.0
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 75.0,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 2.5,
+            "difference_share_points": 0.0
+          },
+          "open_log": {
+            "median_km": 72.5,
+            "share_over_300_km_pct": 0.0
+          }
+        },
+        "ETH": {
+          "grid_points_log": 9279,
+          "grid_points_0.05": 37080,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 46.2,
+            "share_over_300_km_pct": 2.8,
+            "difference_median_km": 0.0,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 46.4,
+            "share_over_300_km_pct": 2.8,
+            "difference_median_km": 0.2,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 46.2,
+            "share_over_300_km_pct": 2.8
+          },
+          "open_grid_0.05": {
+            "median_km": 306.2,
+            "share_over_300_km_pct": 51.4,
+            "difference_median_km": 0.3,
+            "difference_share_points": 0.0
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 305.9,
+            "share_over_300_km_pct": 51.4,
+            "difference_median_km": 0.0,
+            "difference_share_points": 0.0
+          },
+          "open_log": {
+            "median_km": 305.9,
+            "share_over_300_km_pct": 51.4
+          }
+        },
+        "SOL": {
+          "grid_points_log": 1372,
+          "grid_points_0.05": 5527,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 290.0,
+            "share_over_300_km_pct": 45.5,
+            "difference_median_km": 0.8,
+            "difference_share_points": 0.4
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 289.9,
+            "share_over_300_km_pct": 45.4,
+            "difference_median_km": 0.7,
+            "difference_share_points": 0.3
+          },
+          "any_log": {
+            "median_km": 289.2,
+            "share_over_300_km_pct": 45.1
+          },
+          "open_grid_0.05": {
+            "median_km": 463.1,
+            "share_over_300_km_pct": 77.7,
+            "difference_median_km": 2.7,
+            "difference_share_points": 0.2
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 464.2,
+            "share_over_300_km_pct": 77.8,
+            "difference_median_km": 3.8,
+            "difference_share_points": 0.3
+          },
+          "open_log": {
+            "median_km": 460.4,
+            "share_over_300_km_pct": 77.5
+          }
+        },
+        "SOM": {
+          "grid_points_log": 3840,
+          "grid_points_0.05": 15420,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 379.5,
+            "share_over_300_km_pct": 70.1,
+            "difference_median_km": 0.5,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 379.6,
+            "share_over_300_km_pct": 70.1,
+            "difference_median_km": 0.4,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 380.0,
+            "share_over_300_km_pct": 70.1
+          },
+          "open_grid_0.05": {
+            "median_km": 760.8,
+            "share_over_300_km_pct": 100.0,
+            "difference_median_km": 0.3,
+            "difference_share_points": 0.0
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 761.3,
+            "share_over_300_km_pct": 100.0,
+            "difference_median_km": 0.2,
+            "difference_share_points": 0.0
+          },
+          "open_log": {
+            "median_km": 761.1,
+            "share_over_300_km_pct": 100.0
+          }
+        },
+        "SDS": {
+          "grid_points_log": 5134,
+          "grid_points_0.05": 20550,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 325.4,
+            "share_over_300_km_pct": 56.1,
+            "difference_median_km": 0.4,
+            "difference_share_points": 0.3
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 325.9,
+            "share_over_300_km_pct": 56.0,
+            "difference_median_km": 0.9,
+            "difference_share_points": 0.2
+          },
+          "any_log": {
+            "median_km": 325.0,
+            "share_over_300_km_pct": 55.8
+          },
+          "open_grid_0.05": {
+            "median_km": 695.8,
+            "share_over_300_km_pct": 93.3,
+            "difference_median_km": 0.2,
+            "difference_share_points": 0.0
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 696.3,
+            "share_over_300_km_pct": 93.3,
+            "difference_median_km": 0.3,
+            "difference_share_points": 0.0
+          },
+          "open_log": {
+            "median_km": 696.0,
+            "share_over_300_km_pct": 93.3
+          }
+        },
+        "KEN": {
+          "grid_points_log": 4766,
+          "grid_points_0.05": 19024,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 70.8,
+            "share_over_300_km_pct": 4.3,
+            "difference_median_km": 0.4,
+            "difference_share_points": 0.2
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 70.9,
+            "share_over_300_km_pct": 4.3,
+            "difference_median_km": 0.3,
+            "difference_share_points": 0.2
+          },
+          "any_log": {
+            "median_km": 71.2,
+            "share_over_300_km_pct": 4.5
+          },
+          "open_grid_0.05": {
+            "median_km": 181.2,
+            "share_over_300_km_pct": 25.6,
+            "difference_median_km": 0.6,
+            "difference_share_points": 0.4
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 181.2,
+            "share_over_300_km_pct": 25.6,
+            "difference_median_km": 0.6,
+            "difference_share_points": 0.4
+          },
+          "open_log": {
+            "median_km": 181.8,
+            "share_over_300_km_pct": 26.0
+          }
+        },
+        "UGA": {
+          "grid_points_log": 1971,
+          "grid_points_0.05": 7856,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 34.7,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.2,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 35.3,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.4,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 34.9,
+            "share_over_300_km_pct": 0.0
+          },
+          "open_grid_0.05": {
+            "median_km": 153.4,
+            "share_over_300_km_pct": 10.4,
+            "difference_median_km": 0.4,
+            "difference_share_points": 0.2
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 151.9,
+            "share_over_300_km_pct": 10.2,
+            "difference_median_km": 1.9,
+            "difference_share_points": 0.4
+          },
+          "open_log": {
+            "median_km": 153.8,
+            "share_over_300_km_pct": 10.6
+          }
+        },
+        "RWA": {
+          "grid_points_log": 203,
+          "grid_points_0.05": 823,
+          "tolerance_km_and_points": [
+            3.0,
+            4.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 22.0,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.1,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 22.5,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.4,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 22.1,
+            "share_over_300_km_pct": 0.0
+          },
+          "open_grid_0.05": {
+            "median_km": 44.9,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.2,
+            "difference_share_points": 0.0
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 45.7,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.6,
+            "difference_share_points": 0.0
+          },
+          "open_log": {
+            "median_km": 45.1,
+            "share_over_300_km_pct": 0.0
+          }
+        },
+        "BDI": {
+          "grid_points_log": 219,
+          "grid_points_0.05": 886,
+          "tolerance_km_and_points": [
+            3.0,
+            4.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 56.4,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.3,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 56.8,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.7,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 56.1,
+            "share_over_300_km_pct": 0.0
+          },
+          "open_grid_0.05": {
+            "median_km": 73.6,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.8,
+            "difference_share_points": 0.0
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 75.1,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 2.3,
+            "difference_share_points": 0.0
+          },
+          "open_log": {
+            "median_km": 72.8,
+            "share_over_300_km_pct": 0.0
+          }
+        },
+        "TZA": {
+          "grid_points_log": 7709,
+          "grid_points_0.05": 30817,
+          "tolerance_km_and_points": [
+            5.0,
+            2.0
+          ],
+          "any_grid_0.05": {
+            "median_km": 52.4,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.0,
+            "difference_share_points": 0.0
+          },
+          "any_grid_0.1_shifted": {
+            "median_km": 52.5,
+            "share_over_300_km_pct": 0.0,
+            "difference_median_km": 0.1,
+            "difference_share_points": 0.0
+          },
+          "any_log": {
+            "median_km": 52.4,
+            "share_over_300_km_pct": 0.0
+          },
+          "open_grid_0.05": {
+            "median_km": 180.0,
+            "share_over_300_km_pct": 12.7,
+            "difference_median_km": 0.0,
+            "difference_share_points": 0.1
+          },
+          "open_grid_0.1_shifted": {
+            "median_km": 180.8,
+            "share_over_300_km_pct": 12.7,
+            "difference_median_km": 0.8,
+            "difference_share_points": 0.1
+          },
+          "open_log": {
+            "median_km": 180.0,
+            "share_over_300_km_pct": 12.6
+          }
+        }
+      },
+      "equal": true
+    },
+    "8_isc": {
+      "done": true,
+      "boxes": {
+        "somalia_and_somaliland": {
+          "rows_by_the_second_method": 68,
+          "rows_in_the_log": 68,
+          "inside_the_units": 0,
+          "units": [
+            "SOM",
+            "SOL"
+          ]
+        },
+        "south_sudan": {
+          "rows_by_the_second_method": 14,
+          "rows_in_the_log": 14,
+          "inside_the_units": 0,
+          "units": [
+            "SDS"
+          ]
+        }
+      },
+      "equal": true
+    },
+    "9_border": {
+      "done": true,
+      "boundary_vertices_every_degrees": 0.005,
+      "units": {
+        "SOL": {
+          "sites_within_5_km": [
+            [
+              "7C.ATA2",
+              1.46
+            ]
+          ],
+          "next_nearest": [
+            [
+              "ZF.BOBE",
+              20.91
+            ],
+            [
+              "7C.MCH",
+              26.83
+            ]
+          ],
+          "in_the_log_within_5_km": [
+            "7C.ATA2"
+          ],
+          "equal": true
+        },
+        "SOM": {
+          "sites_within_5_km": [
+            [
+              "AM.RE2F2",
+              3.41
+            ]
+          ],
+          "next_nearest": [
+            [
+              "AM.REB73",
+              349.61
+            ],
+            [
+              "YY.GINR",
+              360.96
+            ]
+          ],
+          "in_the_log_within_5_km": [
+            "AM.RE2F2"
+          ],
+          "equal": true
+        },
+        "SDS": {
+          "sites_within_5_km": [
+            [
+              "Z5.DUFI",
+              3.52
+            ]
+          ],
+          "next_nearest": [
+            [
+              "Z5.KOBK",
+              20.57
+            ],
+            [
+              "Z5.LAMW",
+              22.71
+            ]
+          ],
+          "in_the_log_within_5_km": [
+            "Z5.DUFI"
+          ],
+          "equal": true
+        }
+      },
+      "equal": true
+    },
+    "10_frame": {
+      "done": true,
+      "units_found_in_natural_earth": {
+        "ERI": "Eritrea",
+        "DJI": "Djibouti",
+        "ETH": "Ethiopia",
+        "SOL": "Somaliland",
+        "SOM": "Somalia",
+        "SDS": "South Sudan",
+        "KEN": "Kenya",
+        "UGA": "Uganda",
+        "RWA": "Rwanda",
+        "BDI": "Burundi",
+        "TZA": "United Republic of Tanzania"
+      },
+      "extent_lon_lat_of_the_eleven_units": [
+        24.12,
+        -11.73,
+        51.42,
+        18.0
+      ],
+      "box": [
+        23.0,
+        -12.5,
+        52.0,
+        18.8
+      ],
+      "lines_between_somaliland_and_somalia_in_the_geometry_file": [
+        "SOL|SOM|Disputed (please verify)"
+      ],
+      "equal": true
+    },
+    "checks_done": 10,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_stations.py, prepare_data.py, validate_stations.py and make_map.py",
+  "checks": [
+    "the SHA-256 of the five station lists, the federator answer, the two ISC pages and the four Natural Earth files are asserted in prepare_data.py; every station position lies in the box asked for (asserted); no site lies in two units (asserted); every one of the eleven units lies wholly inside the box (asserted, and checked again in validate_stations.py)",
+    "the federator's own list of stations (one request line each) and the five station lists name the same station codes: 0 codes in the federator and not in a centre's list, 0 in the lists and not in the federator",
+    "43 sites (40 drawn at random, seed 24, and the 3 IPGP sites) were asked for again from every data centre that lists them by network and station code: 48 questions, 48 answered, 0 differences in position, start or end",
+    "the unit of every site was found again with ray casting instead of matplotlib's point-in-polygon: 0 sites in two polygons, 0 differences; the 10 sites in no polygon get the same assignment by a second method; the unit counts agree; Somaliland, Somalia and South Sudan hold none",
+    "PROJ's own eqc (gdaltransform, same sphere, true scale at 3 N) equals the projection written out in the scripts at 5,545 places and at every site within 0.0 m (test: below 1 m); the sites in data/geometry.npz sit where data/sites.csv puts them",
+    "the five nearest sites of Hargeisa and of Mogadishu (ever listed and listed as operating) measured again as WGS 84 geodesics: the largest difference from the sphere is 0.513 per cent (test: below 0.6)",
+    "each unit's distances to the nearest site recomputed on a grid of 0.05 degrees and on a shifted grid of 0.1 degrees from rebuilt sites: the largest difference in a median is 3.77 km and in a 300 km share 0.48 points (tolerances 5 km and 2 points; 3 km and 4 points for the three units with 200 grid points or fewer)",
+    "the sites rebuilt from the five lists with another routine (connected epochs, sweep line) have the same codes, positions, years (largest difference 0.0 year) and operating flags as data/sites.csv; the totals and the numbers by unit equal the log's; the ISC tables read with a second method give 68 and 14 rows, none inside the units",
+    "the distance from every station line to the boundary of each unit with no site (boundary cut into steps of 0.005 degrees): SOL: 7C.ATA2 at 1.46 km within 5 km, then ZF.BOBE at 20.91 km; SOM: AM.RE2F2 at 3.41 km within 5 km, then AM.REB73 at 349.61 km; SDS: Z5.DUFI at 3.52 km within 5 km, then Z5.KOBK at 20.57 km",
+    "make_map.py (v3) asserts that the titles fit the page, that every text lies inside the page margins, that no text is printed inside the frame except the key, that no dot lies under the key, that the sources band fits, and that the hard-coded phrases (network 9B: 1,401 sites, all first listed in 2012 or 2013, median about two days; most sites listened for under a year; the number listed as operating equals the number of terracotta dots) match the data",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256); the version 1 and version 2 files removed from the posting folders were byte-identical to their originals (../Seismic_Network_Package/outputs/, this package's outputs/ and Post_Day24_East_Africa_v2_LinkedIn.txt), which are untouched",
+    "the whole 300 dpi PNG was looked at; crops of the 600 dpi PNG (the Horn, the key and scale bar, before and after the key was moved clear of some small islands) were looked at; the final Facebook JPEG was opened",
+    "the numbers on the image and in the post (2,545 sites; 1,828, 72 per cent, under a year; 63 listed as operating; 1,401 sites from one network in 2012 and 2013, about two days) were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "\"listed\" means listed in the station catalogues of EarthScope, GEOFON, EPOS-France, IPGP and Raspberry Shake (and, for two boxes, in the ISC registry). Instruments that are not registered or shared would not appear, and nobody in the units with no site was asked whether they run any",
+    "a station list says where and when a station was registered, not whether it recorded or whether its data can be had; \"listed as operating\" means that one epoch has no end date (or an end after the day of the download), which can be out of date",
+    "a site is a station code at one place (epochs within 0.05 degrees); a code that moved farther counts as two sites and two network codes at one place (for example IU.KMBO and GE.KMBO) count as two sites; station-years add up the years each site was listed as listening (the union of its epochs, to the day of the download at most)",
+    "most sites are short research deployments: 1,733 of 2,362 sites in the eleven listened for under a year, and 1,401 of Kenya's 1,469 sites belong to one network (9B) with a median of 2.36 days of listening; so counts of sites say little about listening effort, and station-years are used on the map",
+    "which countries make East Africa is a choice (the same eleven Natural Earth units as Day 12) and matters only for the analysis tables: the image counts the whole frame, which also holds neighbouring countries and a little sea; the boundaries, the separate Somaliland unit and the dashed classes are Natural Earth's, not a statement of the author; a blank area on the image means no site in these catalogues",
+    "the unit of a site is that of the Natural Earth 1:10m polygon that holds it; three sites lie within 5 km of the borders of the units with no site (7C.ATA2, listed in Djibouti, four months in 2010 and 2011; a Raspberry Shake in Ethiopia, eight months in 2021; Z5.DUFI in Uganda, two years), which is within the accuracy of the border line, so the exact statement is \"none that Natural Earth places inside\"; 9 sites outside every polygon (coastal points, islands) were given the nearest country within 60 km and 1 site at sea stays \"sea\" (a Raspberry Shake listed for 12 days in 2022 at 3.5 N, 51.1 E; its position may be wrong or that of a vessel)",
+    "the 183 sites in neighbouring countries and at sea are drawn but not counted; for them only the frame (23 to 52 E, 12.5 S to 18.8 N) is covered, so their numbers are partial",
+    "the positions of Raspberry Shake stations (citizen devices) are rounded to 0.1 degree in data/sites.csv and on the map, their site names are not kept, and the table is not for sharing; the raw station lists in downloads/ are kept locally and are not redistributed",
+    "distances are great-circle distances on a sphere of 6,371 km (at most 0.52 per cent from the WGS 84 geodesics for the sites checked); the per-unit distance statistics use a 0.1 degree grid inside the polygons, weighted by the cosine of the latitude, and moved by up to 3.8 km on other grids, so they are quoted to the nearest 10 km",
+    "earthquakes are not mapped: no inference is made about how well earthquakes can be recorded or located, only about where listed instruments are"
+  ],
+  "not_checked": [
+    "whether any institution in the units with no site, or elsewhere, runs seismometers that are not in these catalogues",
+    "whether the stations listed as operating are streaming data today",
+    "the licences of the individual networks (FDSN registry) and the DOIs of the temporary networks",
+    "a licence statement of the IPGP Data Center for station metadata (none was found on its citations and data pages)",
+    "the ISC registry for the other eight units and for the rest of the frame",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01",
+    "proj": "Rel. 9.8.1, April 10th, 2026"
+  },
+  "scripts": {
+    "fetch_stations.py": "e6877ee0d757f13225cc51403e06fae90523d83d9f5197abbb41d75d2389d879",
+    "prepare_data.py": "0fb26005e2c45f4929d492590452363ea803544714ef27ae201403af9ccc3167",
+    "validate_stations.py": "f0f2d40ed8b418a3ebe5d366aaf8c915e9af0bb8c6aefbcd0c68693f9d07287b",
+    "make_map.py": "21568dc6b281b7e6f9e39478fdfae7e3e0618f1e1a6cbd5630496b8079764885",
+    "package_outputs.py": "61595d61dd5b7a6998fd94a96de00d4ceef256cb4a8607f2e2a01dc85a04423e",
+    "write_metadata.py": "6323b1c5c6f92276bf7cb9e366f49b09965741b2170df966d17cb0bf622fd05f"
+  },
+  "data_files": {
+    "countries.csv": {
+      "sha256": "18314b22a1782c85c51c1b7b804c94b8b552b42f87b0742292b56cb8e2880df3",
+      "bytes": 882
+    },
+    "geometry.npz": {
+      "sha256": "4e1f98362d5d743630cfed3db30c2d9e86b09024d03ffbae2f0d4a5d693a8497",
+      "bytes": 412447
+    },
+    "seismic_log.json": {
+      "sha256": "9c89e5ce6bb19cada9e316d9e768f7621c189641c83386f7b4c6d5627b31931b",
+      "bytes": 19126
+    },
+    "sites.csv": {
+      "sha256": "a7682dab20d439c77b2b328c1b11cb7b3322c3fd95804d4a5a0e8fe69b1dadc7",
+      "bytes": 230191
+    },
+    "validation_log.json": {
+      "sha256": "03b70354367d1cf7565c50b37cf52cedb7c42c5348385c6aaab8f10a525cdeee",
+      "bytes": 18022
+    }
+  },
+  "post_text": {
+    "Post_Day24_East_Africa_v3_LinkedIn.txt": "a5414f3b181d6bec47c93caa8883bc206f5b0a394c5743f2ca221e8e2c961cb0",
+    "Post_Day24_East_Africa_v2_LinkedIn.txt (superseded)": "afbb7589749154a616a9c14ef8eb3c7f9ef34581481c3c41d3ffc5057a692487"
+  },
+  "superseded": {
+    "README.txt": {
+      "sha256": "6ccd0929bcd377b063d9ab6f70b3ae76950c74257e96b75bbeb69f123f30f28d",
+      "bytes": 617
+    },
+    "README_v2.md": {
+      "sha256": "71b7cc41d099bac1c90a53c9bfac4bbe47ceeb3a50d598a0abd546fbadcd55f8",
+      "bytes": 20747
+    },
+    "make_map_v2.py": {
+      "sha256": "4043f2e9768a640cbbceadaa6d4f85bd2fb3cd68d751477b9b0641cd643d5db7",
+      "bytes": 22673
+    }
+  },
+  "outputs": {
+    "Seismic_Network_East_Africa_Day24_Network_v2.png": {
+      "sha256": "bc5f060191e91d5958d9fd4de9ba5b9e0b1cdc4721c42d8a0be253e6e3381c33",
+      "bytes": 1280704
+    },
+    "Seismic_Network_East_Africa_Day24_Network_v2_600dpi.png": {
+      "sha256": "d11441cb6ca2f461fecf9cc8fd91253af4cae8ea5b9dbadf8169f605579c29ac",
+      "bytes": 2846453
+    },
+    "Seismic_Network_East_Africa_Day24_Network_v2_facebook.jpg": {
+      "sha256": "7f3c6c83dc16d2784696ada54aa705e9274f258952409d7c38d77ba5ad80780f",
+      "bytes": 440061
+    },
+    "Seismic_Network_East_Africa_Day24_Network_v3.png": {
+      "sha256": "244ab6b8996a595742adb885bb7b725531242ff1a3c8e9cd2ec8b0d4be8ac5ba",
+      "bytes": 1113669
+    },
+    "Seismic_Network_East_Africa_Day24_Network_v3_600dpi.png": {
+      "sha256": "7ea9978a80b9b60eb07eabe57acb2a0b889a87ec803d2ad246821b70b98fd7ca",
+      "bytes": 2528794
+    },
+    "Seismic_Network_East_Africa_Day24_Network_v3_facebook.jpg": {
+      "sha256": "9d937e7a4592b8bbbd5646b9a5743716d52c8bd8a9cfe3e6d4952117699c5082",
+      "bytes": 382784
+    },
+    "Seismic_Network_Key_numbers.json": {
+      "sha256": "8205f0c1bfd3bf2764b721b938f001f089cbdef328b812235a9e625a3fdc3842",
+      "bytes": 3916
+    },
+    "Seismic_Network_by_Country.csv": {
+      "sha256": "18314b22a1782c85c51c1b7b804c94b8b552b42f87b0742292b56cb8e2880df3",
+      "bytes": 882
+    }
+  },
+  "posting_copies": {
+    "seismic_network_linkedin maps/Post_Day24_East_Africa_v3_LinkedIn.txt": {
+      "sha256": "a5414f3b181d6bec47c93caa8883bc206f5b0a394c5743f2ca221e8e2c961cb0",
+      "bytes": 1075
+    },
+    "seismic_network_linkedin maps/Seismic_Network_East_Africa_Day24_Network_v3_600dpi.png": {
+      "sha256": "7ea9978a80b9b60eb07eabe57acb2a0b889a87ec803d2ad246821b70b98fd7ca",
+      "bytes": 2528794
+    },
+    "seismic_network_facebook maps/Seismic_Network_East_Africa_Day24_Network_v3_facebook.jpg": {
+      "sha256": "9d937e7a4592b8bbbd5646b9a5743716d52c8bd8a9cfe3e6d4952117699c5082",
+      "bytes": 382784
+    }
+  }
+}

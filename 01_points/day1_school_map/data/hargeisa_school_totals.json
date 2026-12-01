@@ -1,0 +1,60 @@
+{
+  "rules": "see the docstring of prepare_schools.py",
+  "cell_degrees": 0.01,
+  "occupied_cells": 70,
+  "placed_schools": 188,
+  "levels": {
+    "primary": {
+      "rows_in_list": 1395,
+      "rows_with_level_and_ownership": 1369,
+      "somaliland_ownership": {
+        "Public": 1012,
+        "Private": 357
+      },
+      "hargeisa_listed": 308,
+      "hargeisa_ownership": {
+        "Public": 144,
+        "Private": 164
+      },
+      "not_placed": {
+        "no coordinates": 125,
+        "cell centre outside the urban polygon": 38
+      },
+      "placed": 145,
+      "placed_ownership": {
+        "Private": 100,
+        "Public": 45
+      },
+      "other_district_inside_polygon_not_placed": 4
+    },
+    "secondary": {
+      "rows_in_list": 229,
+      "rows_with_level_and_ownership": 216,
+      "somaliland_ownership": {
+        "Public": 122,
+        "Private": 94
+      },
+      "hargeisa_listed": 68,
+      "hargeisa_ownership": {
+        "Private": 47,
+        "Public": 21
+      },
+      "not_placed": {
+        "coarse coordinates (fewer than two decimals)": 7,
+        "cell centre outside the urban polygon": 7,
+        "no coordinates": 11
+      },
+      "placed": 43,
+      "placed_ownership": {
+        "Private": 36,
+        "Public": 7
+      },
+      "other_district_inside_polygon_not_placed": 0
+    }
+  },
+  "source_checksums_sha256": {
+    "00_school_list_primary.csv": "99cd9c29fb6e541452680f9df48c1b4ba09952e27b19459000d7b6f115fd6598",
+    "00_school_list_secondary.csv": "69d761abd886de5aff2f20a8ea9751374cc4b74b4398de8d380b5331b8d074a4"
+  },
+  "urban_polygon_sha256": "e41b23c8ea1c0b52193c4c8187a27d0cf6f0b0e6d725176fbd239f4813aaa7b9"
+}

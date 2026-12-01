@@ -1,0 +1,319 @@
+{
+  "built_on": "2026-11-07",
+  "challenge": "#30DayMapChallenge 2026, Day 8: Utopia",
+  "title": "A metro for Hargeisa",
+  "idea": "a thought experiment: if Hargeisa had a metro with four lines crossing at one interchange, where would 40 stations go so that most buildings are within a 10-minute walk of one? The network is imaginary: nothing on the map is a plan, and OpenStreetMap shows no railway in or between Hargeisa and Berbera",
+  "source": {
+    "footprints": {
+      "publisher": "Google Research, Open Buildings v3",
+      "file": "data/hargeisa_buildings.geojson.gz: a copy of the Day 3 package's file (190,035 footprints, EPSG:32638); prepare_data.py asserts its SHA-256 against the original and does not change it",
+      "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+      "origin": "see ../../03_polygons/Hargeisa_Buildings_Package/SOURCE_METADATA.json for the tile, the cut-out command and the changes from the source",
+      "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing",
+      "imagery_date": "not in the file; unknown"
+    },
+    "berbera_point": "the centre of Berbera's OpenStreetMap piers (44.9694 E, 10.4255 N; Day 7, Berbera_Sea_Package) converted to EPSG:32638 with gdaltransform: E 496651, N 1152458; used only to point the dashed arm",
+    "railway_check": {
+      "publisher": "OpenStreetMap contributors via the Overpass API",
+      "licence": "ODbL 1.0",
+      "file": "downloads/osm_railway_check/rail.json (query in query.txt beside it)",
+      "result": "0 elements; OSM base timestamp 2026-11-06T23:45:50Z",
+      "box": "9.30 to 10.70 N, 43.80 to 45.30 E",
+      "tags_searched": "railway (ways and nodes), disused:railway, abandoned:railway, historic=railway, and relations with route matching train or railway"
+    }
+  },
+  "city": {
+    "definition": "the largest group of footprint centres linked within 150 m: 177,316 footprints; the next largest group has 1,549; the other 12,719 footprints in the file are drawn as grey context and not counted",
+    "extent_e_m": [
+      390046,
+      405356
+    ],
+    "extent_n_m": [
+      1049195,
+      1062887
+    ],
+    "median_e_n_m": [
+      397330,
+      1057526
+    ]
+  },
+  "method": {
+    "stations": "k-means (k = 40, k-means++ starts, 25 iterations) on the 177,316 city building positions (centre of each footprint's bounding box); best of 6 starts by within-cluster sum of squares; seed 20261107 + 1000 k + start; each station is then moved to the nearest building, so a station sits at a building. 40 was chosen as four lines of about ten stations; it is not an optimum",
+    "walk": "straight-line distance from each building to its nearest station; 80 m a minute, so 5 minutes = 400 m and 10 minutes = 800 m; streets, walls, hills and land ownership are ignored",
+    "curve": "the same method for 10 to 60 stations in steps of 5, one start each, except 40 which is the final solution (outputs/Hargeisa_Metro_Curve.csv)",
+    "lines": "the interchange is the station nearest the median of the city's building positions. The other 39 stations are split by bearing from the interchange into 8 arms of 45 degrees (the turn of 5 degrees leaves the thinnest arm with the most stations: 3). Each line is one arm, the interchange and the opposite arm. Within an arm the stations are ordered by trying every order and keeping the shortest path out from the interchange. Lines are drawn between consecutive stations with one bend, at multiples of 45 degrees; a line's length is the sum of straight distances between its stations, not of the drawn path",
+    "berbera_arm": "a dashed line from the station furthest towards Berbera along the bearing from the city's median point to the Berbera point (46.3 degrees, 137.4 km straight line); it is a direction, not a route",
+    "frame": {
+      "crs": "EPSG:32638",
+      "e_m": [
+        386701.0,
+        408701.0
+      ],
+      "n_m": [
+        1046993.5,
+        1065088.5
+      ],
+      "width_m": 22000,
+      "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template"
+    },
+    "colours": "buildings white within 400 m of a station, blue-grey within 800 m, coral beyond; the faint amber glow marks the same two distances on a 40 m raster; line colours lilac, teal, amber and green",
+    "numbering": "stations are numbered line.position from one end of the line to the other (3.1 to 3.12 on line 3); C is the interchange, shared by all four lines"
+  },
+  "results": {
+    "city_buildings": 177316,
+    "stations": 40,
+    "lines": 4,
+    "mean_walk_m": 530.8,
+    "p90_walk_m": 826.6,
+    "max_walk_m": 2594.4,
+    "share_within_400m_pct": 31.0,
+    "share_within_800m_pct": 88.2,
+    "share_beyond_800m_pct": 11.8,
+    "stations_per_line": [
+      9,
+      11,
+      12,
+      11
+    ],
+    "line_km_straight": [
+      12.53,
+      16.37,
+      19.06,
+      15.0
+    ],
+    "mean_hop_m": 1614.0,
+    "berbera_km": 137.4,
+    "berbera_bearing_deg": 46.3
+  },
+  "checks": [
+    "the whole city lies inside the frame (asserted)",
+    "every station is on exactly one line, or on all four if it is the interchange (asserted); line lengths add up to the sum of the hops (asserted)",
+    "every city building is assigned to its nearest station; the stations csv lists how many",
+    "the chart and the number box cover 0 city buildings (stated on the map)",
+    "the chart point at 40 stations is the final solution, so the chart, the number box and the legend give the same 88.2% and 31.0%",
+    "the OSM railway query returned no elements for the whole box between the two cities",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSVs and JSON"
+  ],
+  "interpretation_limits": [
+    "the network is imaginary and not a plan: no cost, ridership, geology, land, existing roads or real engineering is considered",
+    "distances are straight lines and ignore streets, walls, hills and riverbeds; real walks are longer, so 88% is an upper bound for a walk-to-station rule",
+    "buildings stand for people: a building is counted once whatever its size or use, so the shares are shares of buildings, not of residents or trips",
+    "footprints are machine-detected from satellite imagery, not a survey or a cadastre; small ones may be sheds, and the imagery date is unknown",
+    "k-means gives a good answer, not the best possible one; other starts or another k give slightly different stations",
+    "the longest straight walk to a station is 2.6 km (a building at the edge of the built-up area); 11.8% of buildings are beyond 800 m",
+    "the dashed arm is a direction towards Berbera, 137 km straight line; no route, terrain or cost was assessed",
+    "OpenStreetMap having no railway does not show that none was ever planned or built; it shows only what is mapped there"
+  ],
+  "not_checked": [
+    "that the largest cluster is the whole urban area of Hargeisa (it is identified by size and the 150 m link only; not checked against a boundary)",
+    "self-intersections and overlaps between footprints (no geometry library available)",
+    "the OSM railway result against another source (a railway history, a ministry plan)",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "gdal": "gdaltransform from GDAL 3.13.1, used by prepare_data.py only",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs (SHA-256 of all six files compared)",
+  "scripts": {
+    "make_map.py": "c86f22cf94499503df9d75446a5eb4a7eb606968baa83dd07eac89f892339ab5",
+    "package_outputs.py": "7055dfa97b325472735da00a3066631b63a26218dd1c4eaff315eadca3a33a73",
+    "prepare_data.py": "65413e5f28e66ff4e1698912d50042f2cd28928035afecee2303a699ea8d7573",
+    "write_metadata.py": "8d7291729bec32bd46a271fa98c0da01138977933969c60f1fb08f5162b0f6ca"
+  },
+  "data_files": {
+    "city.npz": {
+      "sha256": "cc806b70541fbe4f0912f6c020c451a1c6c2e1892500b383862ad981d1f0579a",
+      "bytes": 1216813
+    },
+    "hargeisa_buildings.geojson.gz": {
+      "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+      "bytes": 10441493
+    },
+    "prepare_log.json": {
+      "sha256": "260e725b35b3f62de171fb612871e3165fc75be316febd6830557b3383a4120c",
+      "bytes": 464
+    }
+  },
+  "downloads": {
+    "downloads/osm_railway_check/query.txt": {
+      "sha256": "6753901a00d6ccaf2ec95225ae04e8fbcdac18bfc487943b207b7149b4345546",
+      "bytes": 690
+    },
+    "downloads/osm_railway_check/rail.json": {
+      "sha256": "d002e95bec44c8657bfe9fa8c3c06578ab51645ade23bd10011101a329e4f208",
+      "bytes": 287
+    }
+  },
+  "outputs": {
+    "Hargeisa_Metro_Curve.csv": {
+      "sha256": "b6771de373f8788523d0da2d2537950a817dbed66f5e292a8a4d0aeacb065d49",
+      "bytes": 264
+    },
+    "Hargeisa_Metro_Day08_Utopia_v1.png": {
+      "sha256": "6623646b8c22713f8fabe164991b3e4734ff9741f793cd052f405a9f336b2df4",
+      "bytes": 3735389
+    },
+    "Hargeisa_Metro_Day08_Utopia_v1_600dpi.png": {
+      "sha256": "3e2b219436e59400e00c447df7dba9f68b3e548477bb4a7990405adf354db4bd",
+      "bytes": 9891147
+    },
+    "Hargeisa_Metro_Day08_Utopia_v1_facebook.jpg": {
+      "sha256": "b88e2d0b63742800b7774e33a9a3d2539538d350e3a2a56183456cfacbad74ec",
+      "bytes": 754142
+    },
+    "Hargeisa_Metro_Key_numbers.json": {
+      "sha256": "adab445ad870a396ede480546f39c5b1cff5f68bdf35ff7ad029c6e12588f815",
+      "bytes": 847
+    },
+    "Hargeisa_Metro_Stations.csv": {
+      "sha256": "4df0264a30e9697e2d4299ec1be5e43357fe2c594e89190ba3d4e640762e6d44",
+      "bytes": 1423
+    },
+    "Hargeisa_Metro_Stats.csv": {
+      "sha256": "fe672842808760ebf55affc1d8d215c2d92e624145d6cf8c83a78f85f690a94c",
+      "bytes": 321
+    }
+  },
+  "posting_copies": {
+    "day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v1.png": {
+      "sha256": "6623646b8c22713f8fabe164991b3e4734ff9741f793cd052f405a9f336b2df4",
+      "bytes": 3735389
+    },
+    "day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v1_600dpi.png": {
+      "sha256": "3e2b219436e59400e00c447df7dba9f68b3e548477bb4a7990405adf354db4bd",
+      "bytes": 9891147
+    },
+    "day8_facebook maps/Hargeisa_Metro_Day08_Utopia_v1_facebook.jpg": {
+      "sha256": "b88e2d0b63742800b7774e33a9a3d2539538d350e3a2a56183456cfacbad74ec",
+      "bytes": 754142
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "colours only, at the user's request ('change the map template thematic colour like this ... just use the colour only'): version 2 uses a light cream page with navy, ochre, teal, terracotta and purple, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data, seed, stations, lines and every number are those of version 1; the sample maps' fonts and layouts were not used. Version 1 (dark) and its files are kept unchanged",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_version_2": {
+        "map_window": "#F0E9DF",
+        "title_and_legend_bands_and_boxes": "#FBF8F1",
+        "rules": "#D8CFBC",
+        "text_and_station_outlines_and_scale": "#182A36",
+        "small_notes": "#6F6A5B",
+        "headings": "#1E788A",
+        "big_number": "#AE7200",
+        "glow_and_chart_10min": "#C68A0C",
+        "chart_5min": "#C05436",
+        "lines_1_to_4": [
+          "#5A3696",
+          "#1E788A",
+          "#C68A0C",
+          "#C05436"
+        ],
+        "buildings_within_400m_800m_further_outside": [
+          "#182A36",
+          "#8DB4BD",
+          "#E08C72",
+          "#C6C3B4"
+        ]
+      },
+      "not_from_the_samples": "the pale teal (#8DB4BD) and pale terracotta (#E08C72) of the 800 m and further-than-800 m buildings are lighter versions of the sample teal and terracotta; the small-note grey #6F6A5B is the sample's grey-brown made darker, because #96907E is only 3.0:1 on the cream page (the darker one is 5.1:1)",
+      "contrast_on_page_cream": {
+        "navy_ink": 13.9,
+        "small_notes": 5.1,
+        "teal_headings": 4.8,
+        "big_number": 3.8
+      }
+    },
+    "results": {
+      "city_buildings": 177316,
+      "stations": 40,
+      "mean_walk_m": 530.8,
+      "share_within_400m_pct": 31.0,
+      "share_within_800m_pct": 88.2,
+      "share_beyond_800m_pct": 11.8
+    },
+    "checks": [
+      "all 19 checksums recorded for version 1 (scripts, data files, downloads, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v2.py recomputes the three CSVs and the key numbers and stops unless they are byte-identical to version 1's (CSVs) or equal to them (JSON, apart from dpi and file name); it does not rewrite version 1's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical v2 PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full and in a close crop of the centre: station numbers, line colours and the four building classes can be told apart; the pale-terracotta far buildings are distinct from the terracotta Line 4"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply unchanged (imaginary network, straight-line walks, buildings not people, machine-detected footprints)",
+      "the navy near-station buildings sit on a faint ochre glow, so at full size they read as dark brown-navy rather than pure navy",
+      "four line colours were needed: the samples have only purple, teal, ochre and terracotta as accents (no green), so Line 4 is terracotta and the far buildings use a paler terracotta"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (purple, teal, ochre and terracotta lines were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v2.py and make_map_v2.py gave byte-identical v2 PNGs and JSON (SHA-256 of all three files compared)",
+    "scripts": {
+      "make_map_v2.py": "14d48d7919f215a87ed01c675a9ad5c3318dcf9188b78d26871fb18aad3a09ce",
+      "package_outputs_v2.py": "8da0d5d273301f6d0939704e3dc615049db7c4612a856a3c9bcf6783fe24e8c5",
+      "add_version2_metadata.py": "c02780dde2e5b28b7f84b7311bb68625bcad4d07f241236a242ce4ec037ff35f"
+    },
+    "outputs": {
+      "Hargeisa_Metro_Day08_Utopia_v2.png": {
+        "sha256": "7cf8323d3b89b9646ecc548dada0bf061f4b7abc49bb3975d7439bae73ca4806",
+        "bytes": 3649946
+      },
+      "Hargeisa_Metro_Day08_Utopia_v2_600dpi.png": {
+        "sha256": "bc89029f7bb9bb49883051e3ec7b9e3584abe3a3a6dce76a4daacd2663594daf",
+        "bytes": 9541650
+      },
+      "Hargeisa_Metro_Day08_Utopia_v2_facebook.jpg": {
+        "sha256": "380d4d82f38236650623750da2a824e6f4d7d9809de256cf39ca67325d4178a0",
+        "bytes": 750134
+      },
+      "Hargeisa_Metro_Key_numbers_v2.json": {
+        "sha256": "3fde7a975cd52473e7402f6596c43f517333dbeaeb49fb381a11571a5a5024c2",
+        "bytes": 1253
+      }
+    },
+    "posting_copies": {
+      "day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v2.png": {
+        "sha256": "7cf8323d3b89b9646ecc548dada0bf061f4b7abc49bb3975d7439bae73ca4806",
+        "bytes": 3649946
+      },
+      "day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v2_600dpi.png": {
+        "sha256": "bc89029f7bb9bb49883051e3ec7b9e3584abe3a3a6dce76a4daacd2663594daf",
+        "bytes": 9541650
+      },
+      "day8_facebook maps/Hargeisa_Metro_Day08_Utopia_v2_facebook.jpg": {
+        "sha256": "380d4d82f38236650623750da2a824e6f4d7d9809de256cf39ca67325d4178a0",
+        "bytes": 750134
+      }
+    }
+  }
+}

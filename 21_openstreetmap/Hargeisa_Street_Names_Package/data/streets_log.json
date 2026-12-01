@@ -1,0 +1,350 @@
+{
+ "database_time": "2026-11-18T09:41:26Z",
+ "fetched": "2026-11-18T09:42:15Z",
+ "box": [
+  43.95,
+  9.45,
+  44.17,
+  9.66
+ ],
+ "projection": "+proj=laea +lat_0=9.56 +lon_0=44.06 +datum=WGS84 +units=m",
+ "ways": 10342,
+ "ways_with_a_name": 273,
+ "share_named_by_ways_pct": 2.64,
+ "ways_with_only_a_language_name_tag_not_counted_as_named": [
+  {
+   "id": 127272526,
+   "highway": "residential",
+   "name_so": "",
+   "name_en": "Saylada Xoolaha Road",
+   "name_ar": ""
+  },
+  {
+   "id": 412499984,
+   "highway": "tertiary",
+   "name_so": "",
+   "name_en": "Aktobar Road",
+   "name_ar": ""
+  }
+ ],
+ "ways_with_positive_length_in_box": 10342,
+ "length_in_box_km": 2755.5,
+ "named_length_km": 191.9,
+ "share_named_by_length_pct": 6.96,
+ "by_group": {
+  "main road": {
+   "ways": 248,
+   "named_ways": 114,
+   "length_km": 193.3,
+   "named_length_km": 127.7
+  },
+  "street": {
+   "ways": 9534,
+   "named_ways": 152,
+   "length_km": 2393.4,
+   "named_length_km": 60.4
+  },
+  "other": {
+   "ways": 560,
+   "named_ways": 7,
+   "length_km": 168.8,
+   "named_length_km": 3.8
+  }
+ },
+ "by_highway": {
+  "residential": {
+   "ways": 9155,
+   "named_ways": 140
+  },
+  "unclassified": {
+   "ways": 376,
+   "named_ways": 9
+  },
+  "service": {
+   "ways": 323,
+   "named_ways": 5
+  },
+  "track": {
+   "ways": 187,
+   "named_ways": 1
+  },
+  "tertiary": {
+   "ways": 100,
+   "named_ways": 43
+  },
+  "secondary": {
+   "ways": 84,
+   "named_ways": 32
+  },
+  "trunk": {
+   "ways": 53,
+   "named_ways": 34
+  },
+  "path": {
+   "ways": 49,
+   "named_ways": 0
+  },
+  "primary": {
+   "ways": 10,
+   "named_ways": 5
+  },
+  "living_street": {
+   "ways": 3,
+   "named_ways": 3
+  },
+  "trunk_link": {
+   "ways": 1,
+   "named_ways": 0
+  },
+  "construction": {
+   "ways": 1,
+   "named_ways": 1
+  }
+ },
+ "distinct_names": 146,
+ "names_on_more_than_one_way": 54,
+ "longest_names": [
+  {
+   "name": "Road NO.1",
+   "ways": 10,
+   "length_km": 16.03
+  },
+  {
+   "name": "Hargeisa ByPass",
+   "ways": 9,
+   "length_km": 15.38
+  },
+  {
+   "name": "Road No. 1",
+   "ways": 2,
+   "length_km": 11.47
+  },
+  {
+   "name": "Wadada 150 Ka",
+   "ways": 6,
+   "length_km": 8.97
+  },
+  {
+   "name": "Hargeisa-Ina Guuxaa Highway",
+   "ways": 4,
+   "length_km": 8.21
+  },
+  {
+   "name": "Hargeisa-Burao Highway",
+   "ways": 3,
+   "length_km": 7.54
+  },
+  {
+   "name": "Jidka 150ka",
+   "ways": 2,
+   "length_km": 6.98
+  },
+  {
+   "name": "Hargeisa Bypass",
+   "ways": 2,
+   "length_km": 6.38
+  },
+  {
+   "name": "Hargeisa-Baligubadle Highway",
+   "ways": 2,
+   "length_km": 5.52
+  },
+  {
+   "name": "طريق المطار",
+   "ways": 8,
+   "length_km": 4.98
+  },
+  {
+   "name": "Road No 2",
+   "ways": 4,
+   "length_km": 3.7
+  },
+  {
+   "name": "Airport Road",
+   "ways": 5,
+   "length_km": 3.62
+  },
+  {
+   "name": "M.Mooge Road",
+   "ways": 1,
+   "length_km": 2.95
+  },
+  {
+   "name": "Hero Awr Road",
+   "ways": 10,
+   "length_km": 2.83
+  },
+  {
+   "name": "East Hraf Road",
+   "ways": 2,
+   "length_km": 2.8
+  },
+  {
+   "name": "Dhadhaaradda - Karin Shabeel Road",
+   "ways": 3,
+   "length_km": 2.68
+  },
+  {
+   "name": "Planned Route for Hargeysa Bypass Road",
+   "ways": 2,
+   "length_km": 2.59
+  },
+  {
+   "name": "Jigjiga Yar Road",
+   "ways": 4,
+   "length_km": 2.53
+  },
+  {
+   "name": "Masalaha Road",
+   "ways": 3,
+   "length_km": 2.51
+  },
+  {
+   "name": "Ina Naxar street",
+   "ways": 1,
+   "length_km": 1.95
+  }
+ ],
+ "name_tags": {
+  "name": 273,
+  "name:so": 48,
+  "name:en": 13,
+  "name:ar": 22,
+  "ref": 22,
+  "noname=yes": 0
+ },
+ "history_by_year_on_1_january": {
+  "highway_ways": [
+   [
+    2012,
+    3708
+   ],
+   [
+    2013,
+    3708
+   ],
+   [
+    2014,
+    3630
+   ],
+   [
+    2015,
+    3349
+   ],
+   [
+    2016,
+    3751
+   ],
+   [
+    2017,
+    3290
+   ],
+   [
+    2018,
+    3390
+   ],
+   [
+    2019,
+    6915
+   ],
+   [
+    2020,
+    7167
+   ],
+   [
+    2021,
+    7209
+   ],
+   [
+    2022,
+    7513
+   ],
+   [
+    2023,
+    8131
+   ],
+   [
+    2024,
+    8495
+   ],
+   [
+    2025,
+    9058
+   ],
+   [
+    2026,
+    9672
+   ]
+  ],
+  "highway_ways_with_name": [
+   [
+    2012,
+    23
+   ],
+   [
+    2013,
+    23
+   ],
+   [
+    2014,
+    24
+   ],
+   [
+    2015,
+    52
+   ],
+   [
+    2016,
+    59
+   ],
+   [
+    2017,
+    32
+   ],
+   [
+    2018,
+    39
+   ],
+   [
+    2019,
+    61
+   ],
+   [
+    2020,
+    70
+   ],
+   [
+    2021,
+    96
+   ],
+   [
+    2022,
+    159
+   ],
+   [
+    2023,
+    173
+   ],
+   [
+    2024,
+    194
+   ],
+   [
+    2025,
+    201
+   ],
+   [
+    2026,
+    226
+   ]
+  ]
+ },
+ "last_day_2026_07_27": {
+  "highway_ways": 10030,
+  "highway_ways_with_name": 227
+ },
+ "unnamed_main_roads": {
+  "ways": 134,
+  "length_km": 65.6
+ }
+}

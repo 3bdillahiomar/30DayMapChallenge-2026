@@ -1,0 +1,11 @@
+Day 9: Urban-rural | #30DayMapChallenge
+
+Villages follow the road.
+
+Between Hargeisa and Berbera, I counted how many buildings stand within a 5-minute walk of the main road and compared it with how much of the land does. A building is many times more likely to be near the road than a random spot is. The zoom shows one stretch, with Dacarbudhug beside the road.
+
+One caution: roads are often mapped from the buildings people can see, so part of this link is built into the data. Village streets are not counted as roads.
+
+Data: Google Open Buildings; OpenStreetMap contributors; GeoNames.
+
+#30DayMapChallenge #UrbanRural #Hargeisa #Berbera #OpenStreetMap #Mapping

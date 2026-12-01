@@ -1,0 +1,18 @@
+{
+  "layer": 14,
+  "polygons": 43,
+  "polygons_with_footprints": 12,
+  "footprints": 536960,
+  "footprints_under_no_polygon": 0,
+  "footprints_under_a_polygon_of_year": {
+    "2010": 0,
+    "2023": 2928,
+    "2024": 532902,
+    "2025": 0,
+    "2026": 1192
+  },
+  "first_source_date_under_footprints": 20230324,
+  "last_source_date_under_footprints": 20260110,
+  "first_year": "2023",
+  "last_year": "2026"
+}

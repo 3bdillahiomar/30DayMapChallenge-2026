@@ -1,0 +1,25 @@
+{
+ "prepare_pen_twice": {
+  "files_compared": 3,
+  "identical": true,
+  "pen_log.json": "19b897efe4a5134372b9b62d3a842ac4ddaba432bde219334d508a3651b5d014",
+  "pen_plan.npz(content)": "9cc88ee142861d8b2894309fd988596028dc37c7cd2813cbe9765f8f492b304a",
+  "Hargeisa_One_Pen_Plan.svg": "30077c0296a12d3f2118819bf4a8d2c8129d0114f0ceb5fc918723dd15acb608"
+ },
+ "validate_pen_after_rerun": {
+  "checks_done": 6,
+  "passed": true
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "ad3b09987f3dd00aff27c6efe39bacb83baa9191cb61d3677f93df02ee92fd5d",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "ef966ede5e59dbc6e9ea6b0aba86747a27ac94e66a49d28c0ed7d38afa41da63",
+  "identical": true
+ },
+ "make_map_twice_1200dpi": {
+  "png_sha256": "8bc8fb0b9737c06165f4373a09e9fc9d2e0888006ff8de75217d076ae3f0ff49",
+  "identical": true
+ }
+}

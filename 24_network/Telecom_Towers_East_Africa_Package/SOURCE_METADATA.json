@@ -1,0 +1,336 @@
+{
+  "built_on": "2026-11-24",
+  "challenge": "#30DayMapChallenge 2026, Day 24: Network",
+  "title": "The communication towers of East Africa (as OpenStreetMap has them)",
+  "version": "v1 (a second Day 24 map; the seismometer map is in ../Seismic_Network_East_Africa_Package/)",
+  "request": "the user found the seismometer map not enough and asked for a water pipeline or telecommunication network of Hargeisa or Somalia; no open pipeline or fibre data was found (2026-11-24), and the user then asked for the OpenStreetMap communication towers for the whole of East Africa",
+  "what_it_is": "One dot for each of the 6,043 towers, masts, communications towers and antennas tagged for communication in OpenStreetMap in 23 to 52 E, 12.5 S to 18.8 N (5,637 places at 25 m); half lie in 63 of the 510 one-degree squares that hold any; 177 name an operator. A map of what mappers have added, not of every tower.",
+  "sources": {
+    "openstreetmap_overpass": {
+      "url": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:300];(nwr[\"man_made\"~\"^(tower|mast|communications_tower|antenna)$\"]({b});nwr[\"tower:type\"=\"communication\"]({b});nwr[~\"^communication:\"~\".\"]({b});nwr[\"telecom\"]({b}););out tags center;",
+      "boxes": {
+        "0": {
+          "south_west_north_east": "-12.500000,23.000000,-2.066667,32.666667",
+          "bytes": "167231",
+          "sha256": "4085dd59a918313b82ad54bbb59fea120219d3d52993547180ce64b082ed39d7",
+          "osm_base": "2026-11-24T09:52:21Z",
+          "objects": "726"
+        },
+        "1": {
+          "south_west_north_east": "-12.500000,32.666667,-2.066667,42.333333",
+          "bytes": "204448",
+          "sha256": "7efe6abd2a18ced85db66d2c0384d8a19cc9c96236fc7ef00d457ed7c6f95e10",
+          "osm_base": "2026-11-24T09:53:18Z",
+          "objects": "1102"
+        },
+        "2": {
+          "south_west_north_east": "-12.500000,42.333333,-2.066667,52.000000",
+          "bytes": "4298",
+          "sha256": "8536a38c744029d4bbafb1808170e0ab92ed5489269c7ca97f8568eeae6f1f30",
+          "osm_base": "2026-11-24T09:54:21Z",
+          "objects": "22"
+        },
+        "3": {
+          "south_west_north_east": "-2.066667,23.000000,8.366667,32.666667",
+          "bytes": "209059",
+          "sha256": "b2cf2e5b1682627f3c6fb4bcf99a2a18c3ddca9d91f04afb37808d814c5a4409",
+          "osm_base": "2026-11-24T09:57:24Z",
+          "objects": "1138"
+        },
+        "4": {
+          "south_west_north_east": "-2.066667,32.666667,8.366667,42.333333",
+          "bytes": "250227",
+          "sha256": "701f749c057156fe7febc65faf8635c3a5e5bd7cea076bb334370b4c13319047",
+          "osm_base": "2026-11-24T10:00:34Z",
+          "objects": "1329"
+        },
+        "5": {
+          "south_west_north_east": "-2.066667,42.333333,8.366667,52.000000",
+          "bytes": "113367",
+          "sha256": "56da308f0531d84a172c9a8d6a5631fdede6bcc4988ed1903053e7b103d0361a",
+          "osm_base": "2026-11-24T10:01:34Z",
+          "objects": "671"
+        },
+        "6": {
+          "south_west_north_east": "8.366667,23.000000,18.800000,32.666667",
+          "bytes": "119363",
+          "sha256": "7e98bb1b9c98d1579d68f24e61456e99b158d2bcfafdbef79f5b403ad999634c",
+          "osm_base": "2026-11-24T10:02:35Z",
+          "objects": "733"
+        },
+        "7": {
+          "south_west_north_east": "8.366667,32.666667,18.800000,42.333333",
+          "bytes": "274643",
+          "sha256": "8cf6d7eeb371fb33285093c1d9e5a1ccba7f0f43ee21b9230dbefaaa91bb2d0c",
+          "osm_base": "2026-11-24T10:05:32Z",
+          "objects": "1645"
+        },
+        "8": {
+          "south_west_north_east": "8.366667,42.333333,18.800000,52.000000",
+          "bytes": "317260",
+          "sha256": "11d22cf291d7d500f5942a41f0a6cc4c139c4a6f9727ea96f87e79e77fca5e1b",
+          "osm_base": "2026-11-24T10:07:32Z",
+          "objects": "1976"
+        }
+      },
+      "credit": "© OpenStreetMap contributors, Open Database License (ODbL)",
+      "note": "ten successful Overpass requests in all (nine boxes, one count request) and 40 single objects from api.openstreetmap.org at one a second, with the generic client name personal-map-script/1.0"
+    },
+    "map_geometry": {
+      "file": "inputs/geometry.npz",
+      "sha256": "4e1f98362d5d743630cfed3db30c2d9e86b09024d03ffbae2f0d4a5d693a8497",
+      "bytes": 412447,
+      "origin": "../Seismic_Network_East_Africa_Package/data/geometry.npz (Natural Earth 1:10m countries, boundary lines, lakes; public domain)"
+    }
+  },
+  "results": {
+    "frame_lon_lat": [
+      23.0,
+      -12.5,
+      52.0,
+      18.8
+    ],
+    "projection": {
+      "name": "equirectangular, true scale at 3 N",
+      "radius_km": 6371.0,
+      "lon0": 37.5,
+      "lat0": 3.0
+    },
+    "osm_base_first": "2026-11-24T09:52:21Z",
+    "osm_base_last": "2026-11-24T10:07:32Z",
+    "objects_returned": 9342,
+    "distinct_objects_in_frame": 9342,
+    "classes": {
+      "communication": 6043,
+      "tower or mast with no type": 1816,
+      "tower or mast of another kind": 1410,
+      "not a tower (telecom or communication tag only)": 73
+    },
+    "other_kinds": {
+      "minaret": 470,
+      "observation": 304,
+      "lighting": 281,
+      "bell_tower": 146,
+      "watchtower": 83,
+      "defensive": 59,
+      "radar": 14,
+      "oil rig": 12,
+      "floodlight": 4,
+      "cooling": 4,
+      "aircraft_control": 3,
+      "radio": 2,
+      "power": 2,
+      "intake": 2,
+      "clock": 2
+    },
+    "drawn": 6043,
+    "drawn_by_man_made": {
+      "tower": 3990,
+      "antenna": 432,
+      "mast": 1320,
+      "communications_tower": 301
+    },
+    "drawn_by_osm_type": {
+      "node": 5883,
+      "way": 160
+    },
+    "drawn_with_operator": 177,
+    "drawn_with_height": 172,
+    "drawn_with_name": 287,
+    "places_25m": 5637,
+    "objects_sharing_a_place": 406,
+    "by_unit": {
+      "other": 2138,
+      "ETH": 1029,
+      "TZA": 728,
+      "KEN": 614,
+      "SOM": 532,
+      "UGA": 381,
+      "SDS": 235,
+      "SOL": 182,
+      "RWA": 119,
+      "DJI": 44,
+      "ERI": 21,
+      "BDI": 20
+    },
+    "one_degree_squares": {
+      "with_a_tower": 510,
+      "squares_that_hold_half": 63,
+      "most_in_one": 207,
+      "share_in_the_ten_fullest_pct": 19.71
+    }
+  },
+  "validation": {
+    "passed": true,
+    "checks_done": 6,
+    "results": {
+      "1_files": {
+        "answers": 9,
+        "sha256_equal": 9,
+        "remarks": 0,
+        "drawn_objects_by_the_second_rule": 6043,
+        "same_ids": true
+      },
+      "2_server_counts": {
+        "server": {
+          "typed_communication": 5581,
+          "communications_tower": 301,
+          "antenna": 432
+        },
+        "downloaded": {
+          "typed_communication": 5581,
+          "communications_tower": 301,
+          "antenna": 432
+        },
+        "server_database_time": "2026-11-24T10:08:36Z",
+        "download_database_times": [
+          "2026-11-24T09:52:21Z",
+          "2026-11-24T10:07:32Z"
+        ]
+      },
+      "3_osm_api": {
+        "objects_read_again": 40,
+        "unchanged": 40,
+        "changed_or_gone": []
+      },
+      "4_projection": {
+        "objects": 2000,
+        "largest_difference_m": 0.0
+      },
+      "5_units": {
+        "objects_tested": 3000,
+        "disagreements": 0,
+        "all_in_frame": true,
+        "counts_by_unit_add_up": true
+      },
+      "6_places_and_squares": {
+        "objects_tested_by_brute_force": 2000,
+        "disagreements": 0,
+        "places": 5637,
+        "squares_with_a_tower": 510,
+        "squares_that_hold_half": 63
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_towers_twice": {
+      "files_compared": 3,
+      "identical": true
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "ec20d2ee07098c04f0b1ef79412de0b765bb6b9695099f0ea923f2bf4b086a81",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "2ff962a5e9232267b5566300b70cc5d094aca7adf0ef120979a150551db5c953",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of fetch_osm.py, prepare_towers.py, validate_towers.py and make_map.py",
+  "checks": [
+    "nine answers equal requests.csv; a second rule picks the same 6,043 ids",
+    "the server's counts for the whole frame equal the downloaded ones: {'typed_communication': 5581, 'communications_tower': 301, 'antenna': 432}",
+    "40 of 40 objects read again from the OSM API unchanged",
+    "projection against PROJ: 0.0 m",
+    "units by ray casting: 0 disagreements in 3000",
+    "places by brute force: 0 disagreements in 2000; squares recounted",
+    "make_map.py asserts the layout and that no country or unit is named on the page; check_post_numbers.py recomputes the post and checks that it names no country",
+    "two runs of prepare_towers.py and of make_map.py (300 and 600 dpi) gave identical files",
+    "posting copies byte-identical to the package outputs",
+    "the 300 dpi PNG and a full-size crop were looked at"
+  ],
+  "interpretation_limits": [
+    "OpenStreetMap is incomplete and uneven: a dot is a tower that someone mapped and tagged; an empty area can mean no towers or no mappers; no reference list was compared, so no completeness can be given",
+    "the tag decides: 1,816 towers and masts with no type are not drawn; no object was checked against imagery",
+    "a dot is a structure, not a link: no cables, microwave links, operators or coverage",
+    "the frame holds land beyond East Africa; all dots in the frame are drawn and counted",
+    "the nine answers have database times 15 minutes apart"
+  ],
+  "not_checked": [
+    "completeness against any reference list",
+    "objects against imagery",
+    "whether the image is an ODbL produced work needing more than the credit line",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    }
+  },
+  "scripts": {
+    "fetch_osm.py": "a9f57b28bc5d2e9acae7db25ce4ad34d10a451eab84e1363501576886066a4d3",
+    "prepare_towers.py": "19f61a90666907aaa2cbc0176c07283d88b74776e1602e43d346a9e15ebe8a2c",
+    "validate_towers.py": "0090f612aed69f977396d1ffe2ced36488a1ff21dbc354e936f675f757d6e9b2",
+    "make_map.py": "5f20de9eb2dda634162ff882cde9ab2ae620030e5b702dcb139f1893aaead4c5",
+    "check_post_numbers.py": "7711d21bff9200f6b261c0c47278c722e921e5d926479d5a92cf645a336fc6a7",
+    "package_outputs.py": "9633f1f12ffee3f88c0b437e24d73661f5aaa47ad509b7687368800c426cceac",
+    "repro_test.py": "bf182c9f57b13760272b83ba2992a4bbcd81d9983778e8d27747484fdb20d3ee",
+    "write_metadata.py": "afed75d3ab0bd6b55b8bf022549f63d2397b2ca2411261e000f4f8372d3834b5"
+  },
+  "data_files": {
+    "repro_log.json": {
+      "sha256": "9d8c36ebf0b61ce681d4f2b15cd71de8a6bc28fc2cc20c467e92d32e64b9969d",
+      "bytes": 349
+    },
+    "towers.csv": {
+      "sha256": "3035442eae2f9148b2faf20eb505c99e907b6c78c7fe24d448c49aa46bede4a6",
+      "bytes": 442544
+    },
+    "towers.npz": {
+      "sha256": "31d68338f3eef7bc064e20fccbf2863b227b16e778a9b8afe6f7e248c13367fe",
+      "bytes": 96367
+    },
+    "towers_log.json": {
+      "sha256": "0ccbeb4bf7fb98da29f367fe025d4ffa74a777d9d411c6aee91c96953423cfd4",
+      "bytes": 1730
+    },
+    "validation_log.json": {
+      "sha256": "636249e43782eb9fb07c2fa4a778481d42afef875395b335eb5d7bfe58e06760",
+      "bytes": 1065
+    }
+  },
+  "post_text": {
+    "Post_Day24_Telecom_Towers_LinkedIn.txt": "26fae856f292ffe6f855c22f022874feb950510e174b0652bf0a8112c3dca5d9"
+  },
+  "outputs": {
+    "Telecom_Towers_East_Africa_Day24_Network_v1.png": {
+      "sha256": "ec20d2ee07098c04f0b1ef79412de0b765bb6b9695099f0ea923f2bf4b086a81",
+      "bytes": 1260566
+    },
+    "Telecom_Towers_East_Africa_Day24_Network_v1_600dpi.png": {
+      "sha256": "2ff962a5e9232267b5566300b70cc5d094aca7adf0ef120979a150551db5c953",
+      "bytes": 2925888
+    },
+    "Telecom_Towers_East_Africa_Day24_Network_v1_facebook.jpg": {
+      "sha256": "d7013183740bc9f20c6a5300aaec73e8c4d5f4b1c7b309aa2dd25993c9c6e1a0",
+      "bytes": 483751
+    },
+    "Telecom_Towers_Key_numbers.json": {
+      "sha256": "d99c5376614d56d08dc7c4292dceff16bca52c097c29ea8d0eebfd093ed41c35",
+      "bytes": 1250
+    },
+    "Telecom_Towers_by_Unit.csv": {
+      "sha256": "38526193b5cba7b5efe0dbe650566c3f8d5e61b0ef3ae956fead657f53dc7058",
+      "bytes": 413
+    }
+  },
+  "posting_copies": {
+    "telecom_towers_linkedin maps/Post_Day24_Telecom_Towers_LinkedIn.txt": {
+      "sha256": "26fae856f292ffe6f855c22f022874feb950510e174b0652bf0a8112c3dca5d9",
+      "bytes": 787
+    },
+    "telecom_towers_linkedin maps/Telecom_Towers_East_Africa_Day24_Network_v1_600dpi.png": {
+      "sha256": "2ff962a5e9232267b5566300b70cc5d094aca7adf0ef120979a150551db5c953",
+      "bytes": 2925888
+    },
+    "telecom_towers_facebook maps/Telecom_Towers_East_Africa_Day24_Network_v1_facebook.jpg": {
+      "sha256": "d7013183740bc9f20c6a5300aaec73e8c4d5f4b1c7b309aa2dd25993c9c6e1a0",
+      "bytes": 483751
+    }
+  }
+}

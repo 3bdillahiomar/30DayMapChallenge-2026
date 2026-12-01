@@ -1,0 +1,16 @@
+{
+ "cells_tested": 600,
+ "same_band_by_both_routes": 600,
+ "different": [],
+ "land_cells_in_the_sample": 219,
+ "area_km2_by_band_recounted": {
+  "0": 2141620.2,
+  "1": 215562.5,
+  "2": 190283.8,
+  "3": 239500.5,
+  "4": 458457.2,
+  "5": 806257.0,
+  "6": 1627113.0,
+  "7": 476725.8
+ }
+}

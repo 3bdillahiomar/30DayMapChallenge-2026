@@ -1,0 +1,976 @@
+{
+  "built_on": "2026-11-19",
+  "challenge": "#30DayMapChallenge 2026, Day 18: NULL (the description on the challenge page is blank)",
+  "title": "Where no species has been recorded",
+  "version": "v1 (a third Day 18 candidate: the other two are ../Sea_Floor_Measured_Package/ and ../World_Null_Package/, neither is replaced)",
+  "what_it_is": "East Africa (the eleven Natural Earth units of the Day 12 and Day 24 maps) in squares of 0.087890625 degree (about 9.8 km). A square is inked if GBIF holds at least one occurrence record with a coordinate in it, blank if it holds none. Of 45,055 land squares counted (4.27 million km2), 20,732 (46.0 per cent; 46.0 per cent of the area) have no record; the largest blank patch is 674,306 km2; 1,377 squares hold 86 per cent of the 11,863,073 records in the counted squares. GBIF's density tiles were fetched on 2026-11-19T16:50:49Z.",
+  "sources": {
+    "gbif_tiles": {
+      "url_pattern": "https://api.gbif.org/v2/map/occurrence/density/{z}/{x}/{y}.mvt?srs=EPSG:4326&bin=square&squareSize=64",
+      "first_request_utc": "2026-11-19T16:50:49Z",
+      "tiles": [
+        {
+          "z": "5",
+          "x": "36",
+          "y": "12",
+          "status": "200",
+          "bytes": "8295",
+          "sha256": "0d4964981d750ac824d9d260cc803fc874d54b7ba946b0aa5d8029c986c7f354",
+          "requested_at_utc": "2026-11-19T16:50:49Z"
+        },
+        {
+          "z": "5",
+          "x": "36",
+          "y": "13",
+          "status": "200",
+          "bytes": "20914",
+          "sha256": "0d200f2d1d7c2cd8fd684689101b5f1cd2de2e76ab176ad7b082a5f5d4336186",
+          "requested_at_utc": "2026-11-19T16:50:49Z"
+        },
+        {
+          "z": "5",
+          "x": "36",
+          "y": "14",
+          "status": "200",
+          "bytes": "19590",
+          "sha256": "68c6cbae5e7751f0ab562855f391df3ea7a7119491e25f62d1209b3cbd21fba7",
+          "requested_at_utc": "2026-11-19T16:50:50Z"
+        },
+        {
+          "z": "5",
+          "x": "36",
+          "y": "15",
+          "status": "200",
+          "bytes": "28062",
+          "sha256": "f086cc9b186c7d18e6fcf7acda00be364f02cfea26ec15d5e89f4ef62f247005",
+          "requested_at_utc": "2026-11-19T16:50:51Z"
+        },
+        {
+          "z": "5",
+          "x": "36",
+          "y": "16",
+          "status": "200",
+          "bytes": "27783",
+          "sha256": "93c8a37b47c9809eb81308247b99be0b096ced3b8a3c1c80071a4682b6c9acd3",
+          "requested_at_utc": "2026-11-19T16:50:51Z"
+        },
+        {
+          "z": "5",
+          "x": "36",
+          "y": "17",
+          "status": "200",
+          "bytes": "39278",
+          "sha256": "bbfbd99d5d1bcecca3ca560671a8d22f130cc53867485b9d943f73220e631e7e",
+          "requested_at_utc": "2026-11-19T16:50:52Z"
+        },
+        {
+          "z": "5",
+          "x": "36",
+          "y": "18",
+          "status": "200",
+          "bytes": "67892",
+          "sha256": "1191be93ecfa98c1777f52be4b47664bd2fbc5d066e978e6927d1dacd591639b",
+          "requested_at_utc": "2026-11-19T16:50:52Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "12",
+          "status": "200",
+          "bytes": "28203",
+          "sha256": "b82e4c1e8d5a31695a66860987cd1122c4353a6bfbc6a3b5af5578425e60c0d7",
+          "requested_at_utc": "2026-11-19T16:50:53Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "13",
+          "status": "200",
+          "bytes": "37120",
+          "sha256": "013a2021689fb4016e459c4ebfba0b50c1cce9227714983291b8d915484920af",
+          "requested_at_utc": "2026-11-19T16:50:54Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "14",
+          "status": "200",
+          "bytes": "29019",
+          "sha256": "362d04bca1d819c3ab3daba8429f23148b315ca7a8e1add4ed53612eb209174f",
+          "requested_at_utc": "2026-11-19T16:50:55Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "15",
+          "status": "200",
+          "bytes": "67345",
+          "sha256": "2b9ad9100e7460dc3ea817876dccdd21de504854abf4f6730abc3e8c6921ee87",
+          "requested_at_utc": "2026-11-19T16:50:55Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "16",
+          "status": "200",
+          "bytes": "80805",
+          "sha256": "a509672640dc1ede332993cfa32627f880244f448681cf60bc21b5946e59b638",
+          "requested_at_utc": "2026-11-19T16:50:56Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "17",
+          "status": "200",
+          "bytes": "67932",
+          "sha256": "ef97bf6a50054a041d0cee7875f035be032d75e5ce860738827d4de753371206",
+          "requested_at_utc": "2026-11-19T16:50:57Z"
+        },
+        {
+          "z": "5",
+          "x": "37",
+          "y": "18",
+          "status": "200",
+          "bytes": "70782",
+          "sha256": "e9a381c769ebc20340e18b6a50d52242fcd0d93a3c501bdfe59bb5e4a36b67bc",
+          "requested_at_utc": "2026-11-19T16:50:58Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "12",
+          "status": "200",
+          "bytes": "54521",
+          "sha256": "799229eb69676d849d8bc6924cd3b7d4bbdba3e3acbfcf0dda9a62bf4e8c3660",
+          "requested_at_utc": "2026-11-19T16:51:00Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "13",
+          "status": "200",
+          "bytes": "66044",
+          "sha256": "ec9664220274059eb4d770ccce87e227c32b0099592fc7ab8dbfc1291bbe3518",
+          "requested_at_utc": "2026-11-19T16:51:01Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "14",
+          "status": "200",
+          "bytes": "73399",
+          "sha256": "cec5c895f6db9339fba82fdb3a411a96ed7ada40fcc4bc4cc70a8791dac6ecbb",
+          "requested_at_utc": "2026-11-19T16:51:03Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "15",
+          "status": "200",
+          "bytes": "77419",
+          "sha256": "3f62e3720b0e5e4f1360059664478eb86c1a09f1aea31a2a7cd4824744e5ed99",
+          "requested_at_utc": "2026-11-19T16:51:04Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "16",
+          "status": "200",
+          "bytes": "95857",
+          "sha256": "c9440d96a419883cbbc3c3e585343c641226021fd1fed3d3d8a1a540069c0866",
+          "requested_at_utc": "2026-11-19T16:51:05Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "17",
+          "status": "200",
+          "bytes": "74009",
+          "sha256": "0be2ff802a5be3a394be9b4d40fd534b4725d1301294c3867f4c7cd0f4ff24d4",
+          "requested_at_utc": "2026-11-19T16:51:06Z"
+        },
+        {
+          "z": "5",
+          "x": "38",
+          "y": "18",
+          "status": "200",
+          "bytes": "53912",
+          "sha256": "c5ad0b0c98edac257c4c1e132818e48e97245455a9530d683a92a5bdf57dae7a",
+          "requested_at_utc": "2026-11-19T16:51:07Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "12",
+          "status": "200",
+          "bytes": "36239",
+          "sha256": "b31a550b7ea0c456f78a7ec0b6671be2277f2378cfd58d41736285c1a385d4fa",
+          "requested_at_utc": "2026-11-19T16:51:07Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "13",
+          "status": "200",
+          "bytes": "44809",
+          "sha256": "ef8c88a6bd4d8732dd22e2a76a9411c2d693d7ad606eba010cdafcf4b208ff37",
+          "requested_at_utc": "2026-11-19T16:51:08Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "14",
+          "status": "200",
+          "bytes": "40570",
+          "sha256": "cb154ac315dc63e769a07ea12e6ec72d4f3e7223aaec121afe898fc75fd27f57",
+          "requested_at_utc": "2026-11-19T16:51:09Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "15",
+          "status": "200",
+          "bytes": "29664",
+          "sha256": "8692b68b7f71dbe4812fd0c445449cb9b03cbf95e51a9b8a40f4cf93ed61f0a3",
+          "requested_at_utc": "2026-11-19T16:51:09Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "16",
+          "status": "200",
+          "bytes": "28164",
+          "sha256": "807b566247a33eda199472df6afaf423839ce00761dd01242b13faf4ed3fcacd",
+          "requested_at_utc": "2026-11-19T16:51:10Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "17",
+          "status": "200",
+          "bytes": "20472",
+          "sha256": "7f4176c8c2694d875256b1ca3dbd51ff1c46fce62434e7a7164ff02a0638f145",
+          "requested_at_utc": "2026-11-19T16:51:11Z"
+        },
+        {
+          "z": "5",
+          "x": "39",
+          "y": "18",
+          "status": "200",
+          "bytes": "41474",
+          "sha256": "9bfe8f3afa5b1ea258636b463e08417332f1681a533f4f58c7a74b187e351e3d",
+          "requested_at_utc": "2026-11-19T16:51:11Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "12",
+          "status": "200",
+          "bytes": "5321",
+          "sha256": "3db6c1f7e169d2d180caf081924cd97849f4da9047f0b598c8a52dea9f7c094c",
+          "requested_at_utc": "2026-11-19T16:51:12Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "13",
+          "status": "200",
+          "bytes": "18146",
+          "sha256": "83211f5b4a241f504a2f7d01f5f4045d70cf6a558fecefdce1e2690dc049cc70",
+          "requested_at_utc": "2026-11-19T16:51:12Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "14",
+          "status": "200",
+          "bytes": "28422",
+          "sha256": "267b5997112dd69e26cd2279e18e20cb22317106f3975b5cf81bb241c267582b",
+          "requested_at_utc": "2026-11-19T16:51:13Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "15",
+          "status": "200",
+          "bytes": "19827",
+          "sha256": "6c1911783014091c74fd9692709a4dd30203eff086b3e0b9bb6ca3eec4b16ea7",
+          "requested_at_utc": "2026-11-19T16:51:14Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "16",
+          "status": "200",
+          "bytes": "15826",
+          "sha256": "e20340053fb9da5d47ec44c45a8256a9ec8219927220e5f7094f6fd4a86a1adf",
+          "requested_at_utc": "2026-11-19T16:51:14Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "17",
+          "status": "200",
+          "bytes": "18290",
+          "sha256": "de2e4bbea073e6a6a3e99630bdef50b186b4fa560c6ca1968c9dc1c4370ffc2b",
+          "requested_at_utc": "2026-11-19T16:51:15Z"
+        },
+        {
+          "z": "5",
+          "x": "40",
+          "y": "18",
+          "status": "200",
+          "bytes": "68745",
+          "sha256": "9bed3de1e523882ec5b6598f1a0c08b7938f135a4acb834c5cdfe8a5a8612ffd",
+          "requested_at_utc": "2026-11-19T16:51:16Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "12",
+          "status": "200",
+          "bytes": "15978",
+          "sha256": "5a13894f2fabc6e5a3a3bb5daee96a3e9c3452e4cc04c475d0092b23ece089ef",
+          "requested_at_utc": "2026-11-19T16:51:16Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "13",
+          "status": "200",
+          "bytes": "32126",
+          "sha256": "0d8a8f71e68e4e01c6cf533b161011766cfe2be2d86df6c56a5dc1d64ec65eae",
+          "requested_at_utc": "2026-11-19T16:51:17Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "14",
+          "status": "200",
+          "bytes": "8036",
+          "sha256": "e6170f44e4e8b44084398e55e50b695414a870a66b1fd673e524d17e4400b966",
+          "requested_at_utc": "2026-11-19T16:51:18Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "15",
+          "status": "200",
+          "bytes": "18860",
+          "sha256": "34655e03039d4fc5cfbb04d1047ad90b11b515e31e8953d8e2b8446161a86720",
+          "requested_at_utc": "2026-11-19T16:51:18Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "16",
+          "status": "200",
+          "bytes": "31819",
+          "sha256": "d25660cebdd173a75eb88c2e04064079a82315dbf9e0a125208f507739bc7d97",
+          "requested_at_utc": "2026-11-19T16:51:19Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "17",
+          "status": "200",
+          "bytes": "23484",
+          "sha256": "10f2c25816daa66aaa79bb0dc41cfaa71c7011e657199f36251a4698fdc57d4f",
+          "requested_at_utc": "2026-11-19T16:51:19Z"
+        },
+        {
+          "z": "5",
+          "x": "41",
+          "y": "18",
+          "status": "200",
+          "bytes": "21215",
+          "sha256": "7ddd1610bd00d4afab26d6ce23007915de17f09e1a60d3e0838e650ec86a714e",
+          "requested_at_utc": "2026-11-19T16:51:20Z"
+        }
+      ]
+    },
+    "gbif_search_frame": {
+      "request": [
+        "https://api.gbif.org/v1/occurrence/search?decimalLongitude=23,52&decimalLatitude=-12.5,18.8&limit=0&<filters>",
+        "2026-11-19T16:51:21Z"
+      ],
+      "counts": {
+        "with_coordinate": 14363085,
+        "present_no_geospatial_issue": 14228257,
+        "kingdom_facet": [
+          {
+            "field": "KINGDOM_KEY",
+            "counts": [
+              {
+                "name": "1",
+                "count": 12415921
+              },
+              {
+                "name": "6",
+                "count": 1233831
+              },
+              {
+                "name": "5",
+                "count": 213691
+              },
+              {
+                "name": "3",
+                "count": 140270
+              },
+              {
+                "name": "4",
+                "count": 86998
+              },
+              {
+                "name": "7",
+                "count": 10162
+              },
+              {
+                "name": "8",
+                "count": 2113
+              },
+              {
+                "name": "2",
+                "count": 1437
+              },
+              {
+                "name": "0",
+                "count": 378
+              }
+            ]
+          }
+        ],
+        "basis_facet": [
+          {
+            "field": "BASIS_OF_RECORD",
+            "counts": [
+              {
+                "name": "HUMAN_OBSERVATION",
+                "count": 10828121
+              },
+              {
+                "name": "PRESERVED_SPECIMEN",
+                "count": 2052417
+              },
+              {
+                "name": "MATERIAL_SAMPLE",
+                "count": 676855
+              },
+              {
+                "name": "MACHINE_OBSERVATION",
+                "count": 394120
+              },
+              {
+                "name": "OCCURRENCE",
+                "count": 178791
+              },
+              {
+                "name": "LIVING_SPECIMEN",
+                "count": 55821
+              },
+              {
+                "name": "MATERIAL_CITATION",
+                "count": 29898
+              },
+              {
+                "name": "FOSSIL_SPECIMEN",
+                "count": 7664
+              },
+              {
+                "name": "OBSERVATION",
+                "count": 4570
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "natural_earth": "Natural Earth 1:10m admin_0 countries, admin_0 boundary lines (land) and lakes, public domain (\"Made with Natural Earth.\"), copies of the files that Day 12 and Day 24 used, SHA-256 asserted in prepare_cells.py; the terms page was read on 2026-11-18",
+    "gbif_terms": "GBIF's data-use and citation pages returned HTTP 403 to the fetch tool on 2026-11-18 and were not read. Every dataset behind the counts has its own licence (CC0, CC BY or CC BY-NC) in GBIF's API; the map shows counts per square only, no record, no name, no coordinate of a record. Cited as GBIF.org with the date of the request."
+  },
+  "results": {
+    "tiles": {
+      "zoom": 5,
+      "columns": [
+        36,
+        41
+      ],
+      "rows": [
+        12,
+        18
+      ],
+      "tiles": 42,
+      "squares_with_a_record_in_the_tiles": 63896,
+      "sum_of_counts_in_the_tiles": 17855169,
+      "square_side_degrees": 0.087890625,
+      "requested_at_utc": "2026-11-19T16:50:49Z"
+    },
+    "frame_lon_lat": [
+      23.0,
+      -12.5,
+      52.0,
+      18.8
+    ],
+    "frame_squares": 117480,
+    "frame_squares_with_a_record": 45847,
+    "frame_records_from_the_tiles": 14221825,
+    "records_in_squares_not_counted_in_the_frame": 2358752,
+    "counted": {
+      "squares": 45055,
+      "area_km2": 4266596.089413332,
+      "recorded_squares": 24323,
+      "blank_squares": 20732,
+      "blank_share_of_squares_pct": 46.0148707135723,
+      "blank_area_km2": 1961209.0924254877,
+      "blank_share_of_area_pct": 45.96659846222188,
+      "records": 11863073,
+      "lake_squares_in_the_units": 1152,
+      "lakes_used": 36
+    },
+    "by_class": {
+      "none": {
+        "squares": 20732,
+        "area_km2": 1961209.0924254877,
+        "records": 0
+      },
+      "1": {
+        "squares": 4339,
+        "area_km2": 410221.1185714324,
+        "records": 4339
+      },
+      "2 to 9": {
+        "squares": 7275,
+        "area_km2": 688688.6580932357,
+        "records": 30826
+      },
+      "10 to 99": {
+        "squares": 7326,
+        "area_km2": 694533.3785939362,
+        "records": 264855
+      },
+      "100 to 999": {
+        "squares": 4006,
+        "area_km2": 380805.4843711845,
+        "records": 1310707
+      },
+      "1,000 or more": {
+        "squares": 1377,
+        "area_km2": 131138.357358056,
+        "records": 10252346
+      }
+    },
+    "units": [
+      {
+        "code": "ERI",
+        "unit": "Eritrea",
+        "squares": 1336,
+        "recorded": 615,
+        "blank": 721,
+        "blank_share_pct": 53.97,
+        "area_km2": 123020.0,
+        "blank_area_km2": 66429.0,
+        "records": 13987,
+        "records_per_1000_km2": 113.7
+      },
+      {
+        "code": "DJI",
+        "unit": "Djibouti",
+        "squares": 234,
+        "recorded": 151,
+        "blank": 83,
+        "blank_share_pct": 35.47,
+        "area_km2": 21881.0,
+        "blank_area_km2": 7757.0,
+        "records": 17426,
+        "records_per_1000_km2": 796.4
+      },
+      {
+        "code": "ETH",
+        "unit": "Ethiopia",
+        "squares": 11927,
+        "recorded": 5928,
+        "blank": 5999,
+        "blank_share_pct": 50.3,
+        "area_km2": 1125064.0,
+        "blank_area_km2": 566275.0,
+        "records": 956792,
+        "records_per_1000_km2": 850.4
+      },
+      {
+        "code": "SOL",
+        "unit": "Somaliland",
+        "squares": 1792,
+        "recorded": 713,
+        "blank": 1079,
+        "blank_share_pct": 60.21,
+        "area_km2": 168679.0,
+        "blank_area_km2": 101577.0,
+        "records": 19578,
+        "records_per_1000_km2": 116.1
+      },
+      {
+        "code": "SOM",
+        "unit": "Somalia",
+        "squares": 4988,
+        "recorded": 1567,
+        "blank": 3421,
+        "blank_share_pct": 68.58,
+        "area_km2": 474048.0,
+        "blank_area_km2": 325141.0,
+        "records": 23641,
+        "records_per_1000_km2": 49.9
+      },
+      {
+        "code": "SDS",
+        "unit": "South Sudan",
+        "squares": 6643,
+        "recorded": 1552,
+        "blank": 5091,
+        "blank_share_pct": 76.64,
+        "area_km2": 629032.0,
+        "blank_area_km2": 482082.0,
+        "records": 31547,
+        "records_per_1000_km2": 50.2
+      },
+      {
+        "code": "KEN",
+        "unit": "Kenya",
+        "squares": 6036,
+        "recorded": 4389,
+        "blank": 1647,
+        "blank_share_pct": 27.29,
+        "area_km2": 576055.0,
+        "blank_area_km2": 157158.0,
+        "records": 5382845,
+        "records_per_1000_km2": 9344.3
+      },
+      {
+        "code": "UGA",
+        "unit": "Uganda",
+        "squares": 2172,
+        "recorded": 2029,
+        "blank": 143,
+        "blank_share_pct": 6.58,
+        "area_km2": 207322.0,
+        "blank_area_km2": 13644.0,
+        "records": 2199024,
+        "records_per_1000_km2": 10606.8
+      },
+      {
+        "code": "RWA",
+        "unit": "Rwanda",
+        "squares": 257,
+        "recorded": 256,
+        "blank": 1,
+        "blank_share_pct": 0.39,
+        "area_km2": 24531.0,
+        "blank_area_km2": 95.0,
+        "records": 446098,
+        "records_per_1000_km2": 18185.0
+      },
+      {
+        "code": "BDI",
+        "unit": "Burundi",
+        "squares": 263,
+        "recorded": 261,
+        "blank": 2,
+        "blank_share_pct": 0.76,
+        "area_km2": 25077.0,
+        "blank_area_km2": 191.0,
+        "records": 88759,
+        "records_per_1000_km2": 3539.5
+      },
+      {
+        "code": "TZA",
+        "unit": "Tanzania",
+        "squares": 9407,
+        "recorded": 6862,
+        "blank": 2545,
+        "blank_share_pct": 27.05,
+        "area_km2": 891887.0,
+        "blank_area_km2": 240859.0,
+        "records": 2683376,
+        "records_per_1000_km2": 3008.7
+      }
+    ],
+    "largest_blank_patch": {
+      "squares": 7106,
+      "area_km2": 674305.9654684039,
+      "centre_lon": 44.4006220535463,
+      "centre_lat": 5.780138208468196,
+      "west": 39.287109375,
+      "east": 51.15234375,
+      "south": -1.7578125,
+      "north": 11.953125,
+      "units": [
+        "DJI",
+        "ETH",
+        "KEN",
+        "SOL",
+        "SOM"
+      ],
+      "share_of_all_blank_area_pct": 34.38215578709504,
+      "patches": 1605,
+      "patches_over_10000_km2": 17,
+      "area_in_patches_over_10000_km2_pct": 73.48344284923226
+    },
+    "projection": {
+      "name": "equirectangular, true scale at 3 N",
+      "radius_km": 6371.0,
+      "lon0": 37.5,
+      "lat0": 3.0
+    }
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-19T17:13:01Z",
+    "1_tiles": {
+      "done": true,
+      "tiles_on_disk": 42,
+      "sha_differences": 0,
+      "tiles_asked_again": 8,
+      "tiles_that_differ": 0,
+      "squares_compared": 12415,
+      "equal": true
+    },
+    "2_decoder": {
+      "done": true,
+      "tiles": 8,
+      "squares_compared": 15308,
+      "tiles_that_differ": 0,
+      "tiles_with_another_feature_count": 0,
+      "equal": true
+    },
+    "3_counts": {
+      "done": true,
+      "squares_asked": 150,
+      "exactly_equal": 146,
+      "share_exact_pct": 97.33333333333333,
+      "largest_difference": 7,
+      "largest_relative_difference": 0.15,
+      "squares_that_differ": [
+        [
+          20,
+          17,
+          2432,
+          994
+        ],
+        [
+          51,
+          44,
+          2432,
+          1072
+        ],
+        [
+          67,
+          66,
+          2432,
+          1124
+        ],
+        [
+          3328,
+          3322,
+          2472,
+          1024
+        ]
+      ],
+      "differ_by_more_than_20_per_cent": [],
+      "equal": true
+    },
+    "4_blanks": {
+      "done": true,
+      "blank_squares_asked": 150,
+      "with_a_record_present_no_issue": 0,
+      "records_in_them": 0,
+      "with_a_record_when_no_filter_is_used": 8,
+      "records_in_them_with_no_filter": 15,
+      "equal": true
+    },
+    "5_frame": {
+      "done": true,
+      "records_from_the_tiles": 14221825,
+      "records_from_the_search_api": 14228257,
+      "relative_difference": -0.0004520581825306902,
+      "kingdom_1": "Animalia",
+      "kingdom_6": "Plantae",
+      "animalia_share_of_the_records_pct": 87.26241731506536,
+      "plantae_share_of_the_records_pct": 8.67169464256936,
+      "records_without_a_kingdom_pct": 0.8676818249768736,
+      "equal": true
+    },
+    "6_grid": {
+      "done": true,
+      "squares_checked": 60,
+      "squares_that_differ": 0,
+      "equal": true
+    },
+    "7_units": {
+      "done": true,
+      "squares_tested": 2920,
+      "unit_differences": 0,
+      "lake_differences": 0,
+      "units_with_squares": [
+        "BDI",
+        "DJI",
+        "ERI",
+        "ETH",
+        "KEN",
+        "RWA",
+        "SDS",
+        "SOL",
+        "SOM",
+        "TZA",
+        "UGA"
+      ],
+      "equal": true
+    },
+    "8_tables": {
+      "done": true,
+      "counted_squares": 45055,
+      "blank_squares": 20732,
+      "blank_share_pct": 46.0148707135723,
+      "area_km2_simpson": 4266596.089413333,
+      "blank_area_km2_simpson": 1961209.0924254877,
+      "largest_difference_of_a_square_area": 3.552713678800501e-14,
+      "largest_blank_patch_km2_union_find": 674305.9654683976,
+      "patches_union_find": 1605,
+      "classes_add_up": 45055,
+      "units_add_up": 45055,
+      "in_the_log": {
+        "counted": 45055,
+        "blank": 20732,
+        "area_km2": 4266596.089413332,
+        "blank_area_km2": 1961209.0924254877,
+        "largest_patch_km2": 674305.9654684039,
+        "patches": 1605
+      },
+      "equal": true
+    },
+    "checks_done": 8,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_gbif_tiles.py, prepare_cells.py, validate_cells.py and make_map.py",
+  "checks": [
+    "the 42 tiles on disk have the SHA-256 of tiles.csv and 8 tiles asked for again give the same 12,415 squares and counts",
+    "GDAL's vector tile reader and mvt_reader.py give the same squares and counts in 8 tiles (15,308 squares); the counts are zigzag-encoded integers: the first version of the reader did not decode them and the script halved the raw numbers, believing that the service counts twice; the numbers were right and the reason wrong, until GDAL's reader gave the plain count",
+    "150 squares with records (30 of each class) asked from the live search API: 146 have exactly the count of the tile, the other 4 differ by at most 7 records (15 per cent at most)",
+    "150 blank squares asked from the live search API: 0 hold a record that is present and without a geospatial issue; with no filter 8 hold 15 records (flagged by GBIF as having a geospatial issue, or absences)",
+    "the records of the squares of the frame (14,221,825) are within 0.05 per cent of the search API's count (14,228,257); GBIF's kingdom keys 1 and 6 are Animalia and Plantae",
+    "60 squares: the position in the tile and the column and row give the same west and north edge, and the same count (0 differ)",
+    "2,920 random squares put in the units and lakes again by ray casting: 0 differences of unit, 0 of lake",
+    "the tables were re-summed with other routes: 45,055 counted squares, 20,732 blank, areas integrated numerically (Simpson), the largest blank patch and the number of patches found again by union-find",
+    "make_map.py asserts that the legend lies over sea and the scale bar and north arrow over land, that nothing else is printed inside the frame (no names, no numbers), that the titles fit the page and that the sources band fits",
+    "two consecutive runs of prepare_cells.py gave identical files, and two runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG and the final Facebook JPEG were looked at",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "\"No record\" means no occurrence record with a coordinate in GBIF that GBIF has not flagged as having a geospatial issue, in the snapshot behind its density tiles (the frame count of the tiles is within 0.05 per cent of the live search); it does not mean no species, and not that nobody has looked: surveys, herbaria and national databases that were never shared with GBIF are not in it",
+    "recording follows access: roads, towns, parks, lakes and where observers can go; the map is partly a map of that. 87 per cent of the records in the frame are animals and 9 per cent plants, so a square is \"recorded\" mostly by what an observer of animals saw",
+    "a count is records, not species: a square with 1,000 records may hold a few species; a record is a record of an organism at a place and a time, and the same observation can be published twice",
+    "some positions are deliberately blurred (threatened taxa) or state a large uncertainty, so a record may sit in a neighbouring square; the density tiles take the coordinate as it is",
+    "a square is counted if its centre is in one of the eleven units and not in a Natural Earth lake; a coastal square whose centre is at sea is not counted even if part of it is land; the squares with a record are drawn clipped to the land of the units; islands in lakes are counted as land but are hidden under the lake colour in the picture",
+    "the neighbouring land, the sea and the lakes are not counted; 2.36 million of the 14.2 million records of the frame lie in squares that are not counted",
+    "the units are Natural Earth's, drawn as Natural Earth has them: its boundary lines are solid or dashed by its own classes and nothing is named or tinted apart; the per-unit table is in the README and the CSV only",
+    "equirectangular projection, true scale at 3 N; squares are 0.0879 degree on each side, so they are 9.8 km at the equator and 9.2 km east to west at 18.8 N"
+  ],
+  "not_checked": [
+    "GBIF's own terms of use and citation pages (HTTP 403)",
+    "that the tile snapshot and the live search stay equal after 2026-11-19",
+    "the quality of the records, their identification or their coordinate precision",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_gbif_tiles.py": "5b45d9612b1d3fa2286ddb7396e5d8d77ae5d8e14105696c4ce4be33860c03f5",
+    "mvt_reader.py": "c13f746f72f75106b3c015124bb94e70ccf7fd150b05457411b913dd7aff2f1a",
+    "prepare_cells.py": "e651b989f499568304db614abd7173395df1ffd7ea7cf9d56223cf5c7ed7a32c",
+    "validate_cells.py": "d362f21e71ae1438dd74285f68002ebba28219c3c389f4721a70ce88bb32f45f",
+    "make_map.py": "4be4984d607db9cb29ef3b58c89e7dc57119e251144b33bc8e7aef75a0fe86fc",
+    "package_outputs.py": "6101d28a84ba8e3d58eccf60600e943d8e931455a230f0292bac7ee62b36277e",
+    "write_metadata.py": "28922854487a0290e6b7f4a9e80ef8299badd5cf275f3c457232533140c9a7e3"
+  },
+  "raw_files_sha256": {
+    "boundary_lines/ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+    "countries/ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+    "lakes/ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+  },
+  "data_files": {
+    "cells.csv": {
+      "sha256": "bd7d56e88614d1a25a0a3200ec6d194633a22de13d039a9ab90067348c3b788d",
+      "bytes": 1873044
+    },
+    "gaps_log.json": {
+      "sha256": "82c9d759bcdc66230ecd4ad8d4544e9be28a115b85d26633105534e9ec63cffc",
+      "bytes": 6386
+    },
+    "geometry.npz": {
+      "sha256": "2be9d41b7d85134aca8a87497086035959aaaf8b1c800795508d72131088bd84",
+      "bytes": 373671
+    },
+    "grid.npz": {
+      "sha256": "25584d2152182bed67c5142f017da33d7418fd20b4fe1bc1540030b3e70ea7df",
+      "bytes": 124497
+    },
+    "units.csv": {
+      "sha256": "b7fa6efd83cc741dcdce0ddbf65f9f5f67d86f6b80b9d4d9112da3e5fb645c01",
+      "bytes": 780
+    },
+    "validation_log.json": {
+      "sha256": "515c5c8aac375d995cd47d9c855a9edbc0bb0fea640370b1ff299f6fd85c71e8",
+      "bytes": 2523
+    }
+  },
+  "post_text": {
+    "Post_Day18_Species_Gaps_LinkedIn.txt": "496ed2c9b241e2cea3ce395d8ec22cde1e878ca40ca6722ed58d8d6bd2e21951"
+  },
+  "outputs": {
+    "Species_Gaps_By_Class.csv": {
+      "sha256": "4c77a838d15b1f6414bc73284ada9fcd6d008591c118ffa581db634e1b87fabc",
+      "bytes": 329
+    },
+    "Species_Gaps_By_Unit.csv": {
+      "sha256": "b7fa6efd83cc741dcdce0ddbf65f9f5f67d86f6b80b9d4d9112da3e5fb645c01",
+      "bytes": 780
+    },
+    "Species_Gaps_Day18_Null_v1.png": {
+      "sha256": "91d1239c25799d4f8c51f0ca593535b06b76b599e32955e162d9885d736c9e58",
+      "bytes": 952389
+    },
+    "Species_Gaps_Day18_Null_v1_600dpi.png": {
+      "sha256": "6a023f95d85789551c6056630f50a9a0b35de40164bd2743e110a6b89809e4b9",
+      "bytes": 2057311
+    },
+    "Species_Gaps_Day18_Null_v1_facebook.jpg": {
+      "sha256": "0048ba616a1314f6515a31594455877a4ccf442de7d3379bf9110db86c81e5fb",
+      "bytes": 836943
+    },
+    "Species_Gaps_Key_numbers.json": {
+      "sha256": "13e6eb78b618185e5909bf4657314f4586495148487b855fc68ab53c8f197207",
+      "bytes": 1634
+    }
+  },
+  "posting_copies": {
+    "species_gaps_linkedin maps/Post_Day18_Species_Gaps_LinkedIn.txt": {
+      "sha256": "496ed2c9b241e2cea3ce395d8ec22cde1e878ca40ca6722ed58d8d6bd2e21951",
+      "bytes": 669
+    },
+    "species_gaps_linkedin maps/Species_Gaps_Day18_Null_v1_600dpi.png": {
+      "sha256": "6a023f95d85789551c6056630f50a9a0b35de40164bd2743e110a6b89809e4b9",
+      "bytes": 2057311
+    },
+    "species_gaps_facebook maps/Species_Gaps_Day18_Null_v1_facebook.jpg": {
+      "sha256": "0048ba616a1314f6515a31594455877a4ccf442de7d3379bf9110db86c81e5fb",
+      "bytes": 836943
+    }
+  }
+}

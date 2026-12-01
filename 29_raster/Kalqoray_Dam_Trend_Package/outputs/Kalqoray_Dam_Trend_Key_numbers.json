@@ -1,0 +1,172 @@
+{
+ "pictures": [
+  {
+   "panel": 1,
+   "date": "2025-04-23",
+   "scene": "S2A_38PLR_20250423_0_L2A",
+   "water_km2": 0.0
+  },
+  {
+   "panel": 2,
+   "date": "2025-05-16",
+   "scene": "S2B_38PLR_20250516_0_L2A",
+   "water_km2": 0.3001
+  },
+  {
+   "panel": 3,
+   "date": "2025-06-10",
+   "scene": "S2C_38PLR_20250610_0_L2A",
+   "water_km2": 0.2692
+  },
+  {
+   "panel": 4,
+   "date": "2025-07-15",
+   "scene": "S2B_38PLR_20250715_0_L2A",
+   "water_km2": 0.2378
+  },
+  {
+   "panel": 5,
+   "date": "2025-08-11",
+   "scene": "S2A_38PLR_20250811_0_L2A",
+   "water_km2": 0.2032
+  },
+  {
+   "panel": 6,
+   "date": "2025-09-18",
+   "scene": "S2C_38PLR_20250918_0_L2A",
+   "water_km2": 0.2535
+  },
+  {
+   "panel": 7,
+   "date": "2025-10-13",
+   "scene": "S2B_38PLR_20251013_0_L2A",
+   "water_km2": 0.291
+  },
+  {
+   "panel": 8,
+   "date": "2025-11-17",
+   "scene": "S2C_38PLR_20251117_0_L2A",
+   "water_km2": 0.2627
+  },
+  {
+   "panel": 9,
+   "date": "2025-12-17",
+   "scene": "S2C_38PLR_20251217_0_L2A",
+   "water_km2": 0.2432
+  },
+  {
+   "panel": 10,
+   "date": "2026-01-16",
+   "scene": "S2C_38PLR_20260116_0_L2A",
+   "water_km2": 0.2236
+  },
+  {
+   "panel": 11,
+   "date": "2026-02-15",
+   "scene": "S2C_38PLR_20260215_0_L2A",
+   "water_km2": 0.1961
+  },
+  {
+   "panel": 12,
+   "date": "2026-03-17",
+   "scene": "S2C_38PLR_20260317_0_L2A",
+   "water_km2": 0.1765
+  },
+  {
+   "panel": 13,
+   "date": "2026-04-16",
+   "scene": "S2C_38PLR_20260416_0_L2A",
+   "water_km2": 0.294
+  },
+  {
+   "panel": 14,
+   "date": "2026-05-16",
+   "scene": "S2C_38PLR_20260516_0_L2A",
+   "water_km2": 0.2853
+  },
+  {
+   "panel": 15,
+   "date": "2026-06-15",
+   "scene": "S2C_38PLR_20260615_0_L2A",
+   "water_km2": 0.2666
+  },
+  {
+   "panel": 16,
+   "date": "2026-07-15",
+   "scene": "S2C_38PLR_20260715_0_L2A",
+   "water_km2": 0.2287
+  },
+  {
+   "panel": 17,
+   "date": "2026-08-16",
+   "scene": "S2A_38PLR_20260816_0_L2A",
+   "water_km2": 0.2417
+  },
+  {
+   "panel": 18,
+   "date": "2026-09-13",
+   "scene": "S2C_38PLR_20260913_0_L2A",
+   "water_km2": 0.2419
+  },
+  {
+   "panel": 19,
+   "date": "2026-10-15",
+   "scene": "S2A_38PLR_20261015_0_L2A",
+   "water_km2": 0.235
+  },
+  {
+   "panel": 20,
+   "date": "2026-11-14",
+   "scene": "S2A_38PLR_20261114_0_L2A",
+   "water_km2": 0.2278
+  }
+ ],
+ "pictures_since_first_water": 117,
+ "frequency": {
+  "pixels_ever_water": 3308,
+  "km2_ever_water": 0.3308,
+  "pixels_always_water": 1679,
+  "km2_always_water": 0.1679,
+  "km2_at_least_95_pct": 0.1907,
+  "km2_at_least_50_pct": 0.2454,
+  "km2_between_1_and_94_pct": 0.1401,
+  "max_share": 1.0
+ },
+ "outline_segments_per_picture": [
+  0,
+  604,
+  528,
+  492,
+  470,
+  502,
+  570,
+  510,
+  422,
+  388,
+  372,
+  324,
+  510,
+  498,
+  460,
+  382,
+  454,
+  450,
+  370,
+  342
+ ],
+ "crop": {
+  "columns": [
+   306,
+   505
+  ],
+  "rows": [
+   300,
+   499
+  ],
+  "corner_E_N_epsg32638": [
+   390460,
+   1081800
+  ],
+  "size_m": 2000
+ }
+}

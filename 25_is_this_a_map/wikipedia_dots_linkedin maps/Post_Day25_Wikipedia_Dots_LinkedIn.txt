@@ -1,0 +1,13 @@
+Day 25: Is this a map? 📍 | #30DayMapChallenge
+
+A map made only of dots.
+
+No coast, no borders, no names: one dot for every English Wikipedia article that has a coordinate in the Horn of Africa and southern Arabia, 10,795 of them. 97% fall on land, so the sea shows up as the empty space and the coast draws itself.
+
+It still has a frame, a scale and a north arrow. Is it a map?
+
+Caution: this shows where Wikipedia has articles, not where places are. Editors write about what they write about.
+
+Data: English Wikipedia, geo_tags dump of 1 November 2026 (Wikipedia contributors, CC BY-SA 4.0). Natural Earth was used to count the dots on land.
+
+#30DayMapChallenge #IsThisAMap #Wikipedia #DataViz

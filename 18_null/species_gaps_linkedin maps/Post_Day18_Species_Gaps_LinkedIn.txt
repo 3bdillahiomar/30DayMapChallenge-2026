@@ -1,0 +1,11 @@
+Day 18: NULL 🌿 | #30DayMapChallenge
+
+Where no species has been recorded.
+
+East Africa in squares of about 10 km. A square is inked if GBIF, the open biodiversity database, holds at least one record in it. If not, it is left blank. 46% of the land squares are blank, while 3% of them hold 86% of the records.
+
+Caution: blank means no record in GBIF, not no species, and not that nobody has looked. Records follow where people can get to, so this is partly a map of access.
+
+Data: GBIF.org (19 November 2026), occurrence density map tiles. Land and boundaries: Natural Earth. Made with Natural Earth.
+
+#30DayMapChallenge #NULL #GBIF #Biodiversity #EastAfrica #DataViz

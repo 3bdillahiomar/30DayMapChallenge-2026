@@ -1,0 +1,39 @@
+{
+  "Hargeisa": {
+    "layer": 14,
+    "polygons": 33,
+    "polygons_with_footprints": 6,
+    "footprints_drawn": 189692,
+    "footprints_under_no_polygon": 0,
+    "footprints_under_a_polygon_of_year": {
+      "2021": 0,
+      "2022": 1933,
+      "2023": 186676,
+      "2024": 1083
+    },
+    "first_source_date_under_footprints": 20220212,
+    "last_source_date_under_footprints": 20240419,
+    "first_year": "2022",
+    "last_year": "2024",
+    "layers_13_and_14_list_the_same_polygons": true
+  },
+  "Mogadishu": {
+    "layer": 14,
+    "polygons": 39,
+    "polygons_with_footprints": 12,
+    "footprints_drawn": 536960,
+    "footprints_under_no_polygon": 0,
+    "footprints_under_a_polygon_of_year": {
+      "2010": 0,
+      "2023": 2928,
+      "2024": 532902,
+      "2025": 0,
+      "2026": 1192
+    },
+    "first_source_date_under_footprints": 20230324,
+    "last_source_date_under_footprints": 20260110,
+    "first_year": "2023",
+    "last_year": "2026",
+    "layers_13_and_14_list_the_same_polygons": true
+  }
+}

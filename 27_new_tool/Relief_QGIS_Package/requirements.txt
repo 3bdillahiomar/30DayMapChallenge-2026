@@ -1,0 +1,4 @@
+numpy==2.3.5
+pillow==13.0.0
+matplotlib==3.10.8
+# and QGIS 4.0.3 (the app at /Applications/QGIS-final-4_0_3.app, with its own Python 3.12, GDAL 3.12.0 and PROJ 9.7.1) and the GDAL/PROJ command-line tools on PATH for the checks

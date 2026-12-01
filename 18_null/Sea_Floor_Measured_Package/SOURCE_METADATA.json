@@ -1,0 +1,693 @@
+{
+  "built_on": "2026-11-15",
+  "challenge": "#30DayMapChallenge 2026, Day 18: NULL (the description on the challenge page is blank)",
+  "title": "Where the sea floor has been measured",
+  "version": "v1",
+  "what_it_is": "the sea floor off the Horn of Africa drawn only where GEBCO's world sea-floor grid rests on a measurement; everything else is left blank. GEBCO's own Type Identifier Grid, nothing estimated by me; no statistics on the image",
+  "sources": {
+    "tid_grid": {
+      "publisher": "GEBCO_2026 Type Identifier Grid, GEBCO Bathymetric Compilation Group 2026; held at the British Oceanographic Data Centre, served by CEDA (THREDDS, OPeNDAP); file gebco_2026_tid.nc dated 2026-04-22, created 2026-04-17 by its own attributes",
+      "box_fetched_2026-11-15": {
+        "lon": [
+          37,
+          62
+        ],
+        "lat": [
+          -5.5,
+          17.5
+        ],
+        "rows_from_90S": [
+          20280,
+          25799
+        ],
+        "columns_from_180W": [
+          52080,
+          58079
+        ]
+      },
+      "box": {
+        "sha256": "8ee7a74cf9c7c6a51be5fdaa4329eec0ad7b72d9b501caf76d4f3ab1f6019e85",
+        "bytes": 33212432
+      },
+      "description_of_the_file_itself": {
+        "sha256": "5cc433f1e5a0c2ecfe080b1bcbb0af53a554fa547be6181588db6d9e00e06153",
+        "bytes": 7252
+      },
+      "plain_text_samples": {
+        "ascii_check/headers.txt": {
+          "sha256": "6dfaf3a04d0b64519d43c5a23c9decaa6b051f99fea9421a1f0d23aaaf4b4ae9",
+          "bytes": 749
+        },
+        "ascii_check/off_berbera.txt": {
+          "sha256": "3d0b2121cb706dbcb7cd0d95c66b43565b4536b894a777807d16418db237691d",
+          "bytes": 1272
+        },
+        "ascii_check/open_ocean.txt": {
+          "sha256": "21ac58a10dd5aa7d315e38ffc4a1756163692a0c8ec66eb44c6eb721c35c0886",
+          "bytes": 1270
+        },
+        "ascii_check/request.txt": {
+          "sha256": "4be3905704ae08b3bdb038c3d29efe40bc5c3fd6ca6508622b3c28ce2d29e542",
+          "bytes": 1013
+        },
+        "ascii_check/west_gulf_of_aden.txt": {
+          "sha256": "b42bc09eb1362717e57ed2722260984dd11a411a4265665c54115224665f036f",
+          "bytes": 1281
+        },
+        "ascii_check_edges/coast.txt": {
+          "sha256": "02930c0398d7c6a48f1ced840c6616fa5d85f2af60b393688275b95c9e705d9d",
+          "bytes": 1260
+        },
+        "ascii_check_edges/mixed.txt": {
+          "sha256": "9ae3ea2f95ca785915a00aad59547772f7c3a295a8eba90b7d9da305f9380efa",
+          "bytes": 1280
+        },
+        "ascii_check_edges/request.txt": {
+          "sha256": "7292c017336f6fa4c1381cd4ed7d2db9ad0520add9952ddc2743422da62e933a",
+          "bytes": 858
+        },
+        "ascii_check_edges/track.txt": {
+          "sha256": "64b86cb0c73df38a24ff797a408df394dd4f1d294e9b73091f369795c062f12f",
+          "bytes": 1262
+        }
+      },
+      "licence_as_written_in_the_file": "The GEBCO Grid is placed in the public domain and may be used free of charge. Use of the GEBCO Grid indicates that the user accepts the conditions of use and disclaimer information: https://www.gebco.net/",
+      "terms_read_2026-11-15_on_gebco.net": "placed in the public domain and may be used free of charge; users must acknowledge the source, must not suggest official status or endorsement by GEBCO, the IHO or the IOC, and must not mislead or misrepresent; not to be used for navigation or any purpose involving safety at sea",
+      "acknowledgment_given_by_gebco": "GEBCO Bathymetric Compilation Group 2026 (2026). The GEBCO_2026 Grid - a continuous terrain model for oceans and land at 15 arc-second intervals. doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa (the file's own id attribute gives the DOI one letter short)"
+    },
+    "natural_earth": {
+      "publisher": "Natural Earth 1:10m marine areas 5.1.0 (sea names; from 15_inside_out/Sea_Floor_Package/downloads/natural_earth/) and the Day 15 grid of Natural Earth land and sea (15_inside_out/Sea_Floor_Package/data/grid.npz), used only for the inland-basin and coast checks",
+      "sha256": {
+        "15_inside_out/Sea_Floor_Package/data/grid.npz": "18ebdac198ae3b54ab09873e788699db81db67ace4e03c5c45a61bcce8e3f9d3",
+        "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+      },
+      "licence": "public domain as its terms are generally known; not re-read in this session"
+    }
+  },
+  "results": {
+    "window_km2": 6155520.0,
+    "sea_km2": 4014286.8,
+    "land_km2": 2141233.2,
+    "by_class": {
+      "measured (codes 10 to 17)": {
+        "km2": 732512.8,
+        "share_of_sea_pct": 18.25
+      },
+      "between soundings, in a compiled grid (code 44)": {
+        "km2": 65657.5,
+        "share_of_sea_pct": 1.64
+      },
+      "NULL: no measurement; estimated from satellite gravity (code 40)": {
+        "km2": 3216116.5,
+        "share_of_sea_pct": 80.12
+      }
+    },
+    "by_code": {
+      "0": {
+        "meaning": "Land",
+        "km2": 2141233.2,
+        "share_of_sea_pct": null
+      },
+      "10": {
+        "meaning": "Singlebeam - depth value collected by a single beam echo-sounder",
+        "km2": 2050.8,
+        "share_of_sea_pct": 0.051
+      },
+      "11": {
+        "meaning": "Multibeam - depth value collected by a multibeam echo-sounder",
+        "km2": 648060.2,
+        "share_of_sea_pct": 16.144
+      },
+      "14": {
+        "meaning": "ENC sounding - depth value extracted from an Electronic Navigation Chart (ENC)",
+        "km2": 53.8,
+        "share_of_sea_pct": 0.001
+      },
+      "15": {
+        "meaning": "Lidar - depth derived from a bathymetric lidar sensor",
+        "km2": 402.5,
+        "share_of_sea_pct": 0.01
+      },
+      "16": {
+        "meaning": "Optical - Depth measured by optical light sensor",
+        "km2": 48944.5,
+        "share_of_sea_pct": 1.219
+      },
+      "17": {
+        "meaning": "Combination of direct measurement methods",
+        "km2": 33001.0,
+        "share_of_sea_pct": 0.822
+      },
+      "40": {
+        "meaning": "Predicted based on satellite-derived gravity data - depth value is an interpolated value guided by satellite-derived gravity data",
+        "km2": 3216116.5,
+        "share_of_sea_pct": 80.117
+      },
+      "44": {
+        "meaning": "Bathymetric sounding - depth value at this location is constrained by bathymetric sounding(s) within a gridded data set where interpolation between sounding points is guided by satellite-derived gravity data",
+        "km2": 65657.5,
+        "share_of_sea_pct": 1.636
+      }
+    },
+    "within_50_km_of_the_berbera_piers": {
+      "sea_km2": 3448.8,
+      "measured_pct": 28.5,
+      "between_soundings_pct": 0.58,
+      "null_pct": 70.92
+    },
+    "inland_depressions_turned_back_into_land": {
+      "rule": "not joined to the open sea (8-connected) and at least 90% of its cells are land in Natural Earth",
+      "open_sea_km2_before": 4014117.2,
+      "reclassified_as_land": {
+        "groups": 88,
+        "km2": 9175.8,
+        "largest": [
+          {
+            "cells": 31690,
+            "km2": 7922.5,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -968676.5,
+            "y_m": 882124.9,
+            "codes": {
+              "40": 31690
+            },
+            "lon_lat_of_the_middle": [
+              40.55,
+              13.89
+            ]
+          },
+          {
+            "cells": 2066,
+            "km2": 516.5,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -904694.1,
+            "y_m": 770379.2,
+            "codes": {
+              "40": 2066
+            },
+            "lon_lat_of_the_middle": [
+              41.17,
+              12.89
+            ]
+          },
+          {
+            "cells": 1428,
+            "km2": 357.0,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -886408.3,
+            "y_m": 794139.0,
+            "codes": {
+              "40": 1428
+            },
+            "lon_lat_of_the_middle": [
+              41.33,
+              13.11
+            ]
+          },
+          {
+            "cells": 976,
+            "km2": 244.0,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -773549.7,
+            "y_m": 632612.7,
+            "codes": {
+              "40": 976
+            },
+            "lon_lat_of_the_middle": [
+              42.41,
+              11.67
+            ]
+          },
+          {
+            "cells": 325,
+            "km2": 81.2,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -1020879.2,
+            "y_m": 977978.5,
+            "codes": {
+              "40": 325
+            },
+            "lon_lat_of_the_middle": [
+              40.04,
+              14.74
+            ]
+          },
+          {
+            "cells": 17,
+            "km2": 4.2,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -471367.6,
+            "y_m": 782117.6,
+            "codes": {
+              "40": 17
+            },
+            "lon_lat_of_the_middle": [
+              45.16,
+              13.05
+            ]
+          },
+          {
+            "cells": 14,
+            "km2": 3.5,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -1021857.1,
+            "y_m": -929500.0,
+            "codes": {
+              "40": 14
+            },
+            "lon_lat_of_the_middle": [
+              40.33,
+              -2.46
+            ]
+          },
+          {
+            "cells": 10,
+            "km2": 2.5,
+            "natural_earth_land_share_pct": 100.0,
+            "x_m": -780600.0,
+            "y_m": 656050.0,
+            "codes": {
+              "40": 10
+            },
+            "lon_lat_of_the_middle": [
+              42.34,
+              11.88
+            ]
+          }
+        ]
+      },
+      "kept_as_sea_though_not_joined": {
+        "groups": 10,
+        "km2": 169.2,
+        "largest": [
+          {
+            "cells": 609,
+            "km2": 152.2,
+            "natural_earth_land_share_pct": 30.9,
+            "x_m": -804329.6,
+            "y_m": 1197546.0,
+            "codes": {
+              "16": 581,
+              "40": 24,
+              "44": 4
+            },
+            "lon_lat_of_the_middle": [
+              41.98,
+              16.77
+            ]
+          },
+          {
+            "cells": 30,
+            "km2": 7.5,
+            "natural_earth_land_share_pct": 43.3,
+            "x_m": -789200.0,
+            "y_m": 843616.7,
+            "codes": {
+              "40": 29,
+              "44": 1
+            },
+            "lon_lat_of_the_middle": [
+              42.22,
+              13.57
+            ]
+          },
+          {
+            "cells": 28,
+            "km2": 7.0,
+            "natural_earth_land_share_pct": 21.4,
+            "x_m": -1078732.1,
+            "y_m": -1057839.3,
+            "codes": {
+              "40": 28
+            },
+            "lon_lat_of_the_middle": [
+              39.81,
+              -3.63
+            ]
+          },
+          {
+            "cells": 4,
+            "km2": 1.0,
+            "natural_earth_land_share_pct": 0.0,
+            "x_m": -1095750.0,
+            "y_m": -1100750.0,
+            "codes": {
+              "16": 4
+            },
+            "lon_lat_of_the_middle": [
+              39.66,
+              -4.02
+            ]
+          }
+        ]
+      }
+    },
+    "land_against_day_15": {
+      "km2_land_here_and_sea_on_day_15": 3619.5,
+      "km2_sea_here_and_land_on_day_15": 4006.5
+    },
+    "km_per_inch": 213.33,
+    "names": {
+      "Gulf of Aden": {
+        "typed_lon_lat": [
+          50.5,
+          14.3
+        ],
+        "x_m": 108178.2,
+        "y_m": 917381.7,
+        "inside_the_natural_earth_area_of_that_name": true
+      },
+      "Arabian Sea": {
+        "typed_lon_lat": [
+          58.0,
+          9.2
+        ],
+        "x_m": 933598.7,
+        "y_m": 362015.2,
+        "inside_the_natural_earth_area_of_that_name": true
+      },
+      "INDIAN OCEAN": {
+        "typed_lon_lat": [
+          51.9,
+          -0.7
+        ],
+        "x_m": 267577.3,
+        "y_m": -740040.1,
+        "inside_the_natural_earth_area_of_that_name": true
+      }
+    }
+  },
+  "validation": {
+    "1_placement_against_the_plain_text_route": {
+      "blocks": {
+        "ascii_check/off_berbera": {
+          "lat_range": [
+            10.78125,
+            10.82292
+          ],
+          "lon_range": [
+            44.98125,
+            45.02292
+          ],
+          "values": 121,
+          "values_that_differ": 0,
+          "values_that_would_differ_if_the_box_were_read_one_cell": {
+            "one cell north": 0,
+            "one cell south": 0,
+            "one cell east": 6,
+            "one cell west": 5
+          },
+          "codes": {
+            "11": 121
+          }
+        },
+        "ascii_check/open_ocean": {
+          "lat_range": [
+            4.98125,
+            5.02292
+          ],
+          "lon_range": [
+            54.98125,
+            55.02292
+          ],
+          "values": 121,
+          "values_that_differ": 0,
+          "values_that_would_differ_if_the_box_were_read_one_cell": {
+            "one cell north": 10,
+            "one cell south": 10,
+            "one cell east": 8,
+            "one cell west": 7
+          },
+          "codes": {
+            "40": 116,
+            "44": 5
+          }
+        },
+        "ascii_check/west_gulf_of_aden": {
+          "lat_range": [
+            11.98125,
+            12.02292
+          ],
+          "lon_range": [
+            43.48125,
+            43.52292
+          ],
+          "values": 121,
+          "values_that_differ": 0,
+          "values_that_would_differ_if_the_box_were_read_one_cell": {
+            "one cell north": 0,
+            "one cell south": 0,
+            "one cell east": 0,
+            "one cell west": 0
+          },
+          "codes": {
+            "11": 121
+          }
+        },
+        "ascii_check_edges/mixed": {
+          "lat_range": [
+            -2.28125,
+            -2.23958
+          ],
+          "lon_range": [
+            41.22708,
+            41.26875
+          ],
+          "values": 121,
+          "values_that_differ": 0,
+          "values_that_would_differ_if_the_box_were_read_one_cell": {
+            "one cell north": 94,
+            "one cell south": 90,
+            "one cell east": 93,
+            "one cell west": 87
+          },
+          "codes": {
+            "10": 7,
+            "40": 45,
+            "44": 69
+          }
+        },
+        "ascii_check_edges/coast": {
+          "lat_range": [
+            15.32708,
+            15.36875
+          ],
+          "lon_range": [
+            42.64792,
+            42.68958
+          ],
+          "values": 121,
+          "values_that_differ": 0,
+          "values_that_would_differ_if_the_box_were_read_one_cell": {
+            "one cell north": 70,
+            "one cell south": 67,
+            "one cell east": 67,
+            "one cell west": 66
+          },
+          "codes": {
+            "0": 2,
+            "16": 8,
+            "40": 80,
+            "44": 31
+          }
+        },
+        "ascii_check_edges/track": {
+          "lat_range": [
+            13.43958,
+            13.48125
+          ],
+          "lon_range": [
+            42.65625,
+            42.69792
+          ],
+          "values": 121,
+          "values_that_differ": 0,
+          "values_that_would_differ_if_the_box_were_read_one_cell": {
+            "one cell north": 63,
+            "one cell south": 70,
+            "one cell east": 59,
+            "one cell west": 55
+          },
+          "codes": {
+            "11": 16,
+            "17": 33,
+            "40": 59,
+            "44": 13
+          }
+        }
+      },
+      "passed": true
+    },
+    "2_cells_by_a_second_route": {
+      "cells_tested": 600,
+      "by_group": {
+        "land": 150,
+        "measured": 150,
+        "between soundings": 100,
+        "no measurement": 200
+      },
+      "same_code": 600,
+      "different": 0,
+      "different_because_of_an_inland_basin": 0,
+      "different_at_a_cell_edge": 0,
+      "different_for_no_known_reason": 0,
+      "passed": true
+    },
+    "3_shares_by_area_weighted_cells_from_the_box": {
+      "cells_drawn_from_the_box": 400000,
+      "inside_the_map_frame": 351536,
+      "of_which_sea": 229282,
+      "share_of_the_sea_pct_from_the_box_area_weighted": {
+        "measured": 18.219,
+        "between soundings": 1.629,
+        "no measurement": 80.152
+      },
+      "sampling_error_pct": {
+        "measured": 0.081,
+        "between soundings": 0.026,
+        "no measurement": 0.083
+      },
+      "share_of_the_sea_pct_counted_on_the_equal_area_grid": {
+        "measured": 18.25,
+        "between soundings": 1.64,
+        "no measurement": 80.12
+      },
+      "difference_pct_points": {
+        "measured": -0.031,
+        "between soundings": -0.011,
+        "no measurement": 0.032
+      },
+      "passed": true
+    },
+    "4_coast_against_natural_earth": {
+      "pct_of_cells_where_land_and_sea_differ_with_no_move": 0.1239,
+      "best_move_in_cells": {
+        "east": 0,
+        "south": 1
+      },
+      "pct_at_the_best_move": 0.119,
+      "pct_by_east_west_move": {
+        "-4": 0.2165,
+        "-3": 0.1839,
+        "-2": 0.1555,
+        "-1": 0.1342,
+        "0": 0.1239,
+        "1": 0.1266,
+        "2": 0.143,
+        "3": 0.1685,
+        "4": 0.1988
+      },
+      "pct_by_north_south_move": {
+        "-4": 0.2483,
+        "-3": 0.2104,
+        "-2": 0.1744,
+        "-1": 0.1439,
+        "0": 0.1239,
+        "1": 0.119,
+        "2": 0.1284,
+        "3": 0.1508,
+        "4": 0.1818
+      },
+      "passed": true
+    },
+    "5_inland_basins_closed_off": {
+      "cells_turned_back_into_land": 36703,
+      "km2": 9175.8,
+      "cells_of_sea_touching_them": 0,
+      "cells_with_code_40_in_the_box": 36655,
+      "cells_with_another_code_in_the_box": {
+        "14": 2,
+        "16": 45,
+        "44": 1
+      },
+      "km2_of_those_other_cells": 12.0,
+      "passed": true
+    }
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py",
+  "checks": [
+    "every code in the box is one that the description of the file defines (asserted in prepare_data.py)",
+    "placement: six plain-text blocks (121 values each, with latitude and longitude) equal the box in all values; the three edge blocks would differ in 55 to 94 values if read one cell off",
+    "600 of 600 random cells have the code that longitude, latitude and the box give",
+    "shares by 400,000 area-weighted cells from the box: {'measured': 18.219, 'between soundings': 1.629, 'no measurement': 80.152} (grid: {'measured': 18.25, 'between soundings': 1.64, 'no measurement': 80.12})",
+    "GEBCO land against Natural Earth land: 0.1239% of cells differ with no move, best fit within one cell of no move",
+    "inland groups closed off (0 cells of sea touch them); 36655 of 36703 of their cells are code 40 in the box",
+    "the legend, scale bar and north arrow are asserted over land from their text extents; the three sea-name points are asserted inside their Natural Earth areas",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical measured.npz and prepare_log.json; the Facebook JPEG was made twice with identical bytes",
+    "the 300 dpi PNG was looked at whole and in full-size crops, a 600 dpi crop was looked at, and the Facebook JPEG was opened"
+  ],
+  "interpretation_limits": [
+    "blank means no measurement in GEBCO's grid, not that nobody has looked; surveys never sent to GEBCO would not show",
+    "the grid says what each cell is based on, not how accurate or how recent the measurement is",
+    "measured = GEBCO codes 10 to 17, which include optical sensors (code 16, mostly within about 5 km of land): the thin dark rim along most coasts is mostly optical, not ship surveys",
+    "9175.8 km2 of cells GEBCO codes like sea were turned back into land (dry basins below sea level, e.g. the Danakil Depression); 12.0 km2 of them carried a measurement code",
+    "the coast is the edge of GEBCO land cells, not Natural Earth's coastline",
+    "equal-area projection, north up: the north arrow is about 2 degrees off true north (measured for the Day 15 frame, which is the same)",
+    "the Day 7 Berbera map is made from a different model (ETOPO1); the share of unmeasured sea near Berbera says nothing directly about its sources"
+  ],
+  "not_checked": [
+    "the grid against any survey",
+    "whether the TID grid needs its own citation",
+    "the Natural Earth terms",
+    "the names given to the inland basins from their positions",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_tid.py": "f2391dfb798e58783b1f1de5112d5e6d1883de5a4e95ae0351f4b2e11b9d8b40",
+    "fetch_tid_check.py": "085a730a9939246f5f799b1fed30654930267079040f38fe736bf100e67b1494",
+    "prepare_data.py": "e28381eb15734e30c9066218862926f9a343cf0724e92c8aa946059081c8c9db",
+    "validate_measured.py": "e9a45a9f68a83d8a34e04487166fba6ba5830dcefb48539de85f0e5a34d23cbe",
+    "make_map.py": "b2337f71a027c0e2c42147c35f710396b7c1c3f3749484deed958e0d473b64de",
+    "package_outputs.py": "3954ea33aaf0e9a0307b68c639ec21741dceb7a86be70fc835ba404e8634ec74",
+    "write_metadata.py": "747f6231f7566e8a4ed6113fa47c47f0b582c7d7eeabb29e85014ee1b56aef14"
+  },
+  "post_text": {
+    "Post_Day18_LinkedIn.txt": "ad29f74a854d77e18625954a0415c50b4ffe742299139a7eec804972c4e60229"
+  },
+  "outputs": {
+    "Sea_Floor_Measured_By_Code.csv": {
+      "sha256": "86ea0c87339cc3929f93566a058826957399adb3133308663432a05c61593514",
+      "bytes": 1397
+    },
+    "Sea_Floor_Measured_Day18_Null_v1.png": {
+      "sha256": "2be6103e42ebde8f9746de3cb18b7fb47243594920a9c7e02b1d76d896bd4954",
+      "bytes": 3726094
+    },
+    "Sea_Floor_Measured_Day18_Null_v1_600dpi.png": {
+      "sha256": "9ac2dbef7b256f8640770a27a8304fe711b986f91e7e057be99a1b8f3aaa9440",
+      "bytes": 7761961
+    },
+    "Sea_Floor_Measured_Day18_Null_v1_facebook.jpg": {
+      "sha256": "9201cca6dec6b5145d6eda6bcd4be0d637c5b8b0407308d0fc9525bd226cc3e7",
+      "bytes": 804592
+    },
+    "Sea_Floor_Measured_Key_numbers.json": {
+      "sha256": "1e4239cb4b28814d08dc43983aa4aba1effe8d3b15d20a4ae6373332f0d191e7",
+      "bytes": 1677
+    }
+  },
+  "posting_copies": {
+    "sea_floor_measured_linkedin maps/Post_Day18_LinkedIn.txt": {
+      "sha256": "ad29f74a854d77e18625954a0415c50b4ffe742299139a7eec804972c4e60229",
+      "bytes": 908
+    },
+    "sea_floor_measured_linkedin maps/Sea_Floor_Measured_Day18_Null_v1_600dpi.png": {
+      "sha256": "9ac2dbef7b256f8640770a27a8304fe711b986f91e7e057be99a1b8f3aaa9440",
+      "bytes": 7761961
+    },
+    "sea_floor_measured_facebook maps/Sea_Floor_Measured_Day18_Null_v1_facebook.jpg": {
+      "sha256": "9201cca6dec6b5145d6eda6bcd4be0d637c5b8b0407308d0fc9525bd226cc3e7",
+      "bytes": 804592
+    }
+  }
+}

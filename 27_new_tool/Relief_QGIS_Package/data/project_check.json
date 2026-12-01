@@ -1,0 +1,38 @@
+{
+ "passed": true,
+ "qgis_loads_the_project": true,
+ "crs": "EPSG:32638",
+ "layers": [
+  "Contours",
+  "Elevation",
+  "Hillshade",
+  "Main roads",
+  "Places",
+  "dem_all"
+ ],
+ "datasources": [
+  "./data/contours_100m.gpkg",
+  "./data/dem_land_utm38n_30m.tif",
+  "./data/hillshade_multidirectional.tif",
+  "./data/roads_main.gpkg",
+  "./data/places.gpkg",
+  "./data/dem_utm38n_30m.tif"
+ ],
+ "layout_items": 270,
+ "layout_texts": [
+  "© OpenStreetMap contributors (ODbL), trunk and primary roads, HOT export of 22 June 2026. Places: Natural Earth (public domain). UTM zone 38N. Made in QGIS 4.0.3.",
+  "Roads, places",
+  "Copernicus GLO-30 DEM, 30 m (produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved); sea masked, shading and contours by QGIS.",
+  "Elevation",
+  "SOURCES",
+  "2,000 m",
+  "1,500 m",
+  "1,000 m",
+  "500 m",
+  "0 m",
+  "HEIGHT ABOVE THE SEA",
+  "Relief map made in QGIS 4. Berbera is on the coast. Hargeisa, 142 km away in a straight line, is about 1,260 m above the sea.",
+  "T H E   C L I M B   F R O M   T H E   S E A   T O   H A R G E I S A",
+  "#30DAYMAPCHALLENGE 2026  ·  DAY 27  ·  NEW TOOL"
+ ]
+}

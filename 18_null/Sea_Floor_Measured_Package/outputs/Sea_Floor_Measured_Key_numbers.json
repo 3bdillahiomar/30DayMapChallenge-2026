@@ -1,0 +1,68 @@
+{
+  "window_km2": 6155520.0,
+  "sea_km2": 4014286.8,
+  "land_km2": 2141233.2,
+  "by_class": {
+    "measured (codes 10 to 17)": {
+      "km2": 732512.8,
+      "share_of_sea_pct": 18.25
+    },
+    "between soundings, in a compiled grid (code 44)": {
+      "km2": 65657.5,
+      "share_of_sea_pct": 1.64
+    },
+    "NULL: no measurement; estimated from satellite gravity (code 40)": {
+      "km2": 3216116.5,
+      "share_of_sea_pct": 80.12
+    }
+  },
+  "within_50_km_of_the_berbera_piers": {
+    "sea_km2": 3448.8,
+    "measured_pct": 28.5,
+    "between_soundings_pct": 0.58,
+    "null_pct": 70.92
+  },
+  "km_per_inch": 213.33,
+  "projection": "+proj=laea +lat_0=6 +lon_0=49.5 +datum=WGS84 +units=m",
+  "grid": {
+    "x_m": [
+      -1280000.0,
+      1280000.0
+    ],
+    "y_m": [
+      -1202250.0,
+      1202250.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      5120,
+      4809
+    ]
+  },
+  "source": {
+    "title": "The GEBCO_2026 Grid Type Identifier",
+    "date_created": "2026-04-17",
+    "licence_as_written_in_the_file": "The GEBCO Grid is placed in the public domain and may be used free of charge. Use of the GEBCO Grid indicates that the user accepts the conditions of use and disclaimer information: https://www.gebco.net/",
+    "box_rows_from_90S": [
+      20280,
+      25799
+    ],
+    "box_columns_from_180W": [
+      52080,
+      58079
+    ],
+    "lat_range_of_cell_centres": [
+      -5.497917,
+      17.497917
+    ],
+    "lon_range_of_cell_centres": [
+      37.002083,
+      61.997917
+    ],
+    "cell_degrees": 0.004166666666666667
+  },
+  "land_against_day_15": {
+    "km2_land_here_and_sea_on_day_15": 3619.5,
+    "km2_sea_here_and_land_on_day_15": 4006.5
+  }
+}

@@ -1,0 +1,11 @@
+quantity,value
+town_buildings,30145
+centres,15
+mean_walk_m,366
+median_walk_m,351
+p90_walk_m,585
+max_walk_m,1404
+share_within_400m_pct,61.8
+share_within_800m_pct,97.7
+share_beyond_800m_pct,2.3
+one_centre_mean_walk_m,1377

@@ -1,0 +1,1082 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 24: Network (\"Route network, transit network, human network or something completely different.\"), theme text read on 30daymapchallenge.com 2026-11-18",
+  "title": "The seismometers around Somalia",
+  "version": "v1",
+  "what_it_is": "The 2,497 seismograph sites (a station code at one place) that four open data centres list in the box 30 to 62 E, 5 S to 24 N, one dot each, sized by the years the site was listed as listening; terracotta if listed as operating on 2026-11-18 (31 sites), teal if ended. None is inside Somalia (Natural Earth's polygons SOM and SOL together); the International Seismological Centre's registry, checked for a box that holds Somalia, lists none either. The nearest site ever listed to Hargeisa is 187 km away (ZF.BOBE, Ethiopia, 2009-02-22 to 2009-10-06); the nearest listed as operating is 256 km away (G.ATD, Arta, Djibouti, since 1993). Across Somalia the median point is 345 km from the nearest site ever listed and 644 km from the nearest listed as operating. 75.4 per cent of the sites listened for under a year. Nothing is estimated; the table is what the catalogues list.",
+  "sources": {
+    "requests": {
+      "eposfr": {
+        "url": "http://ws.resif.fr/fdsnws/station/1/query?minlatitude=-5.0&maxlatitude=24.0&minlongitude=30.0&maxlongitude=62.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:14:41Z",
+        "file": "downloads/eposfr/stations.txt",
+        "bytes": 8198
+      },
+      "federator": {
+        "url": "https://service.iris.edu/irisws/fedcatalog/1/query?net=%2A&sta=%2A&minlat=-5.0&maxlat=24.0&minlon=30.0&maxlon=62.0&level=station&format=request&includeoverlaps=false&nodata=404",
+        "requested_at_utc": "2026-11-18T12:14:41Z",
+        "file": "downloads/federator/fedcatalog_request.txt",
+        "bytes": 139584
+      },
+      "geofon": {
+        "url": "http://geofon.gfz-potsdam.de/fdsnws/station/1/query?minlatitude=-5.0&maxlatitude=24.0&minlongitude=30.0&maxlongitude=62.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:14:42Z",
+        "file": "downloads/geofon/stations.txt",
+        "bytes": 16412
+      },
+      "irisdmc": {
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?minlatitude=-5.0&maxlatitude=24.0&minlongitude=30.0&maxlongitude=62.0&level=station&format=text&nodata=404",
+        "requested_at_utc": "2026-11-18T12:14:43Z",
+        "file": "downloads/irisdmc/stations.txt",
+        "bytes": 208386
+      },
+      "isc_registry": {
+        "url": "https://www.isc.ac.uk/cgi-bin/stations_iscb?stnsearch=RECT&stn_bot_lat=-2&stn_top_lat=12.5&stn_left_lon=40.5&stn_right_lon=52",
+        "requested_at_utc": "2026-11-18T12:14:46Z",
+        "file": "downloads/isc_registry/result.html",
+        "bytes": 21573
+      },
+      "raspishake": {
+        "url": "https://data.raspberryshake.org/fdsnws/station/1/query?minlatitude=-5.0&maxlatitude=24.0&minlongitude=30.0&maxlongitude=62.0&level=station&format=text&nodata=404&network=AM",
+        "requested_at_utc": "2026-11-18T12:14:46Z",
+        "file": "downloads/raspishake/stations.txt",
+        "bytes": 14333
+      }
+    },
+    "data_centres": {
+      "federator": "EarthScope FDSN federator, https://service.iris.edu/irisws/fedcatalog/1/query (format=request, net=* sta=*): names the data centres that hold stations in the box: IRISDMC (EarthScope), GEOFON (GFZ), EPOSFR (EPOS-France, RESIF), RASPISHAKE (network AM)",
+      "station_services": "each centre's own FDSN station service (level=station, format=text), URLs in requests above",
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "login": "none",
+      "isc_registry": "ISC International Registry of Seismograph Stations, search form https://www.isc.ac.uk/cgi-bin/stations_iscb (stnsearch=RECT, 2 S to 12.5 N, 40.5 to 52 E), HTML saved as received; used only as a check"
+    },
+    "raw_files_sha256": {
+      "eposfr/stations.txt": "916f397dbdbccd90bbd5cdd222e10e71b2b1164ff3d48184fdd171635af0f740",
+      "federator/fedcatalog_request.txt": "db00a41b76ef99fa44282ec71110db0580fb24453d011784efbef2582b865f61",
+      "geofon/stations.txt": "f9ee85de8a6848886b0af65af54ef1672bfbd8fcaaaccd95acf2b04f2a8cd555",
+      "irisdmc/stations.txt": "08aa821bb6049a910ddc58274fdda2d141feea4b151d23600e87e190930a4fec",
+      "isc_registry/result.html": "a1feb027f5849f9f3565b1606ff1b60169b2621140137f9a70ddcdafdc12c453",
+      "boundary_lines/ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+      "countries/ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "land/ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+      "populated_places_simple/ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+      "raspishake/stations.txt": "a039807dc32710cc6f4386884e4ccdb7d2276755541c5621e8bb919d352c335b"
+    },
+    "credit_and_terms_read_2026-11-18": {
+      "earthscope": "How to Cite (https://www.earthscope.org/how-to-cite/): \"If you utilized any of our services in conducting your research, please acknowledge us and our sponsors ... Example language: Data were accessed from the NSF NGF data archive operated by EarthScope Consortium (NSF award 2435260).\" Terms of Service (https://www.earthscope.org/terms-of-service/): the same duty to acknowledge; \"Non-Human Visitors\" are those of the Website and must not tax its resources beyond what is typical of a human visitor (the FDSN web services were used for two list requests and 40 small re-reads). The page for network owners' own licences is the FDSN registry (https://fdsn.org/networks/), not read.",
+      "geofon": "Data citation page (https://geofon.gfz.de/citation/): to acknowledge use of the GE network (FDSN code GE) use the DOI https://doi.org/10.14470/TR560404; other networks hosted at GEOFON have their own DOIs (not individually cited).",
+      "epos_france_resif": "Citation guidelines (https://seismology.resif.fr/en/citation/): each network has a DOI; use it in acknowledgments; example for GEOSCOPE (code G) https://doi.org/10.18715/GEOSCOPE.G; the DOIs of the temporary networks (7C, XF, YP, YR, ZS) were not looked up.",
+      "raspberry_shake": "License page (https://raspberryshake.org/license/): when using the FDSN web services, include the attribution \"Data powered by Raspberry Shake, S.A., a citizen-science project ... DOI: https://doi.org/10.7914/SN/AM\"; the image carries it in a shorter form; waveform data are not used or redistributed; the positions of citizen stations are rounded to 0.1 degree in every table and on the map.",
+      "isc": "Citing the International Registry (https://www.isc.ac.uk/stations/citing.php): \"International Seismological Centre (2026), International Seismograph Station Registry (IR), https://doi.org/10.31905/EL3FQQ40\"; the image carries it.",
+      "natural_earth": "Natural Earth terms (https://www.naturalearthdata.com/about/terms-of-use/), read 2026-11-18: public domain; suggested citation \"Made with Natural Earth.\""
+    },
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), read 2026-11-18"
+  },
+  "results": {
+    "as_of_utc": "2026-11-18T12:14:41Z",
+    "box_lon_lat": [
+      30.0,
+      -5.0,
+      62.0,
+      24.0
+    ],
+    "lines_read": {
+      "irisdmc": 2246,
+      "geofon": 164,
+      "eposfr": 99,
+      "raspishake": 105
+    },
+    "synthetic_lines_left_out": 58,
+    "sites": 2497,
+    "by_country": {
+      "UGA": {
+        "sites": 83,
+        "sites_1yr_or_more": 64,
+        "sites_under_1yr": 19,
+        "station_years": 165.1,
+        "open_now": 2,
+        "first_year": 1999
+      },
+      "KEN": {
+        "sites": 1469,
+        "sites_1yr_or_more": 61,
+        "sites_under_1yr": 1408,
+        "station_years": 235.7,
+        "open_now": 8,
+        "first_year": 1995
+      },
+      "ETH": {
+        "sites": 474,
+        "sites_1yr_or_more": 261,
+        "sites_under_1yr": 213,
+        "station_years": 648.1,
+        "open_now": 8,
+        "first_year": 1994
+      },
+      "ERI": {
+        "sites": 15,
+        "sites_1yr_or_more": 13,
+        "sites_under_1yr": 2,
+        "station_years": 16.3,
+        "open_now": 0,
+        "first_year": 2011
+      },
+      "OMN": {
+        "sites": 147,
+        "sites_1yr_or_more": 61,
+        "sites_under_1yr": 86,
+        "station_years": 130.6,
+        "open_now": 2,
+        "first_year": 2003
+      },
+      "DJI": {
+        "sites": 34,
+        "sites_1yr_or_more": 24,
+        "sites_under_1yr": 10,
+        "station_years": 71.0,
+        "open_now": 1,
+        "first_year": 1985
+      },
+      "TZA": {
+        "sites": 146,
+        "sites_1yr_or_more": 89,
+        "sites_under_1yr": 57,
+        "station_years": 195.5,
+        "open_now": 4,
+        "first_year": 1994
+      },
+      "RWA": {
+        "sites": 5,
+        "sites_1yr_or_more": 1,
+        "sites_under_1yr": 4,
+        "station_years": 18.3,
+        "open_now": 1,
+        "first_year": 2008
+      },
+      "sea": {
+        "sites": 2,
+        "sites_1yr_or_more": 0,
+        "sites_under_1yr": 2,
+        "station_years": 0.0,
+        "open_now": 0,
+        "first_year": 2022
+      },
+      "SAU": {
+        "sites": 12,
+        "sites_1yr_or_more": 9,
+        "sites_under_1yr": 3,
+        "station_years": 47.0,
+        "open_now": 2,
+        "first_year": 1995
+      },
+      "YEM": {
+        "sites": 85,
+        "sites_1yr_or_more": 28,
+        "sites_under_1yr": 57,
+        "station_years": 116.7,
+        "open_now": 2,
+        "first_year": 1999
+      },
+      "SYC": {
+        "sites": 25,
+        "sites_1yr_or_more": 3,
+        "sites_under_1yr": 22,
+        "station_years": 51.9,
+        "open_now": 1,
+        "first_year": 1980
+      }
+    },
+    "country_names": {
+      "UGA": "Uganda",
+      "KEN": "Kenya",
+      "ETH": "Ethiopia",
+      "ERI": "Eritrea",
+      "OMN": "Oman",
+      "DJI": "Djibouti",
+      "TZA": "United Republic of Tanzania",
+      "RWA": "Rwanda",
+      "sea": "sea",
+      "SAU": "Saudi Arabia",
+      "YEM": "Yemen",
+      "SYC": "Seychelles"
+    },
+    "sites_listed_as_operating": 31,
+    "operating_by_country": {
+      "UGA": 2,
+      "KEN": 8,
+      "ETH": 8,
+      "OMN": 2,
+      "DJI": 1,
+      "TZA": 4,
+      "RWA": 1,
+      "SAU": 2,
+      "YEM": 2,
+      "SYC": 1
+    },
+    "station_years_total": 1696.1,
+    "sites_under_1_year": 1883,
+    "share_sites_under_1_year_pct": 75.4,
+    "sites_under_1_week": 1420,
+    "network_9B": {
+      "sites": 1401,
+      "median_days": 2.36,
+      "countries": [
+        "KEN"
+      ]
+    },
+    "raspberry_shake": {
+      "sites": 43,
+      "listed_as_operating": 12
+    },
+    "sites_at_sea": 2,
+    "sites_moved_to_nearest_country": 16,
+    "nearest": {
+      "Hargeisa": {
+        "any": [
+          {
+            "id": "ZF.BOBE",
+            "country": "ETH",
+            "km": 187.2,
+            "first_start": "2009-02-22",
+            "last_end": "2009-10-06",
+            "years": 0.62,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "ZF.HYNE",
+            "country": "ETH",
+            "km": 217.7,
+            "first_start": "2007-10-26",
+            "last_end": "2009-10-05",
+            "years": 1.94,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YR.ALE",
+            "country": "ETH",
+            "km": 223.2,
+            "first_start": "2000-03-24",
+            "last_end": "2002-11-07",
+            "years": 2.63,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "7C.ATA2",
+            "country": "DJI",
+            "km": 230.8,
+            "first_start": "2010-11-19",
+            "last_end": "2011-03-27",
+            "years": 0.35,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "7C.ARTA",
+            "country": "DJI",
+            "km": 256.0,
+            "first_start": "2010-11-30",
+            "last_end": "2011-03-27",
+            "years": 0.32,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "G.ATD",
+            "country": "DJI",
+            "km": 256.4,
+            "first_start": "1993-07-07",
+            "last_end": "open",
+            "years": 33.37,
+            "centres": [
+              "eposfr",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "G.AGD",
+            "country": "DJI",
+            "km": 257.6,
+            "first_start": "1985-03-09",
+            "last_end": "1990-12-09",
+            "years": 5.75,
+            "centres": [
+              "eposfr",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "7C.MCH",
+            "country": "DJI",
+            "km": 258.7,
+            "first_start": "2010-11-24",
+            "last_end": "2011-03-25",
+            "years": 0.33,
+            "centres": [
+              "eposfr"
+            ]
+          }
+        ],
+        "open": [
+          {
+            "id": "G.ATD",
+            "country": "DJI",
+            "km": 256.4,
+            "first_start": "1993-07-07",
+            "last_end": "open",
+            "years": 33.37,
+            "centres": [
+              "eposfr",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AF.ANKE",
+            "country": "ETH",
+            "km": 474.1,
+            "first_start": "2009-05-07",
+            "last_end": "open",
+            "years": 17.53,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AF.DESE",
+            "country": "ETH",
+            "km": 514.6,
+            "first_start": "2006-07-27",
+            "last_end": "open",
+            "years": 20.31,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AM.R6957#2",
+            "country": "ETH",
+            "km": 545.7,
+            "first_start": "2023-03-21",
+            "last_end": "open",
+            "years": 3.66,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "GE.DAMY",
+            "country": "YEM",
+            "km": 558.5,
+            "first_start": "2008-09-17",
+            "last_end": "open",
+            "years": 18.17,
+            "centres": [
+              "geofon",
+              "irisdmc"
+            ]
+          }
+        ],
+        "ran_a_year_or_more": [
+          {
+            "id": "ZF.HYNE",
+            "country": "ETH",
+            "km": 217.7,
+            "first_start": "2007-10-26",
+            "last_end": "2009-10-05",
+            "years": 1.94,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YR.ALE",
+            "country": "ETH",
+            "km": 223.2,
+            "first_start": "2000-03-24",
+            "last_end": "2002-11-07",
+            "years": 2.63,
+            "centres": [
+              "eposfr"
+            ]
+          },
+          {
+            "id": "G.ATD",
+            "country": "DJI",
+            "km": 256.4,
+            "first_start": "1993-07-07",
+            "last_end": "open",
+            "years": 33.37,
+            "centres": [
+              "eposfr",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "G.AGD",
+            "country": "DJI",
+            "km": 257.6,
+            "first_start": "1985-03-09",
+            "last_end": "1990-12-09",
+            "years": 5.75,
+            "centres": [
+              "eposfr",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "7C.ASE",
+            "country": "DJI",
+            "km": 268.0,
+            "first_start": "2009-11-05",
+            "last_end": "2010-11-26",
+            "years": 1.06,
+            "centres": [
+              "eposfr"
+            ]
+          }
+        ]
+      },
+      "Mogadishu": {
+        "any": [
+          {
+            "id": "AM.RE2F2",
+            "country": "ETH",
+            "km": 521.9,
+            "first_start": "2021-02-28",
+            "last_end": "2021-11-10",
+            "years": 0.7,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "AM.REB73",
+            "country": "sea",
+            "km": 655.9,
+            "first_start": "2022-10-28",
+            "last_end": "2022-11-09",
+            "years": 0.03,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "6R.MOYE",
+            "country": "ETH",
+            "km": 720.8,
+            "first_start": "2019-01-23",
+            "last_end": "2019-11-07",
+            "years": 0.79,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YY.NGLE",
+            "country": "ETH",
+            "km": 737.9,
+            "first_start": "2014-04-22",
+            "last_end": "2016-12-01",
+            "years": 2.61,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "YY.GINR",
+            "country": "ETH",
+            "km": 763.0,
+            "first_start": "2014-04-18",
+            "last_end": "2016-12-01",
+            "years": 2.63,
+            "centres": [
+              "irisdmc"
+            ]
+          }
+        ],
+        "open": [
+          {
+            "id": "GE.KIBK",
+            "country": "KEN",
+            "km": 951.2,
+            "first_start": "2011-09-13",
+            "last_end": "open",
+            "years": 15.18,
+            "centres": [
+              "geofon"
+            ]
+          },
+          {
+            "id": "IU.KMBO",
+            "country": "KEN",
+            "km": 969.4,
+            "first_start": "1995-09-17",
+            "last_end": "open",
+            "years": 31.17,
+            "centres": [
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "GE.KMBO",
+            "country": "KEN",
+            "km": 969.4,
+            "first_start": "1995-09-17",
+            "last_end": "open",
+            "years": 31.17,
+            "centres": [
+              "geofon",
+              "irisdmc"
+            ]
+          },
+          {
+            "id": "AM.R6957#2",
+            "country": "ETH",
+            "km": 981.6,
+            "first_start": "2023-03-21",
+            "last_end": "open",
+            "years": 3.66,
+            "centres": [
+              "raspishake"
+            ]
+          },
+          {
+            "id": "AM.R8A6C",
+            "country": "KEN",
+            "km": 1009.9,
+            "first_start": "2025-03-02",
+            "last_end": "open",
+            "years": 1.71,
+            "centres": [
+              "raspishake"
+            ]
+          }
+        ]
+      }
+    },
+    "somalia_distance_to_nearest_site": {
+      "grid_degrees": 0.1,
+      "grid_points": 5212,
+      "area_weighted_by": "cos(latitude)",
+      "any": {
+        "min_km": 5.1,
+        "median_km": 345.0,
+        "p90_km": 487.0,
+        "max_km": 627.6,
+        "share_over_200_km_pct": 85.4,
+        "share_over_300_km_pct": 63.0,
+        "share_over_500_km_pct": 7.7
+      },
+      "open": {
+        "min_km": 44.9,
+        "median_km": 643.9,
+        "p90_km": 879.8,
+        "max_km": 1012.6,
+        "share_over_300_km_pct": 94.1,
+        "share_over_500_km_pct": 75.5
+      }
+    },
+    "isc_registry_check": {
+      "rows": 68,
+      "distinct_codes": 65,
+      "inside_somalia": 0,
+      "lon_range": [
+        40.5346,
+        43.2917
+      ],
+      "lat_range": [
+        7.1298,
+        12.4948
+      ],
+      "rectangle": [
+        -2,
+        12.5,
+        40.5,
+        52
+      ],
+      "nearest_to_somalia_km": 4.9
+    },
+    "projection": {
+      "name": "equirectangular, true scale at 9.5 N",
+      "radius_km": 6371.0,
+      "lon0": 46.0,
+      "lat0": 9.5
+    }
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T12:29:19Z",
+    "1_federator": {
+      "done": true,
+      "federator_codes": {
+        "irisdmc": 2255,
+        "geofon": 159,
+        "eposfr": 99,
+        "raspishake": 28
+      },
+      "list_codes": {
+        "irisdmc": 2258,
+        "geofon": 160,
+        "eposfr": 99,
+        "raspishake": 28
+      },
+      "in_federator_not_in_the_centres_list": {
+        "irisdmc": 0,
+        "geofon": 0,
+        "eposfr": 0,
+        "raspishake": 0
+      },
+      "examples": {
+        "irisdmc": [],
+        "geofon": [],
+        "eposfr": [],
+        "raspishake": []
+      },
+      "in_the_lists_not_in_the_federator": 0,
+      "examples_in_lists_only": [],
+      "equal": true
+    },
+    "2_reread": {
+      "done": true,
+      "asked": 40,
+      "answered": 40,
+      "seed": 24,
+      "differences": [],
+      "equal": true
+    },
+    "3_country": {
+      "done": true,
+      "sites_inside_somalia_by_ray_casting": 0,
+      "sites_in_a_country_by_both_methods_that_differ": 0,
+      "sites_in_no_polygon_by_ray_casting": 18,
+      "their_country_in_the_table_if_assigned_to_the_nearest_within_60_km": [
+        "DJI",
+        "OMN",
+        "SYC",
+        "YEM",
+        "sea"
+      ],
+      "equal": true
+    },
+    "4_projection": {
+      "done": true,
+      "points": 5497,
+      "max_difference_m": 0.0,
+      "equal": true
+    },
+    "5_distances": {
+      "done": true,
+      "places": [
+        "Hargeisa",
+        "Mogadishu"
+      ],
+      "rows": [
+        [
+          "Hargeisa",
+          "any",
+          "ZF.BOBE",
+          187.2,
+          187.1,
+          -0.032
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "ZF.HYNE",
+          217.7,
+          217.9,
+          0.111
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "YR.ALE",
+          223.2,
+          223.5,
+          0.118
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "7C.ATA2",
+          230.8,
+          229.8,
+          -0.417
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "7C.ARTA",
+          256.0,
+          255.1,
+          -0.349
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "G.ATD",
+          256.4,
+          255.6,
+          -0.349
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "G.AGD",
+          257.6,
+          256.7,
+          -0.344
+        ],
+        [
+          "Hargeisa",
+          "any",
+          "7C.MCH",
+          258.7,
+          257.5,
+          -0.44
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "G.ATD",
+          256.4,
+          255.6,
+          -0.349
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "AF.ANKE",
+          474.1,
+          474.6,
+          0.121
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "AF.DESE",
+          514.6,
+          514.9,
+          0.05
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "AM.R6957#2",
+          549.7,
+          550.2,
+          0.084
+        ],
+        [
+          "Hargeisa",
+          "open",
+          "GE.DAMY",
+          558.5,
+          555.6,
+          -0.511
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "AM.RE2F2",
+          519.3,
+          516.7,
+          -0.513
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "AM.REB73",
+          656.5,
+          657.0,
+          0.074
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "6R.MOYE",
+          720.8,
+          721.4,
+          0.078
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "YY.NGLE",
+          737.9,
+          737.5,
+          -0.047
+        ],
+        [
+          "Mogadishu",
+          "any",
+          "YY.GINR",
+          763.0,
+          761.1,
+          -0.247
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "GE.KIBK",
+          951.2,
+          950.6,
+          -0.067
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "IU.KMBO",
+          969.4,
+          969.6,
+          0.022
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "GE.KMBO",
+          969.4,
+          969.6,
+          0.022
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "AM.R6957#2",
+          980.4,
+          978.2,
+          -0.227
+        ],
+        [
+          "Mogadishu",
+          "open",
+          "AM.R8A6C",
+          1008.8,
+          1009.1,
+          0.025
+        ]
+      ],
+      "max_abs_difference_pct": 0.513,
+      "equal": true
+    },
+    "6_somalia": {
+      "done": true,
+      "log": {
+        "any": {
+          "median_km": 345.0,
+          "share_over_300_km_pct": 63.0
+        },
+        "open": {
+          "median_km": 643.9,
+          "share_over_300_km_pct": 94.1
+        }
+      },
+      "grid_0.05": {
+        "any": {
+          "median_km": 345.5,
+          "share_over_300_km_pct": 63.1
+        },
+        "open": {
+          "median_km": 643.1,
+          "share_over_300_km_pct": 94.2
+        }
+      },
+      "grid_0.1_shifted": {
+        "any": {
+          "median_km": 345.4,
+          "share_over_300_km_pct": 63.1
+        },
+        "open": {
+          "median_km": 643.0,
+          "share_over_300_km_pct": 94.2
+        }
+      },
+      "equal": true
+    },
+    "7_totals": {
+      "done": true,
+      "sites": 2497,
+      "station_years": 1695.6,
+      "listed_as_operating": 31,
+      "sites_under_1_year": 1883,
+      "by_country": {
+        "UGA": 83,
+        "KEN": 1469,
+        "ETH": 474,
+        "ERI": 15,
+        "OMN": 147,
+        "DJI": 34,
+        "TZA": 146,
+        "RWA": 5,
+        "sea": 2,
+        "SAU": 12,
+        "YEM": 85,
+        "SYC": 25
+      },
+      "equal": true
+    },
+    "8_isc": {
+      "done": true,
+      "rows_by_the_second_method": 68,
+      "rows_in_the_log": 68,
+      "inside_somalia": 0,
+      "equal": true
+    },
+    "9_border": {
+      "done": true,
+      "boundary_vertices_every_degrees": 0.005,
+      "nearest": [
+        {
+          "site": "7C.ATA2",
+          "km_from_the_boundary": 1.46,
+          "data_centre": "eposfr"
+        },
+        {
+          "site": "AM.RE2F2",
+          "km_from_the_boundary": 3.41,
+          "data_centre": "raspishake"
+        },
+        {
+          "site": "ZF.BOBE",
+          "km_from_the_boundary": 20.91,
+          "data_centre": "irisdmc"
+        },
+        {
+          "site": "7C.MCH",
+          "km_from_the_boundary": 26.83,
+          "data_centre": "eposfr"
+        },
+        {
+          "site": "7C.ARTA",
+          "km_from_the_boundary": 38.5,
+          "data_centre": "eposfr"
+        }
+      ],
+      "sites_within_5_km": 2,
+      "equal": true
+    },
+    "checks_done": 9,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_stations.py, prepare_data.py, validate_stations.py and make_map.py",
+  "checks": [
+    "the SHA-256 of the four station lists, the federator answer, the ISC page and the four Natural Earth files are asserted in prepare_data.py; every station position lies in the box asked for (asserted); no site lies in two countries (asserted)",
+    "the federator's own list of stations (one request line each) and the four station lists name the same station codes: 0 codes in the federator and not in a centre's list, 0 in the lists and not in the federator",
+    "40 sites drawn at random (seed 24) were asked for again from their own data centre by network and station code: 40 answered, 0 differences in position, start or end",
+    "which sites lie inside Somalia was found again with ray casting instead of matplotlib's point-in-polygon: 0; the countries of all sites inside a polygon are the same by both methods (0 differences)",
+    "PROJ's own eqc (gdaltransform, same sphere, true scale at 9.5 N) equals the projection written out in the scripts at 5,497 places and at every site within 0.0 m (test: below 1 m)",
+    "the five nearest sites of Hargeisa and of Mogadishu (ever listed and listed as operating) measured again as WGS 84 geodesics: the largest difference from the sphere is 0.513 per cent (test: below 0.6)",
+    "the distances from the points of Somalia to the nearest site recomputed on two other grids give the same medians (345.5 and 345.4 km against 345.0 km for sites ever listed; 643.1 and 643.0 against 643.9 km for sites listed as operating)",
+    "the sites, station-years, sites listed as operating and sites under a year are recomputed from data/sites.csv and equal the log; the ISC table is read again with a second method (68 rows, none inside Somalia)",
+    "the distance from every site near Somalia (at the positions the data centres list) to Somalia's boundary: exactly 2 sites lie within 5 km (7C.ATA2 1.46 km, AM.RE2F2 3.41 km) and the third is 20.91 km away",
+    "make_map.py asserts that the titles fit the page, that every text lies inside the page margins, that every label lies inside the frame and no two labels overlap, that the sources band fits, and that the hard-coded phrases (Arta in Djibouti since 1993; Kenya for Mogadishu) match the data",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, four files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at in several versions; crops of the 600 dpi PNG (the Horn with the rings; Kenya, Uganda and South Sudan; the scale bar and the Seychelles) and of the 300 dpi PNG (the bottom of the page); the final Facebook JPEG was opened",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "\"listed\" means listed in the station catalogues of EarthScope, GEOFON, EPOS-France and Raspberry Shake (and, for a box that holds Somalia, in the ISC registry). Instruments that are not registered or shared would not appear, and no institution in Somalia was asked whether it runs any",
+    "a station list says where and when a station was registered, not whether it recorded or whether its data can be had; \"listed as operating\" means that one epoch has no end date (or an end after the day of the download), which can be out of date",
+    "a site is a station code at one place (epochs within 0.05 degrees); a code that moved farther counts as two sites and two codes at one place count as two sites; station-years add up the years each site was listed as listening (the union of its epochs, to the day of the download at most)",
+    "most sites are short research deployments: 1,883 of 2,497 listened for under a year, and 1,401 of Kenya's 1,469 sites belong to one network (9B) with a median of 2.36 days of listening; so counts of sites say little about listening effort, and station-years are used on the map",
+    "the country of a site is that of the Natural Earth 1:10m polygon that holds it (Somalia = SOM and SOL together); two sites lie within 5 km of Somalia's border (7C.ATA2, listed in Djibouti, four months in 2010 and 2011, and a Raspberry Shake in Ethiopia, eight months in 2021), which is within the accuracy of the border line; 16 sites outside every polygon (coastal points, islands) were given the nearest country within 60 km and 2 sites at sea stay \"sea\" (both Raspberry Shakes: one listed for 1 day in 2023 in the Arabian Sea, one for 12 days in 2022 at 3.5 N, 51.1 E, 656 km from Mogadishu; their positions may be wrong or those of a vessel)",
+    "the box is 30 to 62 E, 5 S to 24 N: Sudan and South Sudan reach west of it, and Tanzania appears only north of 5 S, so their numbers are for the frame; \"none listed\" for Sudan and South Sudan means none in the four catalogues inside the frame (the ISC registry was checked only for a box that holds Somalia)",
+    "the positions of Raspberry Shake stations (citizen devices) are rounded to 0.1 degree in data/sites.csv and on the map, their site names are not kept, and the table is not for sharing; the raw station lists in downloads/ are kept locally and are not redistributed",
+    "distances are great-circle distances on a sphere of 6,371 km (at most 0.5 per cent from the WGS 84 geodesics for the sites checked); Somalia's distance statistics use a 0.1 degree grid inside the polygons, weighted by the cosine of the latitude",
+    "earthquakes are not mapped: no inference is made about how well earthquakes in Somalia can be recorded or located, only about where listed instruments are"
+  ],
+  "not_checked": [
+    "whether any institution in Somalia or Somaliland runs seismometers that are not in these catalogues",
+    "whether the stations listed as operating are streaming data today",
+    "the licences of the individual networks (FDSN registry) and the DOIs of the temporary networks",
+    "the ISC registry for Sudan and South Sudan and for the rest of the box",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01",
+    "proj": "Rel. 9.8.1, April 10th, 2026"
+  },
+  "scripts": {
+    "fetch_stations.py": "c13cf048a895f8672bafe9d7d93a1c96348389246dee5663fe39562646767667",
+    "prepare_data.py": "e81e074e4c0c12b7b81733881b02d4970db8b066b4be8400919b67920b6faed7",
+    "validate_stations.py": "0dee941af0d35cb5e266fafadc425b1fd11f1ada55b4c62fcc65e8cb0f3d240b",
+    "make_map.py": "c48ddfa46300043afd64070c14f7c0b4a2df432ec55d04d018edb3a9ef7c7c55",
+    "package_outputs.py": "cdd56eaa17ae1e3ab1e4453e69359400065004b734a8b31a832cb935b6041438",
+    "write_metadata.py": "187fc11b325032b1d211ac2cb29ca496a3916e65c4cbf745b4fbebb153b54c42"
+  },
+  "data_files": {
+    "countries.csv": {
+      "sha256": "7fd4f3e9c048f3faa9106cffff84f820da9bf57d9094da4eb6d55ea0064b2ce7",
+      "bytes": 563
+    },
+    "geometry.npz": {
+      "sha256": "63078ad16781a6e951c52c7f46152fe12bd6da88e2a10f373dd4d19fb11cc854",
+      "bytes": 141965
+    },
+    "seismic_log.json": {
+      "sha256": "3acde3e3fdc251a87e095e9d11e08a9ddcee65eeb16295b17af780b46d001dc8",
+      "bytes": 10150
+    },
+    "sites.csv": {
+      "sha256": "518b914baf2c8f03cb5bb6513fb3aabedc5a2cb811044e52ee8f1d3c0effd803",
+      "bytes": 220752
+    },
+    "validation_log.json": {
+      "sha256": "58d62bf98271196730fb01cef5ec553f6fe0b21b60f8e8b3826847bb7daafb17",
+      "bytes": 4986
+    }
+  },
+  "post_text": {
+    "Post_Day24_Seismic_LinkedIn.txt": "7326665d0dc9982ad591d526e20413fc53ef4409bd3049b43f87d1c9b52dcdc2"
+  },
+  "outputs": {
+    "Seismic_Network_Day24_Network_v1.png": {
+      "sha256": "00315f9e507f3099b55b0e9cfeb727ad3a667414a836df2c574db40d8b44ca75",
+      "bytes": 1096858
+    },
+    "Seismic_Network_Day24_Network_v1_600dpi.png": {
+      "sha256": "2e19e8fb18bf3bac2e5fb1b9c65fcd65b78c9c1c763be006ad6bccb8f5602308",
+      "bytes": 2421819
+    },
+    "Seismic_Network_Day24_Network_v1_facebook.jpg": {
+      "sha256": "0044ea6d6f35a13e5ed522cfe41b454ae72a291a5d5da456c22662279dce23cd",
+      "bytes": 415996
+    },
+    "Seismic_Network_Key_numbers.json": {
+      "sha256": "910974da248a16e2cb950c6944bcacf7cc2cd4c4bf7128ea26f372a01f132d40",
+      "bytes": 2072
+    },
+    "Seismic_Network_by_Country.csv": {
+      "sha256": "7fd4f3e9c048f3faa9106cffff84f820da9bf57d9094da4eb6d55ea0064b2ce7",
+      "bytes": 563
+    }
+  },
+  "posting_copies": {
+    "seismic_network_linkedin maps/Post_Day24_Seismic_LinkedIn.txt": {
+      "sha256": "7326665d0dc9982ad591d526e20413fc53ef4409bd3049b43f87d1c9b52dcdc2",
+      "bytes": 1499
+    },
+    "seismic_network_linkedin maps/Seismic_Network_Day24_Network_v1_600dpi.png": {
+      "sha256": "2e19e8fb18bf3bac2e5fb1b9c65fcd65b78c9c1c763be006ad6bccb8f5602308",
+      "bytes": 2421819
+    },
+    "seismic_network_facebook maps/Seismic_Network_Day24_Network_v1_facebook.jpg": {
+      "sha256": "0044ea6d6f35a13e5ed522cfe41b454ae72a291a5d5da456c22662279dce23cd",
+      "bytes": 415996
+    }
+  }
+}

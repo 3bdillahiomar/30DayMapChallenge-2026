@@ -1,0 +1,18 @@
+file: Kalqoray_Dam_Film_v1.mp4 (3445702 bytes)
+ffmpeg: 9.0
+stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 1427 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+frames counted: 578; duration 19.27 s; sound: none
+decoded vs drawn key pictures (picture, mean abs difference): 1: 2.01; 17: 2.01; 27: 2.01; 47: 2.10; 165: 2.04; 289: 2.04
+change between neighbouring pictures: largest 3.78 (picture 132 to 133, 2025-12-09 to 2025-12-12); mean 0.69; inside a pair: largest 0.02
+
+PASS  codec is H.264
+PASS  pixel format is yuv420p
+PASS  size is 1080x1350
+PASS  30 frames per second
+PASS  578 frames
+PASS  duration 19.27 s
+PASS  no sound track
+PASS  six decoded key pictures close to the drawn pictures (mean difference under 3 of 255)
+PASS  the two frames of every picture are alike (largest mean change inside a pair under 1.5)
+PASS  no change between pictures above 12 (mean over 270 x 338 grey pixels)
+PASS  the last frame belongs to the last date of the plan

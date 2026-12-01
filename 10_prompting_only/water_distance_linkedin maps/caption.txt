@@ -1,0 +1,1 @@
+Every one of the 1.38 million buildings mapped in OpenStreetMap in Somalia is coloured by its straight-line distance to the nearest of 1,836 mapped water points, in five classes that each hold a fifth of the buildings; blank areas are unmapped, and "far" can also mean no water point was mapped nearby. Made by prompting only: one written prompt, no manual drawing or editing.

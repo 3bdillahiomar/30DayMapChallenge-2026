@@ -1,0 +1,23 @@
+country_code,country,genus,records,places
+YE,Yemen,Boswellia,396,318
+ET,Ethiopia,Boswellia,140,75
+OM,Oman,Boswellia,111,94
+SO,Somalia (with Somaliland),Boswellia,71,61
+KE,Kenya,Boswellia,52,35
+TZ,Tanzania,Boswellia,8,6
+SD,Sudan,Boswellia,7,6
+UG,Uganda,Boswellia,3,1
+KE,Kenya,Commiphora,1043,580
+SO,Somalia (with Somaliland),Commiphora,905,577
+ET,Ethiopia,Commiphora,695,284
+TZ,Tanzania,Commiphora,665,230
+YE,Yemen,Commiphora,287,186
+OM,Oman,Commiphora,86,63
+SD,Sudan,Commiphora,42,38
+BI,Burundi,Commiphora,29,20
+DJ,Djibouti,Commiphora,26,22
+UG,Uganda,Commiphora,24,22
+SA,Saudi Arabia,Commiphora,22,19
+RW,Rwanda,Commiphora,7,6
+ER,Eritrea,Commiphora,1,1
+CD,DR Congo,Commiphora,1,1

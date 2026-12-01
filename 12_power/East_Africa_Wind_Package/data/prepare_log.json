@@ -1,0 +1,383 @@
+{
+ "inputs_sha256": {
+  "SOM_power-density_100m.tif": "ca82f6a528b5cf13e7fb53bd93029432ca1e610a68231f0df070efafd7d0962b",
+  "DJI_power-density_100m.tif": "d6e3a88590e9c2e1e2b4726de8fd95165f44a28881bdb990173a791c4b35e093",
+  "RWA_power-density_100m.tif": "06a8791fa9ba8f1497edbc09059c0c92289db9be50629ccf134c8fde452b45bb",
+  "BDI_power-density_100m.tif": "c88712cefa9dd6bee338cc130c86d40d3df0f4b7cdded4c82ca45c9abc7b2d0d",
+  "ERI_power-density_100m.tif": "1ae862d7c2829e39251c8b741e592a5e637275db8b50bdd934a4bb0ada2d74c4",
+  "UGA_power-density_100m.tif": "d052ce7169f23012fa0d6b14b1015b60b2b931345a20fa0c792c7db07304d975",
+  "SSD_power-density_100m.tif": "a5c7d179651411b094daa50e966bf466a765970020f9f8c1f148badbba103a15",
+  "KEN_power-density_100m.tif": "cec89b250c71bb8597188b247cb8ba23f714f73cf1a441fe6b6e5cb2fc6f8cf9",
+  "TZA_power-density_100m.tif": "8e040b1f669abac42f97cc73b70d0e506cdbf3fb9751f7a074fd268f1eaeba31",
+  "ETH_power-density_100m.tif": "a80d61dcc0dc9032f49668e88cc1d304256b94165363e94aef66315283f66dec",
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+  "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+  "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251"
+ },
+ "projection": "+proj=laea +lat_0=3 +lon_0=37.5 +datum=WGS84 +units=m",
+ "grid": {
+  "x_m": [
+   -1622000.0,
+   2083000.0
+  ],
+  "y_m": [
+   -1725000.0,
+   1755000.0
+  ],
+  "cell_m": 500.0,
+  "size": [
+   7410,
+   6960
+  ]
+ },
+ "clip_box_lon_lat": [
+  15.0,
+  -20.0,
+  65.0,
+  26.0
+ ],
+ "region_land_km2": 4249378.0,
+ "region_land_km2_without_wind_value": 4367.5,
+ "lake_km2_in_window": 158869.2,
+ "other_land_km2_in_window": 4022782.5,
+ "region": {
+  "land_km2_with_wind_value": 4245010.5,
+  "median_w_m2": 99.5,
+  "p10_w_m2": 29.8,
+  "p90_w_m2": 311.6,
+  "mean_w_m2": 149.3,
+  "class_shares_pct": [
+   50.19,
+   27.72,
+   11.35,
+   4.39,
+   3.55,
+   1.61,
+   1.19
+  ],
+  "share_at_or_above_300_pct": 10.75
+ },
+ "thresholds_w_m2": [
+  100,
+  200,
+  300,
+  400,
+  600,
+  800
+ ],
+ "units": {
+  "Eritrea": {
+   "natural_earth_adm0_a3": "ERI",
+   "land_km2": 122537.5,
+   "land_km2_without_wind_value": 15.5,
+   "land_km2_with_wind_value": 122522.0,
+   "median_w_m2": 200.5,
+   "p10_w_m2": 75.2,
+   "p90_w_m2": 501.7,
+   "mean_w_m2": 252.1,
+   "class_shares_pct": [
+    18.29,
+    31.56,
+    23.03,
+    11.49,
+    9.14,
+    4.23,
+    2.27
+   ],
+   "share_at_or_above_300_pct": 27.12
+  },
+  "Djibouti": {
+   "natural_earth_adm0_a3": "DJI",
+   "land_km2": 21674.5,
+   "land_km2_without_wind_value": 0.0,
+   "land_km2_with_wind_value": 21674.5,
+   "median_w_m2": 284.7,
+   "p10_w_m2": 163.5,
+   "p90_w_m2": 719.7,
+   "mean_w_m2": 371.2,
+   "class_shares_pct": [
+    0.87,
+    22.62,
+    29.52,
+    14.44,
+    16.37,
+    9.72,
+    6.46
+   ],
+   "share_at_or_above_300_pct": 46.99
+  },
+  "Ethiopia": {
+   "natural_earth_adm0_a3": "ETH",
+   "land_km2": 1121033.5,
+   "land_km2_without_wind_value": 268.5,
+   "land_km2_with_wind_value": 1120765.0,
+   "median_w_m2": 83.5,
+   "p10_w_m2": 20.5,
+   "p90_w_m2": 257.0,
+   "mean_w_m2": 118.8,
+   "class_shares_pct": [
+    56.74,
+    24.59,
+    12.33,
+    4.0,
+    1.94,
+    0.24,
+    0.15
+   ],
+   "share_at_or_above_300_pct": 6.33
+  },
+  "Somaliland": {
+   "natural_earth_adm0_a3": "SOL",
+   "land_km2": 167408.5,
+   "land_km2_without_wind_value": 0.0,
+   "land_km2_with_wind_value": 167408.5,
+   "median_w_m2": 355.0,
+   "p10_w_m2": 191.1,
+   "p90_w_m2": 809.4,
+   "mean_w_m2": 438.2,
+   "class_shares_pct": [
+    0.28,
+    11.75,
+    24.32,
+    22.5,
+    21.4,
+    9.42,
+    10.32
+   ],
+   "share_at_or_above_300_pct": 63.65
+  },
+  "Somalia": {
+   "natural_earth_adm0_a3": "SOM",
+   "land_km2": 471697.0,
+   "land_km2_without_wind_value": 1.2,
+   "land_km2_with_wind_value": 471695.8,
+   "median_w_m2": 241.9,
+   "p10_w_m2": 118.3,
+   "p90_w_m2": 599.3,
+   "mean_w_m2": 300.1,
+   "class_shares_pct": [
+    2.13,
+    34.77,
+    30.33,
+    11.31,
+    11.5,
+    7.0,
+    2.97
+   ],
+   "share_at_or_above_300_pct": 32.77
+  },
+  "South Sudan": {
+   "natural_earth_adm0_a3": "SDS",
+   "land_km2": 626856.8,
+   "land_km2_without_wind_value": 1139.8,
+   "land_km2_with_wind_value": 625717.0,
+   "median_w_m2": 89.6,
+   "p10_w_m2": 41.9,
+   "p90_w_m2": 159.5,
+   "mean_w_m2": 96.5,
+   "class_shares_pct": [
+    57.25,
+    39.8,
+    2.59,
+    0.21,
+    0.11,
+    0.03,
+    0.01
+   ],
+   "share_at_or_above_300_pct": 0.36
+  },
+  "Kenya": {
+   "natural_earth_adm0_a3": "KEN",
+   "land_km2": 574188.2,
+   "land_km2_without_wind_value": 2515.8,
+   "land_km2_with_wind_value": 571672.5,
+   "median_w_m2": 119.1,
+   "p10_w_m2": 38.7,
+   "p90_w_m2": 267.0,
+   "mean_w_m2": 162.3,
+   "class_shares_pct": [
+    39.06,
+    41.93,
+    10.66,
+    2.62,
+    2.28,
+    1.23,
+    2.21
+   ],
+   "share_at_or_above_300_pct": 8.35
+  },
+  "Uganda": {
+   "natural_earth_adm0_a3": "UGA",
+   "land_km2": 206759.2,
+   "land_km2_without_wind_value": 188.2,
+   "land_km2_with_wind_value": 206571.0,
+   "median_w_m2": 40.4,
+   "p10_w_m2": 24.8,
+   "p90_w_m2": 94.7,
+   "mean_w_m2": 54.3,
+   "class_shares_pct": [
+    90.75,
+    7.22,
+    1.61,
+    0.26,
+    0.13,
+    0.02,
+    0.01
+   ],
+   "share_at_or_above_300_pct": 0.42
+  },
+  "Rwanda": {
+   "natural_earth_adm0_a3": "RWA",
+   "land_km2": 24226.2,
+   "land_km2_without_wind_value": 0.0,
+   "land_km2_with_wind_value": 24226.2,
+   "median_w_m2": 28.3,
+   "p10_w_m2": 15.2,
+   "p90_w_m2": 55.4,
+   "mean_w_m2": 33.7,
+   "class_shares_pct": [
+    97.87,
+    1.98,
+    0.13,
+    0.02,
+    0.01,
+    0.0,
+    0.0
+   ],
+   "share_at_or_above_300_pct": 0.02
+  },
+  "Burundi": {
+   "natural_earth_adm0_a3": "BDI",
+   "land_km2": 24956.0,
+   "land_km2_without_wind_value": 0.0,
+   "land_km2_with_wind_value": 24956.0,
+   "median_w_m2": 33.9,
+   "p10_w_m2": 15.7,
+   "p90_w_m2": 74.6,
+   "mean_w_m2": 41.3,
+   "class_shares_pct": [
+    95.46,
+    4.23,
+    0.28,
+    0.02,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_at_or_above_300_pct": 0.02
+  },
+  "Tanzania": {
+   "natural_earth_adm0_a3": "TZA",
+   "land_km2": 888040.5,
+   "land_km2_without_wind_value": 238.5,
+   "land_km2_with_wind_value": 887802.0,
+   "median_w_m2": 63.6,
+   "p10_w_m2": 27.4,
+   "p90_w_m2": 183.1,
+   "mean_w_m2": 90.7,
+   "class_shares_pct": [
+    72.63,
+    18.99,
+    5.02,
+    1.87,
+    1.14,
+    0.27,
+    0.08
+   ],
+   "share_at_or_above_300_pct": 3.36
+  }
+ },
+ "boundary_classes_in_window": {
+  "Disputed (please verify)": 19,
+  "Indefinite (please verify)": 3,
+  "International boundary (verify)": 636
+ },
+ "boundaries_not_plain_international": [
+  "Disputed (please verify): SDS-ETH",
+  "Disputed (please verify): SDS-KEN",
+  "Disputed (please verify): SDS-SDN",
+  "Disputed (please verify): SOL-SOM",
+  "Disputed (please verify): TZA-MWI",
+  "Indefinite (please verify): SOM-ETH"
+ ],
+ "line_counts": {
+  "coast": 55,
+  "borders": 658,
+  "lake_shores": 60
+ },
+ "cities": {
+  "Kigali": {
+   "x_m": -828079.9,
+   "y_m": -545717.3,
+   "adm0_a3": "RWA",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Juba": {
+   "x_m": -656474.0,
+   "y_m": 204382.6,
+   "adm0_a3": "SSD",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Dodoma": {
+   "x_m": -194295.3,
+   "y_m": -1014353.8,
+   "adm0_a3": "TZA",
+   "natural_earth_class": "Admin-0 capital alt"
+  },
+  "Djibouti": {
+   "x_m": 617470.8,
+   "y_m": 952378.9,
+   "adm0_a3": "DJI",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Bujumbura": {
+   "x_m": -905206.5,
+   "y_m": -703112.6,
+   "adm0_a3": "BDI",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Kampala": {
+   "x_m": -547508.5,
+   "y_m": -295520.7,
+   "adm0_a3": "UGA",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Mogadishu": {
+   "x_m": 874267.7,
+   "y_m": -100105.2,
+   "adm0_a3": "SOM",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Asmara": {
+   "x_m": 154808.7,
+   "y_m": 1361702.4,
+   "adm0_a3": "ERI",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Hargeisa": {
+   "x_m": 721546.9,
+   "y_m": 728392.5,
+   "adm0_a3": "SOL",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Dar es Salaam": {
+   "x_m": 195965.3,
+   "y_m": -1082114.9,
+   "adm0_a3": "TZA",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Addis Ababa": {
+   "x_m": 131905.4,
+   "y_m": 667218.9,
+   "adm0_a3": "ETH",
+   "natural_earth_class": "Admin-0 capital"
+  },
+  "Nairobi": {
+   "x_m": -76319.2,
+   "y_m": -473292.7,
+   "adm0_a3": "KEN",
+   "natural_earth_class": "Admin-0 capital"
+  }
+ }
+}

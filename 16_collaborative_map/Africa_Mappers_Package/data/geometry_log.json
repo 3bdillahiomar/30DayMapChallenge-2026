@@ -1,0 +1,32 @@
+{
+ "projection": "+proj=laea +lat_0=2 +lon_0=20 +datum=WGS84 +units=m",
+ "african_units_drawn": 55,
+ "land_rings": 122,
+ "lakes": 92,
+ "coast_lines": 72,
+ "border_lines_by_class_0_solid_1_2_dashed": {
+  "0": 2174,
+  "1": 33,
+  "2": 18
+ },
+ "africa_extent_m": {
+  "x": [
+   -4733286.66531195,
+   3404509.79464247
+  ],
+  "y": [
+   -4006215.86875148,
+   3868233.33878451
+  ]
+ },
+ "extent_km": [
+  8138,
+  7874
+ ],
+ "cities_projected": 50,
+ "inputs_sha256": {
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+  "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+ }
+}

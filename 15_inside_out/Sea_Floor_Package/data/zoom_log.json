@@ -1,0 +1,198 @@
+{
+ "inputs_sha256": {
+  "ETOPO_2022_v1_30s_surface_40.5E_53.5E_6.5N_17.5N.tif": "80826aef2c8c67881e4199176e58a7d11bffb10675296d90cab2a19553e41a5f",
+  "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+ },
+ "natural_earth_gulf_of_aden_area_m": {
+  "x": [
+   -761526.8,
+   192839.1
+  ],
+  "y": [
+   492945.2,
+   1017988.5
+  ],
+  "width_km": 954.4,
+  "height_km": 525.0
+ },
+ "frame_m": {
+  "x": [
+   -809000.0,
+   241000.0
+  ],
+  "y": [
+   214166.67,
+   1200000.0
+  ],
+  "centre": [
+   -284000.0,
+   707083.33
+  ],
+  "width_km": 1050.0,
+  "height_km": 985.83
+ },
+ "frame_corners_and_centre_lon_lat": [
+  [
+   42.16,
+   7.88
+  ],
+  [
+   51.69,
+   7.93
+  ],
+  [
+   41.94,
+   16.79
+  ],
+  [
+   51.75,
+   16.86
+  ],
+  [
+   46.89,
+   12.39
+  ]
+ ],
+ "box_cells": {
+  "columns": [
+   822,
+   3162
+  ],
+  "rows": [
+   0,
+   2097
+  ],
+  "x_m": [
+   -869000.0,
+   301000.0
+  ],
+  "y_m": [
+   153750.0,
+   1202250.0
+  ],
+  "size": [
+   2340,
+   2097
+  ],
+  "lon_range": [
+   41.38,
+   52.31
+  ],
+  "lat_range": [
+   7.33,
+   16.88
+  ]
+ },
+ "etopo_heights_in_the_box_m": {
+  "lowest": -5543.5,
+  "highest": 3515.5
+ },
+ "in_the_frame": {
+  "sea_km2": 363495.8,
+  "land_km2": 671279.2,
+  "sea_cells_where_etopo_has_land_km2": 2373.0,
+  "land_cells_where_etopo_is_below_sea_level_km2": 2008.8,
+  "deepest_etopo_m": 5086.6,
+  "deepest_at_lon_lat": [
+   51.62,
+   13.762
+  ],
+  "share_of_sea_by_band_pct": {
+   "0 to 200": {
+    "natural_earth": 22.61,
+    "etopo_2022": 20.8
+   },
+   "200 to 1,000": {
+    "natural_earth": 23.9,
+    "etopo_2022": 20.94
+   },
+   "1,000 to 2,000": {
+    "natural_earth": 32.81,
+    "etopo_2022": 31.03
+   },
+   "2,000 to 3,000": {
+    "natural_earth": 18.43,
+    "etopo_2022": 23.91
+   },
+   "3,000 to 4,000": {
+    "natural_earth": 1.51,
+    "etopo_2022": 2.29
+   },
+   "4,000 to 5,000": {
+    "natural_earth": 0.74,
+    "etopo_2022": 1.02
+   },
+   "5,000 and deeper": {
+    "natural_earth": 0.0,
+    "etopo_2022": 0.0
+   }
+  },
+  "same_band_in_both_pct": 83.7,
+  "same_or_neighbouring_band_pct": 99.83,
+  "cells_by_natural_earth_band_rows_and_etopo_band_columns": [
+   [
+    295442,
+    33310,
+    36,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    7036,
+    267914,
+    72503,
+    16,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    3229,
+    374490,
+    98030,
+    1318,
+    4,
+    0
+   ],
+   [
+    0,
+    0,
+    4169,
+    249553,
+    13063,
+    1117,
+    36
+   ],
+   [
+    0,
+    0,
+    0,
+    26,
+    18893,
+    3034,
+    12
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    28,
+    10685,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    39,
+    0
+   ]
+  ]
+ }
+}

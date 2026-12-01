@@ -1,0 +1,764 @@
+{
+  "built_on": "2026-11-19",
+  "challenge": "#30DayMapChallenge 2026, Day 25: Is this a map?",
+  "title": "A map of one place, drawn in time",
+  "version": "v1 (one of three Day 25 candidates: the others are ../Sky_Above_Hargeisa_Package/ and ../Wikipedia_Dots_Package/)",
+  "what_it_is": "A calendar with a year in each row and a day in each column: the colour of a square is the number of cargo ships and tankers that crossed the Bab el-Mandeb Strait that day (IMF PortWatch, estimated from ship-tracking signals), 2019-01-01 to 2026-11-15 (2,876 days). The mean was 74.0 a day in 2023 and 32.5, 33.5 and 32.7 in 2024, 2025 and 2026 (to 2026-11-15); a small map locates PortWatch's point for the strait.",
+  "sources": {
+    "portwatch_daily_chokepoints": {
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portid%3D%27chokepoint4%27&outFields=%2A&orderByFields=date+ASC&resultRecordCount=10000&f=json",
+      "requested_at_utc": "2026-11-19T22:17:41Z",
+      "file": {
+        "sha256": "e879b63ab180a8c4e963b5ae0c1c5a1bf53f38083b6e17c773b1a395ac91c2c1",
+        "bytes": 1210826
+      }
+    },
+    "portwatch_chokepoint_point": {
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0/query?where=portid%3D%27chokepoint4%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "requested_at_utc": "2026-11-19T22:17:44Z",
+      "file": {
+        "sha256": "127221b379ac83836548d7a323cc5878339173183e49fcfb9ac50ceccef5ddbb",
+        "bytes": 4290
+      }
+    },
+    "portwatch_dataset_description": {
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/Daily_Chokepoints_Data/FeatureServer/info/metadata",
+      "requested_at_utc": "2026-11-19T22:17:45Z",
+      "file": {
+        "sha256": "aece38fe05d071f32f90ebdb71210a0f90d9b42c686ce40f5124829ada04daf4",
+        "bytes": 22059
+      }
+    },
+    "natural_earth": {
+      "file": "downloads/natural_earth/countries/ne_10m_admin_0_countries.zip",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "note": "Natural Earth 1:10m admin_0 countries, public domain (\"Made with Natural Earth.\"), a copy of the file that Days 12 and 24 used"
+    },
+    "portwatch_documentation_read_by_a_subagent": "A subagent read PortWatch's pages on 2026-11-19 (the pages need a browser, so it read the ArcGIS items behind them): the dataset description (the file above), the FAQ (portwatch.imf.org/pages/faqs, edited 2026-10-21), the data and methodology page (portwatch.imf.org/pages/data-and-methodology) and the chokepoints database. It reports: the counts are built from AIS data of the United Nations Global Platform (the description names Spire, the FAQ Kpler); a transit is a ship crossing the chokepoint boundary, a ship is not counted again within 48 hours; five types are counted (container, dry bulk, general cargo, ro-ro, tanker), n_total is their sum; data revisions may occur and the latest series is recommended; the source had blackouts on 12 May 2022, 14 February 2023 and 9 January 2024; the chokepoint series was revised in August 2026 after checks for AIS spoofing and incomplete transits; the data are updated weekly (Tuesdays); the citation is \"Sources: Kpler; UN Global Platform; IMF PortWatch (portwatch.imf.org)\". No polygon or gate of the Bab el-Mandeb chokepoint is published, only a point. These were not read by me, only by the subagent.",
+    "terms": "The IMF terms page that the dataset description links to (imf.org/external/terms.htm) was not readable by the fetch tool and was not read. The subagent read IMF's general copyright page, which allows downloading and using data with attribution (changes to be stated) and does not allow bulk automated download without permission; PortWatch's FAQ points commercial redistribution questions to copyright@imf.org. This package made five requests in all (the whole series in one) and is a personal, non-commercial post that cites PortWatch as it asks."
+  },
+  "results": {
+    "series": {
+      "rows": 2876,
+      "first_date": "2019-01-01",
+      "last_date": "2026-11-15",
+      "days_between_inclusive": 2876,
+      "mean": 51.1067454798331,
+      "median": 52.0,
+      "min": 13,
+      "min_date": "2025-12-09",
+      "max": 99,
+      "max_date": "2023-06-02",
+      "n_total_is_the_sum_of_the_five_types_in_every_row": true,
+      "requested_at_utc": "2026-11-19T22:17:41Z"
+    },
+    "by_year": {
+      "2019": {
+        "days": 365,
+        "mean": 53.45479452054794,
+        "median": 53.0,
+        "min": 33,
+        "max": 77
+      },
+      "2020": {
+        "days": 366,
+        "mean": 54.47267759562842,
+        "median": 54.0,
+        "min": 33,
+        "max": 81
+      },
+      "2021": {
+        "days": 365,
+        "mean": 58.824657534246576,
+        "median": 59.0,
+        "min": 29,
+        "max": 83
+      },
+      "2022": {
+        "days": 365,
+        "mean": 67.10958904109589,
+        "median": 67.0,
+        "min": 47,
+        "max": 91
+      },
+      "2023": {
+        "days": 365,
+        "mean": 74.01369863013699,
+        "median": 74.0,
+        "min": 44,
+        "max": 99
+      },
+      "2024": {
+        "days": 366,
+        "mean": 32.513661202185794,
+        "median": 32.0,
+        "min": 17,
+        "max": 55
+      },
+      "2025": {
+        "days": 365,
+        "mean": 33.47397260273973,
+        "median": 33.0,
+        "min": 13,
+        "max": 55
+      },
+      "2026": {
+        "days": 319,
+        "mean": 32.71473354231975,
+        "median": 32.0,
+        "min": 14,
+        "max": 52
+      }
+    },
+    "by_month": {
+      "2019-01": {
+        "days": 31,
+        "mean": 51.87096774193548
+      },
+      "2019-02": {
+        "days": 28,
+        "mean": 53.17857142857143
+      },
+      "2019-03": {
+        "days": 31,
+        "mean": 52.225806451612904
+      },
+      "2019-04": {
+        "days": 30,
+        "mean": 55.266666666666666
+      },
+      "2019-05": {
+        "days": 31,
+        "mean": 51.96774193548387
+      },
+      "2019-06": {
+        "days": 30,
+        "mean": 51.2
+      },
+      "2019-07": {
+        "days": 31,
+        "mean": 53.58064516129032
+      },
+      "2019-08": {
+        "days": 31,
+        "mean": 54.61290322580645
+      },
+      "2019-09": {
+        "days": 30,
+        "mean": 53.96666666666667
+      },
+      "2019-10": {
+        "days": 31,
+        "mean": 54.935483870967744
+      },
+      "2019-11": {
+        "days": 30,
+        "mean": 54.233333333333334
+      },
+      "2019-12": {
+        "days": 31,
+        "mean": 54.41935483870968
+      },
+      "2020-01": {
+        "days": 31,
+        "mean": 57.29032258064516
+      },
+      "2020-02": {
+        "days": 29,
+        "mean": 54.827586206896555
+      },
+      "2020-03": {
+        "days": 31,
+        "mean": 53.645161290322584
+      },
+      "2020-04": {
+        "days": 30,
+        "mean": 56.9
+      },
+      "2020-05": {
+        "days": 31,
+        "mean": 53.61290322580645
+      },
+      "2020-06": {
+        "days": 30,
+        "mean": 48.56666666666667
+      },
+      "2020-07": {
+        "days": 31,
+        "mean": 52.96774193548387
+      },
+      "2020-08": {
+        "days": 31,
+        "mean": 53.83870967741935
+      },
+      "2020-09": {
+        "days": 30,
+        "mean": 55.5
+      },
+      "2020-10": {
+        "days": 31,
+        "mean": 54.87096774193548
+      },
+      "2020-11": {
+        "days": 30,
+        "mean": 56.166666666666664
+      },
+      "2020-12": {
+        "days": 31,
+        "mean": 55.483870967741936
+      },
+      "2021-01": {
+        "days": 31,
+        "mean": 57.645161290322584
+      },
+      "2021-02": {
+        "days": 28,
+        "mean": 58.82142857142857
+      },
+      "2021-03": {
+        "days": 31,
+        "mean": 53.806451612903224
+      },
+      "2021-04": {
+        "days": 30,
+        "mean": 59.166666666666664
+      },
+      "2021-05": {
+        "days": 31,
+        "mean": 56.193548387096776
+      },
+      "2021-06": {
+        "days": 30,
+        "mean": 58.63333333333333
+      },
+      "2021-07": {
+        "days": 31,
+        "mean": 58.645161290322584
+      },
+      "2021-08": {
+        "days": 31,
+        "mean": 60.225806451612904
+      },
+      "2021-09": {
+        "days": 30,
+        "mean": 61.3
+      },
+      "2021-10": {
+        "days": 31,
+        "mean": 58.935483870967744
+      },
+      "2021-11": {
+        "days": 30,
+        "mean": 62
+      },
+      "2021-12": {
+        "days": 31,
+        "mean": 60.70967741935484
+      },
+      "2022-01": {
+        "days": 31,
+        "mean": 61.12903225806452
+      },
+      "2022-02": {
+        "days": 28,
+        "mean": 63.214285714285715
+      },
+      "2022-03": {
+        "days": 31,
+        "mean": 61.806451612903224
+      },
+      "2022-04": {
+        "days": 30,
+        "mean": 64.3
+      },
+      "2022-05": {
+        "days": 31,
+        "mean": 64.06451612903226
+      },
+      "2022-06": {
+        "days": 30,
+        "mean": 66.6
+      },
+      "2022-07": {
+        "days": 31,
+        "mean": 68.25806451612904
+      },
+      "2022-08": {
+        "days": 31,
+        "mean": 69.93548387096774
+      },
+      "2022-09": {
+        "days": 30,
+        "mean": 70.6
+      },
+      "2022-10": {
+        "days": 31,
+        "mean": 70.6774193548387
+      },
+      "2022-11": {
+        "days": 30,
+        "mean": 73.26666666666667
+      },
+      "2022-12": {
+        "days": 31,
+        "mean": 71.29032258064517
+      },
+      "2023-01": {
+        "days": 31,
+        "mean": 71.58064516129032
+      },
+      "2023-02": {
+        "days": 28,
+        "mean": 70.53571428571429
+      },
+      "2023-03": {
+        "days": 31,
+        "mean": 73.38709677419355
+      },
+      "2023-04": {
+        "days": 30,
+        "mean": 74.76666666666667
+      },
+      "2023-05": {
+        "days": 31,
+        "mean": 77.58064516129032
+      },
+      "2023-06": {
+        "days": 30,
+        "mean": 76.53333333333333
+      },
+      "2023-07": {
+        "days": 31,
+        "mean": 74.09677419354838
+      },
+      "2023-08": {
+        "days": 31,
+        "mean": 73
+      },
+      "2023-09": {
+        "days": 30,
+        "mean": 75.43333333333334
+      },
+      "2023-10": {
+        "days": 31,
+        "mean": 78.64516129032258
+      },
+      "2023-11": {
+        "days": 30,
+        "mean": 77.33333333333333
+      },
+      "2023-12": {
+        "days": 31,
+        "mean": 65.19354838709677
+      },
+      "2024-01": {
+        "days": 31,
+        "mean": 39.41935483870968
+      },
+      "2024-02": {
+        "days": 29,
+        "mean": 34.93103448275862
+      },
+      "2024-03": {
+        "days": 31,
+        "mean": 32.61290322580645
+      },
+      "2024-04": {
+        "days": 30,
+        "mean": 32.36666666666667
+      },
+      "2024-05": {
+        "days": 31,
+        "mean": 32.03225806451613
+      },
+      "2024-06": {
+        "days": 30,
+        "mean": 31.366666666666667
+      },
+      "2024-07": {
+        "days": 31,
+        "mean": 28.903225806451612
+      },
+      "2024-08": {
+        "days": 31,
+        "mean": 31.29032258064516
+      },
+      "2024-09": {
+        "days": 30,
+        "mean": 30.566666666666666
+      },
+      "2024-10": {
+        "days": 31,
+        "mean": 31.548387096774192
+      },
+      "2024-11": {
+        "days": 30,
+        "mean": 33.2
+      },
+      "2024-12": {
+        "days": 31,
+        "mean": 32
+      },
+      "2025-01": {
+        "days": 31,
+        "mean": 32.225806451612904
+      },
+      "2025-02": {
+        "days": 28,
+        "mean": 32
+      },
+      "2025-03": {
+        "days": 31,
+        "mean": 32.935483870967744
+      },
+      "2025-04": {
+        "days": 30,
+        "mean": 32.833333333333336
+      },
+      "2025-05": {
+        "days": 31,
+        "mean": 33.12903225806452
+      },
+      "2025-06": {
+        "days": 30,
+        "mean": 31.733333333333334
+      },
+      "2025-07": {
+        "days": 31,
+        "mean": 31.225806451612904
+      },
+      "2025-08": {
+        "days": 31,
+        "mean": 35.03225806451613
+      },
+      "2025-09": {
+        "days": 30,
+        "mean": 33.93333333333333
+      },
+      "2025-10": {
+        "days": 31,
+        "mean": 36.096774193548384
+      },
+      "2025-11": {
+        "days": 30,
+        "mean": 37.766666666666666
+      },
+      "2025-12": {
+        "days": 31,
+        "mean": 32.70967741935484
+      },
+      "2026-01": {
+        "days": 31,
+        "mean": 33.516129032258064
+      },
+      "2026-02": {
+        "days": 28,
+        "mean": 36.785714285714285
+      },
+      "2026-03": {
+        "days": 31,
+        "mean": 35.54838709677419
+      },
+      "2026-04": {
+        "days": 30,
+        "mean": 36.733333333333334
+      },
+      "2026-05": {
+        "days": 31,
+        "mean": 36.096774193548384
+      },
+      "2026-06": {
+        "days": 30,
+        "mean": 36.63333333333333
+      },
+      "2026-07": {
+        "days": 31,
+        "mean": 33.645161290322584
+      },
+      "2026-08": {
+        "days": 31,
+        "mean": 27.35483870967742
+      },
+      "2026-09": {
+        "days": 30,
+        "mean": 26.566666666666666
+      },
+      "2026-10": {
+        "days": 31,
+        "mean": 27.870967741935484
+      },
+      "2026-11": {
+        "days": 15,
+        "mean": 26.2
+      }
+    },
+    "blackout_days_named_by_portwatch": {
+      "2022-05-12": {
+        "n_total": 76,
+        "two_days_before_to_two_days_after": [
+          58,
+          71,
+          76,
+          61,
+          55
+        ]
+      },
+      "2023-02-14": {
+        "n_total": 69,
+        "two_days_before_to_two_days_after": [
+          64,
+          68,
+          69,
+          72,
+          73
+        ]
+      },
+      "2024-01-09": {
+        "n_total": 53,
+        "two_days_before_to_two_days_after": [
+          43,
+          51,
+          53,
+          43,
+          55
+        ]
+      }
+    },
+    "point": {
+      "lat": 12.78859715,
+      "lon": 43.34954476,
+      "name": "Bab el-Mandeb Strait"
+    },
+    "locator": {
+      "box_lon_lat": [
+        32.0,
+        54.0,
+        6.0,
+        24.0
+      ],
+      "projection": {
+        "name": "equirectangular, true scale at 15 N",
+        "radius_km": 6371.0,
+        "lon0": 43.0,
+        "lat0": 15.0
+      },
+      "land_rings": 27
+    },
+    "grid": {
+      "years": [
+        2019,
+        2026
+      ],
+      "columns": 366,
+      "cells_with_a_count": 2876
+    }
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-19T22:21:37Z",
+    "1_again": {
+      "done": true,
+      "rows_in_the_file": 2876,
+      "rows_now": 2876,
+      "days_only_in_the_file": [],
+      "days_only_now": [],
+      "days_with_other_counts_now": [],
+      "number_of_days_with_other_counts": 0,
+      "equal": true
+    },
+    "2_server": {
+      "done": true,
+      "years": 8,
+      "largest_difference_in_mean_count_min_max": 0.0,
+      "server_means": {
+        "2019": 53.4548,
+        "2020": 54.4727,
+        "2021": 58.8247,
+        "2022": 67.1096,
+        "2023": 74.0137,
+        "2024": 32.5137,
+        "2025": 33.474,
+        "2026": 32.7147
+      },
+      "equal": true
+    },
+    "3_definition": {
+      "done": true,
+      "rows_where_n_total_differs_from_the_sum": 0,
+      "rows_on_the_service": 2876,
+      "first_date_on_the_service": "2019-01-01",
+      "last_date_on_the_service": "2026-11-15",
+      "days_from_first_to_last": 2876,
+      "first_date_in_the_file": "2019-01-01",
+      "last_date_in_the_file": "2026-11-15",
+      "equal": true
+    },
+    "4_description": {
+      "done": true,
+      "same_file_as_the_one_on_disk": true,
+      "the_file_on_disk_says": {
+        "transit_sentence": true,
+        "threshold_48_hours": true,
+        "sum_sentence": true
+      },
+      "the_service_says_now": {
+        "transit_sentence": true,
+        "threshold_48_hours": true,
+        "sum_sentence": true
+      },
+      "equal": true
+    },
+    "5_calendar": {
+      "done": true,
+      "days_checked": 300,
+      "days_that_differ": 0,
+      "empty_squares": 52,
+      "expected_empty_squares": 52,
+      "equal": true
+    },
+    "6_point": {
+      "done": true,
+      "point_now": [
+        12.78859715,
+        43.34954476
+      ],
+      "point_in_the_file": [
+        12.78859715,
+        43.34954476
+      ],
+      "difference_degrees": 0.0,
+      "in_natural_earths_land": false,
+      "controls_right": {
+        "a point of the Red Sea (20.0 N, 38.5 E)": true,
+        "the Gulf of Aden (12.0 N, 48.0 E)": true,
+        "Sanaa (15.35 N, 44.2 E)": true,
+        "Hargeisa (9.56 N, 44.07 E)": true,
+        "Asmara (15.3 N, 38.9 E)": true
+      },
+      "inside_the_box": true,
+      "equal": true
+    },
+    "7_statistics": {
+      "done": true,
+      "largest_difference_of_a_yearly_mean": 0.0,
+      "largest_difference_of_a_monthly_mean": 0.0,
+      "years": 8,
+      "months": 95,
+      "blackout_days": {
+        "2022-05-12": 76,
+        "2023-02-14": 69,
+        "2024-01-09": 53
+      },
+      "equal": true
+    },
+    "checks_done": 7,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_portwatch.py, prepare_strip.py, validate_strip.py and make_map.py",
+  "checks": [
+    "the whole series asked for again from the service: 2,876 rows in the file, 2,876 now, 0 days with other counts",
+    "the service's own statistics (count, mean, least, most for each of 8 years) equal the numbers computed here (largest difference 0)",
+    "the service finds 0 rows where n_total differs from the sum of the five types; its first and last dates (2019-01-01, 2026-11-15) and its 2,876 rows are the days from the first to the last",
+    "the description says what the README quotes: a transit is a ship crossing the chokepoint boundary, 48 hours before the same ship is counted again, n_total is the sum of the five types (in the file on disk and on the service now)",
+    "300 random days found in the calendar again with another method of finding the column: 0 differ; 52 empty squares, as expected",
+    "the point of the strait asked for again: the same; it lies in the sea (ray casting in Natural Earth, with two sea and three land points as controls) and inside the small map",
+    "the yearly and monthly means computed again with SQLite equal the log's; the three blackout days that PortWatch names have the values 76, 69, 53 (no obvious dip)",
+    "make_map.py asserts that the title, texts and sources fit the page, that the calendar and the small map do not touch, and that nothing on the page names a country, a sea or a place",
+    "two runs of prepare_strip.py gave identical files, and two runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG and the final Facebook JPEG were looked at",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "the counts are estimates from ship-tracking (AIS) signals: a ship that switches its signal off, or sails where the source does not hear it, is not counted; a ship that crosses twice within 48 hours is counted once",
+    "only five kinds of ship are counted (container, dry bulk, general cargo, ro-ro and tanker): \"cargo ships and tankers\" is the exact phrase; passenger ships, fishing boats and warships are not in the counts",
+    "PortWatch publishes the chokepoint as a point only; the strait is where PortWatch puts it, and the small map marks that point, not a gate",
+    "the series is revised from time to time (August 2026, after checks for AIS spoofing and incomplete transits, and a backfill in October 2024); the numbers are those of 2026-11-19 and may be different later",
+    "the step down in December 2023 and January 2024 is in the data; the map does not say why, and neither does this package",
+    "a column is the day of the year in a leap year's calendar: 29 February is column 60 and is empty in years that are not leap years, so from March a day is one column to the right of its place in a plain calendar in those years",
+    "equirectangular projection of the small map, true scale at 15 N; the 500 km bar is true on that parallel"
+  ],
+  "not_checked": [
+    "PortWatch's terms of use (the page was not readable) and the subagent's reading of PortWatch's pages",
+    "whether the counts match any other count of ships (for example the Suez Canal Authority, which was not looked at)",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_portwatch.py": "fa20419200f95ca17d384579fa35e344d7b0c397474e966671e3443f7b4a5994",
+    "prepare_strip.py": "e45dc9379f1f69c9d897d817730519615de401b7c0613e39d5dc71f398c13013",
+    "validate_strip.py": "9fbda349d5e357c351bbb09a75246daa3b318ee2cf017f54b5ef0549b8424b39",
+    "make_map.py": "60ec392569cc52612bbffcf02ea04ca9b9de109080e0fe35e1e39ee6ad2d1dd6",
+    "package_outputs.py": "0fc8f56073505efdda4b546ea0f325baece306fd441f5e9626bf98b9aeec1344",
+    "write_metadata.py": "5ab04ada5fdc8b8fe974a3fbaf3c3de7e773d42d781130c70bb3d3c93d53c420"
+  },
+  "data_files": {
+    "daily.csv": {
+      "sha256": "962f8005a9e03464f06679affc503e77d0a89ab4ca48c462e6baf22fd0ec95ca",
+      "bytes": 84464
+    },
+    "grid.npz": {
+      "sha256": "ad6350faf2b830e22514f2a9af4f1a8990bbeb5b64f7846a25c3dba1c04b0682",
+      "bytes": 3450
+    },
+    "locator.npz": {
+      "sha256": "4b89cf34f2ec92770125020f44f03e1b0fd4cf22d03692f2e8a20a8ce750bb76",
+      "bytes": 32046
+    },
+    "strip_log.json": {
+      "sha256": "fd214696ea7e9fa3820cf44a7ec94cbcf015ddd0f63af9ea7e98e977344ccde6",
+      "bytes": 8146
+    },
+    "validation_log.json": {
+      "sha256": "0df42d4d715e326e916e10bf2e2f8529cf0194b88c7a39bb3b849fa4e744b46d",
+      "bytes": 2193
+    }
+  },
+  "post_text": {
+    "Post_Day25_Ship_Strip_LinkedIn.txt": "0b1952074701adf727090177f3811e4207469d91da1ac3393bfabaa33d458fd9"
+  },
+  "outputs": {
+    "Ship_Strip_By_Year.csv": {
+      "sha256": "b7657e5e348c07f955d9db9f4f519308bda0d43a21fcb6c48327fefb779716f6",
+      "bytes": 265
+    },
+    "Ship_Strip_Day25_IsThisAMap_v1.png": {
+      "sha256": "c6b52bb1a9465e9bf1a41db586871ab4100bd3ba0dbd4cd1aa5aca663897d8cb",
+      "bytes": 425940
+    },
+    "Ship_Strip_Day25_IsThisAMap_v1_600dpi.png": {
+      "sha256": "f49dae3509d297327d919d434043a507786b83bdb3b43510fa810332e6ca8e48",
+      "bytes": 958330
+    },
+    "Ship_Strip_Day25_IsThisAMap_v1_facebook.jpg": {
+      "sha256": "9c92705309410874def1fb615099aca899378222a162756aba2d6d607e4ae0c2",
+      "bytes": 577261
+    },
+    "Ship_Strip_Key_numbers.json": {
+      "sha256": "120136226064108e9e132d0660f550b201b2151345d36c7b5d8ca37f546492b8",
+      "bytes": 1962
+    }
+  },
+  "posting_copies": {
+    "ship_strip_linkedin maps/Post_Day25_Ship_Strip_LinkedIn.txt": {
+      "sha256": "0b1952074701adf727090177f3811e4207469d91da1ac3393bfabaa33d458fd9",
+      "bytes": 790
+    },
+    "ship_strip_linkedin maps/Ship_Strip_Day25_IsThisAMap_v1_600dpi.png": {
+      "sha256": "f49dae3509d297327d919d434043a507786b83bdb3b43510fa810332e6ca8e48",
+      "bytes": 958330
+    },
+    "ship_strip_facebook maps/Ship_Strip_Day25_IsThisAMap_v1_facebook.jpg": {
+      "sha256": "9c92705309410874def1fb615099aca899378222a162756aba2d6d607e4ae0c2",
+      "bytes": 577261
+    }
+  }
+}

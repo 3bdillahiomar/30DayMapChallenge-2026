@@ -1,0 +1,14 @@
+30 days, 30 maps ✅ | #30DayMapChallenge 2026
+
+For thirty days I made a map a day. The series is finished: 30 maps in the world of maps and geospatial data.
+
+In it: viewsheds and a 3D relief, the sea floor, earthquakes in hexagons, satellite pictures of one reservoir month by month, the history of OpenStreetMap, and a last puzzle from pen and paper. All from open data: OpenStreetMap, Copernicus Sentinel-2, NASA, NOAA, USGS, GEBCO, GBIF and Natural Earth.
+
+Every map is built by a script that checks its inputs and recomputes the numbers it prints. The code, the checks and the sources of all 30 are open under an MIT licence:
+https://github.com/3bdillahiomar/30DayMapChallenge-2026
+
+The film runs through all 30 days, with a small original piano piece.
+
+Thank you to everyone who followed along.
+
+#30DayMapChallenge #Cartography #GIS #Geospatial #OpenData #Python #RemoteSensing #OpenStreetMap

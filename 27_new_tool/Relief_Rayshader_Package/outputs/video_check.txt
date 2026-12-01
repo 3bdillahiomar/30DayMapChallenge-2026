@@ -1,0 +1,20 @@
+file: Relief_Rayshader_Day27_NewTool_film_v1.mp4 (4990119 bytes)
+ffmpeg: 9.0
+stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 1897 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+frames counted: 630; duration 21.00 s; sound: none
+decoded vs drawn key frames (frame, mean abs difference, maximum): 1: 1.79 / 95; 60: 1.79 / 65; 150: 1.83 / 65; 240: 1.84 / 65; 330: 1.80 / 60; 420: 1.82 / 60; 510: 1.77 / 60; 630: 1.79 / 60
+change between neighbouring frames (mean over 270 x 338 grey pixels): largest 2.01 between frames 383 and 384; mean 0.48; in the first hold at most 0.009, in the last hold after the fade at most 0.001
+last picture against the still map: zoom ratio 0.9912; mean colour difference 3.90 of 255 where both are opaque (100.0 per cent of the block)
+
+PASS  codec is H.264
+PASS  pixel format is yuv420p
+PASS  size is 1080x1350
+PASS  30 frames per second
+PASS  630 frames
+PASS  duration 21.00 s
+PASS  no sound track
+PASS  eight decoded key frames close to the drawn frames (mean difference under 3 of 255)
+PASS  no jump between two neighbouring frames (mean change under 3 of 255 at 270 x 338 px)
+PASS  the first two seconds do not move (change under 0.2)
+PASS  the last three seconds do not move (change under 0.2)
+PASS  the last picture shows the view of the still map (zooms within 2 per cent; colours within 6 of 255 over at least 95 per cent of the block)

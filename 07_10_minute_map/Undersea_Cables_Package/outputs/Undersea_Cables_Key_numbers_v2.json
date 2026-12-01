@@ -1,0 +1,31 @@
+{
+  "dpi": 300,
+  "png": "Undersea_Cables_Day07_10MinuteMap_v2.png",
+  "cable_systems": 713,
+  "landing_points": 1928,
+  "retrieved": "2026-11-07",
+  "zooms": [
+    {
+      "name": "North-western Europe",
+      "window_lon_lat": [
+        -28.0,
+        44.82,
+        16.0,
+        60.18
+      ],
+      "systems_with_a_route_point_inside": 115,
+      "landing_points_inside": 232
+    },
+    {
+      "name": "South-East Asia",
+      "window_lon_lat": [
+        93.0,
+        -1.66,
+        127.0,
+        17.66
+      ],
+      "systems_with_a_route_point_inside": 98,
+      "landing_points_inside": 154
+    }
+  ]
+}

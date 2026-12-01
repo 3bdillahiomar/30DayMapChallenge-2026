@@ -1,0 +1,121 @@
+{
+ "06": {
+  "file": "downloads/esri_world_imagery/spot_504m_60cm/world_imagery.jpg",
+  "sha256": "caa823b0c580e7dcafcee3a2e48cde221f3f8a5a4d4400e491696b48b8292d01",
+  "size_px": [
+   1680,
+   1680
+  ],
+  "metres_per_pixel": 0.6,
+  "half_width_m": 504.0,
+  "mean_rgb": [
+   152.0,
+   142.3,
+   118.6
+  ],
+  "imagery_under_the_square": {
+   "4": [
+    {
+     "name": "Vivid",
+     "provider": "Vantor",
+     "source_date": 20230901,
+     "source_res_m": 0.31,
+     "features": 2
+    },
+    {
+     "name": "TerraColor NextGen",
+     "provider": "Earthstar Geographics",
+     "source_date": null,
+     "source_res_m": 15,
+     "features": 1
+    }
+   ],
+   "9": [],
+   "10": [
+    {
+     "name": "Vivid",
+     "provider": "Vantor",
+     "source_date": 20230901,
+     "source_res_m": 0.31,
+     "features": 1
+    }
+   ],
+   "11": [
+    {
+     "name": "Vivid",
+     "provider": "Vantor",
+     "source_date": 20230901,
+     "source_res_m": 0.31,
+     "features": 1
+    }
+   ]
+  }
+ },
+ "3": {
+  "file": "downloads/esri_world_imagery/spot_2520m_3m/world_imagery.jpg",
+  "sha256": "385d6e4f4e1351e5d66eefcf459d1971e721fbe4a0d89b3f976dea3d4871ba4d",
+  "size_px": [
+   1680,
+   1680
+  ],
+  "metres_per_pixel": 3.0,
+  "half_width_m": 2520.0,
+  "mean_rgb": [
+   147.3,
+   135.0,
+   107.4
+  ],
+  "imagery_under_the_square": {
+   "4": [
+    {
+     "name": "Vivid",
+     "provider": "Vantor",
+     "source_date": 20230901,
+     "source_res_m": 0.31,
+     "features": 2
+    },
+    {
+     "name": "TerraColor NextGen",
+     "provider": "Earthstar Geographics",
+     "source_date": null,
+     "source_res_m": 15,
+     "features": 1
+    }
+   ],
+   "9": [],
+   "10": [
+    {
+     "name": "Vivid",
+     "provider": "Vantor",
+     "source_date": 20230901,
+     "source_res_m": 0.31,
+     "features": 1
+    }
+   ],
+   "11": [
+    {
+     "name": "Vivid",
+     "provider": "Vantor",
+     "source_date": 20230901,
+     "source_res_m": 0.31,
+     "features": 1
+    }
+   ]
+  }
+ },
+ "credit_line_from_the_service": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+ "retrieved_utc": "2026-11-15T17:46:21+00:00",
+ "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+ "terms": [
+  "https://goto.arcgisonline.com/maps/World_Imagery",
+  "https://doc.esri.com/en/arcgis-online/latest/reference/static-maps.html"
+ ],
+ "source_under_the_spot_60cm_metadata_layer": [
+  {
+   "name": "Vivid",
+   "provider": "Vantor",
+   "source_date": 20230901,
+   "source_res_m": 0.31
+  }
+ ]
+}

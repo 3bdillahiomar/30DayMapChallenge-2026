@@ -1,0 +1,44 @@
+{
+ "passed": true,
+ "checks_done": 6,
+ "results": {
+  "1_container": {
+   "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 2354 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+   "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 192 kb/s (default)",
+   "seconds": 26.0,
+   "frames": 780
+  },
+  "2_video_stream_unchanged": {
+   "md5_of_video_packets": "MD5=8139936c9c3532a7122144dad9dc7cfa"
+  },
+  "3_loudness": {
+   "integrated_lufs": -16.0,
+   "true_peak_dbtp": -1.1,
+   "largest_sample": 0.8785
+  },
+  "4_start_end_dropouts": {
+   "first_sample": 0.0,
+   "first_50ms_rms_dbfs": -41.9,
+   "last_300ms_rms_dbfs": -65.1,
+   "quietest_of_the_first_24_seconds_dbfs": -23.8
+  },
+  "5_notes_in_the_spectrum": {
+   "moments": 60,
+   "notes_looked_for": 91,
+   "notes_found": 91,
+   "not_found": []
+  },
+  "6_score": {
+   "notes": 72,
+   "key": "C major",
+   "bass_pitch_classes_by_bar": [
+    0,
+    9,
+    5,
+    7,
+    0
+   ],
+   "meaning": "C A F G C"
+  }
+ }
+}

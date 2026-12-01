@@ -1,0 +1,83 @@
+{
+ "checks_done": 5,
+ "passed": true,
+ "checks": {
+  "1": {
+   "name": "the picture files",
+   "picture_px": [
+    7200,
+    6280
+   ],
+   "block_from_left_to_right": [
+    0.139,
+    0.86
+   ],
+   "block_from_top_to_bottom": [
+    0.045,
+    0.94
+   ],
+   "opaque_share_pct": 56.47,
+   "half_size_largest_colour_difference_of_255": 0.5,
+   "half_size_largest_opacity_difference_of_255": 0.5
+  },
+  "2": {
+   "name": "the six marks on the line fall on the vertical middle of the picture",
+   "x_as_fraction_of_the_width": {
+    "Berbera": 0.5001,
+    "Hargeisa": 0.49978,
+    "air_0": 0.50002,
+    "air_50": 0.50001,
+    "air_100": 0.49997,
+    "air_end": 0.50002
+   }
+  },
+  "3": {
+   "name": "cross-ratio of four points on a line",
+   "from_the_distances": 1.29705,
+   "from_the_picture": 1.29696,
+   "difference_pct": -0.007,
+   "y_as_fraction_of_the_height": [
+    0.72918,
+    0.48534,
+    0.27536,
+    0.11944
+   ]
+  },
+  "4": {
+   "name": "left and right, near and far",
+   "north_in_the_strip": {
+    "along_the_line": -0.6795,
+    "to_the_right": 0.7337
+   },
+   "arrow_tail": [
+    0.7314,
+    0.8672
+   ],
+   "arrow_head": [
+    0.7919,
+    0.9128
+   ],
+   "berbera_y": 0.7911,
+   "hargeisa_y": 0.1475
+  },
+  "5": {
+   "name": "what lies under the marks",
+   "arrow_tail": {
+    "sea_share": 1.0
+   },
+   "arrow_head": {
+    "sea_share": 1.0
+   },
+   "name_of_the_sea": {
+    "sea_share": 1.0
+   },
+   "Hargeisa": {
+    "land_share": 1.0
+   },
+   "Berbera": {
+    "sea_share": 0.077,
+    "land_share": 0.547
+   }
+  }
+ }
+}

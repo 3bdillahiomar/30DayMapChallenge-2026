@@ -1,0 +1,100 @@
+{
+ "checked_at_utc": "2026-11-19T22:21:37Z",
+ "1_again": {
+  "done": true,
+  "rows_in_the_file": 2876,
+  "rows_now": 2876,
+  "days_only_in_the_file": [],
+  "days_only_now": [],
+  "days_with_other_counts_now": [],
+  "number_of_days_with_other_counts": 0,
+  "equal": true
+ },
+ "2_server": {
+  "done": true,
+  "years": 8,
+  "largest_difference_in_mean_count_min_max": 0.0,
+  "server_means": {
+   "2019": 53.4548,
+   "2020": 54.4727,
+   "2021": 58.8247,
+   "2022": 67.1096,
+   "2023": 74.0137,
+   "2024": 32.5137,
+   "2025": 33.474,
+   "2026": 32.7147
+  },
+  "equal": true
+ },
+ "3_definition": {
+  "done": true,
+  "rows_where_n_total_differs_from_the_sum": 0,
+  "rows_on_the_service": 2876,
+  "first_date_on_the_service": "2019-01-01",
+  "last_date_on_the_service": "2026-11-15",
+  "days_from_first_to_last": 2876,
+  "first_date_in_the_file": "2019-01-01",
+  "last_date_in_the_file": "2026-11-15",
+  "equal": true
+ },
+ "4_description": {
+  "done": true,
+  "same_file_as_the_one_on_disk": true,
+  "the_file_on_disk_says": {
+   "transit_sentence": true,
+   "threshold_48_hours": true,
+   "sum_sentence": true
+  },
+  "the_service_says_now": {
+   "transit_sentence": true,
+   "threshold_48_hours": true,
+   "sum_sentence": true
+  },
+  "equal": true
+ },
+ "5_calendar": {
+  "done": true,
+  "days_checked": 300,
+  "days_that_differ": 0,
+  "empty_squares": 52,
+  "expected_empty_squares": 52,
+  "equal": true
+ },
+ "6_point": {
+  "done": true,
+  "point_now": [
+   12.78859715,
+   43.34954476
+  ],
+  "point_in_the_file": [
+   12.78859715,
+   43.34954476
+  ],
+  "difference_degrees": 0.0,
+  "in_natural_earths_land": false,
+  "controls_right": {
+   "a point of the Red Sea (20.0 N, 38.5 E)": true,
+   "the Gulf of Aden (12.0 N, 48.0 E)": true,
+   "Sanaa (15.35 N, 44.2 E)": true,
+   "Hargeisa (9.56 N, 44.07 E)": true,
+   "Asmara (15.3 N, 38.9 E)": true
+  },
+  "inside_the_box": true,
+  "equal": true
+ },
+ "7_statistics": {
+  "done": true,
+  "largest_difference_of_a_yearly_mean": 0.0,
+  "largest_difference_of_a_monthly_mean": 0.0,
+  "years": 8,
+  "months": 95,
+  "blackout_days": {
+   "2022-05-12": 76,
+   "2023-02-14": 69,
+   "2024-01-09": 53
+  },
+  "equal": true
+ },
+ "checks_done": 7,
+ "passed": true
+}

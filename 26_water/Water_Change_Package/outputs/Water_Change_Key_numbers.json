@@ -1,0 +1,40 @@
+{
+  "source": {
+    "dataset": "JRC Global Surface Water v1.4 (2021 edition), layer water occurrence change intensity",
+    "url_pattern": "https://storage.googleapis.com/global-surface-water/downloads2021/change/change_{c}_{r}v1_4_2021.tif",
+    "fetched_utc": "2026-11-21T16:38:37Z",
+    "record": "Landsat 5, 7 and 8, 16 March 1984 to 31 December 2021, 30 m",
+    "epochs": "1984-1999 against 2000-2021",
+    "citation": "Pekel, J.-F., Cottam, A., Gorelick, N., Belward, A. S. (2016) High-resolution mapping of global surface water and its long-term changes. Nature 540, 418-422, doi:10.1038/nature20584",
+    "credit": "Source: EC JRC/Google",
+    "terms": "Produced under the Copernicus Programme, free of charge, without restriction of use (Earth Engine catalogue page of JRC/GSW1_4, read 2026-11-21; the Copernicus Regulation itself was not opened)"
+  },
+  "frame_lon_lat": [
+    28.0,
+    -5.0,
+    62.0,
+    24.0
+  ],
+  "block_degrees": 0.01,
+  "totals_km2": {
+    "frame_area_km2": 11850209.8,
+    "inland_block_area_km2": 6936126.1,
+    "gain_weighted_km2": 21350.8,
+    "loss_weighted_km2": 4034.1,
+    "net_weighted_km2": 17316.7,
+    "no_change_water_km2": 64996.5,
+    "gain_pixels_km2": 52046.8,
+    "loss_pixels_km2": 24370.0,
+    "not_water_km2": 6793225.7,
+    "no_value_254_255_km2": 1487.1,
+    "ever_water_km2": 141413.3,
+    "gain_50_points_or_more_km2": 19087.5,
+    "loss_50_points_or_more_km2": 3553.5
+  },
+  "blocks_with_no_value_pixels": 36284,
+  "patches": {
+    "gain_patches_5km2_or_more": 298,
+    "loss_patches_5km2_or_more": 49
+  },
+  "km_per_inch": 338.21
+}

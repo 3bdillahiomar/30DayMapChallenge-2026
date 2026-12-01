@@ -1,0 +1,13 @@
+Day 21: OpenStreetMap 🗺️ | #30DayMapChallenge
+
+In one day, Hargeisa's buildings in OpenStreetMap grew almost sevenfold. Two weeks later, nearly half of them were deleted.
+
+On 23 May 2026 OpenStreetMap held 14,470 buildings in the Hargeisa area. On 24 May, between 07:58 and 20:03 UTC, 82,734 more were added in 16 batches of edits. On 9 and 10 June, 46,494 buildings were deleted, all of them from that day's additions. 36,192 of the new buildings were still there on 27 July, when the layer held 50,619 buildings.
+
+On the map, dark squares were already there, teal ones were added and kept, and terracotta ones were added and deleted. They fall in blocks, because every one of the 16 batches was either entirely deleted (nine batches) or almost entirely kept (seven batches).
+
+The data say what was added and deleted, and when. Nothing here says who added the buildings or why they were deleted.
+
+Data: © OpenStreetMap contributors, available under the ODbL. History from the ohsome API (HeiGIT), to 27 July 2026. The building layer rebuilt from the edits matches ohsome's own counts at ten dates.
+
+#30DayMapChallenge #OpenStreetMap #Hargeisa #DataViz

@@ -1,0 +1,13 @@
+Day 22: Projections 🌍 | #30DayMapChallenge
+
+Zooming out from Hargeisa until the whole Earth is in view.
+
+The map is an azimuthal equidistant projection centred on Hargeisa. Every place is at its true distance and direction from the centre, and a straight line from the centre is the shortest route. The teal rings mark true distance.
+
+The teal shapes are all the same circle, 500 km in radius on the Earth. The farther from Hargeisa, the more the projection stretches it: about seven times longer than wide at 17,500 km.
+
+The edge of the circle, 20,015 km away, is a single point: the opposite side of the Earth.
+
+Land: Natural Earth. The 14 cities are my selection.
+
+#30DayMapChallenge #Projections #Hargeisa #DataViz

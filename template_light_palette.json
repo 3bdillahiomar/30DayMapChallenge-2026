@@ -1,0 +1,80 @@
+{
+  "name": "Light cream palette (v1)",
+  "made": "2026-11-07",
+  "source": "colours sampled from two sample maps sent by the user's friend (colours only: fonts and layout not used); first used in 08_utopia/Hargeisa_Metro_Package make_map_v2.py",
+  "page": {
+    "bg_map_window": "#F0E9DF",
+    "bands_and_boxes": "#FBF8F1",
+    "rule": "#D8CFBC"
+  },
+  "text": {
+    "ink": "#182A36",
+    "muted_small_notes": "#6F6A5B",
+    "heading_teal": "#1E788A",
+    "big_number_ochre": "#AE7200",
+    "small_ochre_text": "#9A6400"
+  },
+  "accents": {
+    "purple": "#5A3696",
+    "teal": "#1E788A",
+    "ochre": "#C68A0C",
+    "terracotta": "#C05436"
+  },
+  "building_classes": {
+    "near": "#182A36",
+    "mid": "#8DB4BD",
+    "far": "#E08C72",
+    "outside": "#C6C3B4"
+  },
+  "water_if_needed": "#E7EBEC",
+  "notes": "muted grey-brown in the samples is #96907E but only 3.0:1 on the cream page, so #6F6A5B (5.1:1) is used for small text; the samples have no green; the dark Day 3 v4 'neutral' template (#242424 page) is unchanged and still used by every other map",
+  "sea_and_land_for_world_maps": {
+    "sea": "#E2EAEC",
+    "land": "#D6D0BE",
+    "note": "land is a blend of the sample land cream #EDE7D7 and stone #C6C3B4, darker than the sample so the coast shows against the pale sea"
+  },
+  "depth_ramp_0_100_300_700_1200_2000_m": [
+    "#DCE8EA",
+    "#B9D3D8",
+    "#8DB9C3",
+    "#4F94A6",
+    "#1E788A",
+    "#182A36"
+  ],
+  "land_height_ramp_0_300_1000_1800_2600_m": [
+    "#EFE9DA",
+    "#E4DCC9",
+    "#D0C8B3",
+    "#B8B09B",
+    "#96907E"
+  ],
+  "place_name_families": {
+    "teal": "#1E788A",
+    "ochre": "#C68A0C",
+    "terracotta": "#C05436",
+    "purple": "#5A3696",
+    "navy": "#182A36",
+    "other_places": "#C6C3B4"
+  },
+  "applied_to": [
+    "08_utopia/Hargeisa_Metro_Package make_map_v2.py (Hargeisa_Metro_Day08_Utopia_v2)",
+    "07_10_minute_map: London_Thames, London_Cycle_Hire, Berbera_Sea, Place_Names make_map_v2.py (..._v2); Undersea_Cables make_map_v4.py (_v4, version 3 recoloured)",
+    "09_urban_rural/City_Edge_Package make_map_v3.py (City_Edge_Day09_UrbanRural_v3: version 2 recoloured) and make_map_v4.py (_v4: v3 without the chart and table; the current one); own posting folders city_edge_linkedin maps / city_edge_facebook maps"
+  ],
+  "density_ramp_stone_to_navy": {
+    "classes": [
+      "#C6C3B4",
+      "#979992",
+      "#6B7272",
+      "#414C53",
+      "#182A36"
+    ],
+    "note": "evenly spaced in CIE lightness between the sample stone and navy; denser = darker; used for building density on a cream disc"
+  },
+  "three_city_hues": {
+    "ochre": "#C68A0C (text #9A6400)",
+    "purple": "#5A3696",
+    "teal": "#1E788A"
+  },
+  "muted_on_land_cream_window": "#6A6556 (4.8:1 on #F0E9DF; use #6F6A5B on the page cream #FBF8F1)"
+}

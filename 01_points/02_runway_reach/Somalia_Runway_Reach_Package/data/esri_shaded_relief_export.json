@@ -1,0 +1,19 @@
+{
+  "request_url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/export?bbox=39.4%2C-1.9%2C52.4%2C13&bboxSR=4326&imageSR=4326&size=2600%2C2980&dpi=200&format=png24&transparent=false&f=pjson",
+  "response": {
+    "href": "https://server.arcgisonline.com/arcgis/rest/directories/arcgisoutput/World_Shaded_Relief_MapServer/_ags_map8c3c969f2d0641f6a00b46e4901b1ea8.png",
+    "width": 2600,
+    "height": 2980,
+    "extent": {
+      "xmin": 39.4,
+      "ymin": -1.9000000000000004,
+      "xmax": 52.4,
+      "ymax": 13,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "scale": 4382648.35253118
+  }
+}

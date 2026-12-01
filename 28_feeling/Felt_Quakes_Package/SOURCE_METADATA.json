@@ -1,0 +1,616 @@
+{
+  "built_on": "2026-11-25",
+  "challenge": "#30DayMapChallenge 2026, Day 28: Feeling",
+  "title": "Where people said they felt an earthquake",
+  "version": "v1",
+  "request": "the user said \"go for 28\": the idea is the maker's choice",
+  "what_it_is": "The answers to the USGS web form \"Did You Feel It?\" added up in squares of 10 km, in the frame of the Day 20 earthquake map (28-62 E, 5 S-24 N): 3,530 answers in 479 squares after 335 earthquakes, 2005 to 2026; half of them in 7 squares; Hargeisa 4 answers, all in [2011]. People who answered, not everybody who felt it.",
+  "sources": {
+    "usgs_dyfi": {
+      "list_request": [
+        "GET https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minlatitude=-15&maxlatitude=29&minlongitude=20&maxlongitude=67&producttype=dyfi&starttime=1990-01-01&endtime=2026-11-25&minfelt=1&orderby=time-asc",
+        "2026-11-25T16:21:59Z"
+      ],
+      "events": 690,
+      "files": {
+        "events.csv": {
+          "sha256": "d1dd6e2bd89367adb150143543dead54b79956ecc8b00d635b73444f842300c1",
+          "bytes": 143545
+        },
+        "city.csv": {
+          "sha256": "f760e5e2689689253bff247328d3d5d29b14362775ab416e33078cc88399d746",
+          "bytes": 90171
+        },
+        "list.geojson": {
+          "sha256": "f9c59bd5b4545c9ea6ee83a80cd1bfd40aa43309bd70d38185974b7af91ec2e9",
+          "bytes": 500524
+        }
+      },
+      "kinds_of_file": {
+        "events_with_a_10km_geojson": 676,
+        "events_read_from_the_square_text_table": [
+          "us7000tw76"
+        ],
+        "events_with_a_city_table_only": [
+          "usp000j5vv",
+          "usp000j7ud",
+          "usp000j980",
+          "usp000j9hn",
+          "usp000jcp9",
+          "usp000jcvq",
+          "usp000jdux",
+          "usp000jg4b",
+          "usp000jg5f",
+          "usp000jj6q",
+          "usp000js0s",
+          "usp000ju98",
+          "usp000jvvy"
+        ],
+        "events_with_no_table_at_all": [],
+        "squares_in_frame_with_city_table_answers": 16,
+        "answers_in_frame_from_city_tables_only_events": 42,
+        "squares_drawn_at_a_city_point": 9
+      },
+      "credit": "U.S. Geological Survey, \"Did You Feel It?\"; method: Wald and others (2011), Annals of Geophysics 54(6) (cited from memory, the paper was not read)",
+      "terms": "USGS data are in the public domain; the USGS credits page answers scripts with an empty page and was not read",
+      "note": "about 2,100 small requests in all (list, 690 details, 676 square files, 682 city tables, the checks), one at a time, with the generic client name personal-map-script/1.0"
+    },
+    "base_map": {
+      "file": "inputs/base.npz",
+      "sha256": "1bac781d682a9f22dc5f41c2e438cfdf9cba1954d80039d0220c941f9b9a72e0",
+      "bytes": 479878,
+      "origin": "../../20_hexagons/Quake_Hexagons_Package/data/base.npz (Natural Earth 1:10m, public domain)"
+    }
+  },
+  "results": {
+    "frame": {
+      "squares_with_a_report": 479,
+      "reports": 3530,
+      "events_with_a_report_in_the_frame": 335,
+      "of_them_with_the_epicentre_in_the_frame": 295,
+      "squares_by_strongest_class": {
+        "II-III": 241,
+        "V": 78,
+        "VI": 14,
+        "IV": 125,
+        "VII+": 15,
+        "I": 6
+      },
+      "squares_with_one_report": 269,
+      "squares_with_10_or_more": 38,
+      "most_reports_in_one_square": {
+        "square": "UTM:(37P 047 099 10000)",
+        "reports": 441,
+        "lon_lat": [
+          38.773,
+          9.001
+        ]
+      },
+      "squares_that_hold_half_of_the_reports": 7,
+      "strongest": {
+        "cdi": 8.2,
+        "square": "UTM:(37P 060 099 10000)",
+        "event": "us7000pdu6",
+        "lon_lat": [
+          39.955,
+          9.0
+        ]
+      },
+      "first_year": 2005,
+      "last_year": 2026,
+      "events_by_year": {
+        "2005": 1,
+        "2007": 14,
+        "2008": 6,
+        "2009": 4,
+        "2010": 9,
+        "2011": 10,
+        "2012": 3,
+        "2013": 9,
+        "2014": 2,
+        "2015": 9,
+        "2016": 8,
+        "2017": 15,
+        "2018": 10,
+        "2019": 17,
+        "2020": 13,
+        "2021": 34,
+        "2022": 15,
+        "2023": 24,
+        "2024": 44,
+        "2025": 75,
+        "2026": 13
+      },
+      "reports_by_year": {
+        "2005": 44,
+        "2007": 525,
+        "2008": 51,
+        "2009": 37,
+        "2010": 54,
+        "2011": 135,
+        "2012": 33,
+        "2013": 121,
+        "2014": 6,
+        "2015": 65,
+        "2016": 197,
+        "2017": 133,
+        "2018": 35,
+        "2019": 253,
+        "2020": 107,
+        "2021": 178,
+        "2022": 39,
+        "2023": 204,
+        "2024": 516,
+        "2025": 735,
+        "2026": 62
+      }
+    },
+    "all_events": {
+      "answers_in_squares": 7922,
+      "squares_with_answers_counted_by_event": 2838,
+      "felt_in_the_list_sum": 9228
+    },
+    "city_tables": {
+      "answers_all_events": 8991,
+      "answers_in_frame": 3675,
+      "city_points_in_frame": 284
+    },
+    "top_events_by_reports_in_frame": [
+      {
+        "id": "us6000phrk",
+        "time_utc": "2025-01-04T00:52:21Z",
+        "magnitude": "5.7",
+        "place": "52 km N of Āwash, Ethiopia",
+        "answers_in_frame": 209,
+        "farthest_square_in_frame_km": 446.0
+      },
+      {
+        "id": "usp000fgey",
+        "time_utc": "2007-07-17T14:10:42Z",
+        "magnitude": "5.9",
+        "place": "37 km W of Longido, Tanzania",
+        "answers_in_frame": 189,
+        "farthest_square_in_frame_km": 704.0
+      },
+      {
+        "id": "us10006nkx",
+        "time_utc": "2016-09-10T12:27:33Z",
+        "magnitude": "5.9",
+        "place": "27 km ENE of Nsunga, Tanzania",
+        "answers_in_frame": 178,
+        "farthest_square_in_frame_km": 994.0
+      },
+      {
+        "id": "us7000mzmk",
+        "time_utc": "2024-07-16T17:32:54Z",
+        "magnitude": "4.6",
+        "place": "7 km NW of Magadi, Kenya",
+        "answers_in_frame": 166,
+        "farthest_square_in_frame_km": 315.0
+      },
+      {
+        "id": "us1000jl0h",
+        "time_utc": "2019-03-24T16:21:15Z",
+        "magnitude": "4.7",
+        "place": "41 km S of Mtito Andei, Kenya",
+        "answers_in_frame": 147,
+        "farthest_square_in_frame_km": 382.0
+      },
+      {
+        "id": "us6000nwx4",
+        "time_utc": "2024-10-06T17:10:04Z",
+        "magnitude": "5.2",
+        "place": "28 km N of Āwash, Ethiopia",
+        "answers_in_frame": 146,
+        "farthest_square_in_frame_km": 181.0
+      },
+      {
+        "id": "usp000fgfb",
+        "time_utc": "2007-07-17T18:27:51Z",
+        "magnitude": "5.3",
+        "place": "56 km W of Longido, Tanzania",
+        "answers_in_frame": 59,
+        "farthest_square_in_frame_km": 526.0
+      },
+      {
+        "id": "usp000fh56",
+        "time_utc": "2007-07-26T18:54:37Z",
+        "magnitude": "5.2",
+        "place": "76 km W of Longido, Tanzania",
+        "answers_in_frame": 50,
+        "farthest_square_in_frame_km": 255.0
+      },
+      {
+        "id": "us7000pfpk",
+        "time_utc": "2025-02-23T23:44:50Z",
+        "magnitude": "5.3",
+        "place": "58 km NW of Āsbe Teferī, Ethiopia",
+        "answers_in_frame": 49,
+        "farthest_square_in_frame_km": 219.0
+      },
+      {
+        "id": "usp000hx9x",
+        "time_utc": "2011-03-15T03:25:19Z",
+        "magnitude": "5",
+        "place": "16 km NNW of Kigorobya, Uganda",
+        "answers_in_frame": 47,
+        "farthest_square_in_frame_km": 282.0
+      }
+    ],
+    "farthest_felt_in_frame": [
+      {
+        "id": "us6000pm1e",
+        "time_utc": "2025-01-24T13:54:26Z",
+        "magnitude": "4.7",
+        "place": "17 km N of Āwash, Ethiopia",
+        "answers_in_frame": 1,
+        "farthest_square_in_frame_km": 1456.0
+      },
+      {
+        "id": "us7000hets",
+        "time_utc": "2022-06-04T01:28:03Z",
+        "magnitude": "4.4",
+        "place": "21 km SSW of Al A?mad?, Kuwait",
+        "answers_in_frame": 1,
+        "farthest_square_in_frame_km": 1439.0
+      },
+      {
+        "id": "us6000f3wc",
+        "time_utc": "2021-08-10T15:25:12Z",
+        "magnitude": "5.2",
+        "place": "Gulf of Aden",
+        "answers_in_frame": 1,
+        "farthest_square_in_frame_km": 1334.0
+      },
+      {
+        "id": "us7000fu12",
+        "time_utc": "2021-11-14T12:08:38Z",
+        "magnitude": "6.4",
+        "place": "63 km NNW of Bandar Abbas, Iran",
+        "answers_in_frame": 3,
+        "farthest_square_in_frame_km": 1201.0
+      },
+      {
+        "id": "us1000jjp9",
+        "time_utc": "2019-03-21T09:15:40Z",
+        "magnitude": "5.5",
+        "place": "54 km E of Sumbawanga, Tanzania",
+        "answers_in_frame": 10,
+        "farthest_square_in_frame_km": 1119.0
+      }
+    ],
+    "places_30km_from_squares": {
+      "Hargeisa": {
+        "squares": 1,
+        "reports": 4,
+        "strongest_cdi": 3.4,
+        "nearest_square_with_a_report_km": 0.6
+      },
+      "Addis Ababa": {
+        "squares": 12,
+        "reports": 840,
+        "strongest_cdi": 6.4,
+        "nearest_square_with_a_report_km": 4.2
+      },
+      "Mogadishu": {
+        "squares": 1,
+        "reports": 1,
+        "strongest_cdi": 1.0,
+        "nearest_square_with_a_report_km": 6.7
+      },
+      "Nairobi": {
+        "squares": 21,
+        "reports": 547,
+        "strongest_cdi": 4.8,
+        "nearest_square_with_a_report_km": 3.7
+      },
+      "Khartoum": {
+        "squares": 1,
+        "reports": 1,
+        "strongest_cdi": 2.5,
+        "nearest_square_with_a_report_km": 10.0
+      },
+      "Sanaa": {
+        "squares": 1,
+        "reports": 1,
+        "strongest_cdi": 3.4,
+        "nearest_square_with_a_report_km": 3.0
+      },
+      "Salalah": {
+        "squares": 2,
+        "reports": 4,
+        "strongest_cdi": 5.3,
+        "nearest_square_with_a_report_km": 4.7
+      },
+      "Juba": {
+        "squares": 2,
+        "reports": 13,
+        "strongest_cdi": 3.4,
+        "nearest_square_with_a_report_km": 2.6
+      }
+    },
+    "places_30km_from_the_city_tables": {
+      "Hargeisa": {
+        "city_points": 1,
+        "answers": 4,
+        "events": 1,
+        "strongest_cdi": 3.4,
+        "years": [
+          2011
+        ]
+      },
+      "Addis Ababa": {
+        "city_points": 2,
+        "answers": 838,
+        "events": 91,
+        "strongest_cdi": 4.9,
+        "years": [
+          2011,
+          2017,
+          2021,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "Mogadishu": {
+        "city_points": 1,
+        "answers": 1,
+        "events": 1,
+        "strongest_cdi": 1.0,
+        "years": [
+          2021
+        ]
+      },
+      "Nairobi": {
+        "city_points": 7,
+        "answers": 561,
+        "events": 33,
+        "strongest_cdi": 4.8,
+        "years": [
+          2005,
+          2007,
+          2009,
+          2010,
+          2011,
+          2012,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "Khartoum": {
+        "city_points": 1,
+        "answers": 1,
+        "events": 1,
+        "strongest_cdi": 2.5,
+        "years": [
+          2023
+        ]
+      },
+      "Sanaa": {
+        "city_points": 1,
+        "answers": 1,
+        "events": 1,
+        "strongest_cdi": 3.4,
+        "years": [
+          2016
+        ]
+      },
+      "Salalah": {
+        "city_points": 1,
+        "answers": 5,
+        "events": 4,
+        "strongest_cdi": 5.3,
+        "years": [
+          2020,
+          2021,
+          2023
+        ]
+      },
+      "Juba": {
+        "city_points": 1,
+        "answers": 13,
+        "events": 6,
+        "strongest_cdi": 3.4,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ]
+      }
+    }
+  },
+  "validation": {
+    "passed": true,
+    "checks_done": 6,
+    "results": {
+      "1_files": {
+        "events_in_the_list": 690,
+        "files": 676,
+        "sha256_and_length_equal": 676,
+        "city_tables": 682,
+        "square_text_tables": 1,
+        "count_service_now": 690
+      },
+      "2_read_again": {
+        "events": 25,
+        "byte_identical": 25,
+        "product_updated_since": []
+      },
+      "3_usgs_text_table": {
+        "events_asked": 25,
+        "squares_compared": 65,
+        "answers_and_intensity_equal": true,
+        "largest_centre_difference_m": 12.8
+      },
+      "4_squares": {
+        "polygons_checked": 2782,
+        "largest_side_deviation_from_10_km": 0.00609,
+        "square_names_computed_here_equal_to_the_usgs_names": "392 of 400",
+        "the_others_straddle_the_edge_of_a_utm_zone": 8,
+        "squares_rebuilt_from_the_three_kinds_of_file": 479,
+        "equal_to_cells_csv": true
+      },
+      "5_projection": {
+        "squares": 479,
+        "largest_difference_m": 0.795,
+        "note": "the centres in cells.csv are rounded to 5 decimals of a degree (about 1 m)"
+      },
+      "6_numbers": {
+        "answers_in_squares_in_frame": 3530,
+        "events_with_an_answer_in_frame": 335,
+        "squares_that_hold_half": 7,
+        "answers_in_the_city_tables_in_frame": 3675,
+        "city_table_answers_within_30_km_by_great_circle": {
+          "Hargeisa": 4,
+          "Addis Ababa": 838,
+          "Mogadishu": 1,
+          "Nairobi": 561
+        }
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_felt_twice": {
+      "files_compared": 5,
+      "identical": true
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "00e2b84c63256eae87cd6a054df9e5855d29a6cd2fb293c575a0ed7c01fc3d80",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "aacb16adf19c174987db41da3495640de2c1d382859327dd578717c243f0f7bc",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of fetch_dyfi.py, fetch_dyfi_city.py, prepare_felt.py, validate_felt.py and make_map.py",
+  "checks": [
+    "files equal their lists (676 square files, 682 city tables); the count service gives 690 events",
+    "25 of 25 events read again byte-identical",
+    "the USGS text table agrees for 65 squares (centres within 12.8 m)",
+    "2782 polygons are 10 km squares; square names computed here equal the USGS names for 392 of 400 (8 straddle a zone edge); cells.csv rebuilt equal",
+    "projection by Snyder's formulas against PROJ: 0.795 m",
+    "numbers recounted; city tables add up to 3675; near places by great circle: {'Hargeisa': 4, 'Addis Ababa': 838, 'Mogadishu': 1, 'Nairobi': 561}",
+    "make_map.py asserts the layout and that no country is named; check_post_numbers.py recomputes the post (numbers, the six cities, the Hargeisa sentence)",
+    "two runs of prepare_felt.py and of make_map.py (300 and 600 dpi) gave identical files",
+    "posting copies byte-identical to the package outputs",
+    "the 300 dpi PNG and a full-size crop were looked at"
+  ],
+  "interpretation_limits": [
+    "who answered a web form, not who felt an earthquake: answers come mostly from big cities and recent years; a blank area can mean no shaking or nobody who answered",
+    "more than half of the squares rest on one answer; an intensity from a few answers is rough",
+    "only events centred in 20-67 E, 15 S-29 N were asked for",
+    "the squares hold the answers the USGS could place to an address (96 per cent of the frame's answers); 13 events of 2011-2012 have only city-level answers and are placed in the square of the city",
+    "a dot is the centre of a 10 km square (a city point for 9 squares)"
+  ],
+  "not_checked": [
+    "the USGS credits page",
+    "the DYFI method paper",
+    "the USGS \"Suspect?\" flag of answers",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    }
+  },
+  "scripts": {
+    "fetch_dyfi.py": "6c54f8d54d649d545c2c480c587824fa6b0ab964c4edd594516a2a9d8b218c2f",
+    "fetch_dyfi_city.py": "a398841e6fa702a889e0358952294620a3fc873e77ba20edade89a1cb800ae9f",
+    "prepare_felt.py": "49e0b23d5f2923779065cb475208d8d2540863a962dacc1487935ecde411a86f",
+    "validate_felt.py": "f30d4005ef863b0e575a1b728835ca1348d3c7895a823e6f4ff2605670b668af",
+    "make_map.py": "37dd40b855ef58ff09935e3dd98f95a1035f5f4f750e855d1e657979005bb1a9",
+    "check_post_numbers.py": "35f473ca9757d4d6ecfa1b985ffc0e22a41eadf23835bfc0c243744bdf512460",
+    "package_outputs.py": "7da4b5db0c7d69651f39c12bbc03ff8d28ab2a47231c268a0e329c935fa9d33e",
+    "repro_test.py": "3cfa55a51b75c0bbafda0ac17c58e5314d3bc7464e1b88607de72a10bedaf162",
+    "write_metadata.py": "5b94231039bcd06dd28c9c882aebd284e62397f887c1f0733da4d8ec953cb6b0"
+  },
+  "data_files": {
+    "cells.csv": {
+      "sha256": "1a5480968b32cd19af31676b4e9be93df7cba8eeb0dc24fc0d99383a12bb0b36",
+      "bytes": 45514
+    },
+    "cities.csv": {
+      "sha256": "1ce2069c102b456d3845422568508590e394a66a55a365af57809122a6c434b4",
+      "bytes": 16040
+    },
+    "events_in_frame.csv": {
+      "sha256": "47e6cdd87a7cada288a37aa52e936d5beca57933445ef778f045e68b9f38a565",
+      "bytes": 39329
+    },
+    "felt.npz": {
+      "sha256": "c4e826491fd5a34963d496cc78fdda298579353415c75047075c6fa35d41f70a",
+      "bytes": 16462
+    },
+    "felt_log.json": {
+      "sha256": "ff4936fbd96d6d4805e45cb84a95c3c85410c5688cde06edcc0fb6f85df5fa80",
+      "bytes": 8482
+    },
+    "repro_log.json": {
+      "sha256": "242211f1b8625a3fa814912971a365297eee58cdae09c7c1e201570db3b89875",
+      "bytes": 347
+    },
+    "validation_log.json": {
+      "sha256": "4d26dc38d56e8be2b7d6c6752712865dd955b9ecac48856241498f8ee4580b4d",
+      "bytes": 1296
+    }
+  },
+  "post_text": {
+    "Post_Day28_Felt_Quakes_LinkedIn.txt": "232de3e9fb7bf1e1695b4441eca6f9ac59753e3f9733dd82879a8f114a5dd84f"
+  },
+  "outputs": {
+    "Felt_Quakes_Day28_Feeling_v1.png": {
+      "sha256": "00e2b84c63256eae87cd6a054df9e5855d29a6cd2fb293c575a0ed7c01fc3d80",
+      "bytes": 1049608
+    },
+    "Felt_Quakes_Day28_Feeling_v1_600dpi.png": {
+      "sha256": "aacb16adf19c174987db41da3495640de2c1d382859327dd578717c243f0f7bc",
+      "bytes": 2471159
+    },
+    "Felt_Quakes_Day28_Feeling_v1_facebook.jpg": {
+      "sha256": "d448b4ec42f124be67d9f04b8e60e06f80e142b887c40e4c39f9a7bdc108523c",
+      "bytes": 329753
+    },
+    "Felt_Quakes_Events.csv": {
+      "sha256": "47e6cdd87a7cada288a37aa52e936d5beca57933445ef778f045e68b9f38a565",
+      "bytes": 39329
+    },
+    "Felt_Quakes_Key_numbers.json": {
+      "sha256": "38b99d0ecfeab49bc4e49167e2c467063d0f51994df6f7a8e14dd89bf8042895",
+      "bytes": 6505
+    },
+    "Felt_Quakes_Squares.csv": {
+      "sha256": "1a5480968b32cd19af31676b4e9be93df7cba8eeb0dc24fc0d99383a12bb0b36",
+      "bytes": 45514
+    }
+  },
+  "posting_copies": {
+    "felt_quakes_linkedin maps/Felt_Quakes_Day28_Feeling_v1_600dpi.png": {
+      "sha256": "aacb16adf19c174987db41da3495640de2c1d382859327dd578717c243f0f7bc",
+      "bytes": 2471159
+    },
+    "felt_quakes_linkedin maps/Post_Day28_Felt_Quakes_LinkedIn.txt": {
+      "sha256": "232de3e9fb7bf1e1695b4441eca6f9ac59753e3f9733dd82879a8f114a5dd84f",
+      "bytes": 801
+    },
+    "felt_quakes_facebook maps/Felt_Quakes_Day28_Feeling_v1_facebook.jpg": {
+      "sha256": "d448b4ec42f124be67d9f04b8e60e06f80e142b887c40e4c39f9a7bdc108523c",
+      "bytes": 329753
+    }
+  }
+}

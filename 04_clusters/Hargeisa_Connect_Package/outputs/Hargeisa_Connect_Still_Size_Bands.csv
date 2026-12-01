@@ -1,0 +1,7 @@
+link_distance_m,size_band,cluster_size_min,cluster_size_max,clusters,buildings,buildings_share_pct,colour
+35,"1 building, standing alone",1,1,1906,1906,1.00,#4B545D
+35,2–9 buildings,2,9,3180,11800,6.21,#3E758C
+35,10–99 buildings,10,99,639,13910,7.32,#53A2AC
+35,100–999 buildings,100,999,43,12605,6.63,#78CBBF
+35,"1,000–9,999 buildings",1000,9999,4,7479,3.94,#C4CE9A
+35,"10,000 or more buildings",10000,,1,142335,74.90,#F0836B

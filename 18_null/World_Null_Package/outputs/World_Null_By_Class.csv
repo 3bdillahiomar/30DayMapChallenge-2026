@@ -1,0 +1,9 @@
+class,share_of_the_sea_floor_pct_by_area,area_million_km2
+single-beam,0.642,2.3289
+multibeam,26.3462,95.5719
+other direct (12 to 17),3.7894,13.7464
+between soundings (44),1.4028,5.0886
+predicted from gravity (40),56.4345,204.7182
+"other indirect (41 to 43, 45 to 48, 70 to 72)",11.3851,41.2997
+measured (the three direct classes),30.7777,111.6472
+null (everything else),69.2223,251.1065

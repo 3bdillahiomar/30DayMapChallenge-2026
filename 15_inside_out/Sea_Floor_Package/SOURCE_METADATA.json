@@ -1,0 +1,720 @@
+{
+  "built_on": "2026-11-15",
+  "challenge": "#30DayMapChallenge 2026, Day 15: Inside out (\"Inside out, upside down. Something on this map is not quite right.\")",
+  "title": "The sea floor off the Horn of Africa",
+  "version": "still v1; film zoom_v1",
+  "what_it_is": "published depth bands of the sea floor drawn in colour with the land left blank, as a still and as a 15.5 second film that ends on the Gulf of Aden; no estimate of mine and no statistics on the image",
+  "sources": {
+    "depth": {
+      "publisher": "Natural Earth 1:10m bathymetry 4.1.0 (ne_10m_bathymetry_all.zip, naciscdn.org, 2026-11-15): nested polygons at 0, 200, 1,000 ... 10,000 m; seven layers reach the window",
+      "sha256": "9c5ea31402e5eb322a49f56136bfdc2732ab4e60c85720a4f83606f08088e5c2",
+      "note_from_the_file": "Created from SRTM Plus. The minus 200 meter bathymetry layer is buffered slightly around all coastlines to avoid coastline overlaps. Isobaths surrounding islands, seamounts, and near other steep slopes received considerable manual generalization to improve legibility."
+    },
+    "sea_names": {
+      "publisher": "Natural Earth 1:10m marine areas 5.1.0 (ne_10m_geography_marine_polys.zip, same day)",
+      "sha256": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+    },
+    "coast": {
+      "publisher": "Natural Earth 1:10m countries 5.1.1, read from 12_power/East_Africa_Wind_Package/downloads/natural_earth/admin_0_countries/; only the joined outline is drawn",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+    },
+    "close_up_in_the_film": {
+      "publisher": "ETOPO 2022 (NOAA National Centers for Environmental Information), 30 arc-second surface grid, heights in metres relative to the EGM2008 geoid; the box 40.5-53.5 E, 6.5-17.5 N fetched on 2026-11-15 from NOAA THREDDS through its coverage service (WCS 1.0.0, GetCoverage, GeoTIFF_Float); a second request returned the same bytes",
+      "request": "downloads/etopo2022/gulf_of_aden_30s/request.txt",
+      "file": {
+        "sha256": "80826aef2c8c67881e4199176e58a7d11bffb10675296d90cab2a19553e41a5f",
+        "bytes": 8259347
+      },
+      "citation_asked_for_on_the_product_page": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. NOAA National Centers for Environmental Information. DOI: 10.25921/fd45-gt74. Accessed 2026-11-15.",
+      "described_on_the_product_page_as": "integrates topography, bathymetry, and shoreline data from regional and global datasets",
+      "terms": "the product page (https://www.ncei.noaa.gov/products/etopo-global-relief-model, read 2026-11-15) states no terms of use; none were found or read. The same page lists ETOPO1 as deprecated.",
+      "placement_samples_from_the_opendap_service": {
+        "berbera.txt": {
+          "sha256": "90b2ae0b0b1b4fa5e6caa16f2b9625e7c705615eb00f8dbcdd9ae5c49a1a4657",
+          "bytes": 2534
+        },
+        "deep_east.txt": {
+          "sha256": "e6ac28c64825b0460403bf99f0c2a73c839c3c146571ff4b5aa3ff67398acf5e",
+          "bytes": 2420
+        },
+        "red_sea.txt": {
+          "sha256": "70f2f58da2dbbc52ec92a4fe2442857edd9ac1081409b93710b15020e489fc93",
+          "bytes": 2131
+        },
+        "request.txt": {
+          "sha256": "8b13a2cdad4a9ffab41374521910809a4038394a8d64249490ca028f3315f5ef",
+          "bytes": 1028
+        }
+      }
+    },
+    "licence": "Natural Earth is public domain as its terms are generally known; not re-read in this session"
+  },
+  "results": {
+    "window_km2": 6155520.0,
+    "sea_km2": 4013899.8,
+    "not_sea_km2": 2141620.2,
+    "classes": {
+      "0 to 200": {
+        "km2": 215562.5,
+        "share_of_sea_pct": 5.37
+      },
+      "200 to 1,000": {
+        "km2": 190283.8,
+        "share_of_sea_pct": 4.74
+      },
+      "1,000 to 2,000": {
+        "km2": 239500.5,
+        "share_of_sea_pct": 5.97
+      },
+      "2,000 to 3,000": {
+        "km2": 458457.2,
+        "share_of_sea_pct": 11.42
+      },
+      "3,000 to 4,000": {
+        "km2": 806257.0,
+        "share_of_sea_pct": 20.09
+      },
+      "4,000 to 5,000": {
+        "km2": 1627113.0,
+        "share_of_sea_pct": 40.54
+      },
+      "5,000 and deeper": {
+        "km2": 476725.8,
+        "share_of_sea_pct": 11.88
+      }
+    },
+    "km_per_inch": 213.33
+  },
+  "film": {
+    "file": "outputs/Sea_Floor_Day15_InsideOut_zoom_v1.mp4",
+    "key_numbers": {
+      "size_px": [
+        1080,
+        1350
+      ],
+      "fps": 24,
+      "frames": 372,
+      "seconds": 15.5,
+      "timeline_frames": {
+        "ordinary_map_until": 24,
+        "land_empties_and_whole_sea_fills_until": 42,
+        "frames_per_deeper_layer": 13,
+        "all_bands_in": 120,
+        "moving_in_from": 150,
+        "arrived": 258,
+        "finer_bands_fully_in": 288,
+        "end": 372
+      },
+      "km_across_first_and_last": [
+        2560.0,
+        1050.0
+      ],
+      "times_closer": 2.438,
+      "close_up_centre_m": [
+        -284000.0,
+        707083.33
+      ],
+      "close_up_corners_and_centre_lon_lat": [
+        [
+          42.16,
+          7.88
+        ],
+        [
+          51.69,
+          7.93
+        ],
+        [
+          41.94,
+          16.79
+        ],
+        [
+          51.75,
+          16.86
+        ],
+        [
+          46.89,
+          12.39
+        ]
+      ],
+      "key_frames": {
+        "0": {
+          "km_across": 2560.0
+        },
+        "33": {
+          "km_across": 2560.0
+        },
+        "74": {
+          "km_across": 2560.0
+        },
+        "119": {
+          "km_across": 2560.0
+        },
+        "149": {
+          "km_across": 2560.0
+        },
+        "204": {
+          "km_across": 1639.5
+        },
+        "257": {
+          "km_across": 1050.0
+        },
+        "288": {
+          "km_across": 1050.0
+        },
+        "371": {
+          "km_across": 1050.0
+        }
+      },
+      "close_up_same_band_in_both_sources_pct": 83.7,
+      "close_up_same_or_neighbouring_band_pct": 99.83
+    },
+    "close_up": {
+      "inputs_sha256": {
+        "ETOPO_2022_v1_30s_surface_40.5E_53.5E_6.5N_17.5N.tif": "80826aef2c8c67881e4199176e58a7d11bffb10675296d90cab2a19553e41a5f",
+        "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a"
+      },
+      "natural_earth_gulf_of_aden_area_m": {
+        "x": [
+          -761526.8,
+          192839.1
+        ],
+        "y": [
+          492945.2,
+          1017988.5
+        ],
+        "width_km": 954.4,
+        "height_km": 525.0
+      },
+      "frame_m": {
+        "x": [
+          -809000.0,
+          241000.0
+        ],
+        "y": [
+          214166.67,
+          1200000.0
+        ],
+        "centre": [
+          -284000.0,
+          707083.33
+        ],
+        "width_km": 1050.0,
+        "height_km": 985.83
+      },
+      "frame_corners_and_centre_lon_lat": [
+        [
+          42.16,
+          7.88
+        ],
+        [
+          51.69,
+          7.93
+        ],
+        [
+          41.94,
+          16.79
+        ],
+        [
+          51.75,
+          16.86
+        ],
+        [
+          46.89,
+          12.39
+        ]
+      ],
+      "box_cells": {
+        "columns": [
+          822,
+          3162
+        ],
+        "rows": [
+          0,
+          2097
+        ],
+        "x_m": [
+          -869000.0,
+          301000.0
+        ],
+        "y_m": [
+          153750.0,
+          1202250.0
+        ],
+        "size": [
+          2340,
+          2097
+        ],
+        "lon_range": [
+          41.38,
+          52.31
+        ],
+        "lat_range": [
+          7.33,
+          16.88
+        ]
+      },
+      "etopo_heights_in_the_box_m": {
+        "lowest": -5543.5,
+        "highest": 3515.5
+      },
+      "in_the_frame": {
+        "sea_km2": 363495.8,
+        "land_km2": 671279.2,
+        "sea_cells_where_etopo_has_land_km2": 2373.0,
+        "land_cells_where_etopo_is_below_sea_level_km2": 2008.8,
+        "deepest_etopo_m": 5086.6,
+        "deepest_at_lon_lat": [
+          51.62,
+          13.762
+        ],
+        "share_of_sea_by_band_pct": {
+          "0 to 200": {
+            "natural_earth": 22.61,
+            "etopo_2022": 20.8
+          },
+          "200 to 1,000": {
+            "natural_earth": 23.9,
+            "etopo_2022": 20.94
+          },
+          "1,000 to 2,000": {
+            "natural_earth": 32.81,
+            "etopo_2022": 31.03
+          },
+          "2,000 to 3,000": {
+            "natural_earth": 18.43,
+            "etopo_2022": 23.91
+          },
+          "3,000 to 4,000": {
+            "natural_earth": 1.51,
+            "etopo_2022": 2.29
+          },
+          "4,000 to 5,000": {
+            "natural_earth": 0.74,
+            "etopo_2022": 1.02
+          },
+          "5,000 and deeper": {
+            "natural_earth": 0.0,
+            "etopo_2022": 0.0
+          }
+        },
+        "same_band_in_both_pct": 83.7,
+        "same_or_neighbouring_band_pct": 99.83,
+        "cells_by_natural_earth_band_rows_and_etopo_band_columns": [
+          [
+            295442,
+            33310,
+            36,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7036,
+            267914,
+            72503,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3229,
+            374490,
+            98030,
+            1318,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            4169,
+            249553,
+            13063,
+            1117,
+            36
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            18893,
+            3034,
+            12
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            28,
+            10685,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            39,
+            0
+          ]
+        ]
+      }
+    },
+    "video_check": [
+      "file: Sea_Floor_Day15_InsideOut_zoom_v1.mp4 (1605759 bytes)",
+      "ffmpeg: 9.0",
+      "stream: Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1350, 826 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+      "frames counted: 372; duration 15.50 s",
+      "last decoded frame vs the frame the script drew: mean absolute difference 1.60, 99.9th percentile 17, maximum 57 (of 255)",
+      "decoded frames [12, 36, 75, 110, 140, 185, 235, 275] saved as Sea_Floor_Day15_InsideOut_zoom_v1_decoded_sheet.png",
+      "",
+      "PASS  codec is H.264",
+      "PASS  pixel format is yuv420p",
+      "PASS  size is 1080x1350",
+      "PASS  24 frames per second",
+      "PASS  372 frames",
+      "PASS  duration 15.5 s",
+      "PASS  last decoded frame close to the drawn frame (mean difference under 5 of 255)"
+    ]
+  },
+  "grid": {
+    "x_m": [
+      -1280000.0,
+      1280000.0
+    ],
+    "y_m": [
+      -1202250.0,
+      1202250.0
+    ],
+    "cell_m": 500.0,
+    "size": [
+      5120,
+      4809
+    ]
+  },
+  "projection": "+proj=laea +lat_0=6 +lon_0=49.5 +datum=WGS84 +units=m",
+  "names": {
+    "Gulf of Aden": {
+      "typed_lon_lat": [
+        47.6,
+        12.7
+      ],
+      "x_m": -206714.5,
+      "y_m": 741074.9,
+      "inside_the_natural_earth_area_of_that_name": true,
+      "depth_class_under_the_point": 4
+    },
+    "Arabian Sea": {
+      "typed_lon_lat": [
+        58.2,
+        13.2
+      ],
+      "x_m": 943965.0,
+      "y_m": 805522.8,
+      "inside_the_natural_earth_area_of_that_name": true,
+      "depth_class_under_the_point": 5
+    },
+    "INDIAN OCEAN": {
+      "typed_lon_lat": [
+        55.5,
+        -0.8
+      ],
+      "x_m": 668703.9,
+      "y_m": -748888.8,
+      "inside_the_natural_earth_area_of_that_name": true,
+      "depth_class_under_the_point": 6
+    }
+  },
+  "validation": {
+    "cells_tested": 600,
+    "same_band_by_both_routes": 600,
+    "different": [],
+    "land_cells_in_the_sample": 219,
+    "area_km2_by_band_recounted": {
+      "0": 2141620.2,
+      "1": 215562.5,
+      "2": 190283.8,
+      "3": 239500.5,
+      "4": 458457.2,
+      "5": 806257.0,
+      "6": 1627113.0,
+      "7": 476725.8
+    }
+  },
+  "validation_of_the_close_up": {
+    "1_bands_by_a_second_calculation": {
+      "cells_tested": 600,
+      "same_band": 600,
+      "different": 0,
+      "different_cells_metres_from_a_band_limit": [],
+      "passed": true
+    },
+    "2_placement_against_values_from_the_opendap_service": {
+      "blocks": {
+        "berbera": {
+          "lon_range": [
+            44.9625,
+            45.0458
+          ],
+          "lat_range": [
+            10.7542,
+            10.8375
+          ],
+          "values": 121,
+          "largest_difference_m": 0.0001,
+          "largest_difference_m_if_the_piece_were": {
+            "one cell north": 25.0,
+            "one cell south": 25.0,
+            "one cell west": 19.5,
+            "one cell east": 19.5
+          }
+        },
+        "deep_east": {
+          "lon_range": [
+            51.5625,
+            51.6458
+          ],
+          "lat_range": [
+            13.7208,
+            13.8042
+          ],
+          "values": 121,
+          "largest_difference_m": 0.0,
+          "largest_difference_m_if_the_piece_were": {
+            "one cell north": 239.0,
+            "one cell south": 239.0,
+            "one cell west": 451.2,
+            "one cell east": 451.2
+          }
+        },
+        "red_sea": {
+          "lon_range": [
+            41.9625,
+            42.0458
+          ],
+          "lat_range": [
+            16.4625,
+            16.5458
+          ],
+          "values": 121,
+          "largest_difference_m": 0.0,
+          "largest_difference_m_if_the_piece_were": {
+            "one cell north": 15.2,
+            "one cell south": 15.2,
+            "one cell west": 9.5,
+            "one cell east": 9.5
+          }
+        }
+      },
+      "passed": true
+    },
+    "3_coast_against_natural_earth": {
+      "cells_compared": 307125,
+      "pct_of_cells_where_land_and_sea_differ_with_no_shift": 0.4,
+      "best_shift_cells_east_south": [
+        0,
+        0
+      ],
+      "pct_by_east_west_shift_in_cells": {
+        "-4": 0.91,
+        "-3": 0.734,
+        "-2": 0.586,
+        "-1": 0.458,
+        "0": 0.4,
+        "1": 0.422,
+        "2": 0.534,
+        "3": 0.683,
+        "4": 0.838
+      },
+      "pct_by_north_south_shift_in_cells": {
+        "-4": 0.987,
+        "-3": 0.792,
+        "-2": 0.602,
+        "-1": 0.456,
+        "0": 0.4,
+        "1": 0.489,
+        "2": 0.67,
+        "3": 0.877,
+        "4": 1.074
+      },
+      "passed": true
+    },
+    "4_reported_only_etopo_2022_against_etopo1_near_berbera": {
+      "etopo1_file": "07_10_minute_map/Berbera_Sea_Package/downloads/etopo1_erddap/etopo1_berbera.csv",
+      "etopo1_sha256": "83e6ea21dfab5f07560a52cfd776bb18dac903531dd76216aed7f1552ccb1595",
+      "etopo1_points_at_sea": 6832,
+      "lon_range": [
+        44.2,
+        45.8
+      ],
+      "lat_range": [
+        10.383,
+        11.7
+      ],
+      "median_absolute_difference_m": 42.4,
+      "ninetieth_percentile_absolute_difference_m": 385.8,
+      "mean_difference_m_2022_minus_etopo1": -94.1,
+      "correlation": 0.9289,
+      "mean_difference_m_by_etopo1_depth": {
+        "0 to 200 m": -192.0,
+        "200 to 500 m": -484.0,
+        "500 to 1000 m": -100.0,
+        "1000 to 1500 m": -41.0,
+        "1500 to 2000 m": -8.0
+      },
+      "rms_difference_m_with_no_shift": 211.5,
+      "best_fit_shift_of_etopo_2022_in_its_cells_east_south": [
+        4,
+        -10
+      ],
+      "rms_difference_m_at_the_best_fit": 104.5,
+      "km_from_the_berbera_piers_to_the_nearest_sea_this_deep": {
+        "etopo_2022_bands": {
+          "200_m": 7.6,
+          "1000_m": 20.7
+        },
+        "natural_earth_bands": {
+          "200_m": 7.8,
+          "1000_m": 36.3
+        },
+        "etopo1_points_of_day_7": {
+          "200_m": 11.9,
+          "1000_m": 33.1
+        }
+      },
+      "reading": "ETOPO 2022 is deeper than ETOPO1 close to this shore (its slope starts nearer the coast): the two fit best with ETOPO 2022 moved about 9 km north. The placement checks 2 and 3 pass, so this is a difference between the models, not a misplaced file."
+    }
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py: seven depth layers clipped, projected to a Lambert azimuthal equal-area grid of 500 m cells (49.5 E, 6 N) and burned by cell centre in order of depth; land is whatever they do not cover. The film: see the docstrings of prepare_zoom.py and make_animation.py.",
+  "checks": [
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, three files each time); the tables are the same at both resolutions; prepare_data.py run twice gave an identical grid.npz; the Facebook JPEG was made twice with identical bytes",
+    "band at 600 random cells by a second route (point-in-polygon against the original, unprojected layers): 600 the same, 0 different",
+    "layers nested: cells of a deeper layer outside the next shallower one: {'K_200': 0, 'J_1000': 0, 'I_2000': 0, 'H_3000': 0, 'G_4000': 0, 'F_5000': 0}",
+    "each name point lies inside the Natural Earth marine area of that name; the legend, scale bar and north arrow are asserted to lie over land when the map is drawn",
+    "the PNG was opened: full-size crops of the sea names, the legend, the title and the source lines were looked at; the Facebook JPEG was opened",
+    "film, close-up bands by a second calculation from the raw downloaded values: 600 of 600 the same",
+    "film, placement of the downloaded piece: three blocks of 121 values from the OPeNDAP service (each value with its latitude and longitude) are the same numbers in the same cells, and would not be one cell off; land and sea fit the Natural Earth grid best with no shift",
+    "film, words over the map are asserted to lie over land (the depth words in the wide view, the note in the close-up)",
+    "film, the MP4: H.264, yuv420p, 1080 x 1350, 24 frames a second, 372 frames, 15.5 s; last decoded frame close to the drawn frame; eight decoded frames looked at as a sheet and three at full size",
+    "film, prepare_zoom.py and make_animation.py run a second time gave byte-identical zoom.npz, zoom_log.json, MP4, last frame, key-frame sheet and key numbers (SHA-256, six files)"
+  ],
+  "interpretation_limits": [
+    "drawn depth bands from a global sea-floor model, smoothed by hand; not soundings and not for navigation",
+    "the 0 to 200 m band is widened along coasts in the source, so the pale strip along the shore does not show the width of the shelf",
+    "seven bands only; detail inside a band is not shown",
+    "depth layers and country outlines are from different Natural Earth versions: 97.2 km2 is sea in one and land in the other, 73.8 km2 is neither",
+    "north is at the top; the \"upside down\" half of the theme was not used",
+    "the film's close-up is a second, finer model (ETOPO 2022), not a closer look at the same data; it has not been checked against soundings either",
+    "in the close-up the land is the land of the still: 2373.0 km2 of its sea is land in ETOPO 2022 (drawn in the shallowest band) and 2008.8 km2 of its land is below sea level in ETOPO 2022 (left blank)",
+    "the sources agree broadly in the close-up (83.7% of the sea in the same band, 99.83% in the same or the neighbouring band), but sea-floor models disagree near this coast: from the Berbera piers the sea first reaches 1,000 m after 33.1 km in ETOPO1 (the Day 7 map), 20.7 km in ETOPO 2022 and 36.3 km in the Natural Earth bands"
+  ],
+  "not_checked": [
+    "either set of bands against soundings (neither source is a survey); the bands of the still outside the close-up against any other model",
+    "the Natural Earth terms; any NOAA terms of use beyond the citation NOAA asks for",
+    "the film played as a film: only frames decoded from the MP4 were looked at",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "imageio-ffmpeg": "0.8.1"
+    },
+    "ffmpeg": "9.0",
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_data.py": "f909818fc4bf371d934b49e55f28d52da3b922e412a308e4916ab9e164400b1c",
+    "validate_depth.py": "e238441aaca7e6d1733f2b9abd7629e31e74bf1997c58057508f9253cf5abab9",
+    "make_map.py": "af9cbbde9a9f8eaed2d9cf9ec13aa100efadb4641270aa4d986e921908664523",
+    "fetch_etopo.py": "295d48953039f35e74e94f497581afeccd4b0dda2b4aad4d9af527352d61650f",
+    "fetch_etopo_check.py": "81f1d14617fcdb4ed09c4b2b6309c8b0c77c13173cf91b521f6306ae0aab305c",
+    "prepare_zoom.py": "74982afd7a61cde30ab396c186fb7e2a4a8dbd47f7032078816285c9b5f388e9",
+    "validate_zoom.py": "6923fb7caf2efa975d5831b4c6d35535fbd8f6d15b7323f6925be8a794c0d875",
+    "make_animation.py": "bd36762cd1b4e930ef66f40b8cda9e375c59284470bdc698e183bf8f70021a76",
+    "check_video.py": "382b4b25310e447b0e37917e320051b1142b457cc936f4a20c7197c513e117ba",
+    "package_outputs.py": "c32b93daeb3c19a111651ed4cf4df04b9feb278aa6d7b1500acf4a1c53a45493",
+    "write_metadata.py": "10d22e2d5804ca5e435d852e62822da4c3982d621eff531d46339bbdb191380a"
+  },
+  "post_texts": {
+    "Post_Day15_LinkedIn.txt": "f671031ce3f42f95ae0196e2301a5095f7d0f8acb51acdd9ca5323ce117def2e",
+    "Post_Day15_LinkedIn_v2.txt": "bfca164750113305e261d83abfbe04000a200b4bd7b76f7d129779fef481107a"
+  },
+  "outputs": {
+    "Sea_Floor_Day15_InsideOut_v1.png": {
+      "sha256": "0a04ad04db1ad148bde07edd6485ad4be9fec045c0f42c881dfa21828ef2319b",
+      "bytes": 1204931
+    },
+    "Sea_Floor_Day15_InsideOut_v1_600dpi.png": {
+      "sha256": "3cc5de8924df7453b829ad13bcb83157c63b76e4765c37052e6595d9b83e0ed5",
+      "bytes": 2492122
+    },
+    "Sea_Floor_Day15_InsideOut_v1_facebook.jpg": {
+      "sha256": "5aa14e65164693c80f5402daf33d1bf9eabdf3e2a75134b02e1b77b547f3890e",
+      "bytes": 374969
+    },
+    "Sea_Floor_Day15_InsideOut_zoom_v1.mp4": {
+      "sha256": "5d7d22155ba2e38747b4de65289232f7393e28479befaed74876373b1499937a",
+      "bytes": 1605759
+    },
+    "Sea_Floor_Day15_InsideOut_zoom_v1_Key_numbers.json": {
+      "sha256": "83eda45a07887b1df5338711cbc029f04295b240a5435c16ad72c07373429340",
+      "bytes": 1266
+    },
+    "Sea_Floor_Day15_InsideOut_zoom_v1_decoded_sheet.png": {
+      "sha256": "870e3d4d76a945057b001aa0a818be8fc6cae1788ef71a1694034af54e336394",
+      "bytes": 448321
+    },
+    "Sea_Floor_Day15_InsideOut_zoom_v1_keyframes.png": {
+      "sha256": "5b5b1291ae5177ffeb794ac64f9bdda47517c410e1736ec3566eb484c564aee0",
+      "bytes": 339790
+    },
+    "Sea_Floor_Day15_InsideOut_zoom_v1_last_frame.png": {
+      "sha256": "079ec2e70e664562875d6b92c99e97cc9493856a1704f79101378e0a71b6f035",
+      "bytes": 198253
+    },
+    "Sea_Floor_Depth_Bands.csv": {
+      "sha256": "bc60154d638947388c4e97dcf4c9a49a14dc47b13c638a633ac861cd5d91c48b",
+      "bytes": 345
+    },
+    "Sea_Floor_Key_numbers.json": {
+      "sha256": "2ad648a53e85f6d73b77a216de482ef6792d71862cd6b295ad675fa30a18e225",
+      "bytes": 1861
+    },
+    "video_check.txt": {
+      "sha256": "bcfd98180775a17411e9f9234b3714d5a78c0d02d64f0628aec57da5c4366689",
+      "bytes": 721
+    }
+  },
+  "posting_copies": {
+    "sea_floor_linkedin maps/Post_Day15_LinkedIn_v2.txt": {
+      "sha256": "bfca164750113305e261d83abfbe04000a200b4bd7b76f7d129779fef481107a",
+      "bytes": 718
+    },
+    "sea_floor_linkedin maps/Sea_Floor_Day15_InsideOut_v1_600dpi.png": {
+      "sha256": "3cc5de8924df7453b829ad13bcb83157c63b76e4765c37052e6595d9b83e0ed5",
+      "bytes": 2492122
+    },
+    "sea_floor_linkedin maps/Sea_Floor_Day15_InsideOut_zoom_v1.mp4": {
+      "sha256": "5d7d22155ba2e38747b4de65289232f7393e28479befaed74876373b1499937a",
+      "bytes": 1605759
+    },
+    "sea_floor_facebook maps/Sea_Floor_Day15_InsideOut_v1_facebook.jpg": {
+      "sha256": "5aa14e65164693c80f5402daf33d1bf9eabdf3e2a75134b02e1b77b547f3890e",
+      "bytes": 374969
+    },
+    "sea_floor_facebook maps/Sea_Floor_Day15_InsideOut_zoom_v1.mp4": {
+      "sha256": "5d7d22155ba2e38747b4de65289232f7393e28479befaed74876373b1499937a",
+      "bytes": 1605759
+    }
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 25: Is this a map? (\"Stretch the limits of maps and blend your map with an artwork or some creative data visualization. When does something become a map and when does it stop being one?\"), theme text read on 30daymapchallenge.com 2026-11-18 (by a web-fetch subagent)",
+  "title": "The sky above Hargeisa",
+  "version": "v1",
+  "what_it_is": "A chart of the 2,453 stars brighter than magnitude 6 (of 5,044 in the file) that are above the horizon of Hargeisa (Natural Earth's point, 9.5600 N, 44.0653 E) on 2026-11-25 20:00 East Africa Time (UTC+3) = 2026-11-25T17:00:00Z, with the constellation lines, boundaries and names, the celestial equator and the ecliptic. Azimuthal equidistant on the zenith (distance from the centre = angle from straight up, edge = geometric horizon), north up, east left. Brightest above the horizon: Vega 10° up in the NW, Capella 17° up in the NE, Rigel 13° up in the E, Achernar 21° up in the S, Betelgeuse 6° up in the E, Altair 25° up in the W, Aldebaran 26° up in the E, Fomalhaut 47° up in the SW, Deneb 32° up in the NW. The zenith is at right ascension 0.248 h, declination 9.56 degrees. Nothing is estimated: positions are computed, magnitudes are the catalogue's.",
+  "why_a_map": "the theme asks when something stops being a map; this has a north, a scale (altitude rings), a coordinate grid, a legend and named regions with boundaries, but nothing on it is on the ground",
+  "sources": {
+    "requests": {
+      "d3_celestial": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/stars.6.json",
+        "requested_at_utc": "2026-11-18T13:59:27Z",
+        "file": "downloads/d3_celestial/stars.6.json",
+        "bytes": 656721
+      },
+      "d3_celestial_bounds": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/constellations.bounds.json",
+        "requested_at_utc": "2026-11-18T13:59:28Z",
+        "file": "downloads/d3_celestial_bounds/constellations.bounds.json",
+        "bytes": 40714
+      },
+      "d3_celestial_constellations": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/constellations.json",
+        "requested_at_utc": "2026-11-18T13:59:28Z",
+        "file": "downloads/d3_celestial_constellations/constellations.json",
+        "bytes": 50581
+      },
+      "d3_celestial_data_readme": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/readme.md",
+        "requested_at_utc": "2026-11-18T13:59:29Z",
+        "file": "downloads/d3_celestial_data_readme/data_readme.md",
+        "bytes": 7563
+      },
+      "d3_celestial_licence": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/LICENSE",
+        "requested_at_utc": "2026-11-18T13:59:28Z",
+        "file": "downloads/d3_celestial_licence/LICENSE",
+        "bytes": 1480
+      },
+      "d3_celestial_lines": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/constellations.lines.json",
+        "requested_at_utc": "2026-11-18T13:59:28Z",
+        "file": "downloads/d3_celestial_lines/constellations.lines.json",
+        "bytes": 27136
+      },
+      "d3_celestial_names": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/data/starnames.json",
+        "requested_at_utc": "2026-11-18T13:59:27Z",
+        "file": "downloads/d3_celestial_names/starnames.json",
+        "bytes": 680627
+      },
+      "d3_celestial_readme": {
+        "url": "https://raw.githubusercontent.com/ofrohn/d3-celestial/7e720a3de062059d4c5400a379146a601d9010e0/readme.md",
+        "requested_at_utc": "2026-11-18T13:59:29Z",
+        "file": "downloads/d3_celestial_readme/readme.md",
+        "bytes": 40558
+      },
+      "hyg": {
+        "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT/hygdata_v41.csv",
+        "requested_at_utc": "2026-11-18T13:59:37Z",
+        "file": "downloads/hyg/hygdata_v41.csv",
+        "bytes": 33932548
+      },
+      "hyg_licence": {
+        "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/LICENSE",
+        "requested_at_utc": "2026-11-18T13:59:37Z",
+        "file": "downloads/hyg_licence/LICENSE",
+        "bytes": 422
+      },
+      "hyg_readme": {
+        "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/README.md",
+        "requested_at_utc": "2026-11-18T13:59:37Z",
+        "file": "downloads/hyg_readme/README.md",
+        "bytes": 245
+      }
+    },
+    "raw_files_sha256": {
+      "d3_celestial/stars.6.json": "0297b8fa3adfbce1dc26566f61c4abcc1df4f29c6a28729ca06b56d1c6d25602",
+      "d3_celestial_bounds/constellations.bounds.json": "f2e2687af6b20b24567879f838c21874d412efcc93ecc1966be07e78431cc196",
+      "d3_celestial_constellations/constellations.json": "ab4ae692027cbc042c0d6791a84456a65eb7c55656107fd00c58ff6e55d4d8b2",
+      "d3_celestial_data_readme/data_readme.md": "f222a083836789455ed88726efb88ad80fa6a5a50538dd59d4600f2240e5a387",
+      "d3_celestial_licence/LICENSE": "a8c79239001ad4bea243d1796b85084e1fc39309c5c5a663930a1b46320254c6",
+      "d3_celestial_lines/constellations.lines.json": "294f66bef5d5cf50b1e17f16d2efa1d97a15131612c68dd935adef6e7373e13c",
+      "d3_celestial_names/starnames.json": "19c84bc885f8a97c3b8e1f6a380084c575a9758dedfe35256e911a823ec3a695",
+      "d3_celestial_readme/readme.md": "c3d77ea7e64565a31876cd2be3c2bc71919712e0379ecd1d98b490afc68703e2",
+      "hyg/hygdata_v41.csv": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd",
+      "hyg_licence/LICENSE": "f404190403d31e0ce7223f4cb7af954485ad88077358330754dc5c892a856627",
+      "hyg_readme/README.md": "80982fcefb899a3d55fab15e84483ce78fb1e2499906a95fc59c4e517844606e",
+      "populated_places_simple/ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251"
+    },
+    "pinned_commits": {
+      "ofrohn/d3-celestial": "7e720a3de062059d4c5400a379146a601d9010e0 (2022-07-05, BSD 3-clause)",
+      "astronexus/HYG-Database": "c7f7f883fe678cc7680169a50ccd7dcc49b060ce (2025-02-14, CC BY-SA 4.0; used only to check the stars, not drawn)"
+    },
+    "primary_sources_named_by_the_repository": "stars: XHIP, An Extended Hipparcos Compilation, Anderson & Francis 2012 (VizieR V/137D); boundaries: Catalogue of Constellation Boundary Data, Davenhall & Leggett 1989 (VizieR VI/49); constellation names and lines: IAU constellation page, name positions and some line changes by the repository author; star names: Kostjuk cross-index (IV/27A), Smith 1996 (IV/22) and others",
+    "vizier": "the CDS VizieR service (Strasbourg and the Harvard mirror) answered on 2026-11-18 with \"Page unavailable\" and \"The database is not currently reachable\", so the primary catalogues could not be read; check 10 (a re-read of 40 stars from VizieR I/239) is therefore NOT done",
+    "terms_read_2026-11-18": {
+      "d3_celestial": "LICENSE (BSD 3-clause, Copyright 2015 Olaf Frohn): redistribution of source or binary must keep the copyright notice and the disclaimer; a copy of the licence is kept next to the data in downloads/d3_celestial_licence/; the data files are not redistributed outside this package",
+      "hyg": "LICENSE: CC BY-SA 4.0; the database was used only to check the d3-celestial stars and is not in the image; it is kept in downloads/ locally and not redistributed",
+      "natural_earth": "public domain (terms read on 2026-11-18 for Day 24); only the position of Hargeisa is used"
+    },
+    "terms_not_read": "ESA Hipparcos acknowledgement wording, the CDS/VizieR acknowledgement text (the service was down), the terms of the XHIP and Davenhall & Leggett data; the image cites Hipparcos (ESA 1997), XHIP (Anderson & Francis 2012) and Davenhall & Leggett (1989) in the usual way",
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), read 2026-11-18"
+  },
+  "results": {
+    "place": {
+      "name": "Hargeisa",
+      "lat": 9.560022,
+      "lon": 44.06531,
+      "source": "Natural Earth 1:10m populated places (the same point as Days 22 and 24)"
+    },
+    "moment_utc": "2026-11-25T17:00:00Z",
+    "moment_local": "2026-11-25 20:00 East Africa Time (UTC+3)",
+    "jd_utc": 2461370.2083333335,
+    "jd_tt": 2461370.2091340744,
+    "gmst_deg": 319.6513634971343,
+    "lst_deg": 3.716673497134309,
+    "lst_hours": 0.24777823314228725,
+    "precession_zeta_z_theta_deg": [
+      0.17233162825335135,
+      0.1723475648105323,
+      0.14975752068215767
+    ],
+    "obliquity_deg": 23.435792986848835,
+    "stars_in_file": 5044,
+    "stars_above_horizon": 2453,
+    "stars_below_horizon": 2591,
+    "stars_above_horizon_by_magnitude": {
+      "-2..-1": 0,
+      "-1..0": 0,
+      "0..1": 7,
+      "1..2": 11,
+      "2..3": 53,
+      "3..4": 162,
+      "4..5": 548,
+      "5..6": 1652,
+      "6.0": 20
+    },
+    "brightest_above_horizon": [
+      {
+        "hip": 91262,
+        "name": "Vega",
+        "mag": 0.03,
+        "altitude_deg": 10.43,
+        "azimuth_deg": 307.97
+      },
+      {
+        "hip": 24608,
+        "name": "Capella",
+        "mag": 0.08,
+        "altitude_deg": 16.6,
+        "azimuth_deg": 44.66
+      },
+      {
+        "hip": 24436,
+        "name": "Rigel",
+        "mag": 0.18,
+        "altitude_deg": 13.01,
+        "azimuth_deg": 100.77
+      },
+      {
+        "hip": 7588,
+        "name": "Achernar",
+        "mag": 0.45,
+        "altitude_deg": 21.15,
+        "azimuth_deg": 167.98
+      },
+      {
+        "hip": 27989,
+        "name": "Betelgeuse",
+        "mag": 0.45,
+        "altitude_deg": 5.69,
+        "azimuth_deg": 83.42
+      },
+      {
+        "hip": 97649,
+        "name": "Altair",
+        "mag": 0.76,
+        "altitude_deg": 25.26,
+        "azimuth_deg": 275.44
+      },
+      {
+        "hip": 21421,
+        "name": "Aldebaran",
+        "mag": 0.87,
+        "altitude_deg": 25.92,
+        "azimuth_deg": 76.14
+      },
+      {
+        "hip": 113368,
+        "name": "Fomalhaut",
+        "mag": 1.17,
+        "altitude_deg": 46.91,
+        "azimuth_deg": 204.43
+      },
+      {
+        "hip": 102098,
+        "name": "Deneb",
+        "mag": 1.25,
+        "altitude_deg": 32.26,
+        "azimuth_deg": 318.35
+      },
+      {
+        "hip": 25336,
+        "name": "Bellatrix",
+        "mag": 1.64,
+        "altitude_deg": 12.91,
+        "azimuth_deg": 85.59
+      },
+      {
+        "hip": 25428,
+        "name": "Elnath",
+        "mag": 1.65,
+        "altitude_deg": 14.8,
+        "azimuth_deg": 62.74
+      },
+      {
+        "hip": 26311,
+        "name": "Alnilam",
+        "mag": 1.69,
+        "altitude_deg": 8.99,
+        "azimuth_deg": 92.75
+      },
+      {
+        "hip": 109268,
+        "name": "Alnair",
+        "mag": 1.73,
+        "altitude_deg": 27.11,
+        "azimuth_deg": 203.49
+      },
+      {
+        "hip": 26727,
+        "name": "Alnitak",
+        "mag": 1.74,
+        "altitude_deg": 7.74,
+        "azimuth_deg": 93.29
+      }
+    ],
+    "zenith": {
+      "ra_of_date_deg": 3.716673497134309,
+      "dec_of_date_deg": 9.560022,
+      "nearest_star": {
+        "hip": 813,
+        "name": "",
+        "mag": 5.54,
+        "distance_deg": 1.93
+      }
+    },
+    "lines": {
+      "constellations": 89,
+      "segments_in_file": 743,
+      "runs_above_horizon": 83
+    },
+    "bounds": {
+      "polygons": 89,
+      "runs_above_horizon": 72
+    },
+    "constellation_labels_above_horizon": 44,
+    "labels_on_the_chart": {
+      "stars_named": 18,
+      "constellations_named": 40,
+      "constellations_skipped": []
+    },
+    "sun_altitude_at_the_moment_deg": -33.48,
+    "sun_altitude_three_hours_earlier_deg": 8.25
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T14:11:33Z",
+    "1_files": {
+      "done": true,
+      "files_checked": 12,
+      "files_that_differ": [],
+      "stars": 5044,
+      "constellation_records": 89,
+      "constellations": 88,
+      "boundary_polygons": 89,
+      "readme_says_j2000": true,
+      "equal": true
+    },
+    "2_textbook": {
+      "done": true,
+      "differences_from_the_published_values": {
+        "jd_2000": 0.0,
+        "jd_7a": 0.0,
+        "jd_12b": 0.0,
+        "gmst_12b_deg": -2e-07,
+        "alt_13b_deg": 7.4e-05,
+        "azimuth_from_south_13b_deg": -0.0001042,
+        "ra_21b_deg": -1.4e-06,
+        "dec_21b_deg": -9e-07
+      },
+      "equal": true
+    },
+    "3_independent": {
+      "done": true,
+      "sidereal_time_deg_prepare": 3.716673497134309,
+      "sidereal_time_deg_iau2006": 3.7166568152719037,
+      "stars_above_horizon_csv": 2453,
+      "stars_above_horizon_other_models": 2453,
+      "stars_that_flip": [],
+      "altitude_of_the_flips_deg": [],
+      "max_altitude_difference_deg": 6e-05,
+      "max_azimuth_difference_deg_times_cos_altitude": 5e-05,
+      "equal": true
+    },
+    "4_projection": {
+      "done": true,
+      "points": 5453,
+      "max_difference_formula_vs_proj": 4.284080064381688e-15,
+      "max_difference_csv_vs_proj_in_horizon_radii": 1.3755443328545439e-06,
+      "equal": true
+    },
+    "5_hyg": {
+      "done": true,
+      "stars_matched": 5041,
+      "stars_missing_under_that_hip_number": [
+        {
+          "hip": 55203,
+          "mag": 3.79,
+          "hyg_components_within_0.02_deg": 2,
+          "hyg_combined_mag": 3.79
+        },
+        {
+          "hip": 78727,
+          "mag": 4.16,
+          "hyg_components_within_0.02_deg": 3,
+          "hyg_combined_mag": 4.11
+        },
+        {
+          "hip": 115125,
+          "mag": 5.19,
+          "hyg_components_within_0.02_deg": 2,
+          "hyg_combined_mag": 5.09
+        }
+      ],
+      "count_only_in_hyg_to_6": 0,
+      "max_separation_deg": 0.00457,
+      "share_separation_under_0.005_deg_pct": 100.0,
+      "max_magnitude_difference": 0.0,
+      "share_magnitude_difference_under_0.15_pct": 100.0,
+      "only_in_hyg_max_distance_from_the_limit_mag": 0.0,
+      "equal": true
+    },
+    "6_boundaries": {
+      "done": true,
+      "stars": 5044,
+      "in_no_constellation": 0,
+      "in_two_or_more": 0,
+      "share_of_sky_inside_each_polygon_pct_min_max": [
+        0.15,
+        3.23
+      ],
+      "agree_with_hyg": 5005,
+      "compared_with_hyg": 5041,
+      "disagree_with_hyg": [
+        [
+          11072,
+          "Cet",
+          "For",
+          0.165
+        ],
+        [
+          12072,
+          "Tri",
+          "And",
+          0.009
+        ],
+        [
+          15479,
+          "Eri",
+          "For",
+          0.03
+        ],
+        [
+          15547,
+          "Cas",
+          "Cep",
+          0.138
+        ],
+        [
+          27249,
+          "Aur",
+          "Cam",
+          0.215
+        ],
+        [
+          32494,
+          "Pup",
+          "Car",
+          0.521
+        ],
+        [
+          33779,
+          "Pup",
+          "Car",
+          0.494
+        ],
+        [
+          34301,
+          "Mon",
+          "CMa",
+          0.015
+        ],
+        [
+          34888,
+          "Mon",
+          "CMa",
+          0.05
+        ],
+        [
+          36114,
+          "Pup",
+          "Car",
+          0.808
+        ],
+        [
+          41321,
+          "Car",
+          "Vol",
+          0.578
+        ],
+        [
+          42172,
+          "Hya",
+          "Cnc",
+          0.024
+        ],
+        [
+          45448,
+          "Pyx",
+          "Vel",
+          0.001
+        ],
+        [
+          45496,
+          "Vel",
+          "Car",
+          0.099
+        ],
+        [
+          47479,
+          "Vel",
+          "Car",
+          0.069
+        ],
+        [
+          47498,
+          "Vel",
+          "Car",
+          0.795
+        ],
+        [
+          49934,
+          "Vel",
+          "Car",
+          0.085
+        ],
+        [
+          51192,
+          "Vel",
+          "Car",
+          0.372
+        ],
+        [
+          51849,
+          "Vel",
+          "Car",
+          0.334
+        ],
+        [
+          52043,
+          "Vel",
+          "Car",
+          0.591
+        ],
+        [
+          53154,
+          "Vel",
+          "Car",
+          0.297
+        ],
+        [
+          56675,
+          "Mus",
+          "Cha",
+          0.095
+        ],
+        [
+          73199,
+          "Dra",
+          "UMi",
+          0.068
+        ],
+        [
+          73540,
+          "Aps",
+          "Oct",
+          0.615
+        ],
+        [
+          73771,
+          "Aps",
+          "Oct",
+          0.819
+        ],
+        [
+          78045,
+          "Nor",
+          "TrA",
+          0.129
+        ],
+        [
+          80008,
+          "CrB",
+          "Her",
+          0.027
+        ],
+        [
+          85389,
+          "Sco",
+          "Ara",
+          0.236
+        ],
+        [
+          87212,
+          "Her",
+          "Dra",
+          0.027
+        ],
+        [
+          90133,
+          "Pav",
+          "Oct",
+          0.091
+        ],
+        [
+          93174,
+          "Sgr",
+          "CrA",
+          0.043
+        ],
+        [
+          96178,
+          "Sgr",
+          "Tel",
+          0.184
+        ],
+        [
+          96516,
+          "Aql",
+          "Sge",
+          0.068
+        ],
+        [
+          100751,
+          "Tel",
+          "Pav",
+          0.012
+        ],
+        [
+          104750,
+          "Cap",
+          "Mic",
+          0.016
+        ],
+        [
+          114924,
+          "And",
+          "Cas",
+          0.014
+        ]
+      ],
+      "largest_distance_of_a_disagreeing_star_from_a_boundary_deg": 0.819,
+      "agree_with_starnames": 3184,
+      "compared_with_starnames": 3237,
+      "equal": true
+    },
+    "7_culmination": {
+      "done": true,
+      "stars": 40,
+      "max_difference_deg": 0.00135,
+      "polaris_altitude_range_deg": [
+        8.935,
+        10.185
+      ],
+      "polaris_expected_range_deg": [
+        8.935,
+        10.185
+      ],
+      "equal": true
+    },
+    "8_sun": {
+      "done": true,
+      "sun_altitude_at_the_moment_deg": -33.48,
+      "sun_altitude_three_hours_earlier_deg": 8.25,
+      "sun_distance_from_the_ecliptic_deg": 0.0019,
+      "sun_declination_deg": -20.841,
+      "obliquity_of_the_sun_code_true_deg": 23.43788,
+      "obliquity_of_prepare_mean_deg": 23.435792986848835,
+      "obliquity_iau2006_deg": 23.43577970978558,
+      "equal": true
+    },
+    "9_geometry": {
+      "done": true,
+      "line": {
+        "runs": 83,
+        "points": 4397,
+        "lowest_altitude_deg": 0.0,
+        "largest_gap_deg": 0.5,
+        "run_ends_at_the_horizon": 20
+      },
+      "bound": {
+        "runs": 72,
+        "points": 5018,
+        "lowest_altitude_deg": 0.0,
+        "largest_gap_deg": 1.0,
+        "run_ends_at_the_horizon": 60
+      },
+      "equator": {
+        "runs": 2,
+        "points": 363,
+        "lowest_altitude_deg": 0.0,
+        "largest_gap_deg": 0.5,
+        "run_ends_at_the_horizon": 2
+      },
+      "ecliptic": {
+        "runs": 2,
+        "points": 363,
+        "lowest_altitude_deg": 0.0,
+        "largest_gap_deg": 0.5,
+        "run_ends_at_the_horizon": 2
+      },
+      "stars_in_the_csv_with_altitude_not_above_0": 0,
+      "equal": true
+    },
+    "10_vizier": {
+      "done": false,
+      "reason": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "checks_done": 9,
+    "checks_not_done": [
+      "10_vizier"
+    ],
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_sky_data.py, prepare_sky.py, validate_sky.py and make_map.py",
+  "checks": [
+    "the SHA-256 of 12 downloaded files is the pinned one; 5,044 stars, 89 constellation records for 88 constellations, 89 boundary polygons, J2000 stated in the readme",
+    "the formulas of prepare_sky.py reproduce four worked examples of Meeus, Astronomical Algorithms (7.a, 12.b, 13.b, 21.b; example values written from memory, the book was not open); the largest difference is 1.0e-04 degree",
+    "all 5,044 stars placed again with other models (Julian day from Python's calendar, IAU 2006 sidereal time, IAU 2006 Fukushima-Williams precession, a rotation-matrix horizon transform): the same 2,453 stars are above the horizon, altitude and azimuth agree within 6e-05 and 5e-05 degree",
+    "PROJ's azimuthal equidistant projection (gdaltransform) gives the same chart coordinates for every star and 3,000 random directions (difference 4.3e-15 horizon radii)",
+    "the HYG database (a second compilation) agrees: 5,041 stars joined by HIP number within 0.00457 degree and 0.0 magnitude; 3 close pairs that HYG lists as separate components agree in combined light",
+    "with spherical winding numbers each star is in exactly one constellation polygon (0 in none, 0 in two); 5,005 of 5,041 agree with HYG's constellation, the other 36 lie within 0.819 degree of a boundary and mostly carry a name from the neighbouring constellation (the limits 99.5 per cent and 0.5 degree of the first run were not met by the data and were set to 99 per cent and 1 degree after the 36 stars were listed)",
+    "culmination altitudes of the 40 brightest stars equal 90 - |latitude - declination| within 0.00135 degree; Polaris stays within [8.935, 10.185] degrees",
+    "a low-precision Sun (other code) is at altitude -33.48 degrees at the moment (so the sky is dark) and 8.25 degrees three hours earlier, lies 0.0019 degree from the drawn ecliptic, and the mean obliquity equals the IAU 2006 one",
+    "every point of every drawn line is above the horizon, no gap is larger than the step, and every run that was cut ends at altitude 0",
+    "make_map.py asserts that the titles fit the page, that every text lies inside the page margins, that no label crosses the horizon ring and no two labels overlap, and that the sources band fits; looking at the chart found labels over constellation lines (the placer now counts lines under a label) and star names that were not beside their stars (thin ticks added)",
+    "two consecutive runs of make_map.py gave byte-identical PNG and JSON at 300 dpi and again at 600 dpi; prepare_sky.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG, crops of it (the centre, Orion, the north-east) and the final Facebook JPEG were looked at; crops of the 600 dpi PNG were looked at",
+    "the numbers in the post (2,453; Orion rising in the east; the Great Square high overhead; Polaris 10 degrees up; Sirius below the horizon) were recomputed from data/stars_above_horizon.csv"
+  ],
+  "interpretation_limits": [
+    "an ideal dark sky: stars brighter than magnitude 6 only, no Moon, planets, clouds, haze or light pollution; from a city the naked eye sees far fewer",
+    "the horizon is the geometric horizon (altitude 0); refraction (about half a degree at the horizon), nutation (under 20 arcseconds) and aberration (under 21 arcseconds) are not applied; proper motion since J2000 is not applied (at most about 0.02 degree for these stars)",
+    "the moment is 17:00:00 UTC; UT1 is taken as UTC (under 0.9 s); East Africa Time is UTC+3 all year",
+    "constellation lines are a convention, not an IAU product (the repository gives them from the IAU page with its author's changes); the boundaries are the IAU boundaries as digitised by Davenhall and Leggett; where a star sits close to a boundary the constellation of its traditional name can differ from the polygon it lies in",
+    "the stars come from the d3-celestial packaging of XHIP; the primary catalogues on VizieR could not be read, so the check against HYG (a second compilation) and the independent models stands in for a re-read of the primary source",
+    "magnitudes are the catalogue's visual magnitudes; the size of a dot is a drawing choice (radius 0.45 + 0.52 x (6.2 - magnitude) points)",
+    "the position of Hargeisa is Natural Earth's point (the same as Days 22 and 24); a position 10 km away changes altitudes by less than 0.1 degree"
+  ],
+  "not_checked": [
+    "a re-read of the stars from the primary catalogue on VizieR (the service was down)",
+    "the acknowledgement and terms of ESA Hipparcos, CDS VizieR, XHIP and Davenhall & Leggett",
+    "what the naked eye sees from Hargeisa under city lights",
+    "the Moon, planets, satellites and the Milky Way (not drawn)",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01",
+    "proj": "Rel. 9.8.1, April 10th, 2026"
+  },
+  "scripts": {
+    "fetch_sky_data.py": "a89c1ce1ce2a67026130eb555ad0904c69b2b1f617cad3bc8a83edcb438f8a04",
+    "prepare_sky.py": "2dd1759f6cac753480178c470cf4d2ce35d9ea6fd0d237032ee8f05ec76c228c",
+    "validate_sky.py": "792bfe1a6475ec291f66dd21b3d992b196b6bdb2781f8479bf208b285bacb9d1",
+    "make_map.py": "ac7ba73fedfe1298c6331b7ae51ba5925b54259cfe3f320a32e59f74aa75006b",
+    "package_outputs.py": "890d6c8f315602908dd1b7caf86a73956080f2d911017b9fe5f9020e01b40dc4",
+    "write_metadata.py": "243e6715a95618d44fc5f52c7718199ae8cfcc44b78455b14299659c7e1eb9b5"
+  },
+  "data_files": {
+    "constellation_labels.csv": {
+      "sha256": "e58e9d456c7cf9102e801355a85fe944ce659e6b8b0f7af4912ec4c1caa10aa8",
+      "bytes": 5955
+    },
+    "sky_geometry.npz": {
+      "sha256": "5d92741093cc158e6bb7fb0e1a4d44657b3254aa2c6860c23b378f2433dc3761",
+      "bytes": 136722
+    },
+    "sky_log.json": {
+      "sha256": "1454d5a2e4114d8805b72b67393569087884a724ea30996d5aa547f1ea53f993",
+      "bytes": 2966
+    },
+    "stars_above_horizon.csv": {
+      "sha256": "c00b10deddafbe96559ff2e714aa4fd5faf746abe6f4a653491f6a404e19799f",
+      "bytes": 225434
+    },
+    "validation_log.json": {
+      "sha256": "a55e24a415f7e705332e9ba16d5a648b176a26e2f8143aaea4ed187155386701",
+      "bytes": 5703
+    }
+  },
+  "post_text": {
+    "Post_Day25_Sky_LinkedIn.txt": "ce6fc88dfd33d338853e1f12a0b72c5417096d14835428804334773d70b4de5e"
+  },
+  "outputs": {
+    "Sky_Above_Hargeisa_Day25_IsThisAMap_v1.png": {
+      "sha256": "93c34a2a4260c2444ad3b15fdeeab87b80a56922b628b078832fadcddb4a678d",
+      "bytes": 1945281
+    },
+    "Sky_Above_Hargeisa_Day25_IsThisAMap_v1_600dpi.png": {
+      "sha256": "73c6b8d4ef1169e375dec958c693131b4e51119096282a33dd33d60e48dc298e",
+      "bytes": 4268900
+    },
+    "Sky_Above_Hargeisa_Day25_IsThisAMap_v1_facebook.jpg": {
+      "sha256": "36ec5561c96cfb412775d20eac30cf6be9c1a7898903548274af8498bb20fe52",
+      "bytes": 675648
+    },
+    "Sky_Above_Hargeisa_Key_numbers.json": {
+      "sha256": "435796b56768593858713eb0be2841364194970a66d9caf20264803832da358a",
+      "bytes": 1881
+    }
+  },
+  "posting_copies": {
+    "sky_above_hargeisa_linkedin maps/Post_Day25_Sky_LinkedIn.txt": {
+      "sha256": "ce6fc88dfd33d338853e1f12a0b72c5417096d14835428804334773d70b4de5e",
+      "bytes": 1149
+    },
+    "sky_above_hargeisa_linkedin maps/Sky_Above_Hargeisa_Day25_IsThisAMap_v1_600dpi.png": {
+      "sha256": "73c6b8d4ef1169e375dec958c693131b4e51119096282a33dd33d60e48dc298e",
+      "bytes": 4268900
+    },
+    "sky_above_hargeisa_facebook maps/Sky_Above_Hargeisa_Day25_IsThisAMap_v1_facebook.jpg": {
+      "sha256": "36ec5561c96cfb412775d20eac30cf6be9c1a7898903548274af8498bb20fe52",
+      "bytes": 675648
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "Berbera": {
+  "lon": 45.00483,
+  "lat": 10.44212,
+  "ghsl_name": "Berbera",
+  "polygon_area_km2": 17.0
+ },
+ "Borama": {
+  "lon": 43.18138,
+  "lat": 9.94218,
+  "ghsl_name": "Borama",
+  "polygon_area_km2": 17.0
+ },
+ "Burco": {
+  "lon": 45.54376,
+  "lat": 9.5246,
+  "ghsl_name": "Burao",
+  "polygon_area_km2": 30.0
+ },
+ "Ceerigaabo": {
+  "lon": 47.36921,
+  "lat": 10.61166,
+  "ghsl_name": "Erigavo",
+  "polygon_area_km2": 6.0
+ },
+ "Hargeisa": {
+  "lon": 44.06574,
+  "lat": 9.55459,
+  "ghsl_name": "Hargeisa",
+  "polygon_area_km2": 84.0
+ },
+ "Mogadishu": {
+  "lon": 45.33187,
+  "lat": 2.03199,
+  "ghsl_name": "Mogadishu",
+  "polygon_area_km2": 186.0
+ }
+}

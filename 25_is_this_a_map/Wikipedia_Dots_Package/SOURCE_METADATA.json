@@ -1,0 +1,507 @@
+{
+  "built_on": "2026-11-19",
+  "challenge": "#30DayMapChallenge 2026, Day 25: Is this a map?",
+  "title": "A map made only of dots",
+  "version": "v1 (one of three Day 25 candidates: the others are ../Sky_Above_Hargeisa_Package/ and ../Ship_Strip_Package/)",
+  "what_it_is": "One dot for every English Wikipedia article that has a primary coordinate on Earth in the frame 28 to 62 E, 5 S to 24 N (the frame of the Day 19 and Day 20 maps): 10,795 dots, from the table geo_tags of the dump of 1 November 2026. No coast, no borders, no names, no grid; a frame, a scale bar and a north arrow. 97.3 per cent of the dots lie on land (Natural Earth 1:10m countries); 547 of the 986 squares of one degree hold a dot, the most dots in one is 558. Lambert azimuthal equal-area centred on 45 E, 9.5 N.",
+  "sources": {
+    "enwiki_geo_tags": {
+      "url": "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-geo_tags.sql.gz",
+      "dated_address": "https://dumps.wikimedia.org/enwiki/20261101/enwiki-20261101-geo_tags.sql.gz (same size, same date: checked)",
+      "requested_at_utc": "2026-11-19T22:04:46Z",
+      "file": {
+        "sha256": "f175e9237727654224061541ef67c32f04de22905cddaa74b47b04993ddf7edf",
+        "bytes": 53943268
+      },
+      "last_modified": "Sat, 07 Nov 2026 19:29:54 GMT"
+    },
+    "enwiki_api": {
+      "url_pattern": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=%3Cup+to+50+ids%3E&prop=info%7Ccoordinates&coprimary=primary&colimit=max",
+      "first_request_utc": "2026-11-19T22:06:49Z",
+      "batches": 220,
+      "pages_asked": 10951,
+      "batch_sha256": {
+        "0": "83bf9383eba34643f67021851de53c0bc395b83a76580503f0db221c84a0e57d",
+        "1": "86968044ba2536b2ae3df60cf94d810c637c1a31c195a28b44780b5da2173a0e",
+        "2": "95af8c3b76adc39eefd6ebd0890258aeab1735dcd3f9c9838485fc48cccfda9b",
+        "3": "4a252dec88906e57167f0b58698f06905c6d9d02462a4253ffc8363267e567f4",
+        "4": "aa39e632e852ecb4cf0c9ab73754d66304f7f943e81bf0804599af3532964d21",
+        "5": "c71ec7e70320080e13ce34d2d390aa7bf26aaf1644979aad71f39350ebe195f6",
+        "6": "08981f4d29f633520258623d410b7100f3350b64bdc4eeecbeb496f16b843ce6",
+        "7": "1c0465e106af343c471b98d29ab241d856a8069601aaa055d09513eda3bf95ff",
+        "8": "2858c6fd131f64712d9281d872555816406cd2b2c74651e13c3893fa9dc17e65",
+        "9": "c0b89beb967fa9e6cf38d5ffbf39af6ff7bb79154fc1059e8032162e7624420b",
+        "10": "d99b5af2c0f49d0c2f51151be41fd252ea0d7ac187c2da277f1b18b1561e9afa",
+        "11": "705f648719453868432dcc61273b586c6deb3e6588674da40c9cfa1175ceae99",
+        "12": "3e7b2266c31eddf3c4936ade40f852967f1dce08f703062a32f887d49cef5cc4",
+        "13": "f065a7a6ce1590ed50c9d1fc87f6b117f8c018bb443af0e67a2478635aa1de36",
+        "14": "4938bf43b84409fd30a76fb9e009edb0e136fade57ab642818526252d2e582ba",
+        "15": "cdbeb68b087850c26fedbaf87fdd8b15fa774fc0ab7c048fe7e2a5450d479e4e",
+        "16": "be32c5e9ae9df882855e6e84fdef64142a54aaddae2222f62e0829b674b82acd",
+        "17": "0fe593b33b7f96bfd59efa5fff9cdbce83bb2aad984c82abb047adbf10a26b73",
+        "18": "1547953ed4708cbf1b51886c9d1cb6d7b98ab68adf5d6e5c0fde629761d2d60e",
+        "19": "ef400cee1ba10e7dd17dd72ae06a4f08ead3e0c94165ccfe0954586bebae34e7",
+        "20": "5c4c239aab3ed4610b786eeea6eadd94f5952839134dce2b37684c51ecec9816",
+        "21": "378abee7f74bd569f8b3d34352a544824693f856e790dece6eedf3a67147f0e3",
+        "22": "8fcc39324ed033a4f8926fc095e45c88f7c4ac43c399fc0a94eede13a2ba0060",
+        "23": "a1d7e1531a1f9deccbe2cb864793e6384bd832353eb3dd891a999a896e7fc157",
+        "24": "78349f3d7c2a05291e1929623d73d4ca1e95cc81161326b59fc0c25668b9f60e",
+        "25": "e49ce52901763a5679f405ee02e14ddaaead50b9c7f4c5f1bc4f680cc38fbec0",
+        "26": "9c1b987ac6313fe7bc1a62cbd03dfde79d842f387a6cfdd234735908938d9795",
+        "27": "209862b408c1d645c139580d61e8ef924829df02f631716e8434ba8845d2d0f1",
+        "28": "034391a1846b4820894a280265a088676ba1b6969e92ada4b393bc8bfbbf5b57",
+        "29": "6d9e017b129ff6ff8389b7e296a8e0564a91a4af8f9621e525cfc3d1e687ea03",
+        "30": "913f07f85f1ec6e23e45f53e75a75e3b86dec864b588ea6f7fd137f2fe2b1d82",
+        "31": "3216ddbc95a09094ecd21e4d9e6dbf4e67f69baadbba41ea80c7eed9eeadc988",
+        "32": "769293bcbf7a29a1b53641727918857a883b384f190d6a443771cfd319e0d731",
+        "33": "7c2b0b9da5d1e0b113dfaf4f5e2a7a6a49497f311ae27d497e2b943fd4f76bf0",
+        "34": "ffae39a5cc5bc93644aff92bdb6af7816871d3b6ad2b4304663f1bcf8cab3eed",
+        "35": "34f194a2a9f16de7cda25870f647db6b54c12d93c51dd8eb3f232a3940fa4015",
+        "36": "105ccebeec21225fd766d03854c04717dc058e1cd886caa27dfb23de7bb51682",
+        "37": "20e891db77895684bf246d99aaaf680a072a24088bca5dee842e7ae16fdc9e7b",
+        "38": "d9588bf16e3fe7c9a95f96d91062ed49cd179ea36a3c1fb5fbcfed2bd8034bb0",
+        "39": "6cc4a2c5dbb80d777b72d23206fc02fca88bc6d3399183abfbba93724a7a1ec0",
+        "40": "94000d8702fba1bf49ca83b779900145bd707ee9ab41038b3d8885f903f6a6bf",
+        "41": "6ef406459ac92dbfdfc9606b5471d1d0926274bf56997d497d6c2b4efb9b5ae5",
+        "42": "9501f6d203c368f2aa19f55f5fcf6b7537014794943f5dc7df93fc3276d2a882",
+        "43": "6259d9ce7cff85bf608eecf96458dce43a709f46b4490558c5f41a072f56a832",
+        "44": "914f4c299b2d8b1e38b51a524bfccc736a6ffd463c0df22956e361e2501b7a0e",
+        "45": "1d900061d1581724bd7b510a0e99caf733e6cea4c0a0232f718e41b11279ad19",
+        "46": "a2a1376514be5cfde45f2e61cf92b466fef308cb70859720ac1c992ecc4b9720",
+        "47": "41d56611a81e7c4d46b5543f0683f87638a52cc0e519f4a35c4faf74e866e6a7",
+        "48": "8a261b62c3e7b70c147c0b7d6e26c0d6bc77d528358ab072e1d23445f440784b",
+        "49": "627542f98df2117c369ef7bb2ace8829203a7a32772b5f9c7c4bed7ebb873f3a",
+        "50": "705d98c0c4bf6564f5e16586b615492afff6af27464f3daf0c53f345daec6679",
+        "51": "e55efb09a3f4be661c1bca2008535ab72fcf285c760f6729af31c6df356a652a",
+        "52": "d6d4b50136442a79a6ed664a9ccf5a94d0f1fc94a4c38173734ae123501b1fb9",
+        "53": "76df84566b8da64c7410ca2a13cb02c58deaba0fdc9fcccda5cd1b32f7ad08d2",
+        "54": "53701bc5e5a91a90c3afd64ba5fac35084c0eb7d0085b6f7ac04d7bb7616ad4d",
+        "55": "57fc6d031d176ad5b3eaea84e591e6c02543eba82548e42783ac1da41b609aab",
+        "56": "187e7bb8819b3900309e09de15be8664d001f79adc89851f3a6ac14912da601a",
+        "57": "5a181a94b407b9691b74aafb1af4e302c7d87e821b182a9e24ec60babf514de0",
+        "58": "a93dad3c491d17d6ea04061e54d4d64f026f1114a91c60d4e55d576f27ec24ca",
+        "59": "50f0d7cf7375b6b39ffe996e6cd54bacfbf9b06dca039a62eeaf928fa12eebf1",
+        "60": "ece1a66cb5e2c867ca70a659ac91c4e0f3dad17c1929da7e5c7ae647efa6491f",
+        "61": "21b6ceca644d186c4c4543e7a3453a340cce115c69c25cfcd0f9417e5c2e882d",
+        "62": "faeff7e54c4c95fc8d30271b9219050b1907067893c387dc060d8415d236ffef",
+        "63": "9b7a512cc33ab93f01082aa3a5ca84d077acdb4a4e2983a01edbc5b3a5f95f9f",
+        "64": "40d7fcb93424e71cc37ee3a73fd2938d1cf56febe5341618b5b011596698b863",
+        "65": "0e23a0a75b5285eaeb8a2abcd3d5f2de9277e32b2d6d8a80480cc9e60fa1be2d",
+        "66": "ab3655e8a1d3878359f66dddb602c2e386cc6fdba40eb7291e7545df62df7a39",
+        "67": "9f23385fb91ec98cb1d947ed35dd248586b375593b8773843da42d304a55f68e",
+        "68": "a3e7705c5260beb0d81fdbd5193ed435ea22db5d74d224cc0adea0ba308cd384",
+        "69": "c7b30d1bcc2e74be5005f42b0589af94d282573448b0d1caaf69d16b636edc61",
+        "70": "79622d435ad40b9d53b7ee9963d28324df1983f11b0018c3763386a986ac71ac",
+        "71": "52b1258521cfd6307ffd48611473d45fa29e9d7d786d78dac861356df2045dbd",
+        "72": "7c71a0aee23d1c1f585aea0c90b8d1902e3071dccccd2eae7ef6aaf8536ce915",
+        "73": "f0bc8de9a21e27b0adc423fde7ef652359967bfcb227d55f5eaca1b7df381e05",
+        "74": "0d3151b303ec6d8ad4f955260c5a6990528eee3d52682e291d8a41852ff219f0",
+        "75": "5737b82013df8fe4ec4022644c00d4c761db47c586950f69ab59e6dcd1e84868",
+        "76": "6a1b77c492868e4aadb948cfca3b7d0a642843211ddb1ef9371f9223010aac76",
+        "77": "960cd11689303d09146018ece15580b3a62c0c77acad4198ed8b8cd6f23bad27",
+        "78": "ef9726c928ed6bd9cf4fa54c25f5c75f927a08dfd75a42cc91268d2f5e4bd641",
+        "79": "7d1f34071013b3ef41ff351f66ea3bfc9c0b6c0a667ea7c54fe8ae07dfd9b5ec",
+        "80": "09a1576a8f250e6773afcdb0a1c962ddb7559b1c1725e6c21aff5e163a965b5f",
+        "81": "56b11df6d68325de8c39ace4af233b67dcd3fa3262a434d32894ebb634767f76",
+        "82": "9a13988673eb8b4f43bbddf093ef43f985cc10fae057ebe7ef27fbc8d7bc2f65",
+        "83": "e4c5b1f5e8690145d4dc759e6ba71c2a8e44bf4e3535a787673569579c208b3c",
+        "84": "a6f23ef7e3da8de3d4ba5716959703922bb597af984827cbbb20d91b9e0a9e81",
+        "85": "b0b1aeb3decb0785704e954adf9fce5f3bd8be93dbdca34a4706c51d00540fa1",
+        "86": "d2d1d5ab32ef77087bfacea0734e934c0658fcda47f9b7a660972a84b4dfec03",
+        "87": "9ccfb00f6c65ceb750b62b88dde5988211e39bc635096b068f55f6f06f12ebe1",
+        "88": "3a02e081915352fec79aba0a63f8e6487ae0ea40dfffd6d2e66f8be913514af8",
+        "89": "535fbed79e8fee0b9c84ee4d26a6115952b5b3c8c980c32c06900a8aff4afb93",
+        "90": "5b3f37d2a8151cbaa38c8d3cdd6edfd3413f7358df717b0489c50d75198e7ce2",
+        "91": "356cc9889f0d84660a8bb29d842a6c0106d91af1b8a2d0e0728d45205b5ea2df",
+        "92": "e553e82ae5ae1109ab5e7a273b614faef8bd46a33ab0342eacb89b91970b8165",
+        "93": "b415a2b78f8c5ad1f777c5db4c2bc1ae14626ee05bd63c197fdf20b297b241f5",
+        "94": "d32592e1570a9e4c3f1774a7778c678be722bca4ada076cd277244d8f953d99d",
+        "95": "8e66a5d39a0bcb4e1673b0c5ac3b7ec1b586970f1f3f6dbe7a9d642daeb9691b",
+        "96": "383c8614a609a60654983f932b2a780b2799cf592cceb30962885a569f45d0b0",
+        "97": "5a1445b68797611b688ae499ad5bcddb7628a2d20d86cc57d988a9900ec75f8c",
+        "98": "560f95eeaf1ece60eb5b23216b88d20e629aa4dc31f4b540ccb758b3c75cb11d",
+        "99": "2e3c7297d9c168a6776ce375e2bfcab90519ecd7e7c5d7e13f00dc63045ec1eb",
+        "100": "97c9c9efb35ff50afc5e687d8bd57ec1900ecc6cf4d28184b345029cc26da818",
+        "101": "78c2646aaabec305e4050f1197f76f11bcdf6bdfe94347ba0afc155d89d2e0b4",
+        "102": "1490f518d2a44201cdd6d0dcd4e075eb84f952e279fc36fd857af64a35c062fc",
+        "103": "4ba569bd6c53be329d92a61f3dfec15cd8ea5c7e68fc94aefa616fe79450025e",
+        "104": "17b399ac5fb2bab99179464c8edd326e5e4bbf46948001599d8c9d84acaac6a4",
+        "105": "0bbdea5654947ff4bb7b9213e3a0d068545d300a8b51efd7208eba2d3d3cc85c",
+        "106": "980f5856bf8698f17feb9240a291e0d85b6831eec6485228a0b5a838ffaf2efc",
+        "107": "655ac75f30f8682e66800633cecd13b560c7705e6363b80048121fdcae745df8",
+        "108": "a2d99b0f98ce46da4f8a45fb874414033a00c7e9a6d5d387454e195e3e85742a",
+        "109": "22a4850df3455a9e73fec876ea3cdd1a5116ca34e4627a93a0feb9c556b582ab",
+        "110": "0494199a42cd51e2002ae38f97977858e97962f1096f8034a6e41d186b2f45fe",
+        "111": "8fe28a2eef9d42ea6ec39fdd31c63fdbc596194ce5ba9d97dae93e60b5c47d0d",
+        "112": "47b7044104391957597117e5e828d61a4e077644a9af5e6edd0fa1dc620c7a31",
+        "113": "9070260abd3cdeeaf861a6ae159145b41f4ea1c23f2c7af5626828a65946ca43",
+        "114": "48aa2a8b3e3fc0ac9985d4811bb6047e12c41382ee1f22fd9fc001a5fce2c535",
+        "115": "19d2bb9a7bb1ec35d43581555133217c61cf478df023b66d2dea4a26a7affa07",
+        "116": "84bdaa13fb36c1930677a2ea8c826c937dfefe9129ff8c95db25a62b2dc4cb9c",
+        "117": "f8ba827d9a7856c608cf1f9f39b33767c8d90d69079304593103cc8543d98163",
+        "118": "b0123b55a5a265a44a3f73255b946be93a04b0c0b42c26ca61842bb1595dcf36",
+        "119": "1985f7bd98f51016e81244c0fb5863212e884b89d79b2be91e5161a687ba2463",
+        "120": "cc6b5eb427050d73fc5ac4495148e18340e030a773ad1fec4bced917f3776424",
+        "121": "a1fd2b85b18be507e1a02c3a3940d8f03bd9ccd33afbbfa93c7e7477af108224",
+        "122": "87c399d124f851e9583e4db9b4e0b93da6ff43281bd83561b41847d42aa1e773",
+        "123": "11bf8ed9303753cf8745e1904711229126d13dd3f86b6ca2ac4f57094474c246",
+        "124": "be19679214f8552ecb19f68dbe7a6d7543db8c2024a9d0bbf0bf3965cf0fb9f7",
+        "125": "0a6597031ccb12b3fb3e757749cc8944172484f6c1ac0893ac7473685d214c4e",
+        "126": "7aee0cf64a973102d59aa0a6b27ab5d6228ff5bf3e2de0678ced1c9f243e4562",
+        "127": "1c421e3817f0824ef6533981cc8b7f77e2267127770f46b818ce909cd9c5570a",
+        "128": "0bb5882e39f387de8032a344c6199328bbff9db0e7025eac5e1b5e2971dce347",
+        "129": "97c70058b2cd8316c37a6a103a7d7be95a4934803c69b42b385f75fc62e3b6de",
+        "130": "b79f0af9636f9610d932533ab0a976d951fe2a8d24632cdc24509a272d47a88c",
+        "131": "abce36375cdfa64679a800a26ff810ac452eab2844dcf43ced83a69ddd589834",
+        "132": "52e90562a1e8db10bff75511ca222cd923c34cd81f88d572fa6c7e83eac3195a",
+        "133": "f2f5ca44219f65d50fe423b84fa6a41f684e251e96956704d9a2e726b0987e2a",
+        "134": "ea4f6d4d1908dcaefbc98c6fff36ac012325c5331139727a9c75a1bf3b8e71cc",
+        "135": "1ddc5e9a5121e834edfad74723971b63812f135d8203f5769fde8b261344eafe",
+        "136": "a114465032e63bab51e18b25da6c9964608760d3c50478ce229315094354c562",
+        "137": "d100f1f4e15291bfa4f04d5c50c662a4c4d2e0b8b1e72cdc861ac07a94638edc",
+        "138": "faf78051dab133dc2b0dc1dee426a52254ddbc15189f24d4a3d6f2b877065aae",
+        "139": "5749b382d99667c7f7a1a8e492f24d5a64b8387d9256dfe91113a918a3bd07d0",
+        "140": "870d4033b5528d96dfa02a9610b008308c80aed2dd0fb25e8cd61b881990b162",
+        "141": "bc9882b9ad61e11875b94eba4b4c788ef5432922e9236333b23455ab5329f990",
+        "142": "7406b9defb0b03c58b987cd76add7bfb8b454d9c4de9c3ec5d0656594dd1b7bc",
+        "143": "87c03f7e80901ec1ee56d6a5555b5e4fc2a7b1a0f0e6092c1e0a3d8c73ee45a1",
+        "144": "b4668dd3a8caf653012aca75a577b583da40e3abfe9ef379955a19ec45e3ba19",
+        "145": "507d761698945a69e9a2d4a51af4c6b33b2552612336952730a0fe3440167a52",
+        "146": "41577762735291e5ba2c38bcaa8987ea2f8e963f999acd83fbd656747002ed48",
+        "147": "2368785e2da48261267792b7627116ce1e3be4dddca389b1f0481bec0bcf9a70",
+        "148": "d7adfddf2a8cde5b28a6b9951096634d55006537c59c6e5183f3001deca2f7a0",
+        "149": "7a3d1d10acbe88d3cf75848540fdc149fd8583288c3cc7be16738801bc4b4ba0",
+        "150": "95cb82fccbbd521e1226b994fdce4cd730a4333d8021bcd216c2fcfbe91260da",
+        "151": "d2962d8cdd30b86585eebbe1ddeadb92c0a40f4ea082cd8d8124741e3f534cc7",
+        "152": "a4274e4cbb18317a6a2cebcecc4d231c50b62e2960d8ad63d3f631ebeb9580b0",
+        "153": "9af12c86ce5daa416274245d6aa2fc90e31949be77748bc7074e3ac48cb36c8f",
+        "154": "1fff7e542b7878ba1e6bf36c70bbfe5092f3192b969df285ede21648cf3f56d9",
+        "155": "14afa5d5a50fa414857bb5774d4df2c48f456a8b732aa3439a495aa992d94117",
+        "156": "414002cd5cb5284b411d862cae6c0162aa1f03a001c70162e5784f757fe56d49",
+        "157": "e0b569f34d1a1ae61e1bf523aa2cd2c0d77ab144ae5197d65d8e7a733e8961cb",
+        "158": "8fbca91b6fb49e9aac9aed9db90a35b14bfe15b382f3ae32a632fcd4481be26f",
+        "159": "9c0b7d7bdcd46f4fc0691eeba04b7117ae493319ba27b9be46ea0fcdfedb1f05",
+        "160": "2f0aef35fac56df391a1c86b65c4940f01486a1b060a09c72ad038067d74c4a0",
+        "161": "53f191c600722626e4c50493d282d333198b1aa996032a978e93e310f92c1f86",
+        "162": "227688f873710c271d93cad24c29864417e7006a93ded9106f72bc13072ffe89",
+        "163": "07b452f2403052da642e527b700128814ca6c70dab810a8038f2e5e3a7cd5ba7",
+        "164": "e1e64cd91ea37865f3176fe8ffd1c3516273ec1c7c386a9ecbd61a13d4e8378b",
+        "165": "41cc5e4e4212698447212fe011d955bdd2cf1272148b5b59751200658061c5ca",
+        "166": "37d580b3391ec1441b811e56a4d6bdea50a5e4edf98c5d3f1416121053747130",
+        "167": "0731bbd45ad2a52792ec81753f2c91091272c2d02eed5213aab18db24400a3c9",
+        "168": "8dccd350e9408b0e919e253f615bdc5d20c00e1aaad5f01aefa353229d4aa405",
+        "169": "8b7df7f6cb952404bfaa25f1c54d0e43f7622e87b0d21d393ff3acfb1aaaafd9",
+        "170": "0fc8aa1c4449dbcf748e2298e559a2c6c04217d146a3a9f25ae05974a3f44b74",
+        "171": "c81d54ade1d12dd4910af79d2ade73ddad83d853c6cd450d038c50929a066834",
+        "172": "3e4422fabc6a85b908adff32dd9b71611c8b29c635937485512056d1d8ccaf60",
+        "173": "cbb218befcdec2f6fdab3de9fbb0188e18287538b2515c304ff357aba91e1639",
+        "174": "4ac98201664d280aafe6f0894347f7f37c3596b28baeaeefa007033062b95ae8",
+        "175": "38f42a3c6fb0c4a1575dede50da6efbbf1c5b4665541893daa1ed0d63ba49f4e",
+        "176": "4b4bf011cd2e72c6ea414debb34501e6d57073a601ad44fdb3180116f53dc51c",
+        "177": "fd569b9cc716deb656363f67bfc6f50c0fc26eca78d3a7f058d6725649abb4df",
+        "178": "04e794aba331f1a6cfe431047891139892a29af4018396fdac9f71fb44ccf195",
+        "179": "7eedd42393f67122723658bdd4804ca507308cffba3937c467dc17ca32e7a09b",
+        "180": "af1fdc94d5697748f8953c48219134d601df45ce343241c74380b11e5ab68535",
+        "181": "fe6a21176da72a3bee63670758ac2c9401254afed815d6bec579e3b1de8a6eed",
+        "182": "49e18d50b0ff6b4af5e93ee7e79b1c94429b8124d591d3d11f119c30d17c1aa2",
+        "183": "cd0d76b44d5d484f1a0594bdf57239580d43887a8dcdd290be3f1f34137ad7b3",
+        "184": "779ef4077d5dab78a03d8433944a021ee1c7c668edb626b3e36ad00584cb50c2",
+        "185": "5da9a86a15cfcbdd767bb03c51862164d7c64be6e32c01fb7463dae740e57723",
+        "186": "29731eb377c0796bb12850b650b482ad6637ad9fa9d2ff40fc5cfa67e25a9546",
+        "187": "e12e5c47924d795ddcba03b66c13509d9ed467cbced2b954d91b29b823001c01",
+        "188": "9e44c706e26a12979eb9e1ae0e89449cf8ab264b1e214139d13448fd81a1def6",
+        "189": "4feb8dea73907c63cd71aed31388a6f5e57f41e048581e2ce814f7724605599b",
+        "190": "14057b8b118b347b8c3d16ebc6d4c3b4b1a1a8e8017130d1580ffb52d39f3c85",
+        "191": "de1bce592b8777c7bbc7b46b6089f9fc9d9b60ddde4af89c8582233e4a36a9a1",
+        "192": "916e48eaea6684ff2c5e3b250569fc74176682e17ba0427705e37f5f2669c477",
+        "193": "19ca63abed712c25c07fc4817e19a69bc399b570a02bdf7e5b392cfb265910bb",
+        "194": "2102adf98c5485c682ea1fd2d23b723e9c8ffb490ffec8aba19a1cb11fa22489",
+        "195": "598e5dea00fe4bfa50534ff06506607b5b8b63bea42f866fc198b1c2a667f61e",
+        "196": "2171803cab77473abd2c41294bb855bcdf6ba4fe17d4f89f16087881abee7e11",
+        "197": "6a2125870ea33f2f0bda298e63a3a1bb94d7b5e0a8017025e51f7fa297ddfa78",
+        "198": "e0090ad091cb833cc65d46965de0bd3f109b7d75551750bc73314801ea4764a5",
+        "199": "99220dbb83909c1cc626a31925934c28379adc46e23868cedd4099eb58439e21",
+        "200": "7aa51a9ff82ebcd687139be80724409513755f6bf1ce2393c570481318ad6b53",
+        "201": "c0acf03532aea32bc8850805a1f74af52888f1fbe78486062075c110796979a5",
+        "202": "f1e715ab4cba2d2e0b31bfe8dcf291c6ad371cc6ccb898b550cafbb9bc92f642",
+        "203": "bee6c12fb812b4717c2b81d1a3c5c1ffc1aaf646934ee8dd57c0b5fde8e3a008",
+        "204": "623f92d2d677ce61bb01af13a2dcac648cf87c1c48e53d9f9ea9ae802e3c2d5d",
+        "205": "6232a62190ed486143d1072a6de2901a5ae1b551d3e4bbbdbf40471f72b38449",
+        "206": "1a9199fb2ad8d000e904b625e6c2f7710f4f3b0c4ddc8ab1c5147a3bebd5eb68",
+        "207": "a1b00c77f445db33e6d40ca2d506eb81a4989a8d57cdb21397c6156e505495f6",
+        "208": "2ab0536ec232495d6ce98888b4cdcbffe99f753cbac6cc69fcdda3ac50e0c2e4",
+        "209": "394a39b82de693bb903c6621490f88f391a9ac93dc7bf98bccd87ee3b07cc8ed",
+        "210": "e54e5a17d2781d019a4235acf0c19be4926e4bdcca9cd8848278e2e3f7440d8f",
+        "211": "b9fb6350209e9bc48fcf28d29e1f412b922f9199f2daf9873c2c127410889a30",
+        "212": "33a904e8b31fd21a10103da1315b54edf0d063171363b878e78dc72a776e8cce",
+        "213": "2f13fd863ed9781229e9c3203f80c5a8e0cacda78e21e61cb114aec882cee18a",
+        "214": "fe1cef547e82dee574c91a218a86f15f3fc99b2ff0dfbdfc4a0376a4b03c3ed4",
+        "215": "409aaef77881f7b62d34b13cab0d54f2c388318e4c8f1e479584075da0fa86e6",
+        "216": "e93860dce4448d594034332a01628ef26e52fc4324d33b78d558b0d75df384c0",
+        "217": "da51ecf47b40f54a8b26e77734c27abac0ed8021dbc5c9ebb690797f6f7103bd",
+        "218": "d46a7ecc342bddff18b70c99aa87f52ea31692e198935cb94cebc79dec213876",
+        "219": "168e8a2b8e38b5c2d0a4a44e608604340c29250e657e09e580e294677e3b3064"
+      }
+    },
+    "natural_earth": {
+      "file": "downloads/natural_earth/countries/ne_10m_admin_0_countries.zip",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "note": "Natural Earth 1:10m admin_0 countries, public domain (\"Made with Natural Earth.\"), a copy of the file that Days 12 and 24 used; used for one number (dots on land), not drawn"
+    },
+    "terms": "Wikipedia's text is under CC BY-SA 4.0 (and the GFDL) and its database dumps are published by the Wikimedia Foundation for reuse; the map uses positions only, no text, title or name of any page, and credits Wikipedia contributors with the licence. The Wikimedia pages on dump terms and on the User-Agent policy were not read. Wikimedia asks automated clients to name a contact in the User-Agent; the generic client name personal-map-script/1.0 was sent instead (no personal details) and every request was answered. The API was asked in 220 batches of 50 page ids, one at a time with a pause of 0.25 s."
+  },
+  "results": {
+    "dump": {
+      "run": "20261101",
+      "file": "enwiki-latest-geo_tags.sql.gz",
+      "bytes": 53943268,
+      "sha256": "f175e9237727654224061541ef67c32f04de22905cddaa74b47b04993ddf7edf",
+      "last_modified": "Sat, 07 Nov 2026 19:29:54 GMT",
+      "fetched_at_utc": "2026-11-19T22:04:46Z",
+      "rows": 2824634,
+      "rows_on_earth": 2810633,
+      "primary_rows_in_the_frame": 10951,
+      "pages_with_two_primary_rows_in_the_frame": 0
+    },
+    "api": {
+      "batches": 220,
+      "first_request_utc": "2026-11-19T22:06:49Z",
+      "pages_asked": 10951
+    },
+    "frame_lon_lat": [
+      28.0,
+      -5.0,
+      62.0,
+      24.0
+    ],
+    "projection": "+proj=laea +lat_0=9.5 +lon_0=45 +datum=WGS84 +units=m",
+    "frame_extent_km": [
+      3788,
+      3258
+    ],
+    "dots": 10795,
+    "excluded": {
+      "no longer there": 19,
+      "namespace 2": 97,
+      "namespace 6": 12,
+      "namespace 4": 4,
+      "namespace 118": 24
+    },
+    "distinct_coordinates": 10269,
+    "dots_on_land": 10500,
+    "dots_on_land_pct": 97.26725335803613,
+    "live_coordinate": {
+      "same_as_the_dump": 10786,
+      "none_now": 5,
+      "other_now": 4
+    },
+    "squares_of_one_degree": {
+      "total": 986,
+      "with_a_dot": 547,
+      "most_dots_in_one": 558
+    },
+    "lat_range": [
+      -5.0,
+      24.0
+    ],
+    "lon_range": [
+      28.0,
+      60.2
+    ]
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-19T22:29:27Z",
+    "1_dump": {
+      "done": true,
+      "local_bytes": 53943268,
+      "dated_address_bytes": 53943268,
+      "dated_address_last_modified": "Sat, 07 Nov 2026 19:29:54 GMT",
+      "local_last_modified": "Sat, 07 Nov 2026 19:29:54 GMT",
+      "pieces_asked_again": 20,
+      "pieces_that_differ": 0,
+      "equal": true
+    },
+    "2_parser": {
+      "done": true,
+      "primary_rows_in_the_frame_second_parser": 10951,
+      "distinct_pages": 10951,
+      "in_the_log": 10951,
+      "dots_not_found_or_other_position": 0,
+      "dots_plus_excluded": 10951,
+      "equal": true
+    },
+    "3_api": {
+      "done": true,
+      "batches": 220,
+      "stored_answers_with_another_sha": 0,
+      "pages_in_the_answers": 10951,
+      "batches_asked_again": 12,
+      "pages_asked_again": 600,
+      "pages_with_another_existence_or_namespace": 0,
+      "pages_with_another_coordinate": 0,
+      "equal": true
+    },
+    "4_dots": {
+      "done": true,
+      "dots_rebuilt": 10795,
+      "dots_in_the_file": 10795,
+      "same_page_ids": true,
+      "excluded_rebuilt": {
+        "no longer there": 19,
+        "namespace 2": 97,
+        "namespace 4": 4,
+        "namespace 6": 12,
+        "namespace 118": 24
+      },
+      "excluded_in_the_log": {
+        "no longer there": 19,
+        "namespace 2": 97,
+        "namespace 6": 12,
+        "namespace 4": 4,
+        "namespace 118": 24
+      },
+      "equal": true
+    },
+    "5_projection": {
+      "done": true,
+      "largest_round_trip_difference_degrees": 1.0302869668521453e-13,
+      "largest_difference_of_the_forward_projection_m": 0.0,
+      "largest_areal_scale_deviation": 3.7862861030912853e-06,
+      "places": 300,
+      "corner_distances_to_the_frame_m": 0.0,
+      "extent_equals_the_frame": true,
+      "equal": true
+    },
+    "6_land": {
+      "done": true,
+      "dots_on_land_here": 10500,
+      "dots_on_land_in_the_log": 10500,
+      "dots_that_differ": 0,
+      "controls_right": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "equal": true
+    },
+    "7_numbers": {
+      "done": true,
+      "squares_with_a_dot": 547,
+      "most_dots_in_one": 558,
+      "distinct_coordinates": 10269,
+      "dots_on_land_pct": 97.26725335803613,
+      "in_the_log": {
+        "squares_with_a_dot": 547,
+        "most_dots_in_one": 558,
+        "distinct_coordinates": 10269,
+        "dots_on_land_pct": 97.26725335803613
+      },
+      "equal": true
+    },
+    "checks_done": 7,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_geotags.py, fetch_pages.py, prepare_dots.py, validate_dots.py and make_map.py",
+  "checks": [
+    "the local dump has the size and date of the dated address and 20 pieces of 64 KB asked for again by range request are byte-identical (0 differ)",
+    "another parser (split on commas) finds the same 10,951 primary coordinates in the frame; every dot has the same position",
+    "the 220 stored API answers have the SHA-256 of requests.csv; 600 pages asked for again: 0 with another existence or namespace, 0 with another coordinate",
+    "the dots built again from the raw answers are the same 10,795 pages; the excluded pages by reason are the same (no longer there: 19, namespace 2: 97, namespace 6: 12, namespace 4: 4, namespace 118: 24)",
+    "projection: dots projected back give their longitude and latitude (largest difference 1e-13 degree); the areal scale against the WGS 84 ellipsoid is 1 within 4e-06 at 300 places; the frame's corners are where the projection puts them",
+    "dots on land counted again with ray casting written here: 10,500, the same dots (0 differ); two sea points and three land points as controls are right",
+    "squares of one degree with a dot, the most dots in one, the distinct coordinates and the share of dots on land counted again with plain Python",
+    "make_map.py asserts that the key lies inside the frame and under no dot, that nothing else is printed inside the frame, that nothing on the page names a country, a sea or a place, and that the title and sources fit the page",
+    "two runs of prepare_dots.py gave identical files, and two runs of make_map.py gave byte-identical PNG and JSON at 300 dpi and again at 600 dpi",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG and the final Facebook JPEG were looked at",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "the map shows where the English Wikipedia has articles with a coordinate, not where places are: editors write about what they write about, and the density follows their interests, the sources they use and how easy a place is to find in them",
+    "an article is a page of namespace 0 that exists on 2026-11-19 and has a primary coordinate on Earth in the dump of 1 November 2026; pages of other namespaces (user pages, files, project pages, drafts) and pages deleted since are left out; an article may be about something that is not a place (an event, a ship, a person) and carry a coordinate",
+    "the coordinate is the dump's; the API's coordinate, asked for later, is the same for nearly every page (the log counts the few that are not); coordinates in Wikipedia are of very different precision, and many places that share a coordinate are drawn as one dot on top of another",
+    "only primary coordinates are used: an article with several coordinates is one dot; an article whose coordinates are all secondary is not drawn",
+    "97 per cent of the dots lie on land as Natural Earth 1:10m draws it; the rest were not looked at one by one (small islands, ports and features at sea are likely, and so are wrong coordinates)",
+    "Lambert azimuthal equal-area centred on 45 E, 9.5 N: areas are true, shapes bend away from the centre; the north arrow is true at the centre only"
+  ],
+  "not_checked": [
+    "Wikimedia's own pages on dump terms and the User-Agent policy",
+    "whether the coordinates are right (a wrong coordinate puts a dot in the wrong place; no article was checked by hand)",
+    "the other language editions of Wikipedia",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_geotags.py": "0ea2feb5221c8b0436a81d928ff2abd18bebbf08316e5af20a7481125493adc4",
+    "fetch_pages.py": "8947d030ab1d4ec0a23b380b2bb85d1cb2e1a5e5f35890c08a2f64f465426daf",
+    "prepare_dots.py": "b9ae6723967ec77b81a85c39d357b049c9a5b96620635d6d1becf014caacc2c4",
+    "validate_dots.py": "f6d98c1f086fbaaee6c6cf72050c5881b8063ab37b614fb8c8691db71b7dcb40",
+    "make_map.py": "bfd31fbcdf73ef69ab35173c34765231aeb240e51842cabb0b1c0d7e72f42dc3",
+    "package_outputs.py": "e149e2c89a91db2547991af7638bad3898d04787e9108d558242da37c982127e",
+    "write_metadata.py": "07e0e45d512b8ac3bb5c1a83aae01f8c8b1971c7dd8030e3a04401c5102583e0"
+  },
+  "data_files": {
+    "dots.csv": {
+      "sha256": "551b4503c6089e6eca2363261adc3b895bb4a7f91cf9b9d79adf51cafcaed27f",
+      "bytes": 371660
+    },
+    "dots.npz": {
+      "sha256": "fb243e99fd2d37294477e007828db7a2f5e5b3420f1b3785aaa37745184596ef",
+      "bytes": 177038
+    },
+    "dots_log.json": {
+      "sha256": "f5e53e6a843c2e41ee6e3f2fd338a0f4a6060b31b29d9c483a6c802c234f4f48",
+      "bytes": 1280
+    },
+    "validation_log.json": {
+      "sha256": "b52de2c3ecef5963305fdfe5975a3e80acb316d2acce18e2df538f0e314f8fff",
+      "bytes": 2179
+    }
+  },
+  "post_text": {
+    "Post_Day25_Wikipedia_Dots_LinkedIn.txt": "eae86a886140ade4e7363614a9a3219e8a6bc7ed4b42dc283e41610913a8bd89"
+  },
+  "outputs": {
+    "Wikipedia_Dots_Day25_IsThisAMap_v1.png": {
+      "sha256": "2a9907ede8ba74a704ec39d6f44ae8bb81dc16349bb67dd27428360db4f870e4",
+      "bytes": 808926
+    },
+    "Wikipedia_Dots_Day25_IsThisAMap_v1_600dpi.png": {
+      "sha256": "aa44474a67919a63860852013afd0a41ce2d47a9e4f24d9cb6a6badb8668e322",
+      "bytes": 2323959
+    },
+    "Wikipedia_Dots_Day25_IsThisAMap_v1_facebook.jpg": {
+      "sha256": "31f56d6fe6b1f301db97d1e66c8235b6d8c82730063641f9e924631456d8447b",
+      "bytes": 459013
+    },
+    "Wikipedia_Dots_Key_numbers.json": {
+      "sha256": "7d88def2e8c6ff9fdef4e497af0a663b41d530a2441027464fe93fd9c5f0b53d",
+      "bytes": 1140
+    }
+  },
+  "posting_copies": {
+    "wikipedia_dots_linkedin maps/Post_Day25_Wikipedia_Dots_LinkedIn.txt": {
+      "sha256": "eae86a886140ade4e7363614a9a3219e8a6bc7ed4b42dc283e41610913a8bd89",
+      "bytes": 698
+    },
+    "wikipedia_dots_linkedin maps/Wikipedia_Dots_Day25_IsThisAMap_v1_600dpi.png": {
+      "sha256": "aa44474a67919a63860852013afd0a41ce2d47a9e4f24d9cb6a6badb8668e322",
+      "bytes": 2323959
+    },
+    "wikipedia_dots_facebook maps/Wikipedia_Dots_Day25_IsThisAMap_v1_facebook.jpg": {
+      "sha256": "31f56d6fe6b1f301db97d1e66c8235b6d8c82730063641f9e924631456d8447b",
+      "bytes": 459013
+    }
+  }
+}

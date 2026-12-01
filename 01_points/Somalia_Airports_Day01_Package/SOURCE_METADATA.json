@@ -1,0 +1,81 @@
+{
+  "retrieved_on": "2026-11-01",
+  "airport_source": {
+    "publisher": "OurAirports",
+    "page": "https://ourairports.com/data/",
+    "download": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv",
+    "license": "Public domain",
+    "file": "data/ourairports.csv"
+  },
+  "boundary_source": {
+    "publisher": "Natural Earth",
+    "page": "https://www.naturalearthdata.com/about/",
+    "download": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson",
+    "license": "Public domain",
+    "file": "data/countries.geojson"
+  },
+  "filter": "iso_country == 'SO' and type != 'closed'",
+  "counts": {
+    "all_SO_records": 45,
+    "mapped": 40,
+    "excluded_closed_classified": 5
+  },
+  "coordinate_system": "WGS 84, EPSG:4326; GeoJSON uses longitude, latitude",
+  "map_projection": "Equidistant cylindrical, standard parallel 7.5 degrees north",
+  "raw_source_sha256": {
+    "ourairports.csv": "1aab80ccfa203a0d02476c16ac282d9e787cf3d08700d7365c5c5502a0db8ba7",
+    "countries.geojson": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+    "esri_shaded_relief.png": "5fef92302aae103773d6c17f2980fb52ae26beed1eefdeed57629a984dcfe36e"
+  },
+  "basemap_relief": {
+    "publisher": "Esri",
+    "name": "World Shaded Relief",
+    "service_url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer",
+    "retrieved_on": "2026-11-01",
+    "copyright": "Copyright:(c) 2014 Esri",
+    "source_elevation": "USGS GTOPO30, SRTM and NED",
+    "terms_url": "https://goto.arcgisonline.com/maps/World_Shaded_Relief",
+    "export_request": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/export?bbox=39.4%2C-1.9%2C52.4%2C13&bboxSR=4326&imageSR=4326&size=2600%2C2980&dpi=200&format=png24&transparent=false&f=pjson",
+    "image_file": "data/esri_shaded_relief.png",
+    "image_extent": {
+      "xmin": 39.4,
+      "ymin": -1.9000000000000004,
+      "xmax": 52.4,
+      "ymax": 13,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "image_width": 2600,
+    "image_height": 2980,
+    "world_file": "data/esri_shaded_relief.pgw",
+    "projection_file": "data/esri_shaded_relief.prj",
+    "license_note": "Esri service terms apply to the relief image; it is not designated public-domain here."
+  },
+  "v1": {
+    "note": "v1 redraws the Day 01 map from SWALIM data; the OurAirports-based entries above describe the original version.",
+    "airport_source": {
+      "publisher": "SWALIM (FAO)",
+      "title": "Somalia Airfields and Airports - Verified Runway Locations and Aviation Codes, 2026",
+      "files": "data/airports/20260729_somalia_airports_finalcpg.*",
+      "derived_file": "data/swalim_runways.geojson",
+      "licence": "not stated in the supplied files",
+      "use_restriction": "Must not be used for aviation navigation, flight planning, aerodrome certification, operational dispatch or safety-critical decisions (SWALIM)."
+    },
+    "counts": {
+      "mapped": 73,
+      "primary_airport": 1,
+      "airport": 10,
+      "airfield": 40,
+      "airstrip": 22,
+      "status_unknown": 44
+    },
+    "filter": "none; all 73 SWALIM points mapped",
+    "checksums_sha256": {
+      "data/swalim_runways.geojson": "bc6cd1ce843198e2c2ca5750f0544cb3845240e4451a7d32be57c446fb0ad0c4",
+      "make_map_v1.py": "0a6c30a2447198824e411b5a602103727fbf3bef1dffbf95e2257a9905029c34",
+      "outputs/Somalia_Airports_Day01_Points_v1.png": "6b67be73e78869f99ae634d33e402ce293469fa945562cb2d1ad58a3e7b0cf63"
+    }
+  }
+}

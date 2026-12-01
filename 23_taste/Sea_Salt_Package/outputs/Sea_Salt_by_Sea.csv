@@ -1,0 +1,7 @@
+sea,squares,squares_without_a_measurement,share_with_a_measurement_pct,share_with_3_or_more_pct,observations_total,median_observations,mean_analysed,min_analysed,max_analysed,mean_of_measured_squares
+Gulf of Aden,322,19,94.1,78.3,1555,5.0,36.241,35.949,36.362,36.273
+Gulf of Oman,145,13,91.0,82.8,1359,10.0,36.763,36.482,36.994,36.765
+Persian Gulf,302,271,10.3,0.0,39,0.0,39.299,36.943,40.042,39.744
+Red Sea,556,504,9.4,2.2,89,0.0,38.662,36.201,40.396,38.197
+Arabian Sea,5496,519,90.6,68.7,26032,4.0,35.983,34.527,36.709,36.033
+"whole frame (30 to 74 E, 8 S to 31 N)",13865,2300,83.4,53.3,48626,3.0,35.78,34.43,41.206,35.651

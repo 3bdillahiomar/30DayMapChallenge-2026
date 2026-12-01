@@ -1,0 +1,305 @@
+{
+  "retrieved_utc": "2026-11-03T16:28:44+00:00",
+  "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "service_copyright_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+  "service_max_image_px": [
+    4096,
+    4096
+  ],
+  "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+  "images": [
+    {
+      "role": "map window tile, row 0 (top = 0), column 0",
+      "file": "data/esri_world_imagery_map_r0c0.jpg",
+      "bbox_epsg32638": [
+        383500.0,
+        1059888.7,
+        392500.0,
+        1067763.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=383500.000%2C1059888.700%2C392500.000%2C1067763.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 633001,
+      "sha256": "861b404778e82dcca513f7847da9aad4ae29dfe073086776cab7fba3fd605f7f"
+    },
+    {
+      "role": "map window tile, row 0 (top = 0), column 1",
+      "file": "data/esri_world_imagery_map_r0c1.jpg",
+      "bbox_epsg32638": [
+        392500.0,
+        1059888.7,
+        401500.0,
+        1067763.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=392500.000%2C1059888.700%2C401500.000%2C1067763.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 587162,
+      "sha256": "4f59d8df36cea798e1ec7128164e340dbdb0e5752ee4ef40e8c671a2a518b3a2"
+    },
+    {
+      "role": "map window tile, row 0 (top = 0), column 2",
+      "file": "data/esri_world_imagery_map_r0c2.jpg",
+      "bbox_epsg32638": [
+        401500.0,
+        1059888.7,
+        410500.0,
+        1067763.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=401500.000%2C1059888.700%2C410500.000%2C1067763.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 594149,
+      "sha256": "1793549a57872092b4a2adeb9f48342f911f16a445b9553141d165cd79a55f24"
+    },
+    {
+      "role": "map window tile, row 1 (top = 0), column 0",
+      "file": "data/esri_world_imagery_map_r1c0.jpg",
+      "bbox_epsg32638": [
+        383500.0,
+        1052013.7,
+        392500.0,
+        1059888.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=383500.000%2C1052013.700%2C392500.000%2C1059888.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 621640,
+      "sha256": "42c3e24d287ff1908dfcc83bb988d8a7301f4754ceec3503a3ca8a8391a11b83"
+    },
+    {
+      "role": "map window tile, row 1 (top = 0), column 1",
+      "file": "data/esri_world_imagery_map_r1c1.jpg",
+      "bbox_epsg32638": [
+        392500.0,
+        1052013.7,
+        401500.0,
+        1059888.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=392500.000%2C1052013.700%2C401500.000%2C1059888.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 678743,
+      "sha256": "1caad927b1fadb7d5993265442637c18324096f1600d32bbf339433029b72fd9"
+    },
+    {
+      "role": "map window tile, row 1 (top = 0), column 2",
+      "file": "data/esri_world_imagery_map_r1c2.jpg",
+      "bbox_epsg32638": [
+        401500.0,
+        1052013.7,
+        410500.0,
+        1059888.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=401500.000%2C1052013.700%2C410500.000%2C1059888.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 626129,
+      "sha256": "801b48f6d07418564ce44ca965e1198cdc1e6725bff47ce2f3542d89b86f02a2"
+    },
+    {
+      "role": "map window tile, row 2 (top = 0), column 0",
+      "file": "data/esri_world_imagery_map_r2c0.jpg",
+      "bbox_epsg32638": [
+        383500.0,
+        1044138.7,
+        392500.0,
+        1052013.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=383500.000%2C1044138.700%2C392500.000%2C1052013.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 536919,
+      "sha256": "0e9e81accde5eb1c5b3b57007c47183ce4ca3a8972e352c8230b1ffa30031a92"
+    },
+    {
+      "role": "map window tile, row 2 (top = 0), column 1",
+      "file": "data/esri_world_imagery_map_r2c1.jpg",
+      "bbox_epsg32638": [
+        392500.0,
+        1044138.7,
+        401500.0,
+        1052013.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=392500.000%2C1044138.700%2C401500.000%2C1052013.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 509059,
+      "sha256": "97eadbfd9a4a798e00680ec149fd39f89ec356721e6cbfdfe2cd70924d56a2af"
+    },
+    {
+      "role": "map window tile, row 2 (top = 0), column 2",
+      "file": "data/esri_world_imagery_map_r2c2.jpg",
+      "bbox_epsg32638": [
+        401500.0,
+        1044138.7,
+        410500.0,
+        1052013.7
+      ],
+      "size_px": [
+        1200,
+        1050
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=401500.000%2C1044138.700%2C410500.000%2C1052013.700&bboxSR=32638&imageSR=32638&size=1200%2C1050&format=jpg&compressionQuality=90&transparent=false&f=image",
+      "bytes": 418543,
+      "sha256": "0ec0af6606797027fa74063ccf4bf51c2cc42c77b7c32de7a418ba0822c5fd7f"
+    }
+  ],
+  "imagery_under_map_window": {
+    "citations_layer_4": [
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20220406,
+        "source_res_m": 0.46,
+        "features": 26
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20220212,
+        "source_res_m": 0.5,
+        "features": 2
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20230901,
+        "source_res_m": 0.31,
+        "features": 2
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20231105,
+        "source_res_m": 0.5,
+        "features": 2
+      },
+      {
+        "name": "TerraColor NextGen",
+        "provider": "Earthstar Geographics",
+        "source_date": null,
+        "source_res_m": 15,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20210530,
+        "source_res_m": 0.5,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20231217,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20221227,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20230528,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20240419,
+        "source_res_m": 0.46,
+        "features": 1
+      }
+    ],
+    "sixty_cm_metadata_layer_10": [
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20220406,
+        "source_res_m": 0.46,
+        "features": 26
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20210530,
+        "source_res_m": 0.5,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20231217,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20221227,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20230528,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20240419,
+        "source_res_m": 0.46,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20220212,
+        "source_res_m": 0.5,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20230901,
+        "source_res_m": 0.31,
+        "features": 1
+      },
+      {
+        "name": "Vivid",
+        "provider": "Vantor",
+        "source_date": 20231105,
+        "source_res_m": 0.5,
+        "features": 1
+      }
+    ]
+  },
+  "note": "Trimmed copy of the Day 3 imagery log (03_polygons/Hargeisa_Buildings_Package/data/esri_imagery_log.json): only the nine map-window tiles are used by this map; the three inset images are not copied. Same frame as Days 2 and 3, so the same tiles are reused. Retrieved by fetch_esri_imagery.py in that package."
+}

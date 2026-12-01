@@ -1,0 +1,11 @@
+Day 13: Interactions 🌊 | #30DayMapChallenge
+
+Where the Juba and Shabelle begin.
+
+Somalia's two big rivers both start in the Ethiopian highlands. Every line here is a stream that feeds them: teal while it runs through Ethiopia, red once it crosses into Somalia. Most of the land that drains into them lies in Ethiopia.
+
+Cautions: the lines are traced from elevation data, so they show where water would run, not that it runs all year. In most years the Shabelle dries up before it reaches the Juba.
+
+Data: HydroRIVERS (HydroSHEDS). Map: Natural Earth.
+
+#30DayMapChallenge #Interactions #Rivers #Somalia #DataViz

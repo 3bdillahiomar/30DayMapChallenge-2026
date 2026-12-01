@@ -1,0 +1,620 @@
+{
+  "built_on": "2026-11-27",
+  "challenge": "#30DayMapChallenge 2026, Day 29: Raster",
+  "title": "How green the land was after the rains",
+  "version": "v1",
+  "request": "the user said \"go for 29\" and gave no idea; the idea (a greenness raster of the land between Borama and Hargeisa) was chosen without a brief",
+  "what_it_is": "NDVI of every 30 m cell of Sentinel-2 tile 38PLR on 2026-06-10 (end of the Gu rains), with a small picture of 2026-01-11 (dry season). Green (NDVI 0.3 or more): 19.3 per cent against 1.18 per cent of the 11,966.7 km2 clear on both days.",
+  "sources": {
+    "sentinel2_l2a": {
+      "catalogue": "https://earth-search.aws.element84.com/v1 (collection sentinel-2-l2a), files in the public sentinel-cogs archive, no login",
+      "tile": "38PLR",
+      "crs": "EPSG:32638",
+      "days": {
+        "june": {
+          "date": "2026-06-10",
+          "wide_pass": {
+            "scene": "S2B_38PLR_20260610_0_L2A",
+            "datetime": "2026-06-10T07:37:13.531000Z",
+            "platform": "sentinel-2b",
+            "cloud_cover": 0.46767,
+            "nodata_pct": 11.133434,
+            "baseline": "05.12",
+            "sun_elevation": 65.0578798705732
+          },
+          "filling_pass": {
+            "scene": "S2A_38PLR_20260610_1_L2A",
+            "datetime": "2026-06-10T07:47:25.332000Z",
+            "platform": "sentinel-2a",
+            "cloud_cover": 0.648796,
+            "nodata_pct": 67.242295,
+            "baseline": "05.12",
+            "sun_elevation": 67.071160205369
+          },
+          "cells_from_the_wide_pass": 11905692,
+          "cells_from_the_filling_pass": 1489908,
+          "cells_with_no_data": 0,
+          "cells_masked": 91188,
+          "masked_share_pct": 0.681,
+          "cells_water": 0,
+          "overlap_of_the_two_passes": {
+            "cells": 2853819,
+            "mean_difference_ndvi": -0.00046,
+            "mean_absolute_difference_ndvi": 0.01085,
+            "p95_absolute_difference_ndvi": 0.02722
+          }
+        },
+        "january": {
+          "date": "2026-01-11",
+          "wide_pass": {
+            "scene": "S2B_38PLR_20260111_0_L2A",
+            "datetime": "2026-01-11T07:37:13.051000Z",
+            "platform": "sentinel-2b",
+            "cloud_cover": 0.012344,
+            "nodata_pct": 11.410414,
+            "baseline": "05.11",
+            "sun_elevation": 50.8938620391464
+          },
+          "filling_pass": {
+            "scene": "S2A_38PLR_20260111_1_L2A",
+            "datetime": "2026-01-11T07:47:31.960000Z",
+            "platform": "sentinel-2a",
+            "cloud_cover": 0,
+            "nodata_pct": 68.32301,
+            "baseline": "05.11",
+            "sun_elevation": 52.3674060764575
+          },
+          "cells_from_the_wide_pass": 11868601,
+          "cells_from_the_filling_pass": 1526999,
+          "cells_with_no_data": 0,
+          "cells_masked": 7951,
+          "masked_share_pct": 0.059,
+          "cells_water": 222,
+          "overlap_of_the_two_passes": {
+            "cells": 2711170,
+            "mean_difference_ndvi": -0.00439,
+            "mean_absolute_difference_ndvi": 0.00543,
+            "p95_absolute_difference_ndvi": 0.01354
+          }
+        }
+      },
+      "files": {
+        "S2B_38PLR_20260610_0_L2A_B04_30m.tif": {
+          "bytes": "18415610",
+          "sha256": "3d797a8c690ae322b5b00b0f30994e96079d9fe08da17e1e52f80d58e1f955e6",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/6/S2B_38PLR_20260610_0_L2A/B04.tif",
+          "checked_utc": "2026-11-25T17:21:29Z"
+        },
+        "S2B_38PLR_20260610_0_L2A_B08_30m.tif": {
+          "bytes": "17909437",
+          "sha256": "f750fc48d7a72dc0a3c81be2b7c2c0eb03470da57352967218976c42ee1e2d2c",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/6/S2B_38PLR_20260610_0_L2A/B08.tif",
+          "checked_utc": "2026-11-25T17:22:08Z"
+        },
+        "S2B_38PLR_20260610_0_L2A_SCL_20m.tif": {
+          "bytes": "750207",
+          "sha256": "3d8a00751de0b738b7a393280b6789ffd0eab32e85de480c69f116b5eaf3cae8",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/6/S2B_38PLR_20260610_0_L2A/SCL.tif",
+          "checked_utc": "2026-11-25T17:22:08Z"
+        },
+        "S2B_38PLR_20260610_0_L2A.json": {
+          "bytes": "20868",
+          "sha256": "e185de58762a7ccf702598255fd45137ef166d0680b8a8dbba316ad7ef309990",
+          "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_38PLR_20260610_0_L2A",
+          "checked_utc": "2026-11-25T17:22:08Z"
+        },
+        "S2A_38PLR_20260610_1_L2A_B04_30m.tif": {
+          "bytes": "6725139",
+          "sha256": "4334fb388beb336a68075ccbce3ffd4d587771e29c296b4b3dd9a69b31f6106f",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/6/S2A_38PLR_20260610_1_L2A/B04.tif",
+          "checked_utc": "2026-11-25T17:22:28Z"
+        },
+        "S2A_38PLR_20260610_1_L2A_B08_30m.tif": {
+          "bytes": "6723253",
+          "sha256": "25be990d0d6234cf75b437f4a2e1ba655f35db1ac283a1c4e4538add6e3efeae",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/6/S2A_38PLR_20260610_1_L2A/B08.tif",
+          "checked_utc": "2026-11-25T17:22:53Z"
+        },
+        "S2A_38PLR_20260610_1_L2A_SCL_20m.tif": {
+          "bytes": "602469",
+          "sha256": "3cbc8b75472ac068820aace1dbfe75deef5dcb6500a7a38ea29611354b89d7a9",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/6/S2A_38PLR_20260610_1_L2A/SCL.tif",
+          "checked_utc": "2026-11-25T17:22:53Z"
+        },
+        "S2A_38PLR_20260610_1_L2A.json": {
+          "bytes": "20861",
+          "sha256": "0da5fa5a75afbe2d1ec3dbfa6ea379bdd3204459f5963efdeb6efaab9620da0b",
+          "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_38PLR_20260610_1_L2A",
+          "checked_utc": "2026-11-25T17:22:53Z"
+        },
+        "S2B_38PLR_20260111_0_L2A_B04_30m.tif": {
+          "bytes": "17897696",
+          "sha256": "d9ed177985b8b5b4c3f52dc34438d1a37296dc8be355ea94bfdbcf56c1860ac7",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/1/S2B_38PLR_20260111_0_L2A/B04.tif",
+          "checked_utc": "2026-11-25T17:23:35Z"
+        },
+        "S2B_38PLR_20260111_0_L2A_B08_30m.tif": {
+          "bytes": "17779130",
+          "sha256": "a9324ffa23576b65432897dfb2af017ca4bcd41379b74e6f0244dbbb89d77157",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/1/S2B_38PLR_20260111_0_L2A/B08.tif",
+          "checked_utc": "2026-11-25T17:24:12Z"
+        },
+        "S2B_38PLR_20260111_0_L2A_SCL_20m.tif": {
+          "bytes": "109883",
+          "sha256": "bafcb63a60a324fdb6181787d7b8f0802ec7aab0258df469b490adead264a226",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/1/S2B_38PLR_20260111_0_L2A/SCL.tif",
+          "checked_utc": "2026-11-25T17:24:12Z"
+        },
+        "S2B_38PLR_20260111_0_L2A.json": {
+          "bytes": "20874",
+          "sha256": "a76751ae6c5f0886113d4ed7b87cd72c5692701b4b5f93bbe24a52cb66222b4e",
+          "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_38PLR_20260111_0_L2A",
+          "checked_utc": "2026-11-25T17:24:12Z"
+        },
+        "S2A_38PLR_20260111_1_L2A_B04_30m.tif": {
+          "bytes": "6345860",
+          "sha256": "c563684796799b5dd03e369984f5307ada633d72b10bfc5a8930df7e10ff17b4",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/1/S2A_38PLR_20260111_1_L2A/B04.tif",
+          "checked_utc": "2026-11-25T17:24:36Z"
+        },
+        "S2A_38PLR_20260111_1_L2A_B08_30m.tif": {
+          "bytes": "6388709",
+          "sha256": "3d2fb8f35cc4613296f73f0b84ec9856c6034ecb84a8bb82e876b372eb50bff4",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/1/S2A_38PLR_20260111_1_L2A/B08.tif",
+          "checked_utc": "2026-11-25T17:25:00Z"
+        },
+        "S2A_38PLR_20260111_1_L2A_SCL_20m.tif": {
+          "bytes": "66656",
+          "sha256": "10b6052fba237600a20154dffd57ef90790a1a1fd8d86c10ad4c5abfbafdb764",
+          "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/38/P/LR/2026/1/S2A_38PLR_20260111_1_L2A/SCL.tif",
+          "checked_utc": "2026-11-25T17:25:00Z"
+        },
+        "S2A_38PLR_20260111_1_L2A.json": {
+          "bytes": "20830",
+          "sha256": "b019c23a374d2ef6c51da1f40b7a7e04dfe78c8656769178361da6ddd99087e3",
+          "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_38PLR_20260111_1_L2A",
+          "checked_utc": "2026-11-25T17:25:00Z"
+        }
+      },
+      "credit": "Contains modified Copernicus Sentinel data 2026",
+      "download": "gdalwarp -ovr NONE -r average -tr 30 30 on bands B04 and B08 (the mean of nine 10 m pixels); SCL copied at 20 m",
+      "client_name": "personal-map-script/1.0"
+    },
+    "openstreetmap_towns": {
+      "request": [
+        "POST https://overpass-api.de/api/interpreter",
+        "[out:json][timeout:120];node[\"place\"~\"^(city|town)$\"](8.94,43.16,9.96,44.20);out body;",
+        "2026-11-25T17:16:11Z"
+      ],
+      "sha256": "2b162cde11da4cb97af256db2a99d0f2db4bc04528177894106975c66a001d5b",
+      "bytes": 7132,
+      "credit": "© OpenStreetMap contributors, ODbL",
+      "use": "six town labels"
+    }
+  },
+  "results": {
+    "extent_m": [
+      300000.0,
+      990240.0,
+      409800.0,
+      1100040.0
+    ],
+    "cell_m": 30.0,
+    "cells": [
+      3660,
+      3660
+    ],
+    "area_km2": 12056.039999999999,
+    "masked_scl_classes": [
+      0,
+      1,
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "water_scl_class": 6,
+    "whole_tile": {
+      "cells": 13296342,
+      "area_km2": 11966.7,
+      "green_share_pct_ndvi_20": {
+        "june": 45.61,
+        "january": 14.72
+      },
+      "green_share_pct_ndvi_30": {
+        "june": 19.3,
+        "january": 1.18
+      },
+      "green_share_pct_ndvi_40": {
+        "june": 8.56,
+        "january": 0.2
+      },
+      "median_ndvi": {
+        "june": 0.1897,
+        "january": 0.1571
+      },
+      "mean_ndvi": {
+        "june": 0.2219,
+        "january": 0.1629
+      },
+      "greened_by_0_1_or_more_pct": 21.03,
+      "less_green_by_0_1_or_more_pct": 0.05,
+      "green_area_km2_ndvi_30": {
+        "june": 2309.1,
+        "january": 141.7
+      }
+    },
+    "cells_compared": 13296342,
+    "share_of_the_tile_compared_pct": 99.259,
+    "around_towns_15_km": {
+      "Tog Wajaale": {
+        "cells": 783510,
+        "area_km2": 705.2,
+        "green_share_pct_ndvi_20": {
+          "june": 61.53,
+          "january": 18.17
+        },
+        "green_share_pct_ndvi_30": {
+          "june": 23.54,
+          "january": 0.96
+        },
+        "green_share_pct_ndvi_40": {
+          "june": 8.82,
+          "january": 0.07
+        },
+        "median_ndvi": {
+          "june": 0.2214,
+          "january": 0.1732
+        },
+        "mean_ndvi": {
+          "june": 0.2501,
+          "january": 0.1806
+        },
+        "greened_by_0_1_or_more_pct": 26.4,
+        "less_green_by_0_1_or_more_pct": 0.06,
+        "green_area_km2_ndvi_30": {
+          "june": 166.0,
+          "january": 6.8
+        }
+      },
+      "Gabiley": {
+        "cells": 785329,
+        "area_km2": 706.8,
+        "green_share_pct_ndvi_20": {
+          "june": 40.58,
+          "january": 14.12
+        },
+        "green_share_pct_ndvi_30": {
+          "june": 10.08,
+          "january": 1.44
+        },
+        "green_share_pct_ndvi_40": {
+          "june": 2.29,
+          "january": 0.21
+        },
+        "median_ndvi": {
+          "june": 0.1839,
+          "january": 0.1587
+        },
+        "mean_ndvi": {
+          "june": 0.202,
+          "january": 0.1672
+        },
+        "greened_by_0_1_or_more_pct": 9.96,
+        "less_green_by_0_1_or_more_pct": 0.07,
+        "green_area_km2_ndvi_30": {
+          "june": 71.2,
+          "january": 10.2
+        }
+      },
+      "Borama": {
+        "cells": 217025,
+        "area_km2": 195.3,
+        "green_share_pct_ndvi_20": {
+          "june": 52.22,
+          "january": 24.74
+        },
+        "green_share_pct_ndvi_30": {
+          "june": 16.8,
+          "january": 2.87
+        },
+        "green_share_pct_ndvi_40": {
+          "june": 2.77,
+          "january": 0.18
+        },
+        "median_ndvi": {
+          "june": 0.2046,
+          "january": 0.1654
+        },
+        "mean_ndvi": {
+          "june": 0.218,
+          "january": 0.1755
+        },
+        "greened_by_0_1_or_more_pct": 13.89,
+        "less_green_by_0_1_or_more_pct": 0.32,
+        "green_area_km2_ndvi_30": {
+          "june": 32.8,
+          "january": 5.6
+        }
+      },
+      "Hargeisa": {
+        "cells": 758814,
+        "area_km2": 682.9,
+        "green_share_pct_ndvi_20": {
+          "june": 17.23,
+          "january": 7.53
+        },
+        "green_share_pct_ndvi_30": {
+          "june": 4.98,
+          "january": 1.37
+        },
+        "green_share_pct_ndvi_40": {
+          "june": 2.08,
+          "january": 0.36
+        },
+        "median_ndvi": {
+          "june": 0.1394,
+          "january": 0.1343
+        },
+        "mean_ndvi": {
+          "june": 0.1574,
+          "january": 0.1426
+        },
+        "greened_by_0_1_or_more_pct": 4.11,
+        "less_green_by_0_1_or_more_pct": 0.07,
+        "green_area_km2_ndvi_30": {
+          "june": 34.0,
+          "january": 9.4
+        }
+      }
+    }
+  },
+  "key_numbers_file": "outputs/Green_After_Rain_Key_numbers.json",
+  "validation": {
+    "passed": true,
+    "checks_done": 6,
+    "results": {
+      "1_files": {
+        "files": 16,
+        "sha256_equal": 16,
+        "catalogue_records_unchanged": 4
+      },
+      "2_means_from_the_10m_data": {
+        "S2B_38PLR_20260610_0_L2A_B04": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            3304,
+            390
+          ]
+        },
+        "S2B_38PLR_20260610_0_L2A_B08": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            245,
+            2176
+          ]
+        },
+        "S2A_38PLR_20260610_1_L2A_B04": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            1811,
+            624
+          ]
+        },
+        "S2A_38PLR_20260610_1_L2A_B08": {
+          "cells_compared": 8764,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            1495,
+            1176
+          ]
+        },
+        "S2B_38PLR_20260111_0_L2A_B04": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            925,
+            1044
+          ]
+        },
+        "S2B_38PLR_20260111_0_L2A_B08": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            1950,
+            1041
+          ]
+        },
+        "S2A_38PLR_20260111_1_L2A_B04": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            1991,
+            689
+          ]
+        },
+        "S2A_38PLR_20260111_1_L2A_B08": {
+          "cells_compared": 10000,
+          "largest_difference": 0.444,
+          "window_row_col_30m": [
+            755,
+            73
+          ]
+        }
+      },
+      "3_cloud_share": {
+        "S2B_38PLR_20260610_0_L2A": {
+          "counted_here_pct": 0.4677,
+          "catalogue_pct": 0.4677,
+          "cloud_shadow_pct_counted_here": 0.035
+        },
+        "S2A_38PLR_20260610_1_L2A": {
+          "counted_here_pct": 0.6488,
+          "catalogue_pct": 0.6488,
+          "cloud_shadow_pct_counted_here": 0.4067
+        },
+        "S2B_38PLR_20260111_0_L2A": {
+          "counted_here_pct": 0.0123,
+          "catalogue_pct": 0.0123,
+          "cloud_shadow_pct_counted_here": 0.024
+        },
+        "S2A_38PLR_20260111_1_L2A": {
+          "counted_here_pct": 0.0,
+          "catalogue_pct": 0,
+          "cloud_shadow_pct_counted_here": 0.0004
+        }
+      },
+      "4_two_passes": {
+        "june": {
+          "cells_seen_clear_by_both": 2853819,
+          "mean_absolute_difference": 0.01085,
+          "tile_covered": true
+        },
+        "january": {
+          "cells_seen_clear_by_both": 2711170,
+          "mean_absolute_difference": 0.00543,
+          "tile_covered": true
+        }
+      },
+      "5_towns": {
+        "towns": 6,
+        "largest_difference_m": 0.001,
+        "all_inside_the_tile": true
+      },
+      "6_numbers": {
+        "cells": 13296342,
+        "largest_difference_of_a_share_pct": 0.0063,
+        "green_area_june_km2": 2309.9,
+        "green_share_june_pct": 19.3,
+        "green_share_january_pct": 1.18
+      }
+    }
+  },
+  "reproducibility": {
+    "prepare_ndvi_twice": {
+      "files_compared": 3,
+      "identical": true,
+      "places.csv": "7267e6a34f23eacd64f8f8a965abe9fbaaff5af31b943b41f8463dafc874d293",
+      "ndvi_log.json": "386e9dcf03676c23071398288340c0ecbc68e28a7c3a35e3e5e5bd25932cadcc",
+      "ndvi.npz(content)": "8058686bc96bc7635af7dc7c762d37e7f70c58deefd8c58805fa7d3babc3e280"
+    },
+    "make_map_twice_300dpi": {
+      "png_sha256": "babed1852415d8fb309d333160efa3fd9ed108a99b83f1df007d3dc0c435e639",
+      "identical": true
+    },
+    "make_map_twice_600dpi": {
+      "png_sha256": "e0b3ca39de81157b56695b52f7cbfe56fd7281f6f540256adad10c7efc4f4e5b",
+      "identical": true
+    }
+  },
+  "method": "see the docstrings of fetch_s2.py, fetch_places.py, prepare_ndvi.py, validate_ndvi.py and make_map.py",
+  "checks": [
+    "16 of 16 files equal their list; 4 catalogue records unchanged",
+    "30 m means against 3 x 3 blocks of the 10 m data read again: largest difference 0.444",
+    "cloud share counted in the SCL files equals the catalogue",
+    "two passes of a day differ by 0.01085 (June) and 0.00543 (January) on average",
+    "towns by the Krüger series: 0.001 m",
+    "numbers recounted: largest difference of a share 0.0063 points",
+    "make_map.py asserts the layout and that no country is named; check_post_numbers.py recomputes the post",
+    "two runs of prepare_ndvi.py and of make_map.py (300 and 600 dpi) gave identical files",
+    "posting copies byte-identical to the package outputs"
+  ],
+  "interpretation_limits": [
+    "NDVI is greenness seen from above, not rainfall, crops or grazing; no rainfall data was read (\"after the rains\" rests on the calendar and on the greening)",
+    "NDVI 0.3 as \"green\" is a rule of thumb; shares at 0.2 and 0.4 are given",
+    "two single days of one year, not a season",
+    "sun elevation and processing baseline differ between the two days",
+    "cloud mask is the product's own and was not checked by eye",
+    "the tile crosses an international border; none is drawn or named; numbers are for the whole tile",
+    "30 m cells mix surfaces"
+  ],
+  "not_checked": [
+    "rainfall, field data, another greenness product",
+    "the cloud mask against the true-colour picture",
+    "the Copernicus legal notice (not re-read)",
+    "display on LinkedIn and Facebook; whether LinkedIn accepts a 22 MB PNG"
+  ],
+  "process_note": "the first download used the 20 m overview of the archive (gdalwarp default), so the 30 m values were not means of nine 10 m pixels; validation check 2 found it; fixed with -ovr NONE and everything rerun",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "other": "GDAL command-line tools (gdalwarp, gdal_translate, gdaltransform)"
+  },
+  "scripts": {
+    "fetch_s2.py": "3824797719ccfa769de74e5184590b4c4d7241d34e2471c559ffcb2f20bcb651",
+    "fetch_places.py": "e3479b73b6833a35e664102b9e9e78e78727297d72c3c055e8e75632c5c47ec7",
+    "prepare_ndvi.py": "4e83b23c4199727cb8d7f07fdb09c6ec670ad569c13ec9208e0aec882b1b7341",
+    "validate_ndvi.py": "f3c17693a1d7c07ff1b3bcd34e81c9d25178ce1e64ff33d5bd8d6ab91e176dd7",
+    "make_map.py": "b647a714e422df8a05b165c8ff7525a63be7c1d55f0424e0b8cbf0b5f32a9fa2",
+    "check_post_numbers.py": "e359db408859c8e5e2e1790a22bce8a5e64bd440293b84d3c58c67182587a343",
+    "package_outputs.py": "e7586df3567a49a47074cf02f86d589089778fbf6f7ff0d54b34cbbc942f59ca",
+    "repro_test.py": "f313998a088476183c1308d8f27a30ecfb588c3e132067a3d849a18bc3abbe3b",
+    "write_metadata.py": "da85a99638f985c96ec2ca4cb2fc20b7417c2fbefb3ea5ea2633cb6ad8a0b862"
+  },
+  "data_files": {
+    "ndvi.npz": {
+      "sha256": "17504597713ef721bc349ecddbde07479df75bcda9a4c21d8f885eb1abe12a61",
+      "bytes": 43454598
+    },
+    "ndvi_log.json": {
+      "sha256": "386e9dcf03676c23071398288340c0ecbc68e28a7c3a35e3e5e5bd25932cadcc",
+      "bytes": 5176
+    },
+    "places.csv": {
+      "sha256": "7267e6a34f23eacd64f8f8a965abe9fbaaff5af31b943b41f8463dafc874d293",
+      "bytes": 459
+    },
+    "repro_log.json": {
+      "sha256": "55b6d728f5f3d5dff21327aa9dae85e71bc9c60e9127968ad38a71fa70bfb6e8",
+      "bytes": 609
+    },
+    "validation_log.json": {
+      "sha256": "84ccfe1ad29bea714bd7fe9e6a6f1d122b7c58c1bb3a1b93c9b8e94e2d40f157",
+      "bytes": 2623
+    }
+  },
+  "post_text": {
+    "Post_Day29_Green_After_Rain_LinkedIn.txt": "97c45f9e05821d8c28cc255ae08505b74469eee39a49cced5a06c370bf7860f4"
+  },
+  "outputs": {
+    "Green_After_Rain_Day29_Raster_v1.png": {
+      "sha256": "babed1852415d8fb309d333160efa3fd9ed108a99b83f1df007d3dc0c435e639",
+      "bytes": 21552165
+    },
+    "Green_After_Rain_Day29_Raster_v1_600dpi.png": {
+      "sha256": "e0b3ca39de81157b56695b52f7cbfe56fd7281f6f540256adad10c7efc4f4e5b",
+      "bytes": 70755710
+    },
+    "Green_After_Rain_Day29_Raster_v1_facebook.jpg": {
+      "sha256": "abc29d33823b94c6a7a6fa14ae6f83c34c229052880ed9d965e98a440f322e68",
+      "bytes": 1396691
+    },
+    "Green_After_Rain_Key_numbers.json": {
+      "sha256": "58e59034305921bcf810b6871c1807e6fc2076a5b2f4a624087c12f41fdb63eb",
+      "bytes": 5171
+    }
+  },
+  "posting_copies": {
+    "green_after_rain_linkedin maps/Green_After_Rain_Day29_Raster_v1.png": {
+      "sha256": "babed1852415d8fb309d333160efa3fd9ed108a99b83f1df007d3dc0c435e639",
+      "bytes": 21552165
+    },
+    "green_after_rain_linkedin maps/Post_Day29_Green_After_Rain_LinkedIn.txt": {
+      "sha256": "97c45f9e05821d8c28cc255ae08505b74469eee39a49cced5a06c370bf7860f4",
+      "bytes": 822
+    },
+    "green_after_rain_facebook maps/Green_After_Rain_Day29_Raster_v1_facebook.jpg": {
+      "sha256": "abc29d33823b94c6a7a6fa14ae6f83c34c229052880ed9d965e98a440f322e68",
+      "bytes": 1396691
+    }
+  }
+}

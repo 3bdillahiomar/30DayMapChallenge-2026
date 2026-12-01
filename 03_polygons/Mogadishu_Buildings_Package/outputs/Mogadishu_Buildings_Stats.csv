@@ -1,0 +1,10 @@
+size_class,lower_m2_inclusive,upper_m2_exclusive,buildings,share_of_in_view_pct,footprint_km2,share_of_footprint_area_pct
+Under 25 m²,0,25,204712,38.1,2.820,7.1
+25–50 m²,25,50,85010,15.8,3.000,7.6
+50–100 m²,50,100,103226,19.2,7.540,19.1
+100–200 m²,100,200,108317,20.2,15.735,39.8
+200–500 m²,200,500,33600,6.3,8.709,22.0
+500 m² and over,500,,2095,0.4,1.758,4.4
+All footprints in the map window,0,,536960,100.0,39.561,100.0
+Outside the map window (not drawn),,,0,,0.000,
+All footprints supplied,,,536960,,39.561,

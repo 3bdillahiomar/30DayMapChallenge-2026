@@ -1,0 +1,299 @@
+{
+ "uc_file_sha256": "c47951a923e048d470ba84b48d205d5f8d3085c15fa77054c320cfaae3aa9224",
+ "zips": {
+  "GHS_BUILT_S_E1975_GLOBE_R2023A_54009_100_V1_0_R8_C23.zip": {
+   "sha256": "d255b3e5d4fdadb69e357455649b1cb2abd681f52aeed216867ad4530a876311",
+   "bytes": 3285685
+  },
+  "GHS_BUILT_S_E1990_GLOBE_R2023A_54009_100_V1_0_R8_C23.zip": {
+   "sha256": "1e8c7a60065d2308bb49273cb053efa588554bf470afc2fe2c4e1b73b4e6c1d4",
+   "bytes": 3674763
+  },
+  "GHS_BUILT_S_E2000_GLOBE_R2023A_54009_100_V1_0_R8_C23.zip": {
+   "sha256": "4c7cf0cdd189f6c9b6e0f0ad22df3aa990971d590fc67da0599babe319194e31",
+   "bytes": 3772126
+  },
+  "GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0_R8_C23.zip": {
+   "sha256": "96bea6ee772e1858313861f9c4135d5eac484a936434f648c8496dc1b62e4b96",
+   "bytes": 4489373
+  },
+  "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R8_C23.zip": {
+   "sha256": "37a3e0cd051c755d5b9c205c04dcf6b0f0314b1d575337c4c605ccc297284b06",
+   "bytes": 5615631
+  },
+  "GHS_BUILT_S_E1975_GLOBE_R2023A_54009_100_V1_0_R9_C23.zip": {
+   "sha256": "9eabe885ca1c7485498853f1674c625cf509d20bbc3f399646775e8781aa6cdd",
+   "bytes": 2972551
+  },
+  "GHS_BUILT_S_E1990_GLOBE_R2023A_54009_100_V1_0_R9_C23.zip": {
+   "sha256": "44b50b1f073a434ba9e77c6a392d45ca02fd7c0aec0eb1e8ce921a517dfd6c85",
+   "bytes": 3196015
+  },
+  "GHS_BUILT_S_E2000_GLOBE_R2023A_54009_100_V1_0_R9_C23.zip": {
+   "sha256": "4fc6d6afdbe5d81194cbef447779193e12c99105a21b5fe89b22a0d00c13a076",
+   "bytes": 3243171
+  },
+  "GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0_R9_C23.zip": {
+   "sha256": "4cafa276e6f579fc175d7d4d73ba231e98572e7c6736169fb05a741e5ab4f9d9",
+   "bytes": 3590860
+  },
+  "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R9_C23.zip": {
+   "sha256": "5c526e654c911541a77de80781b794f10bf59e261011b2a1b554326a9d086fb5",
+   "bytes": 4122339
+  }
+ },
+ "cities": {
+  "Hargeisa": {
+   "ghsl_name": "Hargeisa",
+   "tile": "R8_C23",
+   "seed_e_n_m": [
+    4378482.8,
+    1179275.9
+   ],
+   "window_ul_e_n_m": [
+    4348500.0,
+    1209300.0
+   ],
+   "window_cells": [
+    600,
+    600
+   ],
+   "years": {
+    "1975": {
+     "nodata_cells": 0,
+     "max_m2": 6673,
+     "cells_above_0": 13646,
+     "total_built_km2": 7.203,
+     "cells_ge_250m2": 2662,
+     "cells_ge_500m2": 2166,
+     "cells_ge_1000m2": 1867
+    },
+    "1990": {
+     "nodata_cells": 0,
+     "max_m2": 6673,
+     "cells_above_0": 17067,
+     "total_built_km2": 10.435,
+     "cells_ge_250m2": 4208,
+     "cells_ge_500m2": 3406,
+     "cells_ge_1000m2": 2930
+    },
+    "2000": {
+     "nodata_cells": 0,
+     "max_m2": 6673,
+     "cells_above_0": 17692,
+     "total_built_km2": 12.942,
+     "cells_ge_250m2": 4699,
+     "cells_ge_500m2": 3925,
+     "cells_ge_1000m2": 3468
+    },
+    "2010": {
+     "nodata_cells": 0,
+     "max_m2": 6673,
+     "cells_above_0": 21176,
+     "total_built_km2": 15.341,
+     "cells_ge_250m2": 5489,
+     "cells_ge_500m2": 4545,
+     "cells_ge_1000m2": 4054
+    },
+    "2020": {
+     "nodata_cells": 0,
+     "max_m2": 7151,
+     "cells_above_0": 26865,
+     "total_built_km2": 20.921,
+     "cells_ge_250m2": 8922,
+     "cells_ge_500m2": 6980,
+     "cells_ge_1000m2": 5614
+    }
+   }
+  },
+  "Burco": {
+   "ghsl_name": "Burao",
+   "tile": "R8_C23",
+   "seed_e_n_m": [
+    4525588.2,
+    1175588.2
+   ],
+   "window_ul_e_n_m": [
+    4495600.0,
+    1205600.0
+   ],
+   "window_cells": [
+    600,
+    600
+   ],
+   "years": {
+    "1975": {
+     "nodata_cells": 0,
+     "max_m2": 5241,
+     "cells_above_0": 3710,
+     "total_built_km2": 0.674,
+     "cells_ge_250m2": 374,
+     "cells_ge_500m2": 257,
+     "cells_ge_1000m2": 182
+    },
+    "1990": {
+     "nodata_cells": 0,
+     "max_m2": 5241,
+     "cells_above_0": 5009,
+     "total_built_km2": 1.918,
+     "cells_ge_250m2": 1039,
+     "cells_ge_500m2": 859,
+     "cells_ge_1000m2": 657
+    },
+    "2000": {
+     "nodata_cells": 0,
+     "max_m2": 5821,
+     "cells_above_0": 5298,
+     "total_built_km2": 2.996,
+     "cells_ge_250m2": 1329,
+     "cells_ge_500m2": 1174,
+     "cells_ge_1000m2": 1006
+    },
+    "2010": {
+     "nodata_cells": 0,
+     "max_m2": 6283,
+     "cells_above_0": 6831,
+     "total_built_km2": 4.594,
+     "cells_ge_250m2": 1822,
+     "cells_ge_500m2": 1622,
+     "cells_ge_1000m2": 1466
+    },
+    "2020": {
+     "nodata_cells": 0,
+     "max_m2": 6468,
+     "cells_above_0": 8904,
+     "total_built_km2": 6.945,
+     "cells_ge_250m2": 3274,
+     "cells_ge_500m2": 2688,
+     "cells_ge_1000m2": 2106
+    }
+   }
+  },
+  "Garoowe": {
+   "ghsl_name": "Garoowe",
+   "tile": "R8_C23",
+   "seed_e_n_m": [
+    4827631.6,
+    1037631.6
+   ],
+   "window_ul_e_n_m": [
+    4797600.0,
+    1067600.0
+   ],
+   "window_cells": [
+    600,
+    600
+   ],
+   "years": {
+    "1975": {
+     "nodata_cells": 0,
+     "max_m2": 6631,
+     "cells_above_0": 1222,
+     "total_built_km2": 0.697,
+     "cells_ge_250m2": 280,
+     "cells_ge_500m2": 243,
+     "cells_ge_1000m2": 214
+    },
+    "1990": {
+     "nodata_cells": 0,
+     "max_m2": 6631,
+     "cells_above_0": 1405,
+     "total_built_km2": 0.924,
+     "cells_ge_250m2": 372,
+     "cells_ge_500m2": 327,
+     "cells_ge_1000m2": 281
+    },
+    "2000": {
+     "nodata_cells": 0,
+     "max_m2": 6742,
+     "cells_above_0": 1557,
+     "total_built_km2": 1.507,
+     "cells_ge_250m2": 511,
+     "cells_ge_500m2": 463,
+     "cells_ge_1000m2": 422
+    },
+    "2010": {
+     "nodata_cells": 0,
+     "max_m2": 6742,
+     "cells_above_0": 2103,
+     "total_built_km2": 2.172,
+     "cells_ge_250m2": 761,
+     "cells_ge_500m2": 669,
+     "cells_ge_1000m2": 602
+    },
+    "2020": {
+     "nodata_cells": 0,
+     "max_m2": 6742,
+     "cells_above_0": 2832,
+     "total_built_km2": 3.287,
+     "cells_ge_250m2": 1286,
+     "cells_ge_500m2": 1093,
+     "cells_ge_1000m2": 910
+    }
+   }
+  },
+  "Mogadishu": {
+   "ghsl_name": "Mogadishu",
+   "tile": "R9_C23",
+   "seed_e_n_m": [
+    4541521.9,
+    251224.7
+   ],
+   "window_ul_e_n_m": [
+    4511500.0,
+    281200.0
+   ],
+   "window_cells": [
+    600,
+    600
+   ],
+   "years": {
+    "1975": {
+     "nodata_cells": 0,
+     "max_m2": 9553,
+     "cells_above_0": 13257,
+     "total_built_km2": 18.357,
+     "cells_ge_250m2": 5861,
+     "cells_ge_500m2": 5224,
+     "cells_ge_1000m2": 4508
+    },
+    "1990": {
+     "nodata_cells": 0,
+     "max_m2": 9553,
+     "cells_above_0": 19138,
+     "total_built_km2": 25.213,
+     "cells_ge_250m2": 9810,
+     "cells_ge_500m2": 8424,
+     "cells_ge_1000m2": 6853
+    },
+    "2000": {
+     "nodata_cells": 0,
+     "max_m2": 9553,
+     "cells_above_0": 22377,
+     "total_built_km2": 33.759,
+     "cells_ge_250m2": 12506,
+     "cells_ge_500m2": 11077,
+     "cells_ge_1000m2": 9332
+    },
+    "2010": {
+     "nodata_cells": 0,
+     "max_m2": 9553,
+     "cells_above_0": 30832,
+     "total_built_km2": 46.011,
+     "cells_ge_250m2": 16189,
+     "cells_ge_500m2": 14661,
+     "cells_ge_1000m2": 12985
+    },
+    "2020": {
+     "nodata_cells": 0,
+     "max_m2": 9553,
+     "cells_above_0": 43448,
+     "total_built_km2": 57.713,
+     "cells_ge_250m2": 20699,
+     "cells_ge_500m2": 17670,
+     "cells_ge_1000m2": 15206
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "source_sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+  "footprints": 190035,
+  "city_footprints": 177316,
+  "next_largest_cluster": 1549,
+  "outside_the_city": 12719,
+  "city_extent_e_m": [
+    390046,
+    405356
+  ],
+  "city_extent_n_m": [
+    1049195,
+    1062887
+  ],
+  "city_median_e_n_m": [
+    397330,
+    1057526
+  ],
+  "berbera_lon_lat": [
+    44.9694,
+    10.4255
+  ],
+  "berbera_e_n_m": [
+    496651,
+    1152458
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "dpi": 300,
+  "png": "Undersea_Cables_Day07_10MinuteMap_v3.png",
+  "cable_systems": 713,
+  "landing_points": 1928,
+  "retrieved": "2026-11-07",
+  "labelled_landing_point": "Berbera",
+  "zooms": [
+    {
+      "name": "Gulf of Aden",
+      "window_lon_lat": [
+        40.5,
+        7.4,
+        51.5,
+        13.6
+      ],
+      "systems_with_a_route_point_inside": 19,
+      "landing_points_inside": 5
+    },
+    {
+      "name": "South-East Asia",
+      "window_lon_lat": [
+        93.0,
+        -1.66,
+        127.0,
+        17.66
+      ],
+      "systems_with_a_route_point_inside": 98,
+      "landing_points_inside": 154
+    }
+  ]
+}

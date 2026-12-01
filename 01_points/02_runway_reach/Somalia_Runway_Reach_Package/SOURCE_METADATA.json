@@ -1,0 +1,107 @@
+{
+  "built_on": "2026-11-01",
+  "runway_source": {
+    "publisher": "SWALIM (FAO Somalia Water and Land Information Management)",
+    "title": "Somalia Airfields and Airports - Verified Runway Locations and Aviation Codes, 2026",
+    "contact": "swalim@fao.org",
+    "web": "faoswalim.org",
+    "obtained_as": "local shapefile supplied by the project owner; also present in 01_points/Somalia_Airports_Day01_Package/data/airports/",
+    "files": "data/airports/20260729_somalia_airports_finalcpg.*",
+    "licence": "not stated in the supplied files; check the SWALIM page before republishing the data",
+    "use_restriction": "Must not be used for aviation navigation, flight planning, aerodrome certification, operational dispatch or safety-critical decisions (SWALIM)."
+  },
+  "boundary_source": {
+    "publisher": "Natural Earth",
+    "dataset": "1:10m admin-0 countries, de facto boundaries",
+    "licence": "Public domain",
+    "derived_file": "data/countries_map_extent.geojson",
+    "derivation": "ogr2ogr -spat 39.4 -1.9 52.4 13 from the worldwide countries.geojson in the Day 01 package (Ethiopia, Somalia, Kenya, Somaliland, Djibouti, Eritrea, Yemen)"
+  },
+  "basemap_relief": {
+    "publisher": "Esri",
+    "name": "World Shaded Relief",
+    "copyright": "Copyright:(c) 2014 Esri",
+    "source_elevation": "USGS GTOPO30, SRTM and NED",
+    "terms_url": "https://goto.arcgisonline.com/maps/World_Shaded_Relief",
+    "image_file": "data/esri_shaded_relief.png",
+    "note": "Same image as the Day 01 package; extent 39.4-52.4 E, 1.9 S-13.0 N. Esri service terms apply."
+  },
+  "counts": {
+    "runway_points": 73,
+    "paved": 9,
+    "not_recorded_as_paved": 64,
+    "status_unknown": 44,
+    "status_open": 26,
+    "status_closed_to_fixed_wing": 2,
+    "status_open_to_12AM_closed_MWF": 1
+  },
+  "coordinate_system": "WGS 84, EPSG:4326; GeoJSON uses longitude, latitude",
+  "map_projection": "Equidistant cylindrical, standard parallel 7.5 degrees north",
+  "analysis": {
+    "measure": "great-circle (haversine) distance to nearest runway, sphere radius 6371.0088 km",
+    "grid": "0.02 degree lon/lat grid, 39.4-52.4 E, 1.9 S-13.0 N",
+    "land_mask": "Natural Earth Somalia + Somaliland polygons (outer rings)",
+    "weighting": "cell area, cos(latitude)",
+    "land_area_on_grid_km2": 642070,
+    "classes_km": [
+      [
+        0,
+        25
+      ],
+      [
+        25,
+        50
+      ],
+      [
+        50,
+        75
+      ],
+      [
+        75,
+        100
+      ],
+      [
+        100,
+        null
+      ]
+    ],
+    "class_share_of_land_pct": [
+      16.7,
+      33.7,
+      28.7,
+      14.2,
+      6.6
+    ],
+    "within_50km_pct": {
+      "any_runway": 50.4,
+      "paved_runway": 8.8
+    },
+    "farthest_from_any_runway_km": 177,
+    "farthest_from_paved_runway_km": 318,
+    "all_73_included": true,
+    "sensitivity_note": "Excluding the 2 closed-to-fixed-wing runways moves no threshold share by more than 0.4 percentage points (checked during analysis, not in the script)."
+  },
+  "checksums_sha256": {
+    "data/airports/20260729_somalia_airports_finalcpg.shp": "c8e82457a7bedaa5dc4611439a580ed04ee329c9fda8f0c62e35763e22a60922",
+    "data/airports/20260729_somalia_airports_finalcpg.dbf": "6540bfdeeeffa4ebdb4549f7d64247cb170c90f5f3b5957297be49502256e07f",
+    "data/esri_shaded_relief.png": "5fef92302aae103773d6c17f2980fb52ae26beed1eefdeed57629a984dcfe36e",
+    "data/swalim_runways.geojson": "bc6cd1ce843198e2c2ca5750f0544cb3845240e4451a7d32be57c446fb0ad0c4",
+    "data/countries_map_extent.geojson": "03736cdb66daab99ff81f988e0c44358e15bcd4797a2ec4b31237cab5c222363",
+    "make_map.py": "f330fad023e0e70419f61bec00c3bd5ae196e540b521083b511f910d4be71656",
+    "outputs/Somalia_Runway_Reach.png": "9180db417d750d709c59ff0a0802f6aab7486490b90db8abd07950a4ae78df54"
+  },
+  "v1": {
+    "note": "Same map and figures; SWALIM named only in the DATA credit on the map face.",
+    "checksums_sha256": {
+      "make_map_v1.py": "4e38c4c5cc15539f79de593d86d138a236d7a1f555ec2e479cacd0c965559647",
+      "outputs/Somalia_Runway_Reach_v1.png": "7980a947d8362c765816b725f71b26dd5e9eeb6f2505e14c6a966a88fea9fa69"
+    }
+  },
+  "v2": {
+    "note": "v1 with the header changed to 01 / POINTS; no other pixel differs from v1.",
+    "checksums_sha256": {
+      "make_map_v2.py": "3f1206cf1e5358b0fd6f88f0d0b084364a318fc32960dacf642cb6babc06aee5",
+      "outputs/Somalia_Runway_Reach_v2.png": "ba7a57d5535ac4f29d41fe6b12c4e16fffa6af6c90b579235de12be6a6bbf3e3"
+    }
+  }
+}

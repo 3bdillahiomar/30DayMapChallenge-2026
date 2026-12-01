@@ -1,0 +1,610 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 23: Senses: Taste (\"Food, drink or something else which you can taste.\"), theme text read on 30daymapchallenge.com 2026-11-18. Replaces the first Day 23 build (Camel_Milk_Package, dropped by the user: \"no need this camel taste\"); its files were not deleted",
+  "title": "How salty the sea is around the Horn of Africa and Arabia",
+  "version": "v1",
+  "what_it_is": "The surface salinity of the Red Sea, the Gulf of Aden, the Arabian Sea and the Persian Gulf, as NOAA's World Ocean Atlas 2023 gives it for 1991 to 2020: one square of 0.25 degrees (about 25 km) for each square of sea, coloured by the atlas's analysed mean (s_an). Squares with no measurement of their own in the atlas (s_dd = 0) are hatched. Of the 711 squares of the frame at salinity 38 or above, 90.4 per cent have no measurement (103 observations between them); of the other 13,154 squares, 12.6 per cent. Red Sea: mean 38.662, 9.4 per cent of squares measured; Persian Gulf 39.299, 10.3 per cent; Gulf of Aden 36.241, 94.1 per cent; world average 34.601. Nothing is estimated by this package; the hatched values are NOAA's analysis, not measurements, and the map says so.",
+  "sources": {
+    "world_ocean_atlas_2023": {
+      "service": "NOAA NCEI THREDDS data server, https://www.ncei.noaa.gov/thredds-ocean/ (open, no login): WCS GetCoverage as GeoTIFF of floats, vertical=0 (surface)",
+      "files": "woa23/DATA/salinity/netcdf/decav91C0/0.25/woa23_decav91C0_s00_04.nc (950 MB; only a box was asked for) and .../1.00/woa23_decav91C0_s00_01.nc",
+      "title_in_the_file": "World Ocean Atlas 2023 : sea_water_practical_salinity Annual 1991-2020 0.25 degree",
+      "summary_in_the_file": "Climatological mean salinity for the global ocean from in situ profile data",
+      "reference_in_the_file": "Reagan, J.R., D. Seidov, Z. Wang, D. Dukhovskoy, T.P. Boyer, R.A. Locarnini, O.K. Baranova, A.V. Mishonov, H.E. Garcia, C. Bouchard, S.L. Cross, and C.R. Paver (2023). World Ocean Atlas 2023, Volume 2: Salinity. A. Mishonov Technical Editor, NOAA Atlas NESDIS 90, https://doi.org/10.25923/70qt-9574.",
+      "licence_in_the_file": "These data are openly available to the public. Please acknowledge the use of these data with the text given in the acknowledgment attribute. (The file has no acknowledgment attribute; the image carries the reference above.)",
+      "variables": {
+        "s_an": "objectively analysed mean (NOAA's analysis of the measurements: a value for every square of sea)",
+        "s_mn": "average of the unflagged measurements in the square, only for squares that contain at least one",
+        "s_dd": "number of observations in the square"
+      },
+      "units": "practical salinity (a unitless number); close to, not exactly, grams of salt per kilogram of seawater (the exact relation was not checked)",
+      "requests": {
+        "global_1.00_s_an": {
+          "url": "https://www.ncei.noaa.gov/thredds-ocean/wcs/woa23/DATA/salinity/netcdf/decav91C0/1.00/woa23_decav91C0_s00_01.nc?service=WCS&version=1.0.0&request=GetCoverage&coverage=s_an&bbox=-180.0%2C-90.0%2C180.0%2C90.0&format=GeoTIFF_Float&vertical=0",
+          "requested_at_utc": "2026-11-18T11:47:29Z",
+          "file": "downloads/woa23/global_1.00_s_an/global_1.00_s_an.tif",
+          "bytes": 261088
+        },
+        "regional_0.25_s_an": {
+          "url": "https://www.ncei.noaa.gov/thredds-ocean/wcs/woa23/DATA/salinity/netcdf/decav91C0/0.25/woa23_decav91C0_s00_04.nc?service=WCS&version=1.0.0&request=GetCoverage&coverage=s_an&bbox=26.0%2C-20.0%2C80.0%2C34.0&format=GeoTIFF_Float&vertical=0",
+          "requested_at_utc": "2026-11-18T11:47:11Z",
+          "file": "downloads/woa23/regional_0.25_s_an/regional_0.25_s_an.tif",
+          "bytes": 190549
+        },
+        "regional_0.25_s_dd": {
+          "url": "https://www.ncei.noaa.gov/thredds-ocean/wcs/woa23/DATA/salinity/netcdf/decav91C0/0.25/woa23_decav91C0_s00_04.nc?service=WCS&version=1.0.0&request=GetCoverage&coverage=s_dd&bbox=26.0%2C-20.0%2C80.0%2C34.0&format=GeoTIFF_Float&vertical=0",
+          "requested_at_utc": "2026-11-18T11:47:22Z",
+          "file": "downloads/woa23/regional_0.25_s_dd/regional_0.25_s_dd.tif",
+          "bytes": 190548
+        },
+        "regional_0.25_s_mn": {
+          "url": "https://www.ncei.noaa.gov/thredds-ocean/wcs/woa23/DATA/salinity/netcdf/decav91C0/0.25/woa23_decav91C0_s00_04.nc?service=WCS&version=1.0.0&request=GetCoverage&coverage=s_mn&bbox=26.0%2C-20.0%2C80.0%2C34.0&format=GeoTIFF_Float&vertical=0",
+          "requested_at_utc": "2026-11-18T11:47:17Z",
+          "file": "downloads/woa23/regional_0.25_s_mn/regional_0.25_s_mn.tif",
+          "bytes": 190549
+        }
+      },
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "quirk": "the GeoTIFF writer of the server replaces missing values by a value that it also writes as the NoData tag (s_an 32.243813, s_mn 31.099998); s_dd is -32767 on land while its tag says -32768; handled and asserted in prepare_data.py"
+    },
+    "natural_earth": {
+      "land": "ne_50m_land.geojson (GitHub mirror, fetched 2026-11-07 for Day 7)",
+      "marine_polygons": "ne_10m_geography_marine_polys (naciscdn.org, fetched 2026-11-15 for Day 15)",
+      "populated_places": "ne_10m_populated_places_simple 5.1.2 (naciscdn.org, fetched 2026-11-12 for Day 12)",
+      "copied_here_with_sha256_asserted": true,
+      "licence_and_credit": "Natural Earth terms of use (https://www.naturalearthdata.com/about/terms-of-use/), read 2026-11-18: public domain; crediting unnecessary; suggested citation \"Made with Natural Earth.\" The image carries it."
+    },
+    "raw_files_sha256": {
+      "land/ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+      "marine_polys/ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+      "populated_places_simple/ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+      "global_1.00_s_an/global_1.00_s_an.tif": "de197cb4d34a6c8c65461537d6236400799b37f1380104bbe66efd35df28f2e3",
+      "regional_0.25_s_an/regional_0.25_s_an.tif": "db9ad027fdb28ecf4da9a81fa37cf2e81aab27aff265fff625a9643e9ad079b9",
+      "regional_0.25_s_dd/regional_0.25_s_dd.tif": "50024786fcee5ef591be0eaf4d2ab1ee08f7056f657c09dfcc1114597d3fd83b",
+      "regional_0.25_s_mn/regional_0.25_s_mn.tif": "c1d940eaa2024ff79b2f26046478a6622463d2caab77aba208eec0f622222dc5"
+    },
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), read 2026-11-18"
+  },
+  "results": {
+    "frame_lon_lat": [
+      30,
+      -8,
+      74,
+      31
+    ],
+    "sea_squares_in_the_download": 23474,
+    "frame_stats": {
+      "squares": 13865,
+      "squares_without_a_measurement": 2300,
+      "share_without_a_measurement_pct": 16.6,
+      "share_with_3_or_more_pct": 53.3,
+      "median_observations": 3.0,
+      "mean_analysed": 35.78,
+      "min_analysed": 34.43,
+      "max_analysed": 41.206,
+      "mean_of_measured_squares": 35.651,
+      "observations_total": 48626
+    },
+    "by_salinity_band": {
+      "threshold": 38.0,
+      "at_or_above": {
+        "squares": 711,
+        "squares_without_a_measurement": 643,
+        "share_without_a_measurement_pct": 90.4,
+        "share_with_3_or_more_pct": 1.1,
+        "median_observations": 0.0,
+        "mean_analysed": 39.237,
+        "min_analysed": 38.006,
+        "max_analysed": 41.206,
+        "mean_of_measured_squares": 39.226,
+        "observations_total": 103,
+        "in_red_sea": 415,
+        "in_persian_gulf": 286
+      },
+      "below": {
+        "squares": 13154,
+        "squares_without_a_measurement": 1657,
+        "share_without_a_measurement_pct": 12.6,
+        "share_with_3_or_more_pct": 56.1,
+        "median_observations": 3.0,
+        "mean_analysed": 35.606,
+        "min_analysed": 34.43,
+        "max_analysed": 37.999,
+        "mean_of_measured_squares": 35.632,
+        "observations_total": 48523
+      }
+    },
+    "by_sea": {
+      "Gulf of Aden": {
+        "squares": 322,
+        "share_without_a_measurement_pct": 5.9,
+        "share_with_3_or_more_pct": 78.3,
+        "median_observations": 5.0,
+        "observations_total": 1555,
+        "mean_analysed": 36.241,
+        "min_analysed": 35.949,
+        "max_analysed": 36.362,
+        "mean_of_measured_squares": 36.273
+      },
+      "Gulf of Oman": {
+        "squares": 145,
+        "share_without_a_measurement_pct": 9.0,
+        "share_with_3_or_more_pct": 82.8,
+        "median_observations": 10.0,
+        "observations_total": 1359,
+        "mean_analysed": 36.763,
+        "min_analysed": 36.482,
+        "max_analysed": 36.994,
+        "mean_of_measured_squares": 36.765
+      },
+      "Persian Gulf": {
+        "squares": 302,
+        "share_without_a_measurement_pct": 89.7,
+        "share_with_3_or_more_pct": 0.0,
+        "median_observations": 0.0,
+        "observations_total": 39,
+        "mean_analysed": 39.299,
+        "min_analysed": 36.943,
+        "max_analysed": 40.042,
+        "mean_of_measured_squares": 39.744
+      },
+      "Red Sea": {
+        "squares": 556,
+        "share_without_a_measurement_pct": 90.6,
+        "share_with_3_or_more_pct": 2.2,
+        "median_observations": 0.0,
+        "observations_total": 89,
+        "mean_analysed": 38.662,
+        "min_analysed": 36.201,
+        "max_analysed": 40.396,
+        "mean_of_measured_squares": 38.197
+      },
+      "Arabian Sea": {
+        "squares": 5496,
+        "share_without_a_measurement_pct": 9.4,
+        "share_with_3_or_more_pct": 68.7,
+        "median_observations": 4.0,
+        "observations_total": 26032,
+        "mean_analysed": 35.983,
+        "min_analysed": 34.527,
+        "max_analysed": 36.709,
+        "mean_of_measured_squares": 36.033
+      }
+    },
+    "world_mean_analysed": 34.601,
+    "world_sea_squares_1deg": 41088,
+    "squares_in_none_of_the_named_seas_in_the_frame": 7045,
+    "sea_priority": [
+      "Gulf of Aden",
+      "Gulf of Oman",
+      "Persian Gulf",
+      "Red Sea",
+      "Arabian Sea"
+    ],
+    "places": [
+      {
+        "name": "Berbera",
+        "adm0_a3": "SOL",
+        "lat": 10.43555,
+        "lon": 45.016415,
+        "x_m": -763183.0,
+        "y_m": -53990.8,
+        "sea_square_lat": 10.625,
+        "sea_square_lon": 45.125,
+        "distance_to_square_km": 24.2,
+        "analysed": 36.343,
+        "observations": 1,
+        "measured_mean": 36.178,
+        "sea": "Gulf of Aden"
+      },
+      {
+        "name": "Hargeisa",
+        "adm0_a3": "SOL",
+        "lat": 9.560022,
+        "lon": 44.06531,
+        "x_m": -869352.0,
+        "y_m": -148982.1,
+        "sea_square_lat": 10.625,
+        "sea_square_lon": 44.125,
+        "distance_to_square_km": 118.6,
+        "analysed": 36.284,
+        "observations": 3,
+        "measured_mean": 35.941,
+        "sea": "Gulf of Aden"
+      },
+      {
+        "name": "Djibouti",
+        "adm0_a3": "DJI",
+        "lat": 11.595015,
+        "lon": 43.148002,
+        "x_m": -963155.1,
+        "y_m": 80577.6,
+        "sea_square_lat": 11.625,
+        "sea_square_lon": 43.375,
+        "distance_to_square_km": 24.9,
+        "analysed": 36.35,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": "Gulf of Aden"
+      },
+      {
+        "name": "Aden",
+        "adm0_a3": "YEM",
+        "lat": 12.779723,
+        "lon": 45.00949,
+        "x_m": -757615.6,
+        "y_m": 207071.2,
+        "sea_square_lat": 12.625,
+        "sea_square_lon": 45.125,
+        "distance_to_square_km": 21.3,
+        "analysed": 36.328,
+        "observations": 4,
+        "measured_mean": 36.274,
+        "sea": "Gulf of Aden"
+      },
+      {
+        "name": "Mogadishu",
+        "adm0_a3": "SOM",
+        "lat": 2.068627,
+        "lon": 45.364732,
+        "x_m": -739144.0,
+        "y_m": -985587.5,
+        "sea_square_lat": 1.875,
+        "sea_square_lon": 45.375,
+        "distance_to_square_km": 21.6,
+        "analysed": 35.336,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": ""
+      },
+      {
+        "name": "Port Sudan",
+        "adm0_a3": "SDN",
+        "lat": 19.615791,
+        "lon": 37.216426,
+        "x_m": -1547629.3,
+        "y_m": 1002892.9,
+        "sea_square_lat": 19.625,
+        "sea_square_lon": 37.375,
+        "distance_to_square_km": 16.6,
+        "analysed": 38.856,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": "Red Sea"
+      },
+      {
+        "name": "Jeddah",
+        "adm0_a3": "SAU",
+        "lat": 21.518835,
+        "lon": 39.217252,
+        "x_m": -1324485.7,
+        "y_m": 1203031.9,
+        "sea_square_lat": 21.625,
+        "sea_square_lon": 38.875,
+        "distance_to_square_km": 37.3,
+        "analysed": 39.034,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": "Red Sea"
+      },
+      {
+        "name": "Suez",
+        "adm0_a3": "EGY",
+        "lat": 30.004976,
+        "lon": 32.549941,
+        "x_m": -1886364.1,
+        "y_m": 2191999.3,
+        "sea_square_lat": 29.625,
+        "sea_square_lon": 32.625,
+        "distance_to_square_km": 42.9,
+        "analysed": 41.206,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": ""
+      },
+      {
+        "name": "Massawa",
+        "adm0_a3": "ERI",
+        "lat": 15.610118,
+        "lon": 39.450036,
+        "x_m": -1341991.9,
+        "y_m": 543564.3,
+        "sea_square_lat": 15.625,
+        "sea_square_lon": 39.625,
+        "distance_to_square_km": 18.8,
+        "analysed": 37.906,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": "Red Sea"
+      },
+      {
+        "name": "Mombasa",
+        "adm0_a3": "KEN",
+        "lat": -4.03808,
+        "lon": 39.687972,
+        "x_m": -1374803.6,
+        "y_m": -1648704.6,
+        "sea_square_lat": -4.125,
+        "sea_square_lon": 39.875,
+        "distance_to_square_km": 22.9,
+        "analysed": 35.141,
+        "observations": 2,
+        "measured_mean": 35.158,
+        "sea": ""
+      },
+      {
+        "name": "Muscat",
+        "adm0_a3": "OMN",
+        "lat": 23.613325,
+        "lon": 58.593312,
+        "x_m": 675374.2,
+        "y_m": 1409243.6,
+        "sea_square_lat": 23.625,
+        "sea_square_lon": 58.875,
+        "distance_to_square_km": 28.7,
+        "analysed": 36.757,
+        "observations": 14,
+        "measured_mean": 36.768,
+        "sea": "Gulf of Oman"
+      },
+      {
+        "name": "Doha",
+        "adm0_a3": "QAT",
+        "lat": 25.286556,
+        "lon": 51.532968,
+        "x_m": -47322.8,
+        "y_m": 1584530.8,
+        "sea_square_lat": 25.375,
+        "sea_square_lon": 51.875,
+        "distance_to_square_km": 35.8,
+        "analysed": 39.976,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": "Persian Gulf"
+      },
+      {
+        "name": "Mumbai",
+        "adm0_a3": "IND",
+        "lat": 19.018936,
+        "lon": 72.855043,
+        "x_m": 2183163.2,
+        "y_m": 981528.8,
+        "sea_square_lat": 19.125,
+        "sea_square_lon": 72.625,
+        "distance_to_square_km": 26.9,
+        "analysed": 34.93,
+        "observations": 0,
+        "measured_mean": "",
+        "sea": "Arabian Sea"
+      },
+      {
+        "name": "Eyl",
+        "adm0_a3": "SOM",
+        "lat": 7.983349,
+        "lon": 49.833278,
+        "x_m": -238661.1,
+        "y_m": -334595.1,
+        "sea_square_lat": 7.875,
+        "sea_square_lon": 50.125,
+        "distance_to_square_km": 34.3,
+        "analysed": 35.493,
+        "observations": 2,
+        "measured_mean": 36.015,
+        "sea": ""
+      }
+    ],
+    "projection": {
+      "name": "Lambert azimuthal equal-area, sphere",
+      "radius_m": 6371007.181,
+      "lon0": 52.0,
+      "lat0": 11.0
+    },
+    "km_per_inch": 486.79,
+    "squares_drawn": 14197,
+    "squares_hatched": 2397
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T11:58:42Z",
+    "1_dap_squares": {
+      "done": true,
+      "sea_squares": 60,
+      "land_squares": 10,
+      "seed": 23,
+      "max_difference": 5e-05,
+      "sea_differences": [],
+      "land_differences": [],
+      "equal": true
+    },
+    "2_world_mean": {
+      "done": true,
+      "sea_squares": 41088,
+      "mean_by_opendap": 34.6007,
+      "mean_in_the_log": 34.601,
+      "squares_in_the_log": 41088,
+      "equal": true
+    },
+    "3_projection": {
+      "done": true,
+      "points": 3000,
+      "max_difference_m": 0.0,
+      "equal": true
+    },
+    "4_seas": {
+      "done": true,
+      "squares_compared": 23474,
+      "squares_named_differently": 0,
+      "counts_by_the_table": {
+        "Gulf of Aden": 322,
+        "Gulf of Oman": 145,
+        "Persian Gulf": 302,
+        "Red Sea": 556,
+        "Arabian Sea": 5496
+      },
+      "counts_by_ray_casting": {
+        "Gulf of Aden": 322,
+        "Gulf of Oman": 145,
+        "Persian Gulf": 302,
+        "Red Sea": 556,
+        "Arabian Sea": 5496
+      },
+      "equal": true
+    },
+    "5_statistics": {
+      "done": true,
+      "recomputed": {
+        "Gulf of Aden": {
+          "squares": 322,
+          "share_without_a_measurement_pct": 5.9,
+          "mean_analysed": 36.241,
+          "observations_total": 1555
+        },
+        "Gulf of Oman": {
+          "squares": 145,
+          "share_without_a_measurement_pct": 9.0,
+          "mean_analysed": 36.763,
+          "observations_total": 1359
+        },
+        "Persian Gulf": {
+          "squares": 302,
+          "share_without_a_measurement_pct": 89.7,
+          "mean_analysed": 39.299,
+          "observations_total": 39
+        },
+        "Red Sea": {
+          "squares": 556,
+          "share_without_a_measurement_pct": 90.6,
+          "mean_analysed": 38.662,
+          "observations_total": 89
+        },
+        "Arabian Sea": {
+          "squares": 5496,
+          "share_without_a_measurement_pct": 9.4,
+          "mean_analysed": 35.983,
+          "observations_total": 26032
+        }
+      },
+      "equal": true,
+      "salinity_bands_recomputed": {
+        "at_or_above": {
+          "squares": 711,
+          "share_without_a_measurement_pct": 90.4,
+          "observations_total": 103
+        },
+        "below": {
+          "squares": 13154,
+          "share_without_a_measurement_pct": 12.6,
+          "observations_total": 48523
+        }
+      }
+    },
+    "checks_done": 5,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_woa.py, prepare_data.py, validate_salinity.py and make_map.py",
+  "checks": [
+    "the SHA-256 of the four GeoTIFFs and the three Natural Earth files are asserted in prepare_data.py; the missing-value encodings are asserted: the tag value of s_an is held by exactly the land squares, that of s_mn by exactly the land squares and the sea squares without a measurement, and no sea square holds it by chance",
+    "60 sea squares and 10 land squares drawn at random (seed 23) were read again through NOAA's OPeNDAP service (the same file read in another way, with its own latitude and longitude): s_an, s_mn, s_dd and the coordinates equal the table's (largest difference 5e-05); land squares are fill. This is not a second dataset",
+    "the world average 34.601 was computed again from the whole 1 degree surface slice read through OPeNDAP: 34.6007 over the same 41,088 sea squares",
+    "PROJ's own laea (gdaltransform, same sphere and centre) equals the numpy projection at 3,000 places within 0.0 m (test: below 1 m)",
+    "the squares of each named sea found again with ray casting instead of matplotlib's point-in-polygon are the same (0 differences in 23,474 squares); the shares, means and observation counts in the log, and the shares among squares at or above and below salinity 38, are recomputed from data/cells.csv and equal",
+    "make_map.py asserts that the frame corners lie inside the downloaded box, that the titles fit the page, that every text lies inside the page margins, that every label lies inside the frame and no two labels overlap, and that the sources band fits",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, four files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at in several versions and in crops (the Red Sea and Persian Gulf, the Gulf of Aden, the labels); two crops of the 600 dpi PNG (the Red Sea and Persian Gulf; the key and sources) were looked at on an earlier render that differs from the final one in the ends of the label leader lines and the subtitle wording; the final Facebook JPEG was opened",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "the colours are the atlas's analysed mean: where a square has no measurement of its own (hatched; 2,397 of the 14,197 squares drawn) the value is NOAA's estimate from measurements nearby, not a measurement",
+    "\"no measurement\" means no unflagged observation in the atlas for that square at the surface level in 1991 to 2020 (s_dd = 0). It does not mean that nobody has ever measured the water there; why the Red Sea and the Persian Gulf have so few observations in the atlas (fewer profiles, quality control, or both) was not examined",
+    "the annual climatology averages 30 years and all seasons: no season, no trend, no single year",
+    "squares are 0.25 degrees (about 24 to 28 km); averages per sea are weighted by the cosine of the latitude of the square centres, and use the squares whose centres lie in Natural Earth's generalised sea polygons (Gulf of Aden, Gulf of Oman, Persian Gulf, Red Sea, Arabian Sea, in that priority); squares in none of them are in no average",
+    "the world average is the area-weighted mean of the 1 degree analysed field over all its sea squares, marginal seas and analysed squares included",
+    "squares next to the coast have no value in the atlas and show as a thin strip of the frame colour; the coast is Natural Earth 1:50m",
+    "Hargeisa, Berbera and Mogadishu are Natural Earth points drawn for orientation; no salinity is attached to them on the image; Natural Earth lists Hargeisa and Berbera with the code SOL, which is not used or shown; no borders and no country names are drawn"
+  ],
+  "not_checked": [
+    "why the Red Sea and the Persian Gulf have so few observations in the atlas",
+    "the same salinity from another dataset (satellite salinity, Argo floats)",
+    "the exact relation of practical salinity to grams of salt per kilogram",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_woa.py": "4a7bd45c0916c6d8e10ef28b78adf8068815b83f4c0b76ad4e3f4af7b6f91613",
+    "prepare_data.py": "85fce726c2aa66e830cb9d2e36b9630cb6bea51e9a60d1e7d47e97369be789d4",
+    "validate_salinity.py": "4ea3814683096ddee743789017f89771645c43d138e75df6e420fc900d2027ae",
+    "make_map.py": "718e628a9d0c1be84d9b5de94be44f8915657b1cd42ce651091304678c8675d5",
+    "package_outputs.py": "708c90c4edb5ee0a25e45492b4d8e644e1665ea8e03d7bc1b50de31871c7eb7a",
+    "write_metadata.py": "847260ef5569365bb74c0f334d5bfae51ceb53d7fb3ae256c3bbee56b9123a9c"
+  },
+  "data_files": {
+    "cells.csv": {
+      "sha256": "fece65e3dedd20ecf72a5ee935d2bac234624d0b2566e3cbe82fb88a9fcefc9d",
+      "bytes": 823035
+    },
+    "geometry.npz": {
+      "sha256": "088debd10f470062d72d74305368f245cf24b0d941e2c41191f1ba1564aec363",
+      "bytes": 95222
+    },
+    "places.csv": {
+      "sha256": "03da3ea76635c44cfead5772738272bfcf83fe7004ae4336303fc9da16860ff3",
+      "bytes": 1389
+    },
+    "salinity_log.json": {
+      "sha256": "079ab987c0179081ee70bc9bb9d28dc2d2b0b298594002ad47edbaad757e23a8",
+      "bytes": 8602
+    },
+    "validation_log.json": {
+      "sha256": "26ff250822357b6ae86a7d96e6680d699de2234dc69438362ae553f1942fab91",
+      "bytes": 2051
+    }
+  },
+  "post_text": {
+    "Post_Day23_Sea_Salt_LinkedIn.txt": "ba07bf393f6d0ff4f763a3350174e283fd87330ac73b4db03893e6fc908342b0"
+  },
+  "outputs": {
+    "Sea_Salt_Day23_Taste_v1.png": {
+      "sha256": "9029d1cb5d4c9480f478a733397266a5be5c2463260086d57fb7243828abb68e",
+      "bytes": 1094755
+    },
+    "Sea_Salt_Day23_Taste_v1_600dpi.png": {
+      "sha256": "d011c8793a9ed35cc58f5365f03249debee7396a44996f255ad968b764096878",
+      "bytes": 2242300
+    },
+    "Sea_Salt_Day23_Taste_v1_facebook.jpg": {
+      "sha256": "bcc4252a00058b42cdaf99557d826aefa6ddbe3cbb79d98217a7a93cb60fa819",
+      "bytes": 440981
+    },
+    "Sea_Salt_Key_numbers.json": {
+      "sha256": "33335664844517693104781f533f45ba6eb4f62f27e2a9bae8fb7c5b2aeb1709",
+      "bytes": 3789
+    },
+    "Sea_Salt_by_Sea.csv": {
+      "sha256": "c4413fc15f4e7ac58b51007796b7650a2569c1ff6187a3dca7749f6d455b6eea",
+      "bytes": 625
+    }
+  },
+  "posting_copies": {
+    "sea_salt_linkedin maps/Post_Day23_Sea_Salt_LinkedIn.txt": {
+      "sha256": "ba07bf393f6d0ff4f763a3350174e283fd87330ac73b4db03893e6fc908342b0",
+      "bytes": 1124
+    },
+    "sea_salt_linkedin maps/Sea_Salt_Day23_Taste_v1_600dpi.png": {
+      "sha256": "d011c8793a9ed35cc58f5365f03249debee7396a44996f255ad968b764096878",
+      "bytes": 2242300
+    },
+    "sea_salt_facebook maps/Sea_Salt_Day23_Taste_v1_facebook.jpg": {
+      "sha256": "bcc4252a00058b42cdaf99557d826aefa6ddbe3cbb79d98217a7a93cb60fa819",
+      "bytes": 440981
+    }
+  }
+}

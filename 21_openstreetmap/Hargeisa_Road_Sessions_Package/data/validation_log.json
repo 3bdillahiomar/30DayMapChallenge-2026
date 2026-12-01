@@ -1,0 +1,138 @@
+{
+ "checked_at_utc": "2026-11-18T10:51:34Z",
+ "1_history": {
+  "done": true,
+  "dates": 17,
+  "dates_compared": 17,
+  "counts": {
+   "2012-01-01T00:00:00": {
+    "replay": 3708,
+    "ohsome": 3708
+   },
+   "2013-01-01T00:00:00": {
+    "replay": 3708,
+    "ohsome": 3708
+   },
+   "2014-01-01T00:00:00": {
+    "replay": 3630,
+    "ohsome": 3630
+   },
+   "2015-01-01T00:00:00": {
+    "replay": 3349,
+    "ohsome": 3349
+   },
+   "2016-01-01T00:00:00": {
+    "replay": 3751,
+    "ohsome": 3751
+   },
+   "2017-01-01T00:00:00": {
+    "replay": 3290,
+    "ohsome": 3290
+   },
+   "2018-01-01T00:00:00": {
+    "replay": 3390,
+    "ohsome": 3390
+   },
+   "2019-01-01T00:00:00": {
+    "replay": 6915,
+    "ohsome": 6915
+   },
+   "2020-01-01T00:00:00": {
+    "replay": 7167,
+    "ohsome": 7167
+   },
+   "2021-01-01T00:00:00": {
+    "replay": 7209,
+    "ohsome": 7209
+   },
+   "2022-01-01T00:00:00": {
+    "replay": 7513,
+    "ohsome": 7513
+   },
+   "2023-01-01T00:00:00": {
+    "replay": 8131,
+    "ohsome": 8131
+   },
+   "2024-01-01T00:00:00": {
+    "replay": 8495,
+    "ohsome": 8495
+   },
+   "2025-01-01T00:00:00": {
+    "replay": 9058,
+    "ohsome": 9058
+   },
+   "2026-01-01T00:00:00": {
+    "replay": 9672,
+    "ohsome": 9672
+   },
+   "2026-07-27T00:00:00": {
+    "replay": 10030,
+    "ohsome": 10030
+   },
+   "2026-07-27T09:00:00": {
+    "replay": 10035,
+    "ohsome": 10035
+   }
+  },
+  "equal": true
+ },
+ "2_database_first_versions": {
+  "done": true,
+  "asked": 40,
+  "answered": 40,
+  "seed": 21,
+  "not_answered": [],
+  "test": "same changeset and same calendar day (UTC)",
+  "differences_in_changeset_or_day": [],
+  "time_of_day_differs": [
+   {
+    "id": "589720476",
+    "table": "2018-05-21T01:37:15Z",
+    "api": "2018-05-21T01:37:14Z",
+    "table_minus_api_s": 1
+   },
+   {
+    "id": "304929028",
+    "table": "2014-09-25T01:15:15Z",
+    "api": "2014-09-25T01:14:42Z",
+    "table_minus_api_s": 33
+   },
+   {
+    "id": "590641774",
+    "table": "2018-05-24T04:03:20Z",
+    "api": "2018-05-24T04:03:19Z",
+    "table_minus_api_s": 1
+   },
+   {
+    "id": "127279299",
+    "table": "2011-08-22T23:31:41Z",
+    "api": "2011-08-22T23:28:49Z",
+    "table_minus_api_s": 172
+   }
+  ],
+  "time_of_day_equal": 36,
+  "equal": true,
+  "roads_created_in_the_first_5_minutes_after_midnight_UTC": 0
+ },
+ "3_newest_roads": {
+  "done": true,
+  "asked": 10,
+  "answered": 10,
+  "first_versions_after_the_history_end": 10,
+  "earliest_of_them": "2026-07-28T12:30:25Z",
+  "not_answered": [],
+  "equal": true
+ },
+ "4_bursts": {
+  "done": true,
+  "bursts_by_the_second_implementation": 8,
+  "same_as_prepare_data": true,
+  "roads_in_bursts": 6727,
+  "roads_in_bursts_in_the_log": 6727,
+  "parts_add_up": true,
+  "equal": true
+ },
+ "checks_done": 4,
+ "checks_not_done": [],
+ "passed": true
+}

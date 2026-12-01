@@ -1,0 +1,17 @@
+{
+ "prepare_ndvi_twice": {
+  "files_compared": 3,
+  "identical": true,
+  "places.csv": "7267e6a34f23eacd64f8f8a965abe9fbaaff5af31b943b41f8463dafc874d293",
+  "ndvi_log.json": "386e9dcf03676c23071398288340c0ecbc68e28a7c3a35e3e5e5bd25932cadcc",
+  "ndvi.npz(content)": "8058686bc96bc7635af7dc7c762d37e7f70c58deefd8c58805fa7d3babc3e280"
+ },
+ "make_map_twice_300dpi": {
+  "png_sha256": "babed1852415d8fb309d333160efa3fd9ed108a99b83f1df007d3dc0c435e639",
+  "identical": true
+ },
+ "make_map_twice_600dpi": {
+  "png_sha256": "e0b3ca39de81157b56695b52f7cbfe56fd7281f6f540256adad10c7efc4f4e5b",
+  "identical": true
+ }
+}

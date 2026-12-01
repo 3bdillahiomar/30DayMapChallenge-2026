@@ -1,0 +1,13 @@
+{
+  "name": "daalo",
+  "title": "FROM THE COAST UP THE DAALLO ESCARPMENT",
+  "a": {"name": "start over the Gulf of Aden", "lon": 47.30, "lat": 11.22},
+  "b": {"name": "Ceerigaabo", "lon": 47.333305, "lat": 10.583298, "note": "Natural Earth populated place"},
+  "before_m": 8000,
+  "after_m": 10000,
+  "half_width_m": 25000,
+  "cell_m": 100,
+  "tiles": ["N10_E047", "N11_E047"],
+  "exaggeration": 3,
+  "marks": [{"name": "Daallo (the point Wikipedia gives)", "lon": 47.35, "lat": 10.80}]
+}

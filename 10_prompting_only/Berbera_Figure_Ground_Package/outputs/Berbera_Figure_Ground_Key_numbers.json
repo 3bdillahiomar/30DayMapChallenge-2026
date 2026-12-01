@@ -1,0 +1,35 @@
+{
+  "png": "Berbera_Figure_Ground_Day10_Prompting_v1.png",
+  "dpi": 300,
+  "pbf_sha256": "e95a125a7b7f207ba41524a6722b89d5c783e738ac13866cb244c1c8a8ad0142",
+  "counts": {
+    "building_footprints_read": 798,
+    "buildings_within_5km": 736,
+    "buildings_in_frame": 736,
+    "buildings_flagged_port": 59,
+    "buildings_flagged_port_in_frame": 59,
+    "industrial_areas": 23,
+    "port_areas_from_widened_rule": 9,
+    "port_areas_tagged": 3,
+    "pier_or_quay_or_breakwater_lines": 4,
+    "pier_polygons": 2,
+    "breakwater_polygons": 1,
+    "harbour_landuse": 0,
+    "industrial_port": 0,
+    "docks": 0,
+    "cranes": 0,
+    "ferry_terminal_points": 1,
+    "coastline_ways": 9
+  },
+  "frame_m": [
+    7200.0,
+    9000.0
+  ],
+  "m_per_pixel": 2.0,
+  "crs": "EPSG:32638",
+  "sea_share_of_grid": 0.371,
+  "port_rule": {
+    "edge_m": 250.0,
+    "link_m": 100.0
+  }
+}

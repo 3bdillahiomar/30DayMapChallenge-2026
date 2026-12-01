@@ -1,0 +1,354 @@
+{
+ "checked_at_utc": "2026-11-18T12:29:19Z",
+ "1_federator": {
+  "done": true,
+  "federator_codes": {
+   "irisdmc": 2255,
+   "geofon": 159,
+   "eposfr": 99,
+   "raspishake": 28
+  },
+  "list_codes": {
+   "irisdmc": 2258,
+   "geofon": 160,
+   "eposfr": 99,
+   "raspishake": 28
+  },
+  "in_federator_not_in_the_centres_list": {
+   "irisdmc": 0,
+   "geofon": 0,
+   "eposfr": 0,
+   "raspishake": 0
+  },
+  "examples": {
+   "irisdmc": [],
+   "geofon": [],
+   "eposfr": [],
+   "raspishake": []
+  },
+  "in_the_lists_not_in_the_federator": 0,
+  "examples_in_lists_only": [],
+  "equal": true
+ },
+ "2_reread": {
+  "done": true,
+  "asked": 40,
+  "answered": 40,
+  "seed": 24,
+  "differences": [],
+  "equal": true
+ },
+ "3_country": {
+  "done": true,
+  "sites_inside_somalia_by_ray_casting": 0,
+  "sites_in_a_country_by_both_methods_that_differ": 0,
+  "sites_in_no_polygon_by_ray_casting": 18,
+  "their_country_in_the_table_if_assigned_to_the_nearest_within_60_km": [
+   "DJI",
+   "OMN",
+   "SYC",
+   "YEM",
+   "sea"
+  ],
+  "equal": true
+ },
+ "4_projection": {
+  "done": true,
+  "points": 5497,
+  "max_difference_m": 0.0,
+  "equal": true
+ },
+ "5_distances": {
+  "done": true,
+  "places": [
+   "Hargeisa",
+   "Mogadishu"
+  ],
+  "rows": [
+   [
+    "Hargeisa",
+    "any",
+    "ZF.BOBE",
+    187.2,
+    187.1,
+    -0.032
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "ZF.HYNE",
+    217.7,
+    217.9,
+    0.111
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "YR.ALE",
+    223.2,
+    223.5,
+    0.118
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "7C.ATA2",
+    230.8,
+    229.8,
+    -0.417
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "7C.ARTA",
+    256.0,
+    255.1,
+    -0.349
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "G.ATD",
+    256.4,
+    255.6,
+    -0.349
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "G.AGD",
+    257.6,
+    256.7,
+    -0.344
+   ],
+   [
+    "Hargeisa",
+    "any",
+    "7C.MCH",
+    258.7,
+    257.5,
+    -0.44
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "G.ATD",
+    256.4,
+    255.6,
+    -0.349
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "AF.ANKE",
+    474.1,
+    474.6,
+    0.121
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "AF.DESE",
+    514.6,
+    514.9,
+    0.05
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "AM.R6957#2",
+    549.7,
+    550.2,
+    0.084
+   ],
+   [
+    "Hargeisa",
+    "open",
+    "GE.DAMY",
+    558.5,
+    555.6,
+    -0.511
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "AM.RE2F2",
+    519.3,
+    516.7,
+    -0.513
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "AM.REB73",
+    656.5,
+    657.0,
+    0.074
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "6R.MOYE",
+    720.8,
+    721.4,
+    0.078
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "YY.NGLE",
+    737.9,
+    737.5,
+    -0.047
+   ],
+   [
+    "Mogadishu",
+    "any",
+    "YY.GINR",
+    763.0,
+    761.1,
+    -0.247
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "GE.KIBK",
+    951.2,
+    950.6,
+    -0.067
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "IU.KMBO",
+    969.4,
+    969.6,
+    0.022
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "GE.KMBO",
+    969.4,
+    969.6,
+    0.022
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "AM.R6957#2",
+    980.4,
+    978.2,
+    -0.227
+   ],
+   [
+    "Mogadishu",
+    "open",
+    "AM.R8A6C",
+    1008.8,
+    1009.1,
+    0.025
+   ]
+  ],
+  "max_abs_difference_pct": 0.513,
+  "equal": true
+ },
+ "6_somalia": {
+  "done": true,
+  "log": {
+   "any": {
+    "median_km": 345.0,
+    "share_over_300_km_pct": 63.0
+   },
+   "open": {
+    "median_km": 643.9,
+    "share_over_300_km_pct": 94.1
+   }
+  },
+  "grid_0.05": {
+   "any": {
+    "median_km": 345.5,
+    "share_over_300_km_pct": 63.1
+   },
+   "open": {
+    "median_km": 643.1,
+    "share_over_300_km_pct": 94.2
+   }
+  },
+  "grid_0.1_shifted": {
+   "any": {
+    "median_km": 345.4,
+    "share_over_300_km_pct": 63.1
+   },
+   "open": {
+    "median_km": 643.0,
+    "share_over_300_km_pct": 94.2
+   }
+  },
+  "equal": true
+ },
+ "7_totals": {
+  "done": true,
+  "sites": 2497,
+  "station_years": 1695.6,
+  "listed_as_operating": 31,
+  "sites_under_1_year": 1883,
+  "by_country": {
+   "UGA": 83,
+   "KEN": 1469,
+   "ETH": 474,
+   "ERI": 15,
+   "OMN": 147,
+   "DJI": 34,
+   "TZA": 146,
+   "RWA": 5,
+   "sea": 2,
+   "SAU": 12,
+   "YEM": 85,
+   "SYC": 25
+  },
+  "equal": true
+ },
+ "8_isc": {
+  "done": true,
+  "rows_by_the_second_method": 68,
+  "rows_in_the_log": 68,
+  "inside_somalia": 0,
+  "equal": true
+ },
+ "9_border": {
+  "done": true,
+  "boundary_vertices_every_degrees": 0.005,
+  "nearest": [
+   {
+    "site": "7C.ATA2",
+    "km_from_the_boundary": 1.46,
+    "data_centre": "eposfr"
+   },
+   {
+    "site": "AM.RE2F2",
+    "km_from_the_boundary": 3.41,
+    "data_centre": "raspishake"
+   },
+   {
+    "site": "ZF.BOBE",
+    "km_from_the_boundary": 20.91,
+    "data_centre": "irisdmc"
+   },
+   {
+    "site": "7C.MCH",
+    "km_from_the_boundary": 26.83,
+    "data_centre": "eposfr"
+   },
+   {
+    "site": "7C.ARTA",
+    "km_from_the_boundary": 38.5,
+    "data_centre": "eposfr"
+   }
+  ],
+  "sites_within_5_km": 2,
+  "equal": true
+ },
+ "checks_done": 9,
+ "passed": true
+}

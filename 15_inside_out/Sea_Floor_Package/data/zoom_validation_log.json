@@ -1,0 +1,144 @@
+{
+ "1_bands_by_a_second_calculation": {
+  "cells_tested": 600,
+  "same_band": 600,
+  "different": 0,
+  "different_cells_metres_from_a_band_limit": [],
+  "passed": true
+ },
+ "2_placement_against_values_from_the_opendap_service": {
+  "blocks": {
+   "berbera": {
+    "lon_range": [
+     44.9625,
+     45.0458
+    ],
+    "lat_range": [
+     10.7542,
+     10.8375
+    ],
+    "values": 121,
+    "largest_difference_m": 0.0001,
+    "largest_difference_m_if_the_piece_were": {
+     "one cell north": 25.0,
+     "one cell south": 25.0,
+     "one cell west": 19.5,
+     "one cell east": 19.5
+    }
+   },
+   "deep_east": {
+    "lon_range": [
+     51.5625,
+     51.6458
+    ],
+    "lat_range": [
+     13.7208,
+     13.8042
+    ],
+    "values": 121,
+    "largest_difference_m": 0.0,
+    "largest_difference_m_if_the_piece_were": {
+     "one cell north": 239.0,
+     "one cell south": 239.0,
+     "one cell west": 451.2,
+     "one cell east": 451.2
+    }
+   },
+   "red_sea": {
+    "lon_range": [
+     41.9625,
+     42.0458
+    ],
+    "lat_range": [
+     16.4625,
+     16.5458
+    ],
+    "values": 121,
+    "largest_difference_m": 0.0,
+    "largest_difference_m_if_the_piece_were": {
+     "one cell north": 15.2,
+     "one cell south": 15.2,
+     "one cell west": 9.5,
+     "one cell east": 9.5
+    }
+   }
+  },
+  "passed": true
+ },
+ "3_coast_against_natural_earth": {
+  "cells_compared": 307125,
+  "pct_of_cells_where_land_and_sea_differ_with_no_shift": 0.4,
+  "best_shift_cells_east_south": [
+   0,
+   0
+  ],
+  "pct_by_east_west_shift_in_cells": {
+   "-4": 0.91,
+   "-3": 0.734,
+   "-2": 0.586,
+   "-1": 0.458,
+   "0": 0.4,
+   "1": 0.422,
+   "2": 0.534,
+   "3": 0.683,
+   "4": 0.838
+  },
+  "pct_by_north_south_shift_in_cells": {
+   "-4": 0.987,
+   "-3": 0.792,
+   "-2": 0.602,
+   "-1": 0.456,
+   "0": 0.4,
+   "1": 0.489,
+   "2": 0.67,
+   "3": 0.877,
+   "4": 1.074
+  },
+  "passed": true
+ },
+ "4_reported_only_etopo_2022_against_etopo1_near_berbera": {
+  "etopo1_file": "07_10_minute_map/Berbera_Sea_Package/downloads/etopo1_erddap/etopo1_berbera.csv",
+  "etopo1_sha256": "83e6ea21dfab5f07560a52cfd776bb18dac903531dd76216aed7f1552ccb1595",
+  "etopo1_points_at_sea": 6832,
+  "lon_range": [
+   44.2,
+   45.8
+  ],
+  "lat_range": [
+   10.383,
+   11.7
+  ],
+  "median_absolute_difference_m": 42.4,
+  "ninetieth_percentile_absolute_difference_m": 385.8,
+  "mean_difference_m_2022_minus_etopo1": -94.1,
+  "correlation": 0.9289,
+  "mean_difference_m_by_etopo1_depth": {
+   "0 to 200 m": -192.0,
+   "200 to 500 m": -484.0,
+   "500 to 1000 m": -100.0,
+   "1000 to 1500 m": -41.0,
+   "1500 to 2000 m": -8.0
+  },
+  "rms_difference_m_with_no_shift": 211.5,
+  "best_fit_shift_of_etopo_2022_in_its_cells_east_south": [
+   4,
+   -10
+  ],
+  "rms_difference_m_at_the_best_fit": 104.5,
+  "km_from_the_berbera_piers_to_the_nearest_sea_this_deep": {
+   "etopo_2022_bands": {
+    "200_m": 7.6,
+    "1000_m": 20.7
+   },
+   "natural_earth_bands": {
+    "200_m": 7.8,
+    "1000_m": 36.3
+   },
+   "etopo1_points_of_day_7": {
+    "200_m": 11.9,
+    "1000_m": 33.1
+   }
+  },
+  "reading": "ETOPO 2022 is deeper than ETOPO1 close to this shore (its slope starts nearer the coast): the two fit best with ETOPO 2022 moved about 9 km north. The placement checks 2 and 3 pass, so this is a difference between the models, not a misplaced file."
+ }
+}

@@ -1,0 +1,203 @@
+{
+  "as_of_utc": "2026-11-18T12:36:11Z",
+  "box_lon_lat": [
+    23.0,
+    -12.5,
+    52.0,
+    18.8
+  ],
+  "sites_in_the_frame": 2545,
+  "sites_listed_as_operating_in_the_frame": 63,
+  "sites_under_1_year_in_the_frame": 1828,
+  "share_sites_under_1_year_in_the_frame_pct": 71.8,
+  "network_9B": {
+    "sites": 1401,
+    "median_days": 2.36,
+    "countries": [
+      "KEN"
+    ]
+  },
+  "sites_in_the_eleven_units": 2362,
+  "station_years_in_the_eleven_units": 1656.8,
+  "units_with_no_site": [
+    "SOL",
+    "SOM",
+    "SDS"
+  ],
+  "sites_listed_as_operating_in_the_eleven_units": 33,
+  "sites_under_1_year_in_the_eleven_units": 1733,
+  "share_sites_under_1_year_in_the_eleven_units_pct": 73.4,
+  "hargeisa_nearest_any": {
+    "id": "ZF.BOBE",
+    "country": "ETH",
+    "km": 187.2,
+    "first_start": "2009-02-22",
+    "last_end": "2009-10-06",
+    "years": 0.62,
+    "centres": [
+      "irisdmc"
+    ]
+  },
+  "hargeisa_nearest_open": {
+    "id": "G.ATD",
+    "country": "DJI",
+    "km": 256.4,
+    "first_start": "1993-07-07",
+    "last_end": "open",
+    "years": 33.37,
+    "centres": [
+      "eposfr",
+      "ipgp",
+      "irisdmc"
+    ]
+  },
+  "mogadishu_nearest_any": {
+    "id": "AM.RE2F2",
+    "country": "ETH",
+    "km": 521.9,
+    "first_start": "2021-02-28",
+    "last_end": "2021-11-10",
+    "years": 0.7,
+    "centres": [
+      "raspishake"
+    ]
+  },
+  "mogadishu_nearest_open": {
+    "id": "GE.KIBK",
+    "country": "KEN",
+    "km": 951.2,
+    "first_start": "2011-09-13",
+    "last_end": "open",
+    "years": 15.18,
+    "centres": [
+      "geofon"
+    ]
+  },
+  "distance_to_nearest_site_east_africa": {
+    "grid_points": 35700,
+    "any": {
+      "min_km": 0.2,
+      "median_km": 79.2,
+      "p90_km": 402.0,
+      "max_km": 654.9,
+      "share_over_100_km_pct": 44.3,
+      "share_over_200_km_pct": 29.9,
+      "share_over_300_km_pct": 18.6,
+      "share_over_500_km_pct": 4.1
+    },
+    "open": {
+      "min_km": 1.1,
+      "median_km": 298.8,
+      "p90_km": 779.9,
+      "max_km": 1348.4,
+      "share_over_100_km_pct": 87.4,
+      "share_over_200_km_pct": 67.1,
+      "share_over_300_km_pct": 49.8,
+      "share_over_500_km_pct": 28.4
+    }
+  },
+  "isc_registry_check": {
+    "somalia_and_somaliland": {
+      "rows": 68,
+      "distinct_codes": 65,
+      "inside": {
+        "SOM": 0,
+        "SOL": 0
+      },
+      "lon_range": [
+        40.5346,
+        43.2917
+      ],
+      "lat_range": [
+        7.1298,
+        12.4948
+      ],
+      "nearest_to_the_units_km": 4.9
+    },
+    "south_sudan": {
+      "rows": 14,
+      "distinct_codes": 12,
+      "inside": {
+        "SDS": 0
+      },
+      "lon_range": [
+        24.9022,
+        35.96
+      ],
+      "lat_range": [
+        3.4219,
+        12.3962
+      ],
+      "nearest_to_the_units_km": 61.6
+    }
+  },
+  "sites_within_5_km_of_the_borders_of_the_units_with_no_site": {
+    "SOL": {
+      "sites_within_5_km": [
+        [
+          "7C.ATA2",
+          1.46
+        ]
+      ],
+      "next_nearest": [
+        [
+          "ZF.BOBE",
+          20.91
+        ],
+        [
+          "7C.MCH",
+          26.83
+        ]
+      ],
+      "in_the_log_within_5_km": [
+        "7C.ATA2"
+      ],
+      "equal": true
+    },
+    "SOM": {
+      "sites_within_5_km": [
+        [
+          "AM.RE2F2",
+          3.41
+        ]
+      ],
+      "next_nearest": [
+        [
+          "AM.REB73",
+          349.61
+        ],
+        [
+          "YY.GINR",
+          360.96
+        ]
+      ],
+      "in_the_log_within_5_km": [
+        "AM.RE2F2"
+      ],
+      "equal": true
+    },
+    "SDS": {
+      "sites_within_5_km": [
+        [
+          "Z5.DUFI",
+          3.52
+        ]
+      ],
+      "next_nearest": [
+        [
+          "Z5.KOBK",
+          20.57
+        ],
+        [
+          "Z5.LAMW",
+          22.71
+        ]
+      ],
+      "in_the_log_within_5_km": [
+        "Z5.DUFI"
+      ],
+      "equal": true
+    }
+  },
+  "km_per_inch": 346.26
+}

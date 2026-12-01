@@ -1,0 +1,13 @@
+Day 30: Pen and paper ✒️ | #30DayMapChallenge
+
+A puzzle from pen and paper: draw every street of Hargeisa without lifting the pen or going over a line twice. How many strokes?
+
+At least 5,496. A pen can only start or stop where an odd number of streets meet, and OpenStreetMap has 10,992 such points (red): 9,509 T-junctions, 1,468 dead ends and 15 others. Every stroke has two ends, so 5,496 strokes. I built a plan with exactly that many: the average stroke is 560 m, the median 200 m.
+
+The map is drawn by code, not by hand, from 10,342 streets and tracks. Thirty days, thirty maps. Thank you for following.
+
+Caution: OpenStreetMap is incomplete and some roads are not joined where they should be.
+
+Streets: © OpenStreetMap contributors.
+
+#30DayMapChallenge #OpenStreetMap #Hargeisa #PenAndPaper

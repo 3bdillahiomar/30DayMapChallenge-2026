@@ -1,0 +1,50 @@
+{
+ "passed": true,
+ "checks_done": 6,
+ "results": {
+  "1_files": {
+   "events_in_the_list": 690,
+   "files": 676,
+   "sha256_and_length_equal": 676,
+   "city_tables": 682,
+   "square_text_tables": 1,
+   "count_service_now": 690
+  },
+  "2_read_again": {
+   "events": 25,
+   "byte_identical": 25,
+   "product_updated_since": []
+  },
+  "3_usgs_text_table": {
+   "events_asked": 25,
+   "squares_compared": 65,
+   "answers_and_intensity_equal": true,
+   "largest_centre_difference_m": 12.8
+  },
+  "4_squares": {
+   "polygons_checked": 2782,
+   "largest_side_deviation_from_10_km": 0.00609,
+   "square_names_computed_here_equal_to_the_usgs_names": "392 of 400",
+   "the_others_straddle_the_edge_of_a_utm_zone": 8,
+   "squares_rebuilt_from_the_three_kinds_of_file": 479,
+   "equal_to_cells_csv": true
+  },
+  "5_projection": {
+   "squares": 479,
+   "largest_difference_m": 0.795,
+   "note": "the centres in cells.csv are rounded to 5 decimals of a degree (about 1 m)"
+  },
+  "6_numbers": {
+   "answers_in_squares_in_frame": 3530,
+   "events_with_an_answer_in_frame": 335,
+   "squares_that_hold_half": 7,
+   "answers_in_the_city_tables_in_frame": 3675,
+   "city_table_answers_within_30_km_by_great_circle": {
+    "Hargeisa": 4,
+    "Addis Ababa": 838,
+    "Mogadishu": 1,
+    "Nairobi": 561
+   }
+  }
+ }
+}

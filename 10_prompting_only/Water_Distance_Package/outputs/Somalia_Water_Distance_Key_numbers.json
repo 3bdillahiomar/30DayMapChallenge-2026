@@ -1,0 +1,33 @@
+{
+  "png": "Somalia_Water_Distance_Day10_Prompting_v1.png",
+  "dpi": 300,
+  "pbf_sha256": "e95a125a7b7f207ba41524a6722b89d5c783e738ac13866cb244c1c8a8ad0142",
+  "buildings": 1380916,
+  "water_points": 1836,
+  "water_point_kinds": {
+    "water_well": 1572,
+    "natural=spring": 220,
+    "amenity=water_point": 19,
+    "amenity=drinking_water": 22,
+    "water_tap": 3
+  },
+  "coastline_ways": 693,
+  "class_edges_m": [
+    1816.1,
+    3070.1,
+    5217.4,
+    13094.7
+  ],
+  "buildings_per_class": [
+    276184,
+    276183,
+    276183,
+    276183,
+    276183
+  ],
+  "median_distance_m": 3993.9,
+  "max_distance_m": 90467.1,
+  "km_per_inch": 124.41,
+  "m_per_pixel": 414.7,
+  "crs": "EPSG:32638"
+}

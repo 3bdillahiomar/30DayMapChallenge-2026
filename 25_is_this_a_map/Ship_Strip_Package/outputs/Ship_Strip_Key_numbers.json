@@ -1,0 +1,116 @@
+{
+  "first_date": "2019-01-01",
+  "last_date": "2026-11-15",
+  "days": 2876,
+  "fetched_at_utc": "2026-11-19T22:17:41Z",
+  "mean_ships_a_day": 51.11,
+  "least": 13,
+  "least_date": "2025-12-09",
+  "most": 99,
+  "most_date": "2023-06-02",
+  "by_year": {
+    "2019": {
+      "days": 365,
+      "mean": 53.45,
+      "min": 33,
+      "max": 77
+    },
+    "2020": {
+      "days": 366,
+      "mean": 54.47,
+      "min": 33,
+      "max": 81
+    },
+    "2021": {
+      "days": 365,
+      "mean": 58.82,
+      "min": 29,
+      "max": 83
+    },
+    "2022": {
+      "days": 365,
+      "mean": 67.11,
+      "min": 47,
+      "max": 91
+    },
+    "2023": {
+      "days": 365,
+      "mean": 74.01,
+      "min": 44,
+      "max": 99
+    },
+    "2024": {
+      "days": 366,
+      "mean": 32.51,
+      "min": 17,
+      "max": 55
+    },
+    "2025": {
+      "days": 365,
+      "mean": 33.47,
+      "min": 13,
+      "max": 55
+    },
+    "2026": {
+      "days": 319,
+      "mean": 32.71,
+      "min": 14,
+      "max": 52
+    }
+  },
+  "monthly_mean_2023_11_to_2024_02": {
+    "2023-11": 77.33,
+    "2023-12": 65.19,
+    "2024-01": 39.42,
+    "2024-02": 34.93
+  },
+  "blackout_days_named_by_portwatch": {
+    "2022-05-12": {
+      "n_total": 76,
+      "two_days_before_to_two_days_after": [
+        58,
+        71,
+        76,
+        61,
+        55
+      ]
+    },
+    "2023-02-14": {
+      "n_total": 69,
+      "two_days_before_to_two_days_after": [
+        64,
+        68,
+        69,
+        72,
+        73
+      ]
+    },
+    "2024-01-09": {
+      "n_total": 53,
+      "two_days_before_to_two_days_after": [
+        43,
+        51,
+        53,
+        43,
+        55
+      ]
+    }
+  },
+  "point": {
+    "lat": 12.78859715,
+    "lon": 43.34954476,
+    "name": "Bab el-Mandeb Strait"
+  },
+  "locator_box": [
+    32.0,
+    54.0,
+    6.0,
+    24.0
+  ],
+  "projection": {
+    "name": "equirectangular, true scale at 15 N",
+    "radius_km": 6371.0,
+    "lon0": 43.0,
+    "lat0": 15.0
+  }
+}

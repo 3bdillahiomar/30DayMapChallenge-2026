@@ -1,0 +1,12 @@
+basin,natural_earth_unit,reaches,catchment_km2,share_of_basin_pct,river_km
+Juba (with the shared lower course),Ethiopia,6788,146030.5,68.0,33413.0
+Juba (with the shared lower course),Somalia,2648,58681.8,27.32,13498.8
+Juba (with the shared lower course),Kenya,447,10046.8,4.68,2493.2
+Juba (with the shared lower course),all,9883,214759.0,100.0,49405.0
+Shabelle,Ethiopia,8698,189729.4,63.61,42835.1
+Shabelle,Somalia,4484,108521.3,36.39,27445.5
+Shabelle,all,13182,298250.7,100.0,70280.6
+Both,Ethiopia,15486,335759.9,65.45,76248.1
+Both,Somalia,7132,167203.1,32.59,40944.3
+Both,Kenya,447,10046.8,1.96,2493.2
+Both,all,23065,513009.8,100.0,119685.6

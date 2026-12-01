@@ -1,0 +1,160 @@
+{
+ "fetched": "2026-11-18T08:31:20Z",
+ "filters": {
+  "hasCoordinate": "true",
+  "hasGeospatialIssue": "false",
+  "occurrenceStatus": "PRESENT",
+  "decimalLatitude": "-5,24",
+  "decimalLongitude": "28,62"
+ },
+ "records": 4621,
+ "datasets": 59,
+ "dataset_licences": {
+  "CC BY 4.0": 30,
+  "CC BY-NC 4.0": 13,
+  "CC0 1.0": 16
+ },
+ "datasets_with_a_doi": 59,
+ "by_genus": {
+  "Boswellia": {
+   "records": 788,
+   "places": 596,
+   "only_genus_known": 61,
+   "by_country": {
+    "YE": 396,
+    "ET": 140,
+    "OM": 111,
+    "SO": 71,
+    "KE": 52,
+    "TZ": 8,
+    "SD": 7,
+    "UG": 3
+   },
+   "by_basis": {
+    "HUMAN_OBSERVATION": 328,
+    "PRESERVED_SPECIMEN": 448,
+    "MATERIAL_SAMPLE": 11,
+    "LIVING_SPECIMEN": 1
+   },
+   "by_record_licence": {
+    "CC BY-NC 4.0": 182,
+    "CC0 1.0": 221,
+    "CC BY 4.0": 385
+   },
+   "no_year": 30,
+   "by_decade": {
+    "1830": 2,
+    "1840": 7,
+    "1870": 3,
+    "1880": 3,
+    "1910": 1,
+    "1920": 2,
+    "1930": 7,
+    "1950": 17,
+    "1960": 58,
+    "1970": 83,
+    "1980": 59,
+    "1990": 94,
+    "2000": 80,
+    "2010": 43,
+    "2020": 299
+   },
+   "year_range": [
+    1837,
+    2026
+   ],
+   "species_top": {
+    "Boswellia sacra": 165,
+    "Boswellia neglecta": 149,
+    "Boswellia elongata": 71,
+    "Boswellia papyrifera": 54,
+    "Boswellia ameero": 40,
+    "Boswellia socotrana": 40,
+    "Boswellia popoviana": 37,
+    "Boswellia nana": 35
+   }
+  },
+  "Commiphora": {
+   "records": 3833,
+   "places": 2047,
+   "only_genus_known": 332,
+   "by_country": {
+    "KE": 1043,
+    "SO": 905,
+    "ET": 695,
+    "TZ": 665,
+    "YE": 287,
+    "OM": 86,
+    "SD": 42,
+    "BI": 29,
+    "DJ": 26,
+    "UG": 24,
+    "SA": 22,
+    "RW": 7,
+    "ER": 1,
+    "CD": 1
+   },
+   "by_basis": {
+    "PRESERVED_SPECIMEN": 3141,
+    "HUMAN_OBSERVATION": 377,
+    "MATERIAL_SAMPLE": 6,
+    "LIVING_SPECIMEN": 309
+   },
+   "by_record_licence": {
+    "CC0 1.0": 799,
+    "CC BY-NC 4.0": 141,
+    "CC BY 4.0": 2893
+   },
+   "no_year": 246,
+   "by_decade": {
+    "1820": 1,
+    "1830": 3,
+    "1870": 1,
+    "1880": 3,
+    "1890": 1,
+    "1900": 5,
+    "1910": 1,
+    "1920": 4,
+    "1930": 46,
+    "1940": 34,
+    "1950": 250,
+    "1960": 233,
+    "1970": 679,
+    "1980": 889,
+    "1990": 311,
+    "2000": 342,
+    "2010": 516,
+    "2020": 268
+   },
+   "year_range": [
+    1824,
+    2026
+   ],
+   "species_top": {
+    "Commiphora africana": 765,
+    "Commiphora kua": 468,
+    "Commiphora kataf": 194,
+    "Commiphora schimperi": 154,
+    "Commiphora gileadensis": 150,
+    "Commiphora edulis": 110,
+    "Commiphora campestris": 109,
+    "Commiphora foliacea": 101
+   }
+  }
+ },
+ "places_in_all": 2643,
+ "uncertainty": {
+  "stated": 607,
+  "not_stated": 4014,
+  "blurred_25_to_50_km": 360,
+  "blurred_by_dataset": {
+   "iNaturalist Research-grade Observations": 359,
+   "Royal Botanic Gardens, Kew - Herbarium Specimens": 1
+  },
+  "blurred_by_genus": {
+   "Boswellia": 288,
+   "Commiphora": 72
+  },
+  "stated_over_50_km": 2
+ }
+}

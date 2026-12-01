@@ -1,0 +1,15 @@
+Day 21: OpenStreetMap 🗺️ | #30DayMapChallenge
+
+Hargeisa's streets are on the map. Their names mostly are not.
+
+OpenStreetMap holds 10,342 roads and streets in the Hargeisa area. Only 273 of them have a name there: 2.6 per cent. On the map, dark lines have a name and terracotta lines do not.
+
+The main roads do better: 114 of 248 are named. The other streets do not: 159 of 10,094.
+
+It is changing. At the start of 2019 OpenStreetMap had 61 named roads here. At the start of 2026 it had 226. Today it has 273, which is 46 more than on 27 July. Some names are in two languages, like "Waddada Dhirsan - Dhirsan Road".
+
+No name in OpenStreetMap does not mean no name on the ground. A street name has to be added by someone who knows it. If you know one, you can add it at openstreetmap.org.
+
+Data: © OpenStreetMap contributors, available under the ODbL. Streets from the Overpass API on 18 November 2026; history from the ohsome API (HeiGIT).
+
+#30DayMapChallenge #OpenStreetMap #Hargeisa #DataViz

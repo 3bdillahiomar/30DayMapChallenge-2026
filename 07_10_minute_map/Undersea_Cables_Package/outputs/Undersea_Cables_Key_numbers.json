@@ -1,0 +1,40 @@
+{
+  "dpi": 300,
+  "png": "Undersea_Cables_Day07_10MinuteMap_v1.png",
+  "cable_systems": 713,
+  "landing_points": 1928,
+  "gate_systems": 16,
+  "gate_box_lon_lat": [
+    42.5,
+    12.0,
+    44.0,
+    13.5
+  ],
+  "gate_system_names": [
+    "2Africa",
+    "Africa-1",
+    "Asia Africa Europe-1 (AAE-1)",
+    "Eastern Africa Submarine System (EASSy)",
+    "Europe India Gateway (EIG)",
+    "FALCON",
+    "FEA",
+    "IMEWE",
+    "India Europe Xpress (IEX)",
+    "Middle East North Africa (MENA) Cable System/Gulf Bridge International",
+    "PEACE Cable",
+    "Raman",
+    "SEACOM/Tata TGN-Eurasia",
+    "SeaMeWe-4",
+    "SeaMeWe-5",
+    "SeaMeWe-6"
+  ],
+  "systems_with_a_route_point_inside_box": {
+    "gate": 16,
+    "red_sea": 28,
+    "gulf_of_aden": 19,
+    "mediterranean": 94,
+    "english_channel": 34,
+    "strait_of_malacca": 60
+  },
+  "retrieved": "2026-11-07"
+}

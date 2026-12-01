@@ -1,0 +1,36 @@
+{
+ "source": {
+  "file": "21_openstreetmap/Hargeisa_Street_Names_Package/data/ways.npz",
+  "sha256": "f1209d6e51bdc835840bf59b3e65826125d2b3d2be294616cbdd3a4d2fad071d",
+  "ways": 10342,
+  "points": 89183,
+  "database_time": "2026-11-18T09:41:26Z"
+ },
+ "graph": {
+  "points": 68423,
+  "edges": 78841,
+  "zero_length_pairs_skipped": 0,
+  "connected_pieces": 5,
+  "total_length_km": 3079.3
+ },
+ "degrees": {
+  "dead_ends_1": 1468,
+  "degree_3": 9509,
+  "other_odd": 15,
+  "odd_points": 10992,
+  "even_points": 57431
+ },
+ "odd_points_outside_the_box": 85,
+ "fewest_strokes": 5496,
+ "plan": {
+  "strokes": 5496,
+  "length_m": {
+   "mean": 560.3,
+   "median": 199.6,
+   "longest": 47005.0,
+   "shortest": 2.53,
+   "strokes_under_100_m": 1590,
+   "strokes_over_5_km": 71
+  }
+ }
+}

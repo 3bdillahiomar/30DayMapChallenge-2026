@@ -1,0 +1,13 @@
+Day 27: New tool 🛠️ | #30DayMapChallenge
+
+The climb from the sea to Hargeisa, as a 3D model. The new tool for this series is R with rayshader.
+
+The view looks south-west from above the Gulf of Aden. Berbera is on the coast, near sea level. Hargeisa, 142 km away in a straight line, sits about 1,260 m up on the plateau. The block of land is 110 km wide and 195 km long.
+
+rayshader builds the land as a solid surface and then traces light over it, so the shadows are computed, not drawn.
+
+Caution: heights are drawn 5 times too high, and the light is placed to show the form. It is not the sun at any hour.
+
+Elevation: Copernicus GLO-30 (© DLR e.V., © Airbus; provided under COPERNICUS by the EU and ESA), modified. Places: Natural Earth.
+
+#30DayMapChallenge #rayshader #RStats #Relief

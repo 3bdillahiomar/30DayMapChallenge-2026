@@ -1,0 +1,9 @@
+variant,observer_e_m,observer_n_m,target_height_m,city_buildings_visible_pct_observer_2m,city_buildings_visible_pct_observer_20m,city_buildings_visible_pct_observer_100m
+main run,403600.6,1060624.8,3.0,71.3,75.2,85.0
+target height 0 m,403600.6,1060624.8,0.0,56.9,61.1,74.1
+target height 6 m,403600.6,1060624.8,6.0,78.3,81.6,89.9
+observer at the highest DEM cell within 500 m,403605.0,1060595.0,3.0,72.1,75.5,85.2
+observer -100 m east,403500.6,1060624.8,3.0,60.6,67.0,81.3
+observer 100 m east,403700.6,1060624.8,3.0,0.5,10.8,80.8
+observer -100 m north,403600.6,1060524.8,3.0,68.0,72.0,83.4
+observer 100 m north,403600.6,1060724.8,3.0,0.7,41.7,79.7

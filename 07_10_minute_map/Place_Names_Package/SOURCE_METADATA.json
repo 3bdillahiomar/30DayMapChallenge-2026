@@ -1,0 +1,312 @@
+{
+  "built_on": "2026-11-06",
+  "challenge": "#30DayMapChallenge 2026, Day 7: 10-minute map",
+  "title": "Where the names gather",
+  "why": "Days 3 to 6 were all about buildings; this one uses names. One table, one script, no basemap, no borders and no country name: the outline of the land is only the places.",
+  "source": {
+    "publisher": "GeoNames (geonames.org)",
+    "file": "https://download.geonames.org/export/dump/SO.zip (country file for the region, 17,538 records), retrieved 2026-11-06",
+    "licence": "Creative Commons Attribution (cc-by); credit to GeoNames with a link or other reference (https://www.geonames.org/export/, read 2026-11-06); printed on the map",
+    "records_in_file": 17538,
+    "places_drawn": 17536,
+    "left_out": [
+      [
+        "59844",
+        "far dhurwa",
+        49.6509,
+        8.9925
+      ],
+      [
+        "11154479",
+        "erbach schloss",
+        49.65717,
+        8.9925
+      ]
+    ],
+    "left_out_reason": "coordinates far outside the region (49.65 N, 8.99 E): wrong coordinates in the file",
+    "per_record_source_or_date": "not relied on; the file mixes sources, and many names are older spellings (e.g. Uadi, Bur, El)"
+  },
+  "method": {
+    "window": "latitude -2.0 to 12.5, longitude 40.5 to 51.6 (everything else is left out)",
+    "words": "a place is coloured by the first word in the legend that it contains as a whole word (names split at spaces, hyphens and apostrophes, lower case, ascii name): Ceel/El, Buur/Bur/Buuraha, Uadi, Buulo/Bulo, Bannaanka; the old and new spellings were grouped by the package's author and are for the user to confirm",
+    "types": "the type after each word is GeoNames' own feature code for those places, grouped for the legend (MT, MTS, HLL, HLLS, RDGE = hills and mountains; PPL, PPLL = settlements; WAD wadis; PLN plains; WLL wells), counted from the file; it is not a translation",
+    "projection": "plate carree scaled by cos 5 degrees (a dot map; no area or distance is measured)",
+    "page": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; Day 3 v4 neutral template (page #242424, bands #141414)"
+  },
+  "results": {
+    "families": [
+      {
+        "family": "Ceel / El",
+        "places": 455,
+        "top_types": [
+          [
+            "settlements",
+            40
+          ],
+          [
+            "wells",
+            35
+          ]
+        ],
+        "lat_median": 4.2,
+        "lon_median": 45.5
+      },
+      {
+        "family": "Buur / Bur / Buuraha",
+        "places": 754,
+        "top_types": [
+          [
+            "hills and mountains",
+            88
+          ],
+          [
+            "settlements",
+            4
+          ]
+        ],
+        "lat_median": 9.0,
+        "lon_median": 45.7
+      },
+      {
+        "family": "Uadi",
+        "places": 173,
+        "top_types": [
+          [
+            "wadis",
+            99
+          ],
+          [
+            "streams",
+            1
+          ]
+        ],
+        "lat_median": 10.9,
+        "lon_median": 49.9
+      },
+      {
+        "family": "Buulo / Bulo",
+        "places": 120,
+        "top_types": [
+          [
+            "settlements",
+            89
+          ],
+          [
+            "localities",
+            4
+          ]
+        ],
+        "lat_median": 2.9,
+        "lon_median": 44.2
+      },
+      {
+        "family": "Bannaanka",
+        "places": 172,
+        "top_types": [
+          [
+            "plains",
+            99
+          ],
+          [
+            "areas",
+            1
+          ]
+        ],
+        "lat_median": 9.2,
+        "lon_median": 45.9
+      }
+    ],
+    "coloured": 1674,
+    "other_places": 15862,
+    "places_under_legend": 1
+  },
+  "checks": [
+    "the file has 17,538 lines; 2 fall outside the window and are named in the notes on the map",
+    "the share of GeoNames types per word was computed from the file, not typed in: Uadi 99% wadis, Bannaanka 99% plains, Buur/Bur/Buuraha 88% hills and mountains, Buulo/Bulo 89% settlements, Ceel/El 40% settlements and 35% wells",
+    "the legend covers one place (counted and stated on the map)",
+    "two consecutive runs gave byte-identical PNGs, CSV and JSON"
+  ],
+  "interpretation_limits": [
+    "coverage of the gazetteer is uneven (the centre of the land has few records), so gaps in the dots may be gaps in the record, not in the land",
+    "many names are older spellings, so the word counts depend on which variants are grouped; other variants of the same words exist and are not counted",
+    "a place with two of the words is coloured by the first in the legend (Ceel/El before Buur and so on)",
+    "a place that contains a word is not necessarily named after what the word means; the type shares show how well the words and the types agree",
+    "meanings are not translated on the map; the user knows the language better and may add them"
+  ],
+  "not_checked": [
+    "whether the grouped spellings and the chosen five words are the best ones (for the user to confirm)",
+    "where GeoNames took the Somali names from and how old they are",
+    "playback or display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "font": "DejaVu Sans",
+    "requirements_file": "requirements.txt (matplotlib, numpy; Pillow comes with matplotlib)"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSV and JSON (SHA-256 and size of all four compared)",
+  "scripts": {
+    "make_map.py": "885bc19eb80a43df8c117afa9840cd927b3945cab8b67c36cba799958f7dd438",
+    "package_outputs.py": "f8988c75bae87cb1da2449e2a24916fafda466c11d0b2fb62f142f0c82f7c8f1",
+    "write_metadata.py": "0a64be1e0455748acdd601e80e0af201e5ee09bbaf5011510379288ffeb0a322"
+  },
+  "downloads": {
+    "downloads/geonames_txt/SO.txt": {
+      "sha256": "d08d78c31988e25998a2b5ae041518df89e7c13b3933c916272a8ff6829016cf",
+      "bytes": 1905937
+    },
+    "downloads/geonames_txt/readme.txt": {
+      "sha256": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5",
+      "bytes": 8843
+    },
+    "downloads/geonames_zip/SO.zip": {
+      "sha256": "e1232d7af210fa7212d908e4df4706c236778ca66f58856d400646fca39c33c1",
+      "bytes": 490649
+    }
+  },
+  "outputs": {
+    "Place_Names_Day07_10MinuteMap_v1.png": {
+      "sha256": "55509ed1ede7bc89a2f3d2158b1dbf9e4c0a120a49412c22f0a5704d07719188",
+      "bytes": 1142586
+    },
+    "Place_Names_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "f9bb4b003931b5ec7e7da8fed1fa6835619aa9a62f18f88d9125ec719ea1479b",
+      "bytes": 2700913
+    },
+    "Place_Names_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "8d285d060a2cd2fe9d03f296d5ca8a12a32548c4c248730fe619cf500461d4e2",
+      "bytes": 506651
+    },
+    "Place_Names_Key_numbers.json": {
+      "sha256": "ca2ef6e2ae7767c48df88a213f0f1b29ac1c59c7c3b901ddb560a8a89db8434a",
+      "bytes": 1718
+    },
+    "Place_Names_Stats.csv": {
+      "sha256": "b453cfde0a0d787c85af4f2a2c7a1e7d5b34436dbf2a563d9515e60558f10bff",
+      "bytes": 406
+    }
+  },
+  "posting_copies": {
+    "day7_linkedin maps/Place_Names_Day07_10MinuteMap_v1.png": {
+      "sha256": "55509ed1ede7bc89a2f3d2158b1dbf9e4c0a120a49412c22f0a5704d07719188",
+      "bytes": 1142586
+    },
+    "day7_linkedin maps/Place_Names_Day07_10MinuteMap_v1_600dpi.png": {
+      "sha256": "f9bb4b003931b5ec7e7da8fed1fa6835619aa9a62f18f88d9125ec719ea1479b",
+      "bytes": 2700913
+    },
+    "day7_facebook maps/Place_Names_Day07_10MinuteMap_v1_facebook.jpg": {
+      "sha256": "8d285d060a2cd2fe9d03f296d5ca8a12a32548c4c248730fe619cf500461d4e2",
+      "bytes": 506651
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-07",
+    "what_changed": "Day 7 version 2 of the place names map: colours only, at the user's request ('can we do same for Day 7 and use such color palette?', after the Day 8 recolour): the light palette of Day 8 version 2, read from two sample maps a friend sent (a lighthouse infographic and a map of Somali place names). Fonts, layout, wording, data and every number are those of version 1; the sample maps' fonts and layouts were not used. Version 1 (dark) and its files are kept unchanged. The five word families keep their order and now use teal (Ceel / El), ochre (Buur / Bur / Buuraha), terracotta (Uadi), purple (Buulo / Bulo) and navy (Bannaanka); the other places are stone-coloured dots",
+    "palette": {
+      "sampled_from_the_samples": {
+        "page_cream": "#FBF8F1",
+        "land_cream": "#F0E9DF",
+        "navy_ink": "#182A36",
+        "ochre": "#C68A0C",
+        "ochre_dark_text": "#AE7200",
+        "teal": "#1E788A",
+        "terracotta": "#C05436",
+        "purple": "#5A369C (used as #5A3696)",
+        "stone": "#C6C3B4",
+        "sea": "#E2EAEC (sampled as #E7EBEC / #E2EAEC)",
+        "grey_brown_muted": "#96907E"
+      },
+      "roles_in_this_version": {
+        "page_and_bands": "#FBF8F1",
+        "ceel_el": "#1E788A",
+        "buur_bur_buuraha": "#C68A0C",
+        "uadi": "#C05436",
+        "buulo_bulo": "#5A3696",
+        "bannaanka": "#182A36",
+        "other_places": "#C6C3B4",
+        "text": "#182A36",
+        "small_notes": "#6F6A5B",
+        "headings": "#1E788A"
+      },
+      "not_from_the_samples": "the small-note grey #6F6A5B is the sample's grey-brown (#96907E, only 3.0:1 on the cream page) made darker so it reaches 5.1:1; the big-number ochre #AE7200 is the sample's darker ochre; the samples have no green and no pale blue accent, so the two families that were pale green and pale blue (Buulo / Bulo, Bannaanka) are purple and navy",
+      "contrast_on_page_cream": {
+        "navy_ink": 13.9,
+        "small_notes": 5.1,
+        "teal_headings": 4.8,
+        "big_number": 3.8
+      }
+    },
+    "results": {
+      "places_drawn": 17536,
+      "coloured": 1674
+    },
+    "checks": [
+      "all 14 checksums recorded for the earlier versions (scripts, data files, downloads, inputs, outputs, posting copies) were re-verified unchanged before this block was written",
+      "make_map_v2.py recomputes the numbers and stops unless the key numbers and the stats table equal those of version 1; it does not rewrite the earlier version's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical PNGs and key-numbers JSON (SHA-256 compared)",
+      "the 300 dpi render was looked at in full: the five families and the stone-coloured other places can be told apart; navy and teal dots are distinct where they mix"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply unchanged (gazetteer coverage is uneven; a place goes to the first word it contains)",
+      "the other places are drawn in the sample's light stone (#C6C3B4) so the coloured dots stand out; on a bright screen they are faint, and they are the only thing that shows the shape of the land"
+    ],
+    "not_checked": [
+      "colour appearance on a phone or in dark mode on LinkedIn and Facebook",
+      "colour-blind legibility (the colours were not simulated)",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "reproducibility": "two consecutive runs of MAP_DPI=600 make_map_v2.py and make_map_v2.py gave byte-identical PNGs and JSON (SHA-256 of all files compared)",
+    "scripts": {
+      "make_map_v2.py": "ccb94e5157532da39ee13dad478e44538988192bba88b0fd478d772c88d27ec2",
+      "package_outputs_v2.py": "4514cf206091b369474122ca24ad78d0f765384365dd650c363cfa5593375316",
+      "add_version2_metadata.py": "378eee264f0370f01d613965ce1a32a1eaf8fd9eb87f9eeec0067a4eb0ab0e38"
+    },
+    "outputs": {
+      "Place_Names_Day07_10MinuteMap_v2.png": {
+        "sha256": "c87d4bbb59e4bd9bac21ffc0a6d5908cb93bd9e13a1f44c0d6dae1d292412c69",
+        "bytes": 1242481
+      },
+      "Place_Names_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "fcdefbbd01193180ce91023aa16f148b6deb427ff57b44c220fd6b31c0a5e11d",
+        "bytes": 2843130
+      },
+      "Place_Names_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "e2e21e473fe6abc2dc7fbedc67de9ed3982cd2db3f4a5f435dd2daead5631f93",
+        "bytes": 506151
+      },
+      "Place_Names_Key_numbers_v2.json": {
+        "sha256": "f596cb9620463be89d9a37067bb80ce3dc5846bb2eec211b9a1f0ad877f3ebdd",
+        "bytes": 2225
+      }
+    },
+    "posting_copies": {
+      "day7_linkedin maps/Place_Names_Day07_10MinuteMap_v2.png": {
+        "sha256": "c87d4bbb59e4bd9bac21ffc0a6d5908cb93bd9e13a1f44c0d6dae1d292412c69",
+        "bytes": 1242481
+      },
+      "day7_linkedin maps/Place_Names_Day07_10MinuteMap_v2_600dpi.png": {
+        "sha256": "fcdefbbd01193180ce91023aa16f148b6deb427ff57b44c220fd6b31c0a5e11d",
+        "bytes": 2843130
+      },
+      "day7_facebook maps/Place_Names_Day07_10MinuteMap_v2_facebook.jpg": {
+        "sha256": "e2e21e473fe6abc2dc7fbedc67de9ed3982cd2db3f4a5f435dd2daead5631f93",
+        "bytes": 506151
+      }
+    }
+  }
+}

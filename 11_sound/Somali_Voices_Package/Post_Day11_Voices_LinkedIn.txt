@@ -1,0 +1,13 @@
+Day 11: Senses: Sound 🔊 | #30DayMapChallenge
+
+Where Somali voices were born.
+
+Sound is more than noise, so for Day 11 I mapped voices: singers, musicians, composers, Quran reciters and poets with a birthplace recorded on Wikidata.
+
+36 named people were born in 15 Somali towns: Mogadishu 9, Hargeisa 7, Barawa 4. And 17 of the 36 are poets with no singing or music occupation listed, among them Hadrawi in Burao, Ismail Mire in Buuhoodle and Gaarriye in Hargeisa.
+
+Cautions: this shows who has a Wikidata entry, not everyone. Of 62 people with a recorded birthplace, 26 are not mapped because the place is only "Somalia", a state or region, or abroad. The place is the birthplace, not where the person worked, and only citizens of Somalia or Somaliland are included.
+
+Data: Wikidata (CC0); coastline © OpenStreetMap contributors.
+
+#30DayMapChallenge #Sound #Somali #Wikidata #DataViz

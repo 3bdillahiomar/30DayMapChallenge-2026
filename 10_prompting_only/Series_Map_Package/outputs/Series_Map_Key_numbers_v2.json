@@ -1,0 +1,121 @@
+{
+  "dpi": 300,
+  "png": "Series_Map_Day10_PromptingOnly_v2.png",
+  "days": [
+    {
+      "day": 1,
+      "theme": "Points",
+      "title": "Hargeisa schools",
+      "places": [
+        "Hargeisa"
+      ],
+      "image": "01_points/day1_linkedin maps/Hargeisa_Schools_Day01_Points_v4.png"
+    },
+    {
+      "day": 2,
+      "theme": "Lines",
+      "title": "Hargeisa roads",
+      "places": [
+        "Hargeisa"
+      ],
+      "image": "02_lines/day2_linkedin maps/Hargeisa_Roads_Day02_Lines_v1.png"
+    },
+    {
+      "day": 3,
+      "theme": "Polygons",
+      "title": "Hargeisa buildings",
+      "places": [
+        "Hargeisa"
+      ],
+      "image": "03_polygons/day3_linkedin maps/Hargeisa_Buildings_Day03_Polygons_v4.png"
+    },
+    {
+      "day": 4,
+      "theme": "Clusters",
+      "title": "Mogadishu clusters",
+      "places": [
+        "Mogadishu"
+      ],
+      "image": "04_clusters/day4_linkedin maps/Mogadishu_Connect_Day04_Clusters_still.png"
+    },
+    {
+      "day": 5,
+      "theme": "Sight",
+      "title": "Ceerigaabo viewshed",
+      "places": [
+        "Ceerigaabo"
+      ],
+      "image": "05_sight/day5_linkedin maps/Ceerigaabo_Viewshed_Day05_Sight_v1.png"
+    },
+    {
+      "day": 6,
+      "theme": "Vintage",
+      "title": "Berbera old plan",
+      "places": [
+        "Berbera"
+      ],
+      "image": "06_vintage/day6_linkedin maps/Berbera_Plan_Day06_Vintage_v1.png"
+    },
+    {
+      "day": 7,
+      "theme": "10-minute map",
+      "title": "The sea of Berbera",
+      "places": [
+        "Berbera"
+      ],
+      "image": "07_10_minute_map/day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v1.png"
+    },
+    {
+      "day": 8,
+      "theme": "Utopia",
+      "title": "A metro for Hargeisa",
+      "places": [
+        "Hargeisa"
+      ],
+      "image": "08_utopia/day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v1.png"
+    },
+    {
+      "day": 9,
+      "theme": "Urban-rural",
+      "title": "Where does the city end?",
+      "places": [
+        "Hargeisa",
+        "Burco",
+        "Borama"
+      ],
+      "image": "09_urban_rural/City_Edge_Package/outputs/City_Edge_Day09_UrbanRural_v2.png"
+    }
+  ],
+  "days_at": {
+    "Hargeisa": [
+      1,
+      2,
+      3,
+      8,
+      9
+    ],
+    "Mogadishu": [
+      4
+    ],
+    "Ceerigaabo": [
+      5
+    ],
+    "Berbera": [
+      6,
+      7
+    ],
+    "Burco": [
+      9
+    ],
+    "Borama": [
+      9
+    ]
+  },
+  "places": 6,
+  "mogadishu_km_from_hargeisa": 848.1,
+  "km_per_inch": 49.0,
+  "main_map_centre_lon_lat": [
+    45.28,
+    10.05
+  ]
+}

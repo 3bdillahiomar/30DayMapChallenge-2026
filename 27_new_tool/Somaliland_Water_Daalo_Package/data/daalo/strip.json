@@ -1,0 +1,22 @@
+{
+  "name": "daalo",
+  "crs": "EPSG:32638",
+  "cell_m": 100,
+  "rows_along": 885,
+  "columns_across": 500,
+  "a_xy": [751135.440990715, 1241286.29002739],
+  "b_xy": [755316.783078139, 1170860.34019706],
+  "line_length_grid_m": 70549.9683285302,
+  "unit_along": [0.0592678095609213, -0.998242118300891],
+  "unit_across_right": [-0.998242118300891, -0.0592678095609213],
+  "before_m": 8000,
+  "after_m": 10000,
+  "half_width_m": 25000,
+  "sea_rule": "cells at or under 0.5 m are sea and set to 0",
+  "highest_cell": {
+    "height_m": 2442.5,
+    "along_m": 53250,
+    "across_m": 8750
+  },
+  "coast_along_m_on_the_middle_line": 9650
+}

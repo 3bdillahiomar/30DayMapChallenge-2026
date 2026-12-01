@@ -1,0 +1,75 @@
+{
+ "checks_done": 6,
+ "passed": true,
+ "checks": {
+  "1": {
+   "name": "source",
+   "ways": 10342,
+   "points": 89183,
+   "day21_checks": 5,
+   "database_time": "2026-11-18T09:41:26Z"
+  },
+  "2": {
+   "name": "odd points recounted by sorting",
+   "points": 68423,
+   "edges": 78841,
+   "odd": 10992,
+   "dead_ends": 1468,
+   "t_junctions": 9509,
+   "other": 15
+  },
+  "3": {
+   "name": "pieces by search; fewest strokes",
+   "pieces": [
+    [
+     67922,
+     10968
+    ],
+    [
+     125,
+     4
+    ],
+    [
+     209,
+     16
+    ],
+    [
+     87,
+     2
+    ],
+    [
+     80,
+     2
+    ]
+   ],
+   "fewest_strokes": 5496
+  },
+  "4": {
+   "name": "the plan replayed",
+   "strokes": 5496,
+   "pieces_of_line": 78841,
+   "each_drawn_once": true,
+   "strokes_start_and_end_at_the_odd_points": "each odd point once",
+   "length_km": 3079.287
+  },
+  "5": {
+   "name": "length against ways.csv",
+   "network_km": 3079.29,
+   "sum_of_way_lengths_km": 3079.29,
+   "difference_pct": -0.0
+  },
+  "6": {
+   "name": "projection",
+   "largest_difference_of_the_box_m": 0.0,
+   "box_km": [
+    24.16,
+    23.23
+   ]
+  }
+ },
+ "data_sha256": {
+  "pen_plan.npz": "85bb2649243875cae45f90204afa1d5a902fe104852f542651c94f21cc94e849",
+  "pen_log.json": "19b897efe4a5134372b9b62d3a842ac4ddaba432bde219334d508a3651b5d014"
+ },
+ "validated_utc": "2026-12-01T13:44:47Z"
+}

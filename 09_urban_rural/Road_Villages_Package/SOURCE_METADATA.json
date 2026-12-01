@@ -1,0 +1,276 @@
+{
+  "built_on": "2026-11-09",
+  "challenge": "#30DayMapChallenge 2026, Day 9: Urban-rural",
+  "title": "Villages follow the road",
+  "idea": "in the corridor between Hargeisa and Berbera, how many buildings stand within a short walk (400 m) of the main road, compared with how much of the land does? Roads that join places are compared the same way.",
+  "sources": {
+    "buildings": {
+      "publisher": "Google Research, Open Buildings v3",
+      "tiles": {
+        "163": {
+          "sha256": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf"
+        },
+        "3d9": {
+          "sha256": "a7fbbbf0ffd1b18846e92372711397ad131af1a3f416bf2a9ac21774efaeb7c4"
+        }
+      },
+      "files": "the two raw tiles kept in ../../06_vintage/Berbera_Plan_Package/downloads/ (163 for Hargeisa and the west of Berbera, 3d9 for the east of Berbera; the boundary is 45.0 E)",
+      "licence": "Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; the user has not confirmed the licence; check https://sites.research.google/gr/open-buildings/ before republishing"
+    },
+    "roads": {
+      "publisher": "OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "file": "som_roads/roads_lines.shp (OSM export, oex, 2026-06-22)",
+      "sha256": "4402dfa6a1d806e26b69971eea50478f65864ff5e6fa825235345f2e4ecbd955",
+      "note": "the file is outside the package (a folder beside the project folder; override with SOM_ROADS) and is not copied here"
+    },
+    "city_centres_and_radii": {
+      "files": "../City_Edge_Package/data/hargeisa.npz and berbera.npz (version 1 of the city-edge map)",
+      "sha256": {
+        "hargeisa.npz": "3deb425ecf8bef4e74b81aef7021ea6304c713d1ec67dd9a35a6e456ccbd3f84",
+        "berbera.npz": "9af75a3d746d97e81717ed942ac35f9180200816addb8f5ed9d34cca4a8ad45c"
+      },
+      "rule": "centre = median position of the city footprints; radius = the distance that holds 99 in 100 of them"
+    }
+  },
+  "method": {
+    "corridor": "the rectangle whose long side joins the two city centres (141.8 km) with a half-width of 25 km; the map is drawn turned so that the corridor runs left to right (north points up and to the right, bearing 47.3 degrees)",
+    "excluded": "the two cities: every footprint within 6.8 km of the Hargeisa centre and 3.6 km of the Berbera centre; 83,976 footprints are drawn in stone colour and not counted, 21,176 are counted",
+    "buildings": "Google's own latitude and longitude of each footprint converted to EPSG:32638; a footprint repeated in the two tiles (same plus code) is kept once",
+    "roads": "main roads = OSM highway trunk, primary, secondary, tertiary and their links; roads joining places = the main roads plus unclassified, track and road; streets (residential, service, living_street) are kept apart and NOT counted as roads in the headline because mappers draw them where the buildings already are; paths, steps, footways and planned roads are in no group",
+    "distance": "each road line is cut into points 25 m apart; a building's distance is to the nearest such point (right to about 12 m); distances beyond 4 km are recorded as 4 km",
+    "land": "600,000 random points over the corridor outside the two cities (seed 20261109) give the share of the land within each distance; standard error of the headline land share 0.028 points",
+    "near": "400 m = 5 minutes on foot at 80 m a minute (the Day 8 rule), a straight line",
+    "zoom": "the 14 km window along the main road with the most buildings outside the cities that stand near the main road",
+    "frame": "12 x 14 in (6:7): 3600 x 4200 px at 300 dpi, 7200 x 8400 px at 600 dpi; light palette of Day 7 and Day 8 version 2"
+  },
+  "results": {
+    "buildings_outside_cities": 21176,
+    "buildings_pct_near_main_road": 37.26,
+    "buildings_pct_near_other_road_only": 46.16,
+    "buildings_pct_far_from_every_road": 16.58,
+    "main_road": {
+      "buildings_pct": 37.26,
+      "land_pct": 5.06,
+      "ratio": 7.36,
+      "land_pct_standard_error": 0.028
+    },
+    "roads_joining_places": {
+      "buildings_pct": 83.42,
+      "land_pct": 29.92,
+      "ratio": 2.79
+    },
+    "with_village_streets": {
+      "buildings_pct": 87.4,
+      "land_pct": 30.28,
+      "ratio": 2.89
+    },
+    "buildings_pct_2km_or_more_from_a_main_road": 27.99,
+    "median_distance_to_main_road_m": {
+      "buildings": 1015,
+      "land": "4000 or more: more than half of the land is at least 4 km from a main road, and distances are capped at 4 km"
+    },
+    "zoom": {
+      "centre_along_across_corridor_m": [
+        55200,
+        -11696
+      ],
+      "width_km": 14.0,
+      "height_km": 3.44,
+      "buildings": 1911,
+      "pct_within_near": 82.4,
+      "rule": "the 14 km window along the main road with the most buildings outside the cities that stand near the main road"
+    }
+  },
+  "sensitivity": {
+    "file": "outputs/Road_Villages_Sensitivity.csv (corridor half-width 10, 15, 20, 25 km; near = 200, 400, 800 m)",
+    "main_road_ratio_at_400m_across_half_widths": [
+      6.45,
+      7.04,
+      7.77,
+      7.36
+    ],
+    "shares_by_distance": "outputs/Road_Villages_Shares.csv"
+  },
+  "checks": [
+    "the binned nearest-road distance was compared with a brute-force calculation for 400 random buildings on the earlier Hargeisa to Burco run: the largest difference was 0.13 m",
+    "the three building classes (near the main road, near another road or track only, far from every road) add to 100% (asserted)",
+    "the number of buildings counted equals the number in prepare_log.json (asserted)",
+    "two consecutive runs of MAP_DPI=600 and default make_map.py gave byte-identical PNGs, CSVs and JSON (SHA-256 compared)",
+    "the 300 dpi render was looked at in full"
+  ],
+  "interpretation_limits": [
+    "a road that is not in OpenStreetMap looks like empty land, and roads are often mapped from the buildings seen in imagery, so part of the link between buildings and roads is built into the data",
+    "a building far from a mapped road may stand on an unmapped track; a mapped track may no longer be used",
+    "village streets are excluded from the headline on purpose; with them counted the share near a road is higher (see with_village_streets), which shows how much the choice matters",
+    "the comparison is with random spots in the corridor, which is not the same as asking where a village could have been built (water, slopes and land use are not considered)",
+    "footprints are machine-detected, not a survey; the imagery date is unknown; small buildings may be missing or may be sheds",
+    "the answer is for this one corridor and these roads; another corridor would give other numbers (the earlier Hargeisa to Burco run gave a smaller ratio for the main road)",
+    "distances are straight lines, not walking routes"
+  ],
+  "not_checked": [
+    "the roads against another source or the ground",
+    "the footprints against a survey",
+    "whether the tertiary roads that count as main roads are really main roads on the ground",
+    "colour-blind legibility of the teal, ochre and terracotta dots",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "ogr2ogr and gdaltransform from GDAL 3.13.1, used by prepare_data.py only",
+    "font": "DejaVu Sans"
+  },
+  "reproducibility": "two consecutive runs of MAP_DPI=600 make_map.py and make_map.py gave byte-identical outputs; prepare_data.py was run more than once on the same inputs, but its outputs were not compared byte for byte",
+  "scripts": {
+    "make_map.py": "a823e84e628dacf40d184313e23a9afad8d5fc1ef25c9f385679eea7907828cc",
+    "package_outputs.py": "3aa8c813d084054acf766af6f786e235bc8df375f2e42df5e9478c32b259c63e",
+    "prepare_data.py": "690c02859476e4b0efbf2e4206f33331d64576249bd80bf458a2fb355f006338",
+    "write_metadata.py": "104117946c3ef167cf32557e48530c8329c8877911453ddb97ccb719a8cac0fd"
+  },
+  "data_files": {
+    "corridor.npz": {
+      "sha256": "f65596829b22443abe12d1f72f3118b74645c6cf7981dbedd2ecd77eab481624",
+      "bytes": 13809835
+    },
+    "prepare_log.json": {
+      "sha256": "9ba9a6df5324af86903bc9896683cf8e465f2f8d6e8d6059aefd9fa64bcf440d",
+      "bytes": 1765
+    }
+  },
+  "outputs": {
+    "Road_Villages_Day09_UrbanRural_v1.png": {
+      "sha256": "e21a37645d00080c2c78ee85ebfaef4346688d576121b1b047ecdc4335649d0c",
+      "bytes": 1893986
+    },
+    "Road_Villages_Day09_UrbanRural_v1_600dpi.png": {
+      "sha256": "4bc8bdb1bc55f6c8ecaab9cd9d5e36e5291f05687cfa871b30cc019364b1fc9a",
+      "bytes": 4632907
+    },
+    "Road_Villages_Day09_UrbanRural_v1_facebook.jpg": {
+      "sha256": "83f70edc523fe28d0d517c4224ab057c7cfb27007139b464f2e7f0162804a835",
+      "bytes": 662202
+    },
+    "Road_Villages_Key_numbers.json": {
+      "sha256": "0fb63fb421bdc5f403d6686f149212ec43e2faa47821025713cc225a60051ecf",
+      "bytes": 1492
+    },
+    "Road_Villages_Sensitivity.csv": {
+      "sha256": "a532ccc70c467611f251216ec9f6cff4fe819394a3d212fece8295ade6bffcc8",
+      "bytes": 705
+    },
+    "Road_Villages_Shares.csv": {
+      "sha256": "99850aa58524c957b689618685560ada51933a631a90ddb445c384dc815ea409",
+      "bytes": 554
+    }
+  },
+  "posting_copies": {},
+  "posting_copies_removed": {
+    "road_villages_linkedin maps/Road_Villages_Day09_UrbanRural_v1_600dpi.png": {
+      "sha256": "4bc8bdb1bc55f6c8ecaab9cd9d5e36e5291f05687cfa871b30cc019364b1fc9a",
+      "bytes": 4632907
+    },
+    "road_villages_facebook maps/Road_Villages_Day09_UrbanRural_v1_facebook.jpg": {
+      "sha256": "83f70edc523fe28d0d517c4224ab057c7cfb27007139b464f2e7f0162804a835",
+      "bytes": 662202
+    }
+  },
+  "version_2": {
+    "built_on": "2026-11-09",
+    "what_changed": "the user asked whether the village in the zoom has a name and then to add it to the map. Version 2 is version 1 with the label 'Dacarbudhug' next to the big village in the zoom, and one sentence in the notes saying where the name comes from. Everything else, and every number, is as in version 1 (the script stops unless the two CSVs and the key numbers are identical). Version 2 replaces version 1 in the two posting folders (the user keeps two photos per map); version 1's posting copies were deleted and its originals stay in outputs/",
+    "village_name": {
+      "name": "Dacarbudhug",
+      "alternate_names": "Daarbuduq,Dacarbudhug",
+      "geonameid": "62178",
+      "distance_to_cluster_centre_km": 0.48,
+      "population_in_geonames": "0",
+      "cluster": {
+        "buildings_within_1500m_of_densest_500m_square": 1767,
+        "centre_along_across_corridor_m": [
+          59070,
+          -10913
+        ],
+        "centre_lon_lat": [
+          44.5268,
+          9.8567
+        ]
+      },
+      "rule": "the nearest GeoNames record of feature class P (populated place) within 3 km of the centre of the densest cluster of buildings in the zoom (name_village.py)",
+      "source": {
+        "publisher": "GeoNames (geonames.org)",
+        "licence": "CC BY 4.0, credit to GeoNames",
+        "file": "../../07_10_minute_map/Place_Names_Package/downloads/geonames_txt/SO.txt",
+        "sha256": "d08d78c31988e25998a2b5ae041518df89e7c13b3933c916272a8ff6829016cf"
+      },
+      "limit": "matched by position only; the spelling is GeoNames' (it also lists Daarbuduq); not checked against another source, a local spelling or the ground; GeoNames gives no population for it"
+    },
+    "checks": [
+      "all 12 checksums recorded for version 1 (scripts, data files, outputs) were re-verified unchanged before this block was written",
+      "make_map_v2.py stops unless Road_Villages_Shares.csv, Road_Villages_Sensitivity.csv and the key numbers equal version 1's; it does not rewrite version 1's files",
+      "two consecutive runs of MAP_DPI=600 and default make_map_v2.py gave byte-identical v2 PNGs and key-numbers JSON",
+      "the zoom was looked at in a crop: the label is readable and sits in free space left of the village"
+    ],
+    "interpretation_limits": [
+      "all version 1 limits apply unchanged",
+      "the name is a position match to a gazetteer record, not a confirmed local name"
+    ],
+    "not_checked": [
+      "the name against a local source",
+      "display on LinkedIn and Facebook"
+    ],
+    "environment": {
+      "python": "3.14.6",
+      "platform": "Darwin arm64",
+      "packages": {
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pillow": "13.0.0"
+      }
+    },
+    "scripts": {
+      "name_village.py": "56fb02c97f4d0111b187f2dc34bffc56955c36e763efd4f21846df907cba954e",
+      "make_map_v2.py": "75102cefd3d3b4d18df7ad23c9929e5821ee966b6aa87ec21b68ef94c1beeef1",
+      "package_outputs_v2.py": "c64d882a35aaaa5cd9dd94793022571e48913068bebc38e87557cc1afb5bda4c",
+      "add_version2_metadata.py": "e941029296c54c19cb22b835bd1eb8cb8145ae527f0fff6de1a91b047460e511"
+    },
+    "data_files": {
+      "village_label.json": {
+        "sha256": "dbbb555cdf15b55b1835bb9ff68acaced0585f52995c7d3d52a81ec081c93c95",
+        "bytes": 2016
+      }
+    },
+    "outputs": {
+      "Road_Villages_Day09_UrbanRural_v2.png": {
+        "sha256": "a4abd140d5f652c210767dd61702b74cd6265f8c617dbddf7d2e873cbad55594",
+        "bytes": 1917308
+      },
+      "Road_Villages_Day09_UrbanRural_v2_600dpi.png": {
+        "sha256": "1b9514a39a53cb5fdb6479fb6687c729260e595af61d8d8aaa83ed473bae5fd5",
+        "bytes": 4678918
+      },
+      "Road_Villages_Day09_UrbanRural_v2_facebook.jpg": {
+        "sha256": "a19e5cfe17eda98e278942d74e8ca440893c9d39e9820cf5725dc8f2217e6da7",
+        "bytes": 673673
+      },
+      "Road_Villages_Key_numbers_v2.json": {
+        "sha256": "0642bfbdfb4cc58771b62679180c7f06d64d35df9b8c7840952e1edeea414a5e",
+        "bytes": 1677
+      }
+    },
+    "posting_copies": {
+      "road_villages_linkedin maps/Road_Villages_Day09_UrbanRural_v2_600dpi.png": {
+        "sha256": "1b9514a39a53cb5fdb6479fb6687c729260e595af61d8d8aaa83ed473bae5fd5",
+        "bytes": 4678918
+      },
+      "road_villages_facebook maps/Road_Villages_Day09_UrbanRural_v2_facebook.jpg": {
+        "sha256": "a19e5cfe17eda98e278942d74e8ca440893c9d39e9820cf5725dc8f2217e6da7",
+        "bytes": 673673
+      }
+    }
+  }
+}

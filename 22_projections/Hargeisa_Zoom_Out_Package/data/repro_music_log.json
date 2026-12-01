@@ -1,0 +1,11 @@
+{
+ "make_music_and_add_music_twice": {
+  "files_compared": 3,
+  "identical": true,
+  "sha256": {
+   "Hargeisa_Zoom_Out_Piano_26s.wav": "de1cac2bf701a6caf8e8e19e22f951ed2325f4c9fdfda61c9ea9565ff6e54e9c",
+   "piano_notes.csv": "ffea698ef5d5b1b61f0b5e745ee98e7b55adc3cc6f8befec7858400b081ec301",
+   "Hargeisa_Zoom_Out_Day22_Projections_piano.mp4": "93d03bab887d42be25e0ce8cc71c1742d7cebd1ec9d4efa92891f9e29bcde07a"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "fetched_at_utc": "2026-11-19T16:50:49Z",
+  "frame_lon_lat": [
+    23.0,
+    -12.5,
+    52.0,
+    18.8
+  ],
+  "square_side_degrees": 0.087890625,
+  "counted_squares": 45055,
+  "counted_area_km2": 4266596,
+  "blank_squares": 20732,
+  "blank_share_of_squares_pct": 46.015,
+  "blank_area_km2": 1961209,
+  "blank_share_of_area_pct": 45.967,
+  "recorded_squares": 24323,
+  "records_in_counted_squares": 11863073,
+  "by_class": {
+    "none": {
+      "squares": 20732,
+      "records": 0
+    },
+    "1": {
+      "squares": 4339,
+      "records": 4339
+    },
+    "2 to 9": {
+      "squares": 7275,
+      "records": 30826
+    },
+    "10 to 99": {
+      "squares": 7326,
+      "records": 264855
+    },
+    "100 to 999": {
+      "squares": 4006,
+      "records": 1310707
+    },
+    "1,000 or more": {
+      "squares": 1377,
+      "records": 10252346
+    }
+  },
+  "largest_blank_patch": {
+    "squares": 7106,
+    "area_km2": 674305.9654684039,
+    "centre_lon": 44.4006220535463,
+    "centre_lat": 5.780138208468196,
+    "west": 39.287109375,
+    "east": 51.15234375,
+    "south": -1.7578125,
+    "north": 11.953125,
+    "units": [
+      "DJI",
+      "ETH",
+      "KEN",
+      "SOL",
+      "SOM"
+    ],
+    "share_of_all_blank_area_pct": 34.38215578709504,
+    "patches": 1605,
+    "patches_over_10000_km2": 17,
+    "area_in_patches_over_10000_km2_pct": 73.48344284923226
+  },
+  "search_api_frame": {
+    "with_coordinate": 14363085,
+    "present_no_geospatial_issue": 14228257
+  },
+  "km_per_inch": 317.27,
+  "projection": {
+    "name": "equirectangular, true scale at 3 N",
+    "radius_km": 6371.0,
+    "lon0": 37.5,
+    "lat0": 3.0
+  }
+}

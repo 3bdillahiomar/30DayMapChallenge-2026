@@ -1,0 +1,96 @@
+{
+ "inputs_sha256": {
+  "ghs_built_s_e2025_r2023a_54009_100_v1_0_som.tif": "be15ec872b7c4a50aff3bbb87599156294548b91d74e9f029a13e9e2827f62e5",
+  "som_ghs_2025_urban_centres.shp": "cac4c99a2839023b5740937b73a2680297c69df5edde5efa7956d271143489b9",
+  "som_ghs_2025_urban_centres.shx": "8761a4309281a10a457ca8d7a36eea4a0a0e994fa4c2131c817c42a96e8b7ed3",
+  "som_ghs_2025_urban_centres.dbf": "1dcc8da96b081045351e958f7adead7129e5d8d724832d02e6c0076733eaf73c",
+  "som_ghs_2025_urban_centres.prj": "de5c1395a1ffc517ee2112b217c89595d01a7944eb65374c06547d4771b29167",
+  "som_ghs_2025_urban_centres.cst": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+ },
+ "grid": {
+  "cols": 9946,
+  "rows": 16842,
+  "cell_m": 100,
+  "x0": 4105100.0,
+  "y_top": 1477100.0,
+  "extent": [
+   4105100.0,
+   -207100.0,
+   5099700.0,
+   1477100.0
+  ],
+  "crs": "ESRI:54009 (World Mollweide)"
+ },
+ "raster": {
+  "type": "UInt16",
+  "nodata": 65535,
+  "valid_cells": 64081919,
+  "valid_area_km2": 640819.2,
+  "built_max_m2": 9553,
+  "built_total_m2": 251441304,
+  "cells_with_any_built": 641574
+ },
+ "urban_centres": {
+  "in_source_file": 41,
+  "kept_in_country": 39,
+  "dropped": "the centres whose country field is not Somalia (Mandera, Kenya; Togechane, Ethiopia)",
+  "names": [
+   "Kismayo",
+   "Jamame",
+   "Dhobley",
+   "Jilib",
+   "Barawa",
+   "Buulo Mareer",
+   "Saakow",
+   "Shalaambood",
+   "Merca",
+   "Qoryooley",
+   "Mogadishu",
+   "Afgooye",
+   "Bardera",
+   "Balcad",
+   "Diinsoor",
+   "Wanlaweyn",
+   "Jowhar",
+   "Buurhakaba",
+   "Baidoa",
+   "Jalalaqsi",
+   "Luuq ???",
+   "Wajid",
+   "Ceel Dheer",
+   "Bulo Burto",
+   "Hudur",
+   "Beledweyne",
+   "Guriel",
+   "Adado",
+   "Galkayo",
+   "Garoowe",
+   "Las Anod",
+   "Qardho",
+   "Burao",
+   "Hargeisa",
+   "Gebiley",
+   "Borama",
+   "Berbera",
+   "Erigavo",
+   "Bosaso"
+  ],
+  "cells_inside": 64377,
+  "cells_inside_no_data": 1617
+ },
+ "bands": {
+  "edges_m": [
+   5000,
+   20000,
+   50000
+  ],
+  "projection_for_distances": "+proj=aeqd +lat_0=5 +lon_0=46 +datum=WGS84 +units=m +no_defs",
+  "cells_by_class_valid": {
+   "0": 41551347,
+   "1": 62760,
+   "2": 557174,
+   "3": 4524143,
+   "4": 17386495
+  }
+ }
+}

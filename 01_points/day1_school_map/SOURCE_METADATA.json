@@ -1,0 +1,144 @@
+{
+  "built_on": "2026-11-03",
+  "challenge": "#30DayMapChallenge 2026, Day 1: Points (a new Day 1 map, alongside the posted Day 1 maps)",
+  "schools_source": {
+    "obtained_as": "cleaned school lists from the author's climate-education study data (Somaliland): 00_school_list_primary.csv and 00_school_list_secondary.csv",
+    "original_publisher": "not recorded in the files",
+    "licence_or_permission": "not confirmed; the author must confirm that school counts may be published",
+    "sha256": {
+      "00_school_list_primary.csv": "99cd9c29fb6e541452680f9df48c1b4ba09952e27b19459000d7b6f115fd6598",
+      "00_school_list_secondary.csv": "69d761abd886de5aff2f20a8ea9751374cc4b74b4398de8d380b5331b8d074a4"
+    },
+    "rows": {"primary": 1395, "secondary": 229},
+    "raw_files_in_package": "no (they carry school names); the package holds only name-free derived files",
+    "coordinate_precision": "two decimals (0.01 degree, about 1.1 km); some secondary rows have one decimal (about 11 km)",
+    "district_label": "Hargaysa (the lists' spelling of Hargeisa)",
+    "pupil_level_files": "dropout and student-list files in the same study folder hold pupil-level personal data and were not used"
+  },
+  "placement_rules": [
+    "District equals Hargaysa",
+    "both coordinates have two decimals (coarser coordinates are not placed)",
+    "the rounded coordinate (cell centre) lies inside the urban polygon",
+    "ownership is Public or Private",
+    "schools in other districts whose coordinate falls inside the polygon are counted but not placed"
+  ],
+  "results": {
+    "listed_hargeisa_district": {"primary": {"total": 308, "public": 144, "private": 164}, "secondary": {"total": 68, "public": 21, "private": 47}},
+    "placed": {"primary": {"total": 145, "public": 45, "private": 100}, "secondary": {"total": 43, "public": 7, "private": 36}, "schools": 188, "cells": 70, "busiest_cell": 14},
+    "not_placed": {
+      "primary": {"no coordinates": 125, "cell centre outside the urban polygon": 38},
+      "secondary": {"no coordinates": 11, "coarse coordinates (fewer than two decimals)": 7, "cell centre outside the urban polygon": 7}
+    },
+    "other_district_schools_inside_polygon_not_placed": {"primary": 4, "secondary": 0},
+    "private_share_pct": {
+      "hargeisa_listed": {"primary": 53.2, "secondary": 69.1},
+      "hargeisa_placed": {"primary": 69.0, "secondary": 83.7},
+      "somaliland_listed": {"primary": 26.1, "secondary": 43.5}
+    },
+    "note": "public schools are placed less often (primary not placed: 99 public, 64 private), so the placed schools skew private; the headline uses the full lists"
+  },
+  "urban_polygon": {
+    "file": "data/hargeisa_urban_area.geojson (reprojected from hargeisa.geojson)",
+    "attributes": "admin2Name Hargeysa, UniqueID SO1201_UR_001, UrbanType District Level",
+    "metadata_title_seen_beside_a_copy": "UrbanAreaPolygon_Somalia_V2",
+    "publisher": "not recorded",
+    "sha256_source": "e41b23c8ea1c0b52193c4c8187a27d0cf6f0b0e6d725176fbd239f4813aaa7b9"
+  },
+  "buildings_context": {
+    "file": "data/hargeisa_buildings.geojson.gz (identical to the Day 3 file)",
+    "publisher": "Google Open Buildings",
+    "licence": "not stated in the supplied files; check https://sites.research.google/gr/open-buildings/ before republishing",
+    "features": 190035,
+    "sha256": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359"
+  },
+  "basemap_source": {
+    "publisher": "Esri World Imagery (Vantor imagery; Earthstar Geographics TerraColor at small scales)",
+    "attribution_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+    "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+    "files": "data/esri_world_imagery_map_r{0-2}c{0-2}.jpg, the nine tiles fetched for Day 3 on 2026-11-03T16:28:44+00:00 and reused because the frame is identical (7.5 m per pixel); data/esri_imagery_log.json is a trimmed copy of the Day 3 log with the nine tile checksums",
+    "imagery_source_dates": "2021-05 to 2024-04 under the map window (see the Day 3 package for the metadata query)",
+    "licence_note": "Esri terms apply. Whether the saved JPEGs may be redistributed was not checked."
+  },
+  "frame": {
+    "crs": "EPSG:32638 (WGS 84 / UTM zone 38N)",
+    "centre_e_n_m": [397000.0, 1055636.2],
+    "width_m": 27000,
+    "height_m": 31500,
+    "page": "3600 x 4200 px at 300 dpi",
+    "note": "identical to Days 2 and 3, which is why the Day 3 imagery tiles are reused"
+  },
+  "design": {
+    "template": "Day 3 v4: neutral charcoal page (#242424), bands #141414, teal accent #7DD8C8, DejaVu Sans",
+    "dots": "one per placed school, public teal #7DD8C8, private coral #F0836B, primary circle, secondary diamond; waffle grid inside the cell, spacing 250 m, diameter 210 m, order: public primary, private primary, public secondary, private secondary",
+    "inset": "densest 3 x 3 block of cells (58 schools), a 3.45 km square at E 396,218 / N 1,056,286, whole cells only"
+  },
+  "checks_in_scripts": [
+    "cells and the placed file carry the same number of schools as the totals (188)",
+    "per-class counts in the cells equal the counts made by prepare_schools.py",
+    "the placed-schools file has no column that could hold a school name",
+    "GeoJSON files are in EPSG:32638",
+    "the nine imagery tiles cover the map window exactly and each image has the size the log records",
+    "the building file has 190,035 features",
+    "the inset holds exactly the schools of its 3 x 3 block"
+  ],
+  "version_2": {
+    "built_on": "2026-11-03",
+    "script": "make_map_v2.py (make_map.py and the version 1 PNGs are unchanged and were re-hashed after the version 2 build)",
+    "changes": [
+      "the urban polygon is called 'Urban Area Polygon' on the map (legend and credit line); no country name is drawn; the polygon file's original name stays in this file and the README as provenance only",
+      "urban polygon outline: amber #F4B860, 1.7 pt, opacity 0.95, dark edge (v1: white, 0.8 pt, opacity 0.38); legend swatch matches; OUTLINE_COLOUR environment variable overrides the colour"
+    ],
+    "compared": "white (#FFFFFF) and amber outlines on the same crop; amber chosen because it adds colour and is distinct from the white cell boxes and the teal and coral dots",
+    "reproducibility": "two consecutive runs gave byte-identical PNGs at 300 and 600 dpi"
+  },
+  "version_3": {
+    "built_on": "2026-11-03",
+    "script": "make_map_v3.py (make_map.py, make_map_v2.py and the version 1 and 2 PNGs are unchanged and were re-hashed after the version 3 build)",
+    "changes": [
+      "subtitle under the title: 'Hargeisa primary and secondary schools map' (version 2: the private-share headline, 53% of primary and 69% of secondary)"
+    ],
+    "unchanged": "data, dots, inset, outline, legend and notes",
+    "reproducibility": "two consecutive runs gave byte-identical PNGs at 300 and 600 dpi"
+  },
+  "version_4": {
+    "built_on": "2026-11-03",
+    "script": "make_map_v4.py (make_map.py, make_map_v2.py, make_map_v3.py and the version 1 to 3 PNGs are unchanged and were re-hashed after the version 4 build)",
+    "changes": [
+      "urban polygon outline made very light: pale amber #F4B860, 1.0 pt, opacity 0.40, no dark edge (versions 2 and 3: amber, 1.7 pt, opacity 0.95, dark edge)",
+      "legend swatch for the outline: same colour, 1.2 pt, opacity 0.75, so it reads on the dark band"
+    ],
+    "compared": "white (#FFFFFF, 0.9 pt, 0.30) and pale amber (#F4B860, 1.0 pt, 0.40) on the same crop; pale amber chosen because it keeps a trace of colour while staying quiet",
+    "settings": "environment variables OUTLINE_COLOUR, OUTLINE_LW and OUTLINE_ALPHA override the outline style",
+    "unchanged": "data, dots, inset, subtitle, notes",
+    "facebook_copy": "../day1_facebook maps/Hargeisa_Schools_Day01_Points_v4_facebook.jpg, 1755 x 2048 px, JPEG quality 90, made from the 600 dpi PNG (a derived copy, outside this package)",
+    "reproducibility": "two consecutive runs gave byte-identical PNGs at 300 and 600 dpi"
+  },
+  "environment": {
+    "python": "3.14",
+    "packages": "matplotlib 3.10.8, numpy 2.3.5 (requirements.txt); Pillow, installed with matplotlib, reads the JPEGs; prepare_schools.py uses the standard library and ogr2ogr (GDAL)",
+    "font": "DejaVu Sans",
+    "reproducibility": "two consecutive runs of make_map.py gave byte-identical PNGs at 300 and 600 dpi"
+  },
+  "files_sha256": {
+    "prepare_schools.py": "fb52ed623a799a94f1449fc688cb4d74508f28bf9071e82b3ac76a58f0e860cd",
+    "make_map.py": "233d80bd00fd91024b31a073b09ac03dbd515c498286debc5661dfaf98d1aa81",
+    "requirements.txt": "c737c8dcc36687ea341498297497ce6398a67f83f3386337561a4b613d200de9",
+    "data/hargeisa_school_cells.geojson": "61d6426482378f9f44028eddc3cb7d813fcc2656bd199411508d7d3badd95bb7",
+    "data/hargeisa_schools_placed.csv": "2ccd604f3034a72aad067ebd714bba56e970cac7dba2263abb415244575fd0c9",
+    "data/hargeisa_school_totals.json": "17710be46b033719f0a8f059acd2d5de15245cf81588a9fa4fd167bde3323c35",
+    "data/hargeisa_urban_area.geojson": "03ba38cf06079d593f7ec2043a712b6a3641af994e9835536c814352a18071df",
+    "data/hargeisa_buildings.geojson.gz": "46df0e487e8481c5d9d5dd95827b2d3467684245d186eb58f38856e1fb2a2359",
+    "data/esri_imagery_log.json": "48dd127311dfb56bd77aa78178530bff4be32b8c76d4d15c1345e54fdd2185dd (checksums of the nine tiles are inside the log)",
+    "outputs/Hargeisa_Schools_Day01_Points.png": "682cfe1d2fcdcde8ec902d3d960cc23e4c00dcf200403f7a5886b78d8c1176e1",
+    "outputs/Hargeisa_Schools_Day01_Points_600dpi.png": "9e7109041034a8757deb524538d75b9c18e9484a4dce9173265b6d90b2a6b2b7",
+    "make_map_v2.py": "26be493753f1c39a8e428b6e3ff888a8df81811cd1bf8f2d841242962906c97a",
+    "outputs/Hargeisa_Schools_Day01_Points_v2.png": "8e7bc18c74a74cbd74d14c96563d8052a0e887a64da9d29054a17f03bb9ec829",
+    "outputs/Hargeisa_Schools_Day01_Points_v2_600dpi.png": "a8ba3ce898d25684e88146478b61176bb779c806b2a71575777c4ad862295053",
+    "make_map_v3.py": "bff45b26d28cd546225eef625b241c7c7cf80884d0f2c864974a6e127a710686",
+    "outputs/Hargeisa_Schools_Day01_Points_v3.png": "f927b760de76dc6377ab3606390119309feaeb402c602fde8cb3f546ed8e8d24",
+    "outputs/Hargeisa_Schools_Day01_Points_v3_600dpi.png": "ce5b58437e2c0ca9c6be64865315aacdb9280a83f0ea28de3fb83d8f2994833b",
+    "make_map_v4.py": "72481596e8fcdc0b2623e9db3eecdb78aacb114a705ed138490441703f0512d8",
+    "outputs/Hargeisa_Schools_Day01_Points_v4.png": "be53da5db60c3a0a01348baa8744d40160506440b86984593cacba8f740e8b8d",
+    "outputs/Hargeisa_Schools_Day01_Points_v4_600dpi.png": "930a101eac7ea56f147948ed630aa424128478e28d294b4d10135c482bfb4387"
+  }
+}

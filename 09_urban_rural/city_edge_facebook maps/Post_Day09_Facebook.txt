@@ -1,0 +1,11 @@
+Day 9 of #30DayMapChallenge: Urban-rural 🏙️
+
+Where does a city end?
+
+Hargeisa, Burco and Borama at the same scale. The solid ring holds half of each city's buildings; the dashed ring is where the city ends, with nearly all of its buildings inside. Hargeisa spreads the widest, Borama is the most tightly packed, and Burco sits in between.
+
+"The edge of the city" is a choice, not a fact: I counted the city as the biggest group of buildings standing close together, so a different rule would move the ring.
+
+Where would you draw the line?
+
+Data: Google Open Buildings.

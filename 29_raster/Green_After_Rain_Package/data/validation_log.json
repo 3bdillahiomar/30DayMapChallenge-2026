@@ -1,0 +1,123 @@
+{
+ "passed": true,
+ "checks_done": 6,
+ "results": {
+  "1_files": {
+   "files": 16,
+   "sha256_equal": 16,
+   "catalogue_records_unchanged": 4
+  },
+  "2_means_from_the_10m_data": {
+   "S2B_38PLR_20260610_0_L2A_B04": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     3304,
+     390
+    ]
+   },
+   "S2B_38PLR_20260610_0_L2A_B08": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     245,
+     2176
+    ]
+   },
+   "S2A_38PLR_20260610_1_L2A_B04": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     1811,
+     624
+    ]
+   },
+   "S2A_38PLR_20260610_1_L2A_B08": {
+    "cells_compared": 8764,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     1495,
+     1176
+    ]
+   },
+   "S2B_38PLR_20260111_0_L2A_B04": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     925,
+     1044
+    ]
+   },
+   "S2B_38PLR_20260111_0_L2A_B08": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     1950,
+     1041
+    ]
+   },
+   "S2A_38PLR_20260111_1_L2A_B04": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     1991,
+     689
+    ]
+   },
+   "S2A_38PLR_20260111_1_L2A_B08": {
+    "cells_compared": 10000,
+    "largest_difference": 0.444,
+    "window_row_col_30m": [
+     755,
+     73
+    ]
+   }
+  },
+  "3_cloud_share": {
+   "S2B_38PLR_20260610_0_L2A": {
+    "counted_here_pct": 0.4677,
+    "catalogue_pct": 0.4677,
+    "cloud_shadow_pct_counted_here": 0.035
+   },
+   "S2A_38PLR_20260610_1_L2A": {
+    "counted_here_pct": 0.6488,
+    "catalogue_pct": 0.6488,
+    "cloud_shadow_pct_counted_here": 0.4067
+   },
+   "S2B_38PLR_20260111_0_L2A": {
+    "counted_here_pct": 0.0123,
+    "catalogue_pct": 0.0123,
+    "cloud_shadow_pct_counted_here": 0.024
+   },
+   "S2A_38PLR_20260111_1_L2A": {
+    "counted_here_pct": 0.0,
+    "catalogue_pct": 0,
+    "cloud_shadow_pct_counted_here": 0.0004
+   }
+  },
+  "4_two_passes": {
+   "june": {
+    "cells_seen_clear_by_both": 2853819,
+    "mean_absolute_difference": 0.01085,
+    "tile_covered": true
+   },
+   "january": {
+    "cells_seen_clear_by_both": 2711170,
+    "mean_absolute_difference": 0.00543,
+    "tile_covered": true
+   }
+  },
+  "5_towns": {
+   "towns": 6,
+   "largest_difference_m": 0.001,
+   "all_inside_the_tile": true
+  },
+  "6_numbers": {
+   "cells": 13296342,
+   "largest_difference_of_a_share_pct": 0.0063,
+   "green_area_june_km2": 2309.9,
+   "green_share_june_pct": 19.3,
+   "green_share_january_pct": 1.18
+  }
+ }
+}

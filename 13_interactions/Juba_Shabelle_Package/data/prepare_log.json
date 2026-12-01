@@ -1,0 +1,215 @@
+{
+ "inputs_sha256": {
+  "HydroRIVERS_v10_af_shp.zip": "63cc615134d8812b73f27ee9dfd9d790c520af96bc609dfc97bcd47811fec125",
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+  "ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+  "ne_10m_lakes.zip": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+  "ne_10m_populated_places_simple.zip": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251"
+ },
+ "projection": "+proj=laea +lat_0=4.5 +lon_0=42.5 +datum=WGS84 +units=m",
+ "grid": {
+  "x_m": [
+   -603000.0,
+   712500.0
+  ],
+  "y_m": [
+   -601000.0,
+   634500.0
+  ],
+  "cell_m": 500.0,
+  "size": [
+   2631,
+   2471
+  ]
+ },
+ "reaches_read_in_box": 90571,
+ "key_reaches": {
+  "outlet": 10999453,
+  "juba_above_the_junction": 10987440,
+  "shabelle_above_the_junction": 10987441,
+  "lagh_dera_left_out": 10993844,
+  "upland_km2": {
+   "10999453": 745374.1,
+   "10987440": 214441.4,
+   "10987441": 298252.8,
+   "10993844": 230634.3
+  }
+ },
+ "shared_lower_course": {
+  "reaches": 14,
+  "km": 73.9
+ },
+ "catchment_sum_check_km2": {
+  "Juba": [
+   214441.1,
+   214441.4
+  ],
+  "Shabelle": [
+   298250.7,
+   298252.8
+  ]
+ },
+ "juba": {
+  "catchment_km2": 214759.0,
+  "reaches": 9883,
+  "by_unit": {
+   "Ethiopia": {
+    "reaches": 6788,
+    "catchment_km2": 146030.5,
+    "share_pct": 68.0,
+    "river_km": 33413.0
+   },
+   "Somalia": {
+    "reaches": 2648,
+    "catchment_km2": 58681.8,
+    "share_pct": 27.32,
+    "river_km": 13498.8
+   },
+   "Kenya": {
+    "reaches": 447,
+    "catchment_km2": 10046.8,
+    "share_pct": 4.68,
+    "river_km": 2493.2
+   }
+  }
+ },
+ "shabelle": {
+  "catchment_km2": 298250.7,
+  "reaches": 13182,
+  "by_unit": {
+   "Ethiopia": {
+    "reaches": 8698,
+    "catchment_km2": 189729.4,
+    "share_pct": 63.61,
+    "river_km": 42835.1
+   },
+   "Somalia": {
+    "reaches": 4484,
+    "catchment_km2": 108521.3,
+    "share_pct": 36.39,
+    "river_km": 27445.5
+   }
+  }
+ },
+ "both": {
+  "catchment_km2": 513009.8,
+  "reaches": 23065,
+  "by_unit": {
+   "Ethiopia": {
+    "reaches": 15486,
+    "catchment_km2": 335759.9,
+    "share_pct": 65.45,
+    "river_km": 76248.1
+   },
+   "Somalia": {
+    "reaches": 7132,
+    "catchment_km2": 167203.1,
+    "share_pct": 32.59,
+    "river_km": 40944.3
+   },
+   "Kenya": {
+    "reaches": 447,
+    "catchment_km2": 10046.8,
+    "share_pct": 1.96,
+    "river_km": 2493.2
+   }
+  }
+ },
+ "juba_main_stem": {
+  "main_stem_reaches": 365,
+  "main_stem_km": 1555.5,
+  "source_xy_m": [
+   -376329.4,
+   254388.9
+  ],
+  "upstream_km2_at_the_first_main_stem_reach_in_Somalia": 142946.5,
+  "upstream_km2_at_the_foot": 214441.4,
+  "modelled_discharge_m3_s_there_and_at_the_foot": [
+   386.107,
+   316.382
+  ],
+  "units_along_the_main_stem": [
+   "Ethiopia",
+   "Somalia"
+  ]
+ },
+ "shabelle_main_stem": {
+  "main_stem_reaches": 522,
+  "main_stem_km": 2041.9,
+  "source_xy_m": [
+   -405108.5,
+   287270.9
+  ],
+  "upstream_km2_at_the_first_main_stem_reach_in_Somalia": 191733.7,
+  "upstream_km2_at_the_foot": 298252.8,
+  "modelled_discharge_m3_s_there_and_at_the_foot": [
+   219.388,
+   71.232
+  ],
+  "units_along_the_main_stem": [
+   "Ethiopia",
+   "Somalia"
+  ]
+ },
+ "boundary_classes_in_window": {
+  "International boundary (verify)": 34,
+  "Disputed (please verify)": 1,
+  "Indefinite (please verify)": 3
+ },
+ "boundaries_not_plain_international": [
+  "Disputed (please verify): SOL-SOM",
+  "Indefinite (please verify): SOM-ETH"
+ ],
+ "towns": {
+  "Luuq": [
+   5554.1,
+   -77352.7
+  ],
+  "Jowhar": [
+   335413.9,
+   -191004.1
+  ],
+  "Beledweyne": [
+   299516.5,
+   27094.8
+  ],
+  "Kismayo": [
+   2041.6,
+   -536872.2
+  ],
+  "Goba": [
+   -279592.3,
+   278097.3
+  ],
+  "Gode": [
+   105195.1,
+   160416.1
+  ],
+  "Dolo": [
+   -46262.8,
+   -35002.7
+  ],
+  "Mogadishu": [
+   318729.9,
+   -268300.0
+  ],
+  "Addis Ababa": [
+   -418266.7,
+   502775.0
+  ]
+ },
+ "wide_line_work": {
+  "box_m": [
+   -700000.0,
+   -900000.0,
+   800000.0,
+   900000.0
+  ],
+  "coast_lines": 7,
+  "boundary_lines": 65,
+  "not_plain_international": [
+   "Disputed (please verify): SOL-SOM",
+   "Indefinite (please verify): SOM-ETH"
+  ]
+ }
+}

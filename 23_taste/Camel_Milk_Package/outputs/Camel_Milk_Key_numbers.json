@@ -1,0 +1,38 @@
+{
+  "year": 2024,
+  "countries": 29,
+  "world_t": 4187669.19,
+  "world_flag": "E",
+  "two_largest": [
+    "Kenya",
+    "Somalia"
+  ],
+  "two_largest_t": 2098049.05,
+  "two_largest_share_pct": 50.1,
+  "two_largest_flags": [
+    "I",
+    "I"
+  ],
+  "official_countries": [
+    "Pakistan",
+    "Mali",
+    "Niger",
+    "Kazakhstan",
+    "Turkmenistan",
+    "Mongolia"
+  ],
+  "official_share_pct": 33.5,
+  "flags": {
+    "A": 6,
+    "E": 6,
+    "I": 17
+  },
+  "drawn": 28,
+  "labelled": 12,
+  "smaller_circles": 16,
+  "not_drawn": [
+    "Russian Federation"
+  ],
+  "metres_per_inch": 1111111.1,
+  "tonnes_per_square_inch": 1290000.0
+}

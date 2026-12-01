@@ -1,0 +1,13 @@
+Day 26: Water 💧 | #30DayMapChallenge
+
+Where the water changed in East Africa and Arabia.
+
+Landsat satellites have watched this land since 1984. I compared how often they saw open water in 2000 to 2021 with 1984 to 1999. Teal: seen more often. Red: seen less often. Grey-blue: no change.
+
+Teal wins by more than five to one: 19,100 km² of land where water was seen at least 50 percentage points more often, against 3,600 km² seen at least 50 points less often. The largest teal patches match the Merowe and Roseires reservoirs and the Toshka lakes.
+
+Caution: this is how often water was seen, not why. Dams, lake levels, wet years and the number of clear images all move it. The sea and 3 km of shore are left out.
+
+Data: EC JRC/Google, Global Surface Water v1.4 (Pekel et al., Nature 2016). Land: Natural Earth.
+
+#30DayMapChallenge #Water #DataViz

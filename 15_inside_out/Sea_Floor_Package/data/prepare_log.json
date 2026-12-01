@@ -1,0 +1,157 @@
+{
+ "inputs_sha256": {
+  "ne_10m_bathymetry_all.zip": "9c5ea31402e5eb322a49f56136bfdc2732ab4e60c85720a4f83606f08088e5c2",
+  "ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+  "ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+ },
+ "projection": "+proj=laea +lat_0=6 +lon_0=49.5 +datum=WGS84 +units=m",
+ "grid": {
+  "x_m": [
+   -1280000.0,
+   1280000.0
+  ],
+  "y_m": [
+   -1202250.0,
+   1202250.0
+  ],
+  "cell_m": 500.0,
+  "size": [
+   5120,
+   4809
+  ]
+ },
+ "clip_box_lon_lat": [
+  30.0,
+  -14.0,
+  70.0,
+  26.0
+ ],
+ "window_corners_and_middles_lon_lat": [
+  [
+   37.99,
+   -4.95
+  ],
+  [
+   37.92,
+   5.88
+  ],
+  [
+   37.53,
+   16.7
+  ],
+  [
+   49.5,
+   -4.89
+  ],
+  [
+   49.5,
+   6.0
+  ],
+  [
+   49.5,
+   16.88
+  ],
+  [
+   61.01,
+   -4.95
+  ],
+  [
+   61.08,
+   5.88
+  ],
+  [
+   61.47,
+   16.7
+  ]
+ ],
+ "features_in_the_clip_box": {
+  "L_0": 2,
+  "K_200": 7,
+  "J_1000": 6,
+  "I_2000": 5,
+  "H_3000": 20,
+  "G_4000": 83,
+  "F_5000": 23,
+  "E_6000": 0
+ },
+ "window_km2": 6155520.0,
+ "sea_km2": 4013899.8,
+ "not_sea_km2": 2141620.2,
+ "classes": {
+  "0 to 200": {
+   "km2": 215562.5,
+   "share_of_sea_pct": 5.37
+  },
+  "200 to 1,000": {
+   "km2": 190283.8,
+   "share_of_sea_pct": 4.74
+  },
+  "1,000 to 2,000": {
+   "km2": 239500.5,
+   "share_of_sea_pct": 5.97
+  },
+  "2,000 to 3,000": {
+   "km2": 458457.2,
+   "share_of_sea_pct": 11.42
+  },
+  "3,000 to 4,000": {
+   "km2": 806257.0,
+   "share_of_sea_pct": 20.09
+  },
+  "4,000 to 5,000": {
+   "km2": 1627113.0,
+   "share_of_sea_pct": 40.54
+  },
+  "5,000 and deeper": {
+   "km2": 476725.8,
+   "share_of_sea_pct": 11.88
+  }
+ },
+ "nesting_cells_of_a_deeper_layer_outside_the_next_shallower": {
+  "K_200": 0,
+  "J_1000": 0,
+  "I_2000": 0,
+  "H_3000": 0,
+  "G_4000": 0,
+  "F_5000": 0
+ },
+ "coast_check_cells": {
+  "sea_in_depth_layers_and_land_in_countries": 389,
+  "neither_sea_nor_land": 295,
+  "km2_both": 97.2,
+  "km2_neither": 73.8
+ },
+ "names": {
+  "Gulf of Aden": {
+   "typed_lon_lat": [
+    47.6,
+    12.7
+   ],
+   "x_m": -206714.5,
+   "y_m": 741074.9,
+   "inside_the_natural_earth_area_of_that_name": true,
+   "depth_class_under_the_point": 4
+  },
+  "Arabian Sea": {
+   "typed_lon_lat": [
+    58.2,
+    13.2
+   ],
+   "x_m": 943965.0,
+   "y_m": 805522.8,
+   "inside_the_natural_earth_area_of_that_name": true,
+   "depth_class_under_the_point": 5
+  },
+  "INDIAN OCEAN": {
+   "typed_lon_lat": [
+    55.5,
+    -0.8
+   ],
+   "x_m": 668703.9,
+   "y_m": -748888.8,
+   "inside_the_natural_earth_area_of_that_name": true,
+   "depth_class_under_the_point": 6
+  }
+ },
+ "coast_lines": 38
+}

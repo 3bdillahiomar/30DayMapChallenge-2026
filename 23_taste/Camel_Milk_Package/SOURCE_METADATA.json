@@ -1,0 +1,663 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 23: Senses: Taste (\"Food, drink or something else which you can taste.\"), theme text read on 30daymapchallenge.com 2026-11-18",
+  "title": "Where the world's camel milk comes from",
+  "version": "v1",
+  "what_it_is": "The raw camel milk produced by each of the 29 countries that FAOSTAT lists for 2024 (4,187,669 tonnes in all), as one circle per country (area = tonnes) on Natural Earth land. Kenya (1,098,082 t) and Somalia (999,967 t) made 50.1 per cent of the total; FAO flags both as I (value imputed by a receiving agency). Only 6 countries have an official figure (flag A), 33.5 per cent of the total. A solid circle is an official figure, a hollow one a value flagged E (estimated) or I (imputed). Under the map: the shares of the five largest producers, and the share of the total that is official. A circle marks a country, not the place of production. Nothing is estimated by this package; every number is FAO's.",
+  "sources": {
+    "faostat": {
+      "dataset": "FAOSTAT, Crops and livestock products (bulk file, normalized)",
+      "url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+      "requested_at_utc": "2026-11-18T11:19:31Z",
+      "file": "downloads/faostat/production_crops_livestock/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+      "bytes": 33921825,
+      "last_modified_header": "Wed, 31 Dec 2025 11:33:28 GMT",
+      "files_inside_dated": "2025-12-23",
+      "item": "Raw milk of camel, item code 1130 (CPC 02293)",
+      "elements": "5510 Production (tonnes), 5318 Milk Animals (head)",
+      "year": 2024,
+      "flags": {
+        "A": "Official figure",
+        "E": "Estimated value",
+        "I": "Value imputed by a receiving agency",
+        "M": "Missing value; data cannot exist",
+        "X": "Figure from external organization"
+      },
+      "client_name_sent": "personal-map-script/1.0 (generic; no personal details sent)",
+      "how_fetched": "downloaded with curl on 2026-11-18 (request.txt, headers.txt); fetch_faostat.py makes the same request and was run only on its already-fetched path, to verify the file",
+      "licence_and_credit": "FAO database terms of use (https://www.fao.org/contact-us/terms/db-terms-of-use/en/), read 2026-11-18: datasets are licensed CC BY 4.0 with additional terms; attribution in the format \"FAO. [year of last update]. [Name of database: Name of dataset]. [Accessed on DD Month YYYY]. [URL] Licence: CC-BY-4.0.\"; no representation that FAO has participated in, sponsored or endorsed the use; datasets are not to be used in conjunction with the promotion of a commercial enterprise. The image carries \"FAO. 2025. FAOSTAT: Crops and livestock products ... Accessed on 18 November 2026. fao.org/faostat. Licence: CC-BY-4.0. FAO has not endorsed this map.\" The year 2025 is that of the file (made 2025-12-23, last modified 2025-12-31); the dataset page was not opened to check its \"last update\" year.",
+      "api": "FAO's live data service (faostatservices.fao.org/api/v1) answers HTTP 401 without an authorisation header, so it was not used as a second source"
+    },
+    "natural_earth": {
+      "land": "ne_50m_land.geojson (GitHub mirror, fetched 2026-11-07 for Day 7)",
+      "countries": "ne_10m_admin_0_countries 5.1.1 (naciscdn.org, fetched 2026-11-12 for Day 12)",
+      "boundary_lines": "ne_10m_admin_0_boundary_lines_land 5.1.0 (same)",
+      "copied_here_with_sha256_asserted": true,
+      "licence_and_credit": "Natural Earth terms of use (https://www.naturalearthdata.com/about/terms-of-use/), read 2026-11-18: public domain; crediting unnecessary; suggested citation \"Made with Natural Earth.\" The image carries it."
+    },
+    "raw_files_sha256": {
+      "extracted_production/Production_Crops_Livestock_E_All_Data_(Normalized).csv": "c4ff713e4b8e0f30eadf5a37632ede4faf95bb8e60c12becd16ef793b0cbac01",
+      "extracted_production/Production_Crops_Livestock_E_AreaCodes.csv": "890c3b69454a0274dc7c5c63a669db907cd13b371d44b1a76876c5499960fb28",
+      "extracted_production/Production_Crops_Livestock_E_Elements.csv": "404bfb00c4f93fad8d5c633aa0a809889b37aa2182fce8c50acd7dd61066777f",
+      "extracted_production/Production_Crops_Livestock_E_Flags.csv": "5add99e80e1191080671106da71a336cae08f7ad150da0fa13dd7b1ff78a7ec8",
+      "extracted_production/Production_Crops_Livestock_E_ItemCodes.csv": "1f6a16d865bdd4c4895a5f52b857583adca797a1b36a829ead2cc14fe7fb65a8",
+      "production_crops_livestock/Production_Crops_Livestock_E_All_Data_(Normalized).zip": "c5835418c18f9322e7decbd6800f93a216eaae3cdfa31acb08f0518c0c6d6853",
+      "boundary_lines/ne_10m_admin_0_boundary_lines_land.zip": "16ead035f539c8b6c23650c5845d86ad3556553e7456bdf9b4730210f26aacbe",
+      "countries/ne_10m_admin_0_countries.zip": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "land/ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+    },
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), read 2026-11-18"
+  },
+  "results": {
+    "countries": 29,
+    "world_t": 4187669.19,
+    "world_flag": "E",
+    "sum_of_countries_t": 4187669.19,
+    "flags": {
+      "A": 6,
+      "E": 6,
+      "I": 17
+    },
+    "official_countries": [
+      "Pakistan",
+      "Mali",
+      "Niger",
+      "Kazakhstan",
+      "Turkmenistan",
+      "Mongolia"
+    ],
+    "official_t": 1401691.89,
+    "official_share_pct": 33.5,
+    "two_largest": [
+      "Kenya",
+      "Somalia"
+    ],
+    "two_largest_t": 2098049.05,
+    "two_largest_share_pct": 50.1,
+    "two_largest_flags": [
+      "I",
+      "I"
+    ],
+    "not_drawn": [
+      "Russian Federation"
+    ],
+    "positions_by_label_point": [
+      "Somalia"
+    ],
+    "projection": {
+      "name": "Lambert azimuthal equal-area, sphere",
+      "radius_m": 6371007.181,
+      "lon0": 45.0,
+      "lat0": 20.0
+    },
+    "boundary_line_classes": {
+      "International boundary (verify)": 351,
+      "Disputed (please verify)": 30,
+      "Indefinite (please verify)": 9,
+      "Line of control (please verify)": 10,
+      "Unrecognized": 1,
+      "Indeterminant frontier": 2,
+      "Overlay limit": 6,
+      "Lease limit": 1
+    },
+    "somalia_somaliland_lines_not_drawn": 1,
+    "countries_table": [
+      {
+        "rank": "1",
+        "country_fao": "Kenya",
+        "m49": "404",
+        "tonnes_2024": "1098082.31",
+        "share_of_world_pct": "26.222",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "1679624.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "2",
+        "country_fao": "Somalia",
+        "m49": "706",
+        "tonnes_2024": "999966.74",
+        "share_of_world_pct": "23.879",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "2509152.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "3",
+        "country_fao": "Pakistan",
+        "m49": "586",
+        "tonnes_2024": "968000.0",
+        "share_of_world_pct": "23.115",
+        "fao_flag": "A",
+        "fao_flag_description": "Official figure",
+        "milk_animals_head": "431000.0",
+        "milk_animals_flag": "A",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "4",
+        "country_fao": "Mali",
+        "m49": "466",
+        "tonnes_2024": "299181.0",
+        "share_of_world_pct": "7.144",
+        "fao_flag": "A",
+        "fao_flag_description": "Official figure",
+        "milk_animals_head": "452161.0",
+        "milk_animals_flag": "A",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "5",
+        "country_fao": "Ethiopia",
+        "m49": "231",
+        "tonnes_2024": "229857.89",
+        "share_of_world_pct": "5.489",
+        "fao_flag": "E",
+        "fao_flag_description": "Estimated value",
+        "milk_animals_head": "277281.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "6",
+        "country_fao": "Saudi Arabia",
+        "m49": "682",
+        "tonnes_2024": "136204.44",
+        "share_of_world_pct": "3.253",
+        "fao_flag": "E",
+        "fao_flag_description": "Estimated value",
+        "milk_animals_head": "278528.0",
+        "milk_animals_flag": "E",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "7",
+        "country_fao": "Niger",
+        "m49": "562",
+        "tonnes_2024": "111170.22",
+        "share_of_world_pct": "2.655",
+        "fao_flag": "A",
+        "fao_flag_description": "Official figure",
+        "milk_animals_head": "248312.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "8",
+        "country_fao": "United Arab Emirates",
+        "m49": "784",
+        "tonnes_2024": "90683.7",
+        "share_of_world_pct": "2.165",
+        "fao_flag": "E",
+        "fao_flag_description": "Estimated value",
+        "milk_animals_head": "353139.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "9",
+        "country_fao": "Sudan",
+        "m49": "729",
+        "tonnes_2024": "61493.16",
+        "share_of_world_pct": "1.468",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "1692098.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "10",
+        "country_fao": "Chad",
+        "m49": "148",
+        "tonnes_2024": "36598.18",
+        "share_of_world_pct": "0.874",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "297247.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "11",
+        "country_fao": "Mauritania",
+        "m49": "478",
+        "tonnes_2024": "26874.92",
+        "share_of_world_pct": "0.642",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "110065.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "12",
+        "country_fao": "China, mainland",
+        "m49": "156",
+        "tonnes_2024": "22730.32",
+        "share_of_world_pct": "0.543",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "124225.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "yes"
+      },
+      {
+        "rank": "13",
+        "country_fao": "Qatar",
+        "m49": "634",
+        "tonnes_2024": "17189.94",
+        "share_of_world_pct": "0.41",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "29371.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "14",
+        "country_fao": "Kazakhstan",
+        "m49": "398",
+        "tonnes_2024": "16313.4",
+        "share_of_world_pct": "0.39",
+        "fao_flag": "A",
+        "fao_flag_description": "Official figure",
+        "milk_animals_head": "90000.0",
+        "milk_animals_flag": "E",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "15",
+        "country_fao": "Algeria",
+        "m49": "012",
+        "tonnes_2024": "15407.46",
+        "share_of_world_pct": "0.368",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "102669.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "16",
+        "country_fao": "Eritrea",
+        "m49": "232",
+        "tonnes_2024": "12476.63",
+        "share_of_world_pct": "0.298",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "78341.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "17",
+        "country_fao": "Morocco",
+        "m49": "504",
+        "tonnes_2024": "9661.1",
+        "share_of_world_pct": "0.231",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "37548.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "18",
+        "country_fao": "India",
+        "m49": "356",
+        "tonnes_2024": "7976.41",
+        "share_of_world_pct": "0.19",
+        "fao_flag": "E",
+        "fao_flag_description": "Estimated value",
+        "milk_animals_head": "47329.0",
+        "milk_animals_flag": "E",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "19",
+        "country_fao": "Afghanistan",
+        "m49": "004",
+        "tonnes_2024": "6816.62",
+        "share_of_world_pct": "0.163",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "21644.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "20",
+        "country_fao": "Turkmenistan",
+        "m49": "795",
+        "tonnes_2024": "6200.75",
+        "share_of_world_pct": "0.148",
+        "fao_flag": "A",
+        "fao_flag_description": "Official figure",
+        "milk_animals_head": "125751.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "21",
+        "country_fao": "Djibouti",
+        "m49": "262",
+        "tonnes_2024": "6141.09",
+        "share_of_world_pct": "0.147",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "30926.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "22",
+        "country_fao": "Yemen",
+        "m49": "887",
+        "tonnes_2024": "3352.55",
+        "share_of_world_pct": "0.08",
+        "fao_flag": "E",
+        "fao_flag_description": "Estimated value",
+        "milk_animals_head": "123546.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "23",
+        "country_fao": "Libya",
+        "m49": "434",
+        "tonnes_2024": "2245.83",
+        "share_of_world_pct": "0.054",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "10983.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "24",
+        "country_fao": "Tunisia",
+        "m49": "788",
+        "tonnes_2024": "1108.83",
+        "share_of_world_pct": "0.026",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "3652.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "25",
+        "country_fao": "Mongolia",
+        "m49": "496",
+        "tonnes_2024": "826.52",
+        "share_of_world_pct": "0.02",
+        "fao_flag": "A",
+        "fao_flag_description": "Official figure",
+        "milk_animals_head": "75568.0",
+        "milk_animals_flag": "A",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "26",
+        "country_fao": "Senegal",
+        "m49": "686",
+        "tonnes_2024": "416.3",
+        "share_of_world_pct": "0.01",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "1118.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "27",
+        "country_fao": "Iraq",
+        "m49": "368",
+        "tonnes_2024": "397.03",
+        "share_of_world_pct": "0.009",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "5919.0",
+        "milk_animals_flag": "E",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "28",
+        "country_fao": "Burkina Faso",
+        "m49": "854",
+        "tonnes_2024": "267.52",
+        "share_of_world_pct": "0.006",
+        "fao_flag": "E",
+        "fao_flag_description": "Estimated value",
+        "milk_animals_head": "2533.0",
+        "milk_animals_flag": "E",
+        "drawn_on_the_map": "yes",
+        "labelled_on_the_map": "no"
+      },
+      {
+        "rank": "29",
+        "country_fao": "Russian Federation",
+        "m49": "643",
+        "tonnes_2024": "28.33",
+        "share_of_world_pct": "0.001",
+        "fao_flag": "I",
+        "fao_flag_description": "Value imputed by a receiving agency",
+        "milk_animals_head": "182.0",
+        "milk_animals_flag": "I",
+        "drawn_on_the_map": "no",
+        "labelled_on_the_map": "no"
+      }
+    ],
+    "drawn": 28,
+    "labelled": 12,
+    "smaller_circles": 16,
+    "metres_per_inch": 1111111.1,
+    "tonnes_per_square_inch": 1290000.0
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T11:29:12Z",
+    "1_projection": {
+      "done": true,
+      "points": 3000,
+      "max_difference_m": 0.0,
+      "equal": true
+    },
+    "2_aggregates": {
+      "done": true,
+      "rows": {
+        "World": {
+          "fao_row_t": 4187669.19,
+          "sum_of_countries_t": 4187669.19
+        },
+        "Africa": {
+          "fao_row_t": 2910949.18,
+          "sum_of_countries_t": 2910949.18
+        },
+        "Eastern Africa": {
+          "fao_row_t": 2346524.66,
+          "sum_of_countries_t": 2346524.66
+        },
+        "Asia": {
+          "fao_row_t": 1276691.68,
+          "sum_of_countries_t": 1276691.68
+        },
+        "Southern Asia": {
+          "fao_row_t": 982793.03,
+          "sum_of_countries_t": 982793.03
+        },
+        "Europe": {
+          "fao_row_t": 28.33,
+          "sum_of_countries_t": 28.33
+        }
+      },
+      "equal": true
+    },
+    "3_circles_inside_country": {
+      "done": true,
+      "drawn": 28,
+      "outside_their_country": [],
+      "equal": true
+    },
+    "4_headline": {
+      "done": true,
+      "two_largest": [
+        "Kenya",
+        "Somalia"
+      ],
+      "two_largest_share_pct": 50.1,
+      "two_largest_flags": [
+        "I",
+        "I"
+      ],
+      "official_share_pct": 33.5,
+      "countries_with_an_official_figure": 6,
+      "equal": true
+    },
+    "5_fao_live_api": {
+      "done": false,
+      "http_status": 401,
+      "note": "needs an authorisation header; not available, so the table has no second source of FAO numbers beyond the internal aggregates in check 2"
+    },
+    "checks_done": 4,
+    "checks_not_done": [
+      "5_fao_live_api"
+    ],
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_faostat.py, prepare_data.py, validate_camel.py and make_map.py",
+  "checks": [
+    "the SHA-256 of the FAO zip, of the unpacked CSV and of the three Natural Earth files are asserted in prepare_data.py; the 29 country rows add up to FAO's own \"World\" row (4,187,669.19 t), asserted; \"China\" (351, the sum of four areas) is left out for \"China, mainland\" (41); aggregates (codes of 5000 and above) are left out",
+    "each FAO country is joined to Natural Earth by its UN M49 number, one polygon each (asserted); no names are matched",
+    "PROJ's own laea (gdaltransform, same sphere and centre) equals the numpy projection at 3,000 places within 0.0 m (test: below 1 m)",
+    "FAO's regional rows (Eastern Africa, Southern Asia, Africa, Asia, Europe, World) equal the sums of the country rows that Natural Earth places in those regions, to the hundredth of a tonne: World 4,187,669, Africa 2,910,949, Eastern Africa 2,346,525, Asia 1,276,692, Southern Asia 982,793, Europe 28; this tests the join and the choice of rows, not FAO's own numbers",
+    "all 28 circle centres lie inside a polygon of their own country; the shares in the log are recomputed from the CSV (50.1 and 33.5 per cent)",
+    "make_map.py asserts that the titles fit the page, that every label of a country fits inside its circle or finds a free place outside, that no two labels overlap, that every label in a bar fits its segment, and that the sources band fits",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256, four files each time); the tables are the same at both resolutions; prepare_data.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG was looked at in several versions; two crops of the 600 dpi PNG (the Horn of Africa; the size key) were looked at on an earlier render that differs from the final one in the width of the key box and the wording of two labels; the final Facebook JPEG was opened",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "the figures are FAO's, and for most countries not official ones: of the 29 values for 2024, 6 are flag A (official), 6 flag E (estimated) and 17 flag I (imputed by a receiving agency); Kenya and Somalia, the two largest, are both I. How FAO made the imputed values was not examined, and the map cannot say how much camel milk is really produced",
+    "FAO's flag text for I is \"Value imputed by a receiving agency\"; which agency is not stated in the files, so the image says \"imputed\" and does not name who imputed",
+    "a circle marks a country, not the place of production; it sits at the centroid of the largest polygon of the country, or at Natural Earth's label point where the centroid lies outside (Somalia)",
+    "FAO reports Somalia as one country (M49 706), so Somalia is drawn from Natural Earth polygons SOM and SOL together and the boundary line between them is not drawn; no name for either is on the image",
+    "all Natural Earth land boundary lines are drawn alike (thin, solid), whatever their class (international, disputed, indefinite, line of control, and others)",
+    "the table holds the 29 countries FAO lists for 2024; a country that is absent has no FAO value for 2024, which is not the same as no production (not examined); the Russian Federation (28 t) is outside the frame and not drawn",
+    "the series from 1961 is not shown: it has breaks (Kenya's figures jump by several times in 1970, 2007, 2008 and 2019; Pakistan's begin in the 1990s) that come from FAO's sources and imputation, not from production",
+    "raw milk of camels in tonnes; no conversion to litres, no per-person or per-camel figure, no consumption figure"
+  ],
+  "not_checked": [
+    "a second source of the FAO numbers (FAO's live service needs authorisation)",
+    "how FAO imputes the values for Kenya and Somalia",
+    "the \"year of last update\" shown on FAO's dataset page",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "fetch_faostat.py": "baf80d2bec5f783449b41a6d00c5a4a853ca0f2d99c4875bf68e0c47ee153774",
+    "prepare_data.py": "59c2717b076104748c324f9313c6643386454a27413073cabba66feb27bc94de",
+    "validate_camel.py": "7420f02344a39abb3003e23c7f89144bc3ef822cbf4c700fe49d63eeb644bf88",
+    "make_map.py": "19467002d5b39040be29e478d6cb66093c7abb8e88209610b81d4e6b795780fd",
+    "package_outputs.py": "d3fea6692ec3812d54ce6010eb6a62c06e52c74859a31ecc2e871e31c345c9a8",
+    "write_metadata.py": "60d1f89be5308ec2798698fb88bf7c0778dcebff1c409e5e3fc1442b176c8c2e"
+  },
+  "data_files": {
+    "camel_milk_2024.csv": {
+      "sha256": "6242020b155fc8e7cd93d798fd9846d4f63d2d88acd51e6fe649c8fe677869ec",
+      "bytes": 2998
+    },
+    "camel_milk_log.json": {
+      "sha256": "90962b372b99420ba81f96d7afa0bd954efc490f10b75b1a0f4ad19cc120d66e",
+      "bytes": 1332
+    },
+    "geometry.npz": {
+      "sha256": "0ce0cf05cbddb25711fb061d16888745620c4faff50d3484833c16428a0909f8",
+      "bytes": 249347
+    },
+    "validation_log.json": {
+      "sha256": "9e07afc9f7ba537052a6fa3d26be3381bb745e4fe5d41463f35564b6446fc2ee",
+      "bytes": 1398
+    }
+  },
+  "post_text": {
+    "Post_Day23_LinkedIn.txt": "5e1f0795c870a4b0cb76f43470557bec81a28005e6cfe3fa50d4be1705cd2aa6"
+  },
+  "outputs": {
+    "Camel_Milk_Day23_Taste_v1.png": {
+      "sha256": "a04b80872274e44938f95f560f24d3cd31fc1c8110f5ef612020acbaaa4b7ddf",
+      "bytes": 988838
+    },
+    "Camel_Milk_Day23_Taste_v1_600dpi.png": {
+      "sha256": "12f1dab40ea3c103aa7b04ba53476d75821a210a91128c4865b852834b8e160f",
+      "bytes": 2268776
+    },
+    "Camel_Milk_Day23_Taste_v1_facebook.jpg": {
+      "sha256": "0737f1bebe0f29e6f604c86b67e25ae1dcf6aacc323c281ca0f534decb5da216",
+      "bytes": 392623
+    },
+    "Camel_Milk_Key_numbers.json": {
+      "sha256": "2a359e9378fa43fee58a8ba83fa5a6695450a6dda74ebbfd8a80024827f0708a",
+      "bytes": 631
+    },
+    "Camel_Milk_by_Country_2024.csv": {
+      "sha256": "ade955ca58f3ab707bebaa231640a6c05e1e25c9ce05728687bd42abe00ec28c",
+      "bytes": 2414
+    }
+  },
+  "posting_copies": {
+    "camel_milk_linkedin maps/Camel_Milk_Day23_Taste_v1_600dpi.png": {
+      "sha256": "12f1dab40ea3c103aa7b04ba53476d75821a210a91128c4865b852834b8e160f",
+      "bytes": 2268776
+    },
+    "camel_milk_linkedin maps/Post_Day23_LinkedIn.txt": {
+      "sha256": "5e1f0795c870a4b0cb76f43470557bec81a28005e6cfe3fa50d4be1705cd2aa6",
+      "bytes": 997
+    },
+    "camel_milk_facebook maps/Camel_Milk_Day23_Taste_v1_facebook.jpg": {
+      "sha256": "0737f1bebe0f29e6f604c86b67e25ae1dcf6aacc323c281ca0f534decb5da216",
+      "bytes": 392623
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+ "checks_done": 7,
+ "passed": true,
+ "checks": {
+  "1": {
+   "name": "files",
+   "files_checked": 378,
+   "series_rows": 237,
+   "series_used": 187,
+   "series_sha256": "f1d87537ab62c872110e246ca7d331281027dc350ffe46c71d2c2bae5b738727",
+   "film_package_checks": "7 of 7 passed"
+  },
+  "2": {
+   "name": "the pick of each month recomputed",
+   "months": 20,
+   "largest_cloud_share_of_a_pick": 0.0,
+   "ties_beyond_the_tie_rules": 0
+  },
+  "3": {
+   "name": "water masks and areas by whole numbers equal the files and the series",
+   "pictures": 20,
+   "water_pixels": [
+    0,
+    3001,
+    2692,
+    2378,
+    2032,
+    2535,
+    2910,
+    2627,
+    2432,
+    2236,
+    1961,
+    1765,
+    2940,
+    2853,
+    2666,
+    2287,
+    2417,
+    2419,
+    2350,
+    2278
+   ],
+   "largest_difference_px": 0
+  },
+  "4": {
+   "name": "pixel edges of the red lines counted two ways",
+   "edges": [
+    0,
+    604,
+    528,
+    492,
+    470,
+    502,
+    570,
+    510,
+    422,
+    388,
+    372,
+    324,
+    510,
+    498,
+    460,
+    382,
+    454,
+    450,
+    370,
+    342
+   ]
+  },
+  "5": {
+   "name": "frequency counts by whole numbers equal the file",
+   "pictures": 117,
+   "first": "2025-05-13",
+   "last": "2026-11-27",
+   "pictures_with_single_pixels_without_value": [
+    [
+     "S2A_38PLR_20250930_0_L2A",
+     4
+    ],
+    [
+     "S2B_38PLR_20251023_0_L2A",
+     3
+    ],
+    [
+     "S2A_38PLR_20260418_0_L2A",
+     3
+    ]
+   ],
+   "km2_ever_water": 0.3308,
+   "km2_always_water": 0.1679,
+   "km2_at_least_95_pct": 0.1907,
+   "km2_at_least_50_pct": 0.2454,
+   "km2_between_1_and_94_pct": 0.1401,
+   "clear_pictures_before_13_May_2025": 5
+  },
+  "6": {
+   "name": "geometry, true colour and dam centre",
+   "grid": "EPSG:32638, 10 m, window 800 x 800 from E 387,400 N 1,084,800",
+   "square_corner_E_N": [
+    390460,
+    1081800
+   ],
+   "tci_squares_equal": 20,
+   "centre_of_half_pictures_lon_lat": [
+    44.0102,
+    9.776
+   ]
+  },
+  "7": {
+   "name": "chart series and the Agency date",
+   "chart_points": 122,
+   "distinct_dates": 121,
+   "picks_in_series": 20,
+   "agency_page_says": "22 May 2025, successful filling"
+  }
+ },
+ "data_sha256": {
+  "panels.npz": "b7c9cff031ae0998a0db18716b451962220341f02a37bd1aece9d072ece375f0",
+  "picks.csv": "0d73b08414a7a5a0d2d2952895e71df5368adc169fa356ce052359eb647336a1",
+  "trend_log.json": "bf808ef5b8451317d369b73c1f54a210b56d3f73a137538eb0c79b0f8ca417fa"
+ },
+ "validated_utc": "2026-11-28T20:08:24Z"
+}

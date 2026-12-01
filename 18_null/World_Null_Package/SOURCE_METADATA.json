@@ -1,0 +1,689 @@
+{
+  "built_on": "2026-11-18",
+  "challenge": "#30DayMapChallenge 2026, Day 18: NULL (the description on the challenge page is blank), theme read on 30daymapchallenge.com",
+  "title": "The world's sea floor, measured and null",
+  "version": "v1 (world version; the Horn-of-Africa Day 18 map is ../Sea_Floor_Measured_Package/ and is not replaced)",
+  "what_it_is": "GEBCO_2026's Type Identifier grid (86,400 x 43,200 cells of 15 arc seconds) counted by what the depth in each cell rests on. Measured = a direct method (codes 10 to 17); null = predicted or interpolated. Of 362.8 million km2 of sea floor (cells GEBCO does not code as land, inside blocks that touch Natural Earth's ocean polygon), 30.78 per cent by area (29.92 per cent of the cells) rests on a measurement and 69.22 per cent does not; of the whole sea floor 0.64 per cent is single-beam, 26.35 multibeam, 3.79 other direct methods, 1.40 interpolated between soundings (44), 56.43 predicted from satellite gravity (40) and 11.39 other indirect. Equal-area, ocean-interrupted Goode homolosine (PROJ igh_o), pixels 5.86 km on a side. Nothing is estimated: the classes are GEBCO's own codes.",
+  "sources": {
+    "requests": {
+      "gebco_2026_tid": {
+        "url": "https://dap.ceda.ac.uk/thredds/fileServer/bodc/gebco/global/gebco_2026/type_identifier_grid/netcdf/gebco_2026_tid.nc",
+        "requested_at_utc": "2026-11-18T14:23:33Z",
+        "file": "downloads/gebco_2026_tid/gebco_2026_tid.nc",
+        "bytes": 3733523740
+      },
+      "gebco_2026_tid_das": {
+        "url": "https://dap.ceda.ac.uk/thredds/dodsC/bodc/gebco/global/gebco_2026/type_identifier_grid/netcdf/gebco_2026_tid.nc.das",
+        "requested_at_utc": "2026-11-18T14:23:04Z",
+        "file": "downloads/gebco_2026_tid_das/gebco_2026_tid.das",
+        "bytes": 7252
+      },
+      "natural_earth/land": {
+        "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+        "requested_at_utc": "2026-11-18T14:25:50Z",
+        "file": "downloads/natural_earth/land/ne_10m_land.zip",
+        "bytes": 3269070
+      },
+      "natural_earth/marine": {
+        "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_geography_marine_polys.zip",
+        "requested_at_utc": "2026-11-18T14:25:50Z",
+        "file": "downloads/natural_earth/marine/ne_10m_geography_marine_polys.zip",
+        "bytes": 940563
+      },
+      "natural_earth/ocean": {
+        "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_ocean.zip",
+        "requested_at_utc": "2026-11-18T14:25:48Z",
+        "file": "downloads/natural_earth/ocean/ne_10m_ocean.zip",
+        "bytes": 3189765
+      }
+    },
+    "raw_files_sha256": {
+      "gebco_2026_tid/gebco_2026_tid.nc": "1a7f083ca2e7520720247aa3c5afa37a6407cb011bacb8c4cfebc4abdd9af9a4",
+      "gebco_2026_tid_das/gebco_2026_tid.das": "5cc433f1e5a0c2ecfe080b1bcbb0af53a554fa547be6181588db6d9e00e06153",
+      "land/ne_10m_land.zip": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+      "marine/ne_10m_geography_marine_polys.zip": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+      "ocean/ne_10m_ocean.zip": "db626fcd5d50b096b156c78a2cc95011b39f32a61b4e47d147e3f7a77b8b2719"
+    },
+    "gebco_terms_read_2026-11-15": "gebco.net: public domain, free of charge; the source must be acknowledged (\"GEBCO Bathymetric Compilation Group 2026 (2026). The GEBCO_2026 Grid - a continuous terrain model for oceans and land at 15 arc-second intervals. doi:10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa\"), no suggestion of official status or of endorsement by GEBCO, IHO or IOC, no misleading use, not for navigation; the grid's own licence text is in downloads/gebco_2026_tid_das/ (read again 2026-11-18); the DOI inside the file is one character short, the web page gives the DOI above",
+    "natural_earth": "Natural Earth 1:10m ocean, land (checks only), public domain (terms read 2026-11-18 for Day 24); \"Made with Natural Earth.\"",
+    "seabed2030_figure": "The Nippon Foundation-GEBCO Seabed 2030 Project's own figure, 28.7 per cent of the world's ocean floor mapped, published on iho.int on 2026-04-28 (page read 2026-11-18 by a web-fetch subagent; the page does not define 'mapped'); it is a different measure from the one here and the two are not compared on the image",
+    "theme_text": "https://30daymapchallenge.com/ (2026 themes table), Day 18 NULL"
+  },
+  "results": {
+    "nc_file": {
+      "bytes": 3733523740,
+      "sha256": "1a7f083ca2e7520720247aa3c5afa37a6407cb011bacb8c4cfebc4abdd9af9a4",
+      "header": {
+        "crs": {
+          "dims": [],
+          "type": 2,
+          "vsize": 4,
+          "begin": 6936
+        },
+        "lat": {
+          "dims": [
+            "lat"
+          ],
+          "type": 6,
+          "vsize": 345600,
+          "begin": 6940
+        },
+        "lon": {
+          "dims": [
+            "lon"
+          ],
+          "type": 6,
+          "vsize": 691200,
+          "begin": 352540
+        },
+        "tid": {
+          "dims": [
+            "lat",
+            "lon"
+          ],
+          "type": 1,
+          "vsize": 3732480000,
+          "begin": 1043740
+        }
+      },
+      "dims": {
+        "lon": 86400,
+        "lat": 43200
+      }
+    },
+    "ocean_mask": {
+      "blocks": 17465130,
+      "land_touch_blocks": 8709864
+    },
+    "sphere_radius_km": 6371.0,
+    "total_area_km2": 510064471.9097883,
+    "cells_total": 3732480000,
+    "codes_present": [
+      0,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      70,
+      71,
+      72
+    ],
+    "classes": [
+      "land",
+      "single-beam",
+      "multibeam",
+      "other direct (12 to 17)",
+      "between soundings (44)",
+      "predicted from gravity (40)",
+      "other indirect (41 to 43, 45 to 48, 70 to 72)"
+    ],
+    "sea_floor_cells_in_ocean": 2494128549.0,
+    "sea_floor_area_km2": 362753709.46013284,
+    "measured_area_km2": 111647190.28598358,
+    "measured_share_pct_by_area": 30.777683969694532,
+    "measured_share_pct_by_cells": 29.91935685509047,
+    "null_area_km2": 251106519.17414927,
+    "null_share_pct_by_area": 69.22231603030546,
+    "share_of_sea_floor_pct_by_area": {
+      "single-beam": 0.6420084367650345,
+      "multibeam": 26.346226117894787,
+      "other direct (12 to 17)": 3.789449415034708,
+      "between soundings (44)": 1.4027732958920962,
+      "predicted from gravity (40)": 56.434486219394174,
+      "other indirect (41 to 43, 45 to 48, 70 to 72)": 11.385056515019212
+    },
+    "outside_the_ocean": {
+      "sea_coded_area_km2": 13297493.445525885,
+      "share_of_all_sea_coded_area_pct": 3.5360858688336316,
+      "measured_area_km2": 829307.1495132893,
+      "south_of_60S_km2": 12114507.449270494,
+      "caspian_box_km2": 627748.9607442485,
+      "other_lakes_and_basins_km2": 555237.0355111065,
+      "other_share_of_all_sea_coded_area_pct": 0.14764931775803966,
+      "measured_south_of_60S_km2": 783181.4683081136,
+      "measured_caspian_box_km2": 0.0,
+      "measured_other_km2": 46125.68120517221
+    },
+    "ellipsoid_check": {
+      "ellipsoid_area_km2": 510065621.7240884,
+      "authalic_radius_km": 6371.007180918473,
+      "sea_floor_area_km2": 362647626.8556601,
+      "measured_area_km2": 111619623.06513232,
+      "measured_share_pct_by_area": 30.779085481113274,
+      "difference_from_the_sphere_in_share_points": 0.0014015114187415634
+    },
+    "measured_area_by_type_km2": {
+      "single-beam": 2328909.419412174,
+      "multibeam": 95571912.5454177,
+      "seismic": 551798.7574264985,
+      "isolated sounding": 27630.62156696943,
+      "sounding from an electronic chart": 80299.16854930038,
+      "lidar": 141771.5984184581,
+      "optical": 1885954.53064442,
+      "combination of direct methods": 11058913.644548062
+    },
+    "latitude_bands_extremes": {
+      "most_measured": [
+        55,
+        60,
+        55.25850884780652
+      ],
+      "least_measured": [
+        80,
+        85,
+        17.513590810523738
+      ]
+    },
+    "projection": {
+      "proj": "+proj=igh_o +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "extent_m": [
+        -20037508.3427892,
+        20037508.3427892,
+        -8683259.71625878,
+        8688439.768059928
+      ],
+      "pixel_m": 5858.9205680670175,
+      "size": [
+        6840,
+        2965
+      ],
+      "resampling": "average",
+      "warped_sea_area_km2": 363337676.9144867,
+      "domain_pixels": 14882222,
+      "removed_by_the_domain_test_pixels": 70961,
+      "domain_area_km2": 510861293.8004263,
+      "sphere_radius_of_igh_o_km": 6378.137
+    }
+  },
+  "validation": {
+    "checked_at_utc": "2026-11-18T15:57:04Z",
+    "1_file": {
+      "done": true,
+      "local_bytes": 3733523740,
+      "server_bytes": 3733523740,
+      "pieces_asked_again": 40,
+      "pieces_that_differ": 0,
+      "equal": true
+    },
+    "2_placement": {
+      "done": true,
+      "windows": 48,
+      "cells_compared": 1728,
+      "cells_that_differ": 0,
+      "codes_seen_in_the_windows": [
+        0,
+        11,
+        12,
+        17,
+        40,
+        41,
+        44,
+        70
+      ],
+      "max_position_difference_degrees": 5.684341886080802e-14,
+      "equal": true
+    },
+    "3_codes": {
+      "done": true,
+      "codes_present": [
+        0,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        70,
+        71,
+        72
+      ],
+      "flag_values_of_the_file": [
+        0,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        70,
+        71,
+        72
+      ],
+      "codes_in_the_comment": [
+        0,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        70,
+        71,
+        72
+      ],
+      "present_not_in_flag_values": [],
+      "present_not_in_the_comment": [],
+      "cells_with_code_127": 0,
+      "equal": true
+    },
+    "4_blocks": {
+      "done": true,
+      "blocks_checked": 600,
+      "class_counts_that_differ": 0,
+      "strips_checked": 12,
+      "code_counts_that_differ": 0,
+      "equal": true
+    },
+    "5_areas": {
+      "done": true,
+      "max_relative_difference_of_a_cell_area": 1.9698020992109377e-11,
+      "sphere_area_over_4piR2": 1.0000000000000002,
+      "land_area_km2": 134013269.00412953,
+      "sea_coded_area_km2": 376051202.9056587,
+      "land_plus_sea_over_sphere": 0.9999999999999999,
+      "ocean_area_km2": 362753709.46013284,
+      "land_plus_non_land_outside_the_ocean_km2": 147310762.4496554,
+      "reference_ocean_km2": 361130000.0,
+      "reference_land_km2": 148940000.0,
+      "equal": true,
+      "ellipsoid": {
+        "largest_difference_between_integral_and_closed_form_over_the_largest_cell": 1.85440956994293e-11,
+        "ellipsoid_area_km2_from_the_integral": 510065621.7240883,
+        "sea_floor_area_km2": 362647626.8556602,
+        "measured_share_pct": 30.77908548111326,
+        "in_the_log_pct": 30.779085481113274,
+        "difference_from_the_sphere_in_share_points": 0.0014015114187273525
+      }
+    },
+    "6_ocean": {
+      "done": true,
+      "random_points": 3000,
+      "points_inside_the_polygon": 2162,
+      "inside_but_not_in_the_mask": 0,
+      "masked_but_outside_the_polygon": 13,
+      "of_them_within_0.1_degree_of_it": 13,
+      "lakes_and_depressions": {
+        "Caspian Sea": {
+          "grid_code_there": 70,
+          "in_ocean_mask": false
+        },
+        "Lake Superior": {
+          "grid_code_there": 70,
+          "in_ocean_mask": false
+        },
+        "Lake Baikal": {
+          "grid_code_there": 44,
+          "in_ocean_mask": false
+        },
+        "Dead Sea": {
+          "grid_code_there": 40,
+          "in_ocean_mask": false
+        },
+        "Qattara Depression": {
+          "grid_code_there": 40,
+          "in_ocean_mask": false
+        },
+        "Lake Eyre": {
+          "grid_code_there": 40,
+          "in_ocean_mask": false
+        }
+      },
+      "antarctic_ice_sheet_points": {
+        "West Antarctic ice sheet": {
+          "grid_code_there": 70,
+          "in_ocean_mask": false
+        },
+        "Dome A": {
+          "grid_code_there": 70,
+          "in_ocean_mask": false
+        },
+        "Vostok": {
+          "grid_code_there": 70,
+          "in_ocean_mask": false
+        }
+      },
+      "ice_shelf_points": {
+        "Ross Ice Shelf": {
+          "grid_code_there": 45,
+          "in_ocean_mask": true
+        },
+        "Ronne Ice Shelf": {
+          "grid_code_there": 41,
+          "in_ocean_mask": true
+        },
+        "Amery Ice Shelf": {
+          "grid_code_there": 70,
+          "in_ocean_mask": true
+        }
+      },
+      "open_ocean_points_in_the_mask": 8,
+      "outside_the_ocean_km2_from_blocks": {
+        "south_of_60S": 12114507.44613127,
+        "caspian_box": 627749.1710864203,
+        "other_lakes_and_basins": 555239.5168445939,
+        "all": 13297496.134062285
+      },
+      "outside_the_ocean_km2_in_the_log": {
+        "south_of_60S_km2": 12114507.449270494,
+        "caspian_box_km2": 627748.9607442485,
+        "other_lakes_and_basins_km2": 555237.0355111065,
+        "sea_coded_area_km2": 13297493.445525885
+      },
+      "outside_share_of_sea_coded_area_pct": 3.5360858688336316,
+      "other_share_of_sea_coded_area_pct": 0.14764931775803966,
+      "equal": true
+    },
+    "7_projection": {
+      "done": true,
+      "reference_sphere_radius_km": 6378.137,
+      "places_for_the_scale": 300,
+      "largest_areal_scale_deviation": 2.4587043820467613e-05,
+      "share_of_places_within_0.003": 1.0,
+      "domain_area_km2": 510861293.8004263,
+      "sphere_area_km2": 511207893.3958109,
+      "domain_over_sphere": 0.9993219987408992,
+      "random_pixels": 200000,
+      "pixels_in_the_domain": 146869,
+      "holes_in_alpha": 120,
+      "strays_in_alpha": 0,
+      "hole_and_stray_share_pct": 0.06,
+      "holes_and_strays_not_on_an_edge": 0,
+      "sea_area_blocks_km2": 363566907.33461964,
+      "sea_area_projected_km2": 363337676.91448677,
+      "relative_difference": -0.0006305040846907861,
+      "bands_of_10_degrees": [
+        {
+          "south": -90,
+          "blocks_km2": 440391.55359760363,
+          "projected_km2": 433661.0607106717,
+          "ratio": 0.9847170254925421
+        },
+        {
+          "south": -80,
+          "blocks_km2": 4365953.3650798295,
+          "projected_km2": 4382862.387032311,
+          "ratio": 1.0038729277522123
+        },
+        {
+          "south": -70,
+          "blocks_km2": 17289117.718534537,
+          "projected_km2": 17276629.328326344,
+          "ratio": 0.9992776733658998
+        },
+        {
+          "south": -60,
+          "blocks_km2": 25333198.200465187,
+          "projected_km2": 25289049.22504152,
+          "ratio": 0.9982572679898404
+        },
+        {
+          "south": -50,
+          "blocks_km2": 30510794.28470668,
+          "projected_km2": 30497136.251145694,
+          "ratio": 0.9995523540477663
+        },
+        {
+          "south": -40,
+          "blocks_km2": 32344268.877783034,
+          "projected_km2": 32332130.94197603,
+          "ratio": 0.9996247268456471
+        },
+        {
+          "south": -30,
+          "blocks_km2": 31031124.464134596,
+          "projected_km2": 31017981.352957573,
+          "ratio": 0.9995764539183163
+        },
+        {
+          "south": -20,
+          "blocks_km2": 33544837.621808343,
+          "projected_km2": 33531472.003043644,
+          "ratio": 0.9996015595927044
+        },
+        {
+          "south": -10,
+          "blocks_km2": 33884069.58503892,
+          "projected_km2": 33869932.692876235,
+          "ratio": 0.9995827864735312
+        },
+        {
+          "south": 0,
+          "blocks_km2": 34250523.286705926,
+          "projected_km2": 34229449.4791478,
+          "ratio": 0.9993847157492538
+        },
+        {
+          "south": 10,
+          "blocks_km2": 31717010.66284059,
+          "projected_km2": 31703080.67320452,
+          "ratio": 0.9995608038290824
+        },
+        {
+          "south": 20,
+          "blocks_km2": 25192087.93364054,
+          "projected_km2": 25179057.042345785,
+          "ratio": 0.9994827387341184
+        },
+        {
+          "south": 30,
+          "blocks_km2": 20839463.571572058,
+          "projected_km2": 20834223.72659306,
+          "ratio": 0.9997485614271691
+        },
+        {
+          "south": 40,
+          "blocks_km2": 15061554.18502061,
+          "projected_km2": 15056993.648844022,
+          "ratio": 0.9996972068008012
+        },
+        {
+          "south": 50,
+          "blocks_km2": 10936291.32720071,
+          "projected_km2": 10916395.303015225,
+          "ratio": 0.998180733889559
+        },
+        {
+          "south": 60,
+          "blocks_km2": 5405743.90957316,
+          "projected_km2": 5439305.079045197,
+          "ratio": 1.006208427560285
+        },
+        {
+          "south": 70,
+          "blocks_km2": 7941203.836618155,
+          "projected_km2": 7899810.079056762,
+          "ratio": 0.9947874707143872
+        },
+        {
+          "south": 80,
+          "blocks_km2": 3479272.950299162,
+          "projected_km2": 3448506.64012434,
+          "ratio": 0.9911572588255324
+        }
+      ],
+      "largest_band_difference": 0.008842741174467594,
+      "sea_blocks_checked": 3000,
+      "agreement_more_sea_than_land_pct": 99.36666666666667,
+      "equal": true
+    },
+    "8_shares": {
+      "done": true,
+      "sea_floor_area_km2": 362753709.4601329,
+      "measured_area_km2": 111647190.28598358,
+      "measured_share_pct": 30.777683969694525,
+      "in_the_log_pct": 30.777683969694532,
+      "classes_add_up_to_pct": 100.00000000000001,
+      "equal": true
+    },
+    "checks_done": 8,
+    "passed": true
+  },
+  "method": "see the docstrings of fetch_tid_global.py, fetch_natural_earth.py, prepare_world.py, validate_world.py and make_map.py",
+  "checks": [
+    "the local 3.7 GB file has the server's size and 40 pieces asked for again by range request are byte-identical (0 differ)",
+    "48 windows of 6 x 6 cells asked for again from the OPeNDAP service have the same codes as the file (0 of 1728 differ) and the service's latitudes and longitudes are the cell centres",
+    "every code in the grid (0, 10, 11, 12, 13, 14, 15, 16, 17, 40, 41, 42, 43, 44, 45, 46, 47, 48, 70, 71, 72) is in the file's own flag list and comment; code 127 does not occur",
+    "600 blocks and 12 whole strips were counted again from the raw grid with other routines: 0 and 0 differences",
+    "cell areas integrated numerically equal the exact formula (largest relative difference 2.0e-11); the sphere adds up; land 134.0 and sea-coded 376.1 million km2; the same shares with the zones of the WGS 84 ellipsoid, the area of every cell integrated numerically, give 30.7791 per cent measured against 30.7777 on the sphere",
+    "the ocean mask against Natural Earth's polygon read with ray casting: 0 of 2,162 points inside the polygon are missed by the mask; six lakes and depressions and three points on the Antarctic ice sheet have a sea code and are outside it, three ice shelves are inside it; the sea-coded cells outside the mask are 3.54 per cent of the sea-coded area (south of 60 S 12.11, the Caspian box 0.63, other lakes and basins 0.56 million km2) and add up again from the blocks",
+    "the projection (PROJ's igh_o is equal-area on a sphere of 6,378 km): largest deviation of the areal scale 0.00002 at 300 places; the domain of the map is 99.93 per cent of the sphere's area; 120 holes and 0 strays in 200,000 fresh random pixels; the sea area of the projected raster is within 0.06 per cent of the blocks' (largest difference in a band of 10 degrees with more than 1 million km2 of sea: 0.88 per cent) and 99.4 per cent of 3,000 blocks agree with their pixel",
+    "the shares are summed again with math.fsum and equal the log's; the classes add up to 100 per cent",
+    "make_map.py asserts that the titles fit the page, that every text lies inside the page margins, that the ocean names do not overlap and that the sources band fits",
+    "two consecutive runs of make_map.py gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi; prepare_world.py run twice gave identical files",
+    "the posting copies are byte-identical to the package outputs (SHA-256)",
+    "the whole 300 dpi PNG, crops of it and the final Facebook JPEG were looked at; crops of the 600 dpi PNG were looked at",
+    "the numbers in the post were recomputed from the tables"
+  ],
+  "interpretation_limits": [
+    "\"measured\" means that the cell is coded 10 to 17 in GEBCO's Type Identifier grid, that is a direct method, and that the data were shared with GEBCO; soundings kept private, by navies or companies, are null here. \"Null\" does not mean nobody has ever looked",
+    "the Type Identifier grid says what a cell rests on, not how good it is: a single-beam track, a multibeam swath and a lidar survey all count as measured, and a measured cell may be old or coarse",
+    "the figure of this map (cells whose depth rests on a direct method) is not the Seabed 2030 figure of the 'ocean floor mapped' (28.7 per cent, April 2026), which follows GEBCO's own definition of mapped",
+    "cells are counted in blocks of 0.05 degree (12 x 12 cells) and projected with area averaging; a ship track is 1 or 2 cells wide (about 460 m to 900 m) and shows as a faint ribbon about 6 km wide, so the ink in a pixel is a share, not a line",
+    "the sea is the set of cells that GEBCO does not code as land, inside blocks that touch Natural Earth's ocean polygon (coastal blocks are included in full); the 0.05 degree block is the unit of the mask, so cells a few kilometres inland of the polygon's edge with a non-land code count as sea, and the non-land cells outside the polygon (the bed under the Antarctic ice sheet, the Caspian Sea, other lakes and basins below sea level) are left out and counted apart; the floating ice shelves are inside the polygon",
+    "areas are exact on a sphere of 6,371 km; on the WGS 84 ellipsoid the measured share is 30.779 per cent instead of 30.778 (a difference of 0.0014 points), so the sphere does not change a share at the precision given",
+    "the picture is equal-area on the sphere of PROJ's igh_o (6,378 km), a pixel is 5.86 km on a side there; 70,961 pixels beyond the edge of a lobe, where PROJ's inverse projection extrapolates, were removed; pixels at the edge of a lobe average land and sea of the next pixel; the polar bands (80 to 90 degrees) differ by up to 0.9 per cent in sea area from the blocks",
+    "GEBCO TID codes 70 to 72 and 45 to 48 are in \"other indirect\"; the split between gravity-predicted (40) and the rest of the null is GEBCO's",
+    "the ocean names on the map are a drawing choice; the lobe outline comes from the projection"
+  ],
+  "not_checked": [
+    "the quality or age of the measurements",
+    "private soundings, which would reduce the null if they were shared",
+    "how Seabed 2030's own coverage figure was computed (the page does not say)",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01",
+    "proj": "Rel. 9.8.1, April 10th, 2026"
+  },
+  "scripts": {
+    "fetch_tid_global.py": "e98e3c78bcf22c1539e4281f4b28cc763956c74525b3dfb5569fd35d12d645ec",
+    "fetch_natural_earth.py": "0005c472172d08f65015e60e23d0d921d858ad46a7ca25e1afaa27e43028940c",
+    "prepare_world.py": "5de238e03b27c5f23fa68cbbd2147379675185a47ab510b2d7610e8ab21a9f17",
+    "validate_world.py": "264590226a463449b3d3de2e4f31dd34ce26a4947672420fa643acab14ccebc6",
+    "make_map.py": "8624071e7a7980db2cba9bf4eccc351866ce869e8256768d3545e5f11ad33e8b",
+    "package_outputs.py": "c648438bc85aa4f1630375f987f4535451e5b6519935200ab6cbf4e8e2b15afc",
+    "write_metadata.py": "e82dc8aaf579d559dc584567fe96cc221b551441594e70d4fa84d32a784e19b9"
+  },
+  "data_files": {
+    "blocks.npz": {
+      "sha256": "b9ecc0a15150e34a55a9a994d580db12db4d62b9fbff44627f3481ce245bf641",
+      "bytes": 22507584
+    },
+    "latitude_bands.csv": {
+      "sha256": "badc288be17b5ed0c5223bf76325ec34427fc5fd7a10f49c9b70b79954a59790",
+      "bytes": 1261
+    },
+    "rows_by_code.npz": {
+      "sha256": "a82599ccc9bbaa341e3859ed735c902009a4c3e3ce4d0ed1e1a6ec9f2ecbf83e",
+      "bytes": 1301454
+    },
+    "validation_log.json": {
+      "sha256": "ca1e4b27bda031c7cda59027af6a15577fa722576543275efba5497947989b74",
+      "bytes": 7715
+    },
+    "warped.npz": {
+      "sha256": "3f38e0a4fd428cb18a5c2b6060d8663a43287e321d9bbecbd73d7fa54d3a8b95",
+      "bytes": 23566832
+    },
+    "world_by_code.csv": {
+      "sha256": "3569b86c22f806dbe58237c9ba55e40d842770c7f1cd84250adabeb9e6cbf3e5",
+      "bytes": 1420
+    },
+    "world_log.json": {
+      "sha256": "b3758819f6d4a40a0fe29c1521cdbe50282f946c886b52b8391bdb508fba979a",
+      "bytes": 3594
+    }
+  },
+  "post_text": {
+    "Post_Day18_World_LinkedIn.txt": "a4fdb043114b67e1d74a5f1bd406867f638e36474debea8aff916cbb61aec508"
+  },
+  "outputs": {
+    "World_Null_By_Class.csv": {
+      "sha256": "44b5afecf49399886e36edf2d4e4ee71d9873701b71223339e07d3ccb8d8c861",
+      "bytes": 387
+    },
+    "World_Null_Day18_Null_v1.png": {
+      "sha256": "1974d3205d16048b80ab296cdac57b54600d847d1ba29b021db184ed9d76009d",
+      "bytes": 6079055
+    },
+    "World_Null_Day18_Null_v1_600dpi.png": {
+      "sha256": "258e65d4f858266f36503406f139923b82513f54443f234a3523f876c2ad088b",
+      "bytes": 18950963
+    },
+    "World_Null_Day18_Null_v1_facebook.jpg": {
+      "sha256": "dd57e03e8c7ba8db2898a2bfa82a76327a4527da9bbfe4428597c15641ff0373",
+      "bytes": 930591
+    },
+    "World_Null_Key_numbers.json": {
+      "sha256": "308633e7062c5aceecbf2e74db2545b89267cdbed7cc8a361de10573e9d2d1be",
+      "bytes": 1242
+    }
+  },
+  "posting_copies": {
+    "world_null_linkedin maps/Post_Day18_World_LinkedIn.txt": {
+      "sha256": "a4fdb043114b67e1d74a5f1bd406867f638e36474debea8aff916cbb61aec508",
+      "bytes": 1578
+    },
+    "world_null_linkedin maps/World_Null_Day18_Null_v1_600dpi.png": {
+      "sha256": "258e65d4f858266f36503406f139923b82513f54443f234a3523f876c2ad088b",
+      "bytes": 18950963
+    },
+    "world_null_facebook maps/World_Null_Day18_Null_v1_facebook.jpg": {
+      "sha256": "dd57e03e8c7ba8db2898a2bfa82a76327a4527da9bbfe4428597c15641ff0373",
+      "bytes": 930591
+    }
+  }
+}

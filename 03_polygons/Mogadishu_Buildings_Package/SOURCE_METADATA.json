@@ -1,0 +1,365 @@
+{
+  "built_on": "2026-11-05",
+  "challenge": "#30DayMapChallenge 2026, Day 3: Polygons",
+  "title": "Mogadishu: building footprints (the Mogadishu counterpart of the Hargeisa Day 3 map)",
+  "buildings_source": {
+    "publisher": "Google Research, Open Buildings (identified from field names and the 0.65 confidence floor; not stated in the files)",
+    "obtained_as": "local shapefile supplied by the project owner: som_buildings/buildings_mogadishu/Buildingfootprint_Mogadishu.shp (read only; not part of this package)",
+    "sha256_of_source_files": {
+      "Buildingfootprint_Mogadishu.shp": "5e81c0b892b587be257791bf10314593b565b4ea7676a4f129c89d46902fbb1f",
+      "Buildingfootprint_Mogadishu.dbf": "470645294ee50b11873142b9fdc3d41245c5dce8da0f21e9320081c022c284f7"
+    },
+    "checksum_note": "recomputed on 2026-11-05 and identical to the values recorded in the Day 4 Mogadishu package",
+    "source_crs": "EPSG:4326",
+    "source_extent_lon_lat": [
+      45.214816,
+      1.976448,
+      45.490416,
+      2.146425
+    ],
+    "features": 536960,
+    "fields": [
+      "full_plus_ (full_plus_code, cut short by the shapefile format)",
+      "area_in_me (area_in_meters)",
+      "confidence"
+    ],
+    "version_or_vintage": "not recorded in the supplied files; the date of the imagery the footprints were detected from is unknown",
+    "licence": "not stated in the supplied files; Google publishes Open Buildings under CC BY 4.0 and ODbL 1.0; check https://sites.research.google/gr/open-buildings/ before republishing"
+  },
+  "derived_buildings": {
+    "file": "data/mogadishu_buildings.geojson.gz",
+    "sha256": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355",
+    "made_by": "copied unchanged from 04_clusters/Mogadishu_Connect_Package/data/ (same sha256), which made it from the shapefile with: ogr2ogr -f GeoJSON mogadishu_buildings.geojson Buildingfootprint_Mogadishu.shp -t_srs EPSG:32638 -lco COORDINATE_PRECISION=1 && gzip -9 -n mogadishu_buildings.geojson",
+    "changes_from_source": "reprojected to EPSG:32638 and coordinates rounded to 0.1 m; no footprint added, removed or edited",
+    "geometry": "536,957 Polygon + 3 MultiPolygon; 151 interior rings (courtyards) in 150 footprints",
+    "point_used_for_each_building": "centre of the bounding box of the footprint's first outer ring; used for counting, for \"in view\" and for the inset squares"
+  },
+  "airport_source": {
+    "publisher": "SWALIM (FAO Somalia Water and Land Information Management)",
+    "title": "Somalia Airfields and Airports: Verified Runway Locations and Aviation Codes, 2026",
+    "obtained_as": "01_points/Somalia_Airports_Day01_Package/data/swalim_runways.geojson (byte-identical to the copy in 01_points/02_runway_reach/Somalia_Runway_Reach_Package/data/ that the Hargeisa package cites)",
+    "sha256_of_source": "bc6cd1ce843198e2c2ca5750f0544cb3845240e4451a7d32be57c446fb0ad0c4",
+    "record": {
+      "final_id": 7.0,
+      "air_name": "Aden Adde International",
+      "alt_name": "Mogadishu International",
+      "icao": "HCMM",
+      "iata": "MGQ",
+      "rwy_paved": "Yes",
+      "rwy_len_m": 3100.0,
+      "status": "Open",
+      "latitude": 2.01705411862,
+      "longitude": 45.3073930538
+    },
+    "derived_file": "data/mogadishu_airport.geojson",
+    "sha256": "553d0194d12b5fa46cd1ea40d0ba2c569173d41936347a5c52188c8363c7d7a3",
+    "command": "ogr2ogr -f GeoJSON mogadishu_airport.geojson swalim_runways.geojson -where \"final_id = 7 AND air_name = 'Aden Adde International'\" -select final_id,air_name,off_name,alt_name,fac_type,status,icao,iata,rwy_paved,rwy_len_m,latitude,longitude -t_srs EPSG:32638 -lco COORDINATE_PRECISION=1",
+    "licence": "not stated in the supplied files; check the SWALIM page before republishing the record",
+    "use_restriction": "Must not be used for aviation navigation, flight planning, aerodrome certification, operational dispatch or safety-critical decisions (SWALIM, as recorded in the Hargeisa package). The map is cartographic only."
+  },
+  "basemap_source": {
+    "publisher": "Esri World Imagery (Vantor imagery; Earthstar Geographics TerraColor at small scales)",
+    "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "attribution_text": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+    "terms": "https://goto.arcgisonline.com/maps/World_Imagery",
+    "retrieved_utc": "2026-11-05T10:29:09+00:00",
+    "how": "fetch_esri_imagery.py calls the MapServer export operation in EPSG:32638; data/esri_imagery_log.json holds every request URL, bounding box, size and checksum",
+    "files": "data/esri_world_imagery_map_r{0-2}c{0-2}.jpg (nine tiles of 1200 x 1050 px at about 9.03 m per pixel; a 3600 x 3150 px mosaic of the map window) and data/esri_world_imagery_inset_{densest,north,east}.jpg (1600 x 1600 px, 0.625 m per pixel)",
+    "total_size_mb": 8.11,
+    "georeferencing": "none in the JPEGs; their EPSG:32638 bounding boxes are in the log",
+    "licence_note": "Esri terms apply to the imagery. Whether the saved JPEGs may be redistributed was not checked; the package bundles them only so the map can be reproduced exactly.",
+    "imagery_vintage": {
+      "under_the_footprints": {
+        "method": "imagery_dates.py: Esri metadata layer 14 (9.6 m Resolution Metadata, the layer for the map window's scale of about 1:34,000; layers 11 to 15 returned the same 43 polygons) queried with geometry over the map window; footprints counted by centre inside each polygon",
+        "summary": {
+          "layer": 14,
+          "polygons": 43,
+          "polygons_with_footprints": 12,
+          "footprints": 536960,
+          "footprints_under_no_polygon": 0,
+          "footprints_under_a_polygon_of_year": {
+            "2010": 0,
+            "2023": 2928,
+            "2024": 532902,
+            "2025": 0,
+            "2026": 1192
+          },
+          "first_source_date_under_footprints": 20230324,
+          "last_source_date_under_footprints": 20260110,
+          "first_year": "2023",
+          "last_year": "2026"
+        },
+        "polygons_csv": "data/esri_imagery_dates_under_footprints.csv",
+        "note": "source-footprint metadata, not a statement of which source Esri draws where polygons overlap; the 2010 polygon has no footprints and lies in the lower-right corner of the window, where the map shows open sea"
+      },
+      "under_the_insets": {
+        "Densest": [
+          {
+            "source_date": 20240115,
+            "source_res_m": 0.5
+          },
+          {
+            "source_date": 20240206,
+            "source_res_m": 0.5
+          }
+        ],
+        "North": [
+          {
+            "source_date": 20240206,
+            "source_res_m": 0.5
+          }
+        ],
+        "East": [
+          {
+            "source_date": 20240206,
+            "source_res_m": 0.5
+          }
+        ]
+      },
+      "insets_method": "Esri layer 10 (60 cm Resolution Metadata, the layer for the 0.625 m per pixel insets), from the fetch log",
+      "warning": "the logged \"sixty_cm_metadata_layer_10\" list for the whole window (2021-2024) is only the 60 cm tier and is NOT the date range under the map; use the layer 14 summary above"
+    }
+  },
+  "frame": {
+    "crs": "EPSG:32638 (WGS 84 / UTM zone 38N)",
+    "centre_e_n_m": [
+      539250.0,
+      227470.8
+    ],
+    "width_m": 32500.0,
+    "height_m": 37916.666666666664,
+    "easting_range_m": [
+      523000.0,
+      555500.0
+    ],
+    "map_window_northing_range_m": [
+      213631.22,
+      242068.72
+    ],
+    "page": "3600 x 4200 px at 300 dpi (12 x 14 in)",
+    "title_band_fraction": 0.115,
+    "legend_band_fraction": 0.135,
+    "note": "Easting range and window centre (N 227,850) are those of the Day 4 Mogadishu map, so the two maps line up."
+  },
+  "results_in_map_window": {
+    "Under 25 m²": {
+      "buildings": 204712,
+      "share_pct": 38.1,
+      "footprint_km2": 2.82
+    },
+    "25–50 m²": {
+      "buildings": 85010,
+      "share_pct": 15.8,
+      "footprint_km2": 3.0
+    },
+    "50–100 m²": {
+      "buildings": 103226,
+      "share_pct": 19.2,
+      "footprint_km2": 7.54
+    },
+    "100–200 m²": {
+      "buildings": 108317,
+      "share_pct": 20.2,
+      "footprint_km2": 15.735
+    },
+    "200–500 m²": {
+      "buildings": 33600,
+      "share_pct": 6.3,
+      "footprint_km2": 8.709
+    },
+    "500 m² and over": {
+      "buildings": 2095,
+      "share_pct": 0.4,
+      "footprint_km2": 1.758
+    },
+    "All footprints in the map window": {
+      "buildings": 536960,
+      "share_pct": 100.0,
+      "footprint_km2": 39.561
+    },
+    "Outside the map window (not drawn)": {
+      "buildings": 0,
+      "share_pct": 0.0,
+      "footprint_km2": 0.0
+    },
+    "All footprints supplied": {
+      "buildings": 536960,
+      "share_pct": 0.0,
+      "footprint_km2": 39.561
+    }
+  },
+  "key_numbers": {
+    "footprints_supplied": 536960,
+    "footprints_in_view": 536960,
+    "footprints_outside_frame": 0,
+    "multipart": 3,
+    "courtyard_holes": 151,
+    "footprints_with_courtyards": 150,
+    "duplicate_plus_codes": 22,
+    "duplicate_pairs_with_identical_outline": 14,
+    "confidence_range": [
+      0.65,
+      0.979
+    ],
+    "median_footprint_m2": 40.9,
+    "total_footprint_km2": 39.561,
+    "computed_over_source_area_ratio_median": 0.9948,
+    "share_under_50_m2_pct": 54.0,
+    "share_of_footprint_area_in_500_and_over_pct": 4.4,
+    "densest_square_share_of_footprints_pct": 1.68,
+    "footprints_under_inset_boxes": 3323,
+    "footprints_under_inset_boxes_pct": 0.62,
+    "imagery_years_under_footprints": [
+      "2023",
+      "2026"
+    ],
+    "dpi": 300,
+    "png": "Mogadishu_Buildings_Day03_Polygons_v1.png"
+  },
+  "insets": [
+    {
+      "name": "Densest",
+      "x": 531500.0,
+      "y": 225750.0,
+      "n": 9008,
+      "drawn": 9124,
+      "median": 28.63390064239502,
+      "s200": 2.708703374777975,
+      "s500": 0.18872113676731794,
+      "rule": "densest square overall"
+    },
+    {
+      "name": "North",
+      "x": 540250.0,
+      "y": 232500.0,
+      "n": 3960,
+      "drawn": 4027,
+      "median": 54.56355094909668,
+      "s200": 6.48989898989899,
+      "s500": 0.10101010101010101,
+      "rule": "densest square wholly north of N 232,000"
+    },
+    {
+      "name": "East",
+      "x": 545250.0,
+      "y": 229500.0,
+      "n": 4294,
+      "drawn": 4338,
+      "median": 31.116649627685547,
+      "s200": 1.3972985561248252,
+      "s500": 0.04657661853749418,
+      "rule": "densest square wholly east of E 544,000"
+    }
+  ],
+  "inset_layout": "Densest: upper left; North: upper right; East: lower right (over the sea). The lower-left corner holds the city's south-west end, so it is not used. Insets are 2.9 in squares.",
+  "data_checks": {
+    "run_by_script": [
+      "feature count equals 536,960",
+      "GeoJSON CRS is EPSG:32638",
+      "all rings closed",
+      "every footprint has positive area from its geometry",
+      "no null area or confidence",
+      "median of geometry area / source area_in_meters is within 0.98-1.02 (observed 0.9948)",
+      "size-class counts sum to the number of footprints in view",
+      "every footprint is inside the frame",
+      "each inset square holds the footprint count the grid search reported and does not overlap another",
+      "inset squares equal data/inset_squares.csv (the squares the imagery was fetched for)",
+      "imagery tiles cover the map window exactly; inset images match their squares; airport lies in the window",
+      "every repeated plus code occurs exactly twice"
+    ],
+    "checked_against_the_shapefile": {
+      "method": "ogrinfo -dialect SQLite on the source shapefile (area_in_me thresholds; SUM(ST_IsValid(geometry)=1) with GEOS)",
+      "size_class_counts_and_total_area": "identical to the map (204,712 / 85,010 / 103,226 / 108,317 / 33,600 / 2,095; 39.561 km2)",
+      "valid_geometries": "536,960 of 536,960 valid, 0 invalid",
+      "confidence_range": [
+        0.65,
+        0.979
+      ]
+    },
+    "observed_not_asserted": {
+      "repeated_plus_codes": 22,
+      "pairs_with_identical_outline": 14,
+      "note": "all kept, none removed"
+    },
+    "not_checked": "overlaps between different footprints; the footprints' own date; the footprint file's licence; whether the saved Esri JPEGs may be redistributed"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "gdal": "GDAL 3.13.1 (ogr2ogr, ogrinfo; used to prepare data and to cross-check, not by the scripts)",
+    "font": "DejaVu Sans",
+    "machine": "macOS (Darwin 25.5.0)"
+  },
+  "reproducibility": "make_map.py run twice in a row gave a byte-identical 300 dpi PNG (same sha256 both times), and a later run of the final script reproduced both the 300 dpi and the 600 dpi PNG that had already been copied to the posting folders",
+  "scripts": {
+    "common.py": "1e86f49cd4ac5a3a87fd586347091181b8b251277ec24fac4292bb397a6a9574",
+    "fetch_esri_imagery.py": "d523638d6dc7fab405ced2d640fd8a18cbdb491d7f2ca2da4ed6008a331c69b2",
+    "find_insets.py": "d59c56360429d25c1f4a50a1a4492d870bdff43942bb8e023094f3a3d917d8b0",
+    "imagery_dates.py": "613fd40a35d974eef0943020ae09ed46a1570582b6d94cc96b5e69d4bf5cce72",
+    "make_map.py": "a427147947d2c9e6fa49935e006f32b250e5659159c0cb6a0e90c73dd1227ab5",
+    "package_outputs.py": "6a9a9f16a5046faa32a4a9f01e28a58901a7b52e40bfb5625a66c083bca92b09",
+    "write_metadata.py": "4f5c0d8518e5b64e3fba093a48b8c1fad2c4a034910730be6360ad77ce326432"
+  },
+  "data_files": {
+    "esri_imagery_dates_summary.json": "17d3ecea01f82a17c506af36b798842a6245e7979a747808618fd49c47e6d046",
+    "esri_imagery_dates_under_footprints.csv": "13ec70535fb89af162db60e032b75ec3b32ae2d3e614ee8ad51013afcf79ac2f",
+    "esri_imagery_log.json": "02c497567fc5139675b939630d8cd45e853a49fc88b6a99e66d8a1b301dd2722",
+    "esri_world_imagery_inset_densest.jpg": "1182a1dabd62cade6111ef8bae331be0845ecd1c05eb2e152118d88ce0f3fc82",
+    "esri_world_imagery_inset_east.jpg": "3fe657fedf92390e1a26672f15c9f25dc001e07879939235953c74d9562d0d8c",
+    "esri_world_imagery_inset_north.jpg": "07d16a5e39df486a112e7ad118e6a5ce57d2f0371e2bf7071e18d74a35c65719",
+    "esri_world_imagery_map_r0c0.jpg": "7cf7c560bfbf6f597d2a9c8821e9389389fd1178757afcca995683038ddcd680",
+    "esri_world_imagery_map_r0c1.jpg": "05ae1df76ad142cdfde6265805d64fcb050053bb628f635bcae7b1661c0e2994",
+    "esri_world_imagery_map_r0c2.jpg": "699a7d85bc28ae630874b35b4da59c3959b9db09126d88879eaf5b1059d8b16b",
+    "esri_world_imagery_map_r1c0.jpg": "5a2b1436ed9fbb6ee32627ce8ae66234536a0cddd7cdae44f929ae1381850fde",
+    "esri_world_imagery_map_r1c1.jpg": "5821af2b5fdc4f97cd9eaca8e69581fcf3a91f16117eac63a2e7e7d01c2e2276",
+    "esri_world_imagery_map_r1c2.jpg": "8827c193949536e7df2c5893509f99ec57043c3572b24a1d939f1ef99d28ab59",
+    "esri_world_imagery_map_r2c0.jpg": "5311356c36542669a2f72a823de969e52ab1a0db4443c3b5dd4b6cb0c93b0593",
+    "esri_world_imagery_map_r2c1.jpg": "730ac0d31c1a7579c18cd5da81df5d718d45ada3ba6679e6465d9c6dfb2cf3a6",
+    "esri_world_imagery_map_r2c2.jpg": "0e49b7c40824794691408b92961c6bb1e8722a250d8c8f7058d189cc6da23b3e",
+    "inset_squares.csv": "e0b12660d6c50f000a50149a7c7d4ee53d7142f8ac1cd2f0893f8b32283fb683",
+    "mogadishu_airport.geojson": "553d0194d12b5fa46cd1ea40d0ba2c569173d41936347a5c52188c8363c7d7a3",
+    "mogadishu_buildings.geojson.gz": "f910e5034a5da6b5b45e180f0705ec0d7f72f0eab057a6c49eafe6e1827f6355"
+  },
+  "outputs": {
+    "Mogadishu_Buildings_Day03_Polygons_v1.png": {
+      "sha256": "156f74a189cd36aa8a841edd358c2a34705db45fa405fccd8eeb70950c4fc89e",
+      "bytes": 17611182
+    },
+    "Mogadishu_Buildings_Day03_Polygons_v1_600dpi.png": {
+      "sha256": "3ee96729528cb7a642cda34f060984102fc0d3c5a64204442328f4544646e5aa",
+      "bytes": 55806369
+    },
+    "Mogadishu_Buildings_Day03_Polygons_v1_facebook.jpg": {
+      "sha256": "c1ddcdfc3c8f1753688dd3f1799ca654d0408a3bc17f0334ea1e3bb873e304d9",
+      "bytes": 1362674
+    },
+    "Mogadishu_Buildings_Insets.csv": {
+      "sha256": "aa704ed132e020d41377804563da47f98e1fe7c4eeb92a43dc21256f7985b4da",
+      "bytes": 603
+    },
+    "Mogadishu_Buildings_Key_numbers.json": {
+      "sha256": "4f3d58ed7ba12390acb7d02fb3f7b9d16de348c6be4edb5e2cae889db3aa6606",
+      "bytes": 1608
+    },
+    "Mogadishu_Buildings_Stats.csv": {
+      "sha256": "71e028a69094fba80d965482549b6cdf644efed52af60cf9517531386db56e24",
+      "bytes": 535
+    }
+  },
+  "posting_copies": {
+    "day3_facebook maps/Mogadishu_Buildings_Day03_Polygons_v1_facebook.jpg": {
+      "sha256": "c1ddcdfc3c8f1753688dd3f1799ca654d0408a3bc17f0334ea1e3bb873e304d9",
+      "bytes": 1362674
+    },
+    "day3_linkedin maps/Mogadishu_Buildings_Day03_Polygons_v1.png": {
+      "sha256": "156f74a189cd36aa8a841edd358c2a34705db45fa405fccd8eeb70950c4fc89e",
+      "bytes": 17611182
+    },
+    "day3_linkedin maps/Mogadishu_Buildings_Day03_Polygons_v1_600dpi.png": {
+      "sha256": "3ee96729528cb7a642cda34f060984102fc0d3c5a64204442328f4544646e5aa",
+      "bytes": 55806369
+    }
+  }
+}

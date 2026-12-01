@@ -1,0 +1,13 @@
+Day 25: Is this a map? 🗺️ | #30DayMapChallenge
+
+It has a north, a scale and a grid, like a map. Nothing on it is on the ground.
+
+This is the sky above Hargeisa on 25 November 2026 at 20:00. The centre is straight overhead, the edge is the horizon, and the distance from the centre is the angle from straight up. North is at the top and east is on the left, because you are looking up.
+
+At that hour Orion is rising in the east, the Great Square of Pegasus is high overhead, Polaris is 10° above the northern horizon (Hargeisa is at 9.6° N), and Sirius, the brightest star, has not risen yet. 2,453 stars brighter than magnitude 6 are above the horizon.
+
+Some caution. This is an ideal dark sky: no Moon, no planets, no clouds, no light pollution, and the horizon is the geometric one. The stars come from the Hipparcos catalogue; their positions are computed for that date and checked against a second catalogue and independent models.
+
+Data: Hipparcos (ESA) in the XHIP compilation; constellation lines, names and boundaries from d3-celestial (Olaf Frohn). Hargeisa: Natural Earth.
+
+#30DayMapChallenge #IsThisAMap #Astronomy #Stars #DataViz

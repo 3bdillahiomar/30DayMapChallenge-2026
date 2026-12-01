@@ -1,0 +1,198 @@
+{
+ "fetched_first_to_last": [
+  "2007-10-08T00:00:00Z",
+  "2026-11-18T10:33:02Z"
+ ],
+ "service_data_until": "2026-07-27T09:00Z",
+ "contributions": 157205,
+ "by_type": {
+  "creation": 103148,
+  "deletion": 52529,
+  "change": 1528
+ },
+ "ids": 102991,
+ "classes": {
+  "earlier_gone": 5786,
+  "earlier_present": 14470,
+  "added_deleted": 46542,
+  "added_kept": 36192,
+  "other": 1
+ },
+ "buildings_present_at": {
+  "2026-05-01T00:00:00": 14468,
+  "2026-05-23T23:59:59": 14470,
+  "2026-05-24T00:00:00": 14470,
+  "2026-05-25T00:00:00": 97115,
+  "2026-06-01T00:00:00": 97115,
+  "2026-06-09T00:00:00": 97115,
+  "2026-06-10T00:00:00": 53291,
+  "2026-06-11T00:00:00": 50621,
+  "2026-07-01T00:00:00": 50618,
+  "2026-07-27T09:00:00": 50619
+ },
+ "creations_on_24_May": {
+  "first": "2026-05-24T07:58:44Z",
+  "last": "2026-05-24T20:03:52Z",
+  "by_hour_utc": {
+   "2026-05-24T07": 1654,
+   "2026-05-24T08": 28231,
+   "2026-05-24T15": 27587,
+   "2026-05-24T19": 16881,
+   "2026-05-24T20": 8381
+  }
+ },
+ "deletions_from_24_May": {
+  "first": "2026-05-24T14:59:24Z",
+  "last": "2026-06-14T16:54:40Z",
+  "by_hour_utc": {
+   "2026-05-24T14": 89,
+   "2026-06-09T19": 12604,
+   "2026-06-09T20": 12786,
+   "2026-06-09T21": 2207,
+   "2026-06-09T22": 10725,
+   "2026-06-09T23": 5502,
+   "2026-06-10T00": 2670,
+   "2026-06-14T16": 3
+  }
+ },
+ "earlier_buildings_deleted_after_24_May": 44,
+ "ids_restored_after_a_deletion_historical": 157,
+ "creation_changesets_of_the_added": {
+  "count": 16,
+  "largest": [
+   {
+    "changeset": 183096585,
+    "created": 10000,
+    "deleted": 26,
+    "first": "2026-05-24T08:35:17Z",
+    "last": "2026-05-24T08:35:46Z"
+   },
+   {
+    "changeset": 183113753,
+    "created": 10000,
+    "deleted": 10000,
+    "first": "2026-05-24T15:31:20Z",
+    "last": "2026-05-24T15:31:42Z"
+   },
+   {
+    "changeset": 183123855,
+    "created": 10000,
+    "deleted": 10000,
+    "first": "2026-05-24T19:24:22Z",
+    "last": "2026-05-24T19:24:45Z"
+   },
+   {
+    "changeset": 183113774,
+    "created": 6968,
+    "deleted": 6968,
+    "first": "2026-05-24T15:31:46Z",
+    "last": "2026-05-24T15:32:02Z"
+   },
+   {
+    "changeset": 183095349,
+    "created": 6690,
+    "deleted": 6690,
+    "first": "2026-05-24T08:00:13Z",
+    "last": "2026-05-24T08:03:52Z"
+   },
+   {
+    "changeset": 183112403,
+    "created": 5209,
+    "deleted": 0,
+    "first": "2026-05-24T15:02:21Z",
+    "last": "2026-05-24T15:02:34Z"
+   },
+   {
+    "changeset": 183112422,
+    "created": 5005,
+    "deleted": 0,
+    "first": "2026-05-24T15:02:39Z",
+    "last": "2026-05-24T15:02:56Z"
+   },
+   {
+    "changeset": 183125417,
+    "created": 4511,
+    "deleted": 0,
+    "first": "2026-05-24T20:03:08Z",
+    "last": "2026-05-24T20:03:29Z"
+   },
+   {
+    "changeset": 183096609,
+    "created": 4441,
+    "deleted": 10,
+    "first": "2026-05-24T08:35:51Z",
+    "last": "2026-05-24T08:36:04Z"
+   },
+   {
+    "changeset": 183123871,
+    "created": 3945,
+    "deleted": 3945,
+    "first": "2026-05-24T19:24:50Z",
+    "last": "2026-05-24T19:24:57Z"
+   },
+   {
+    "changeset": 183095474,
+    "created": 3896,
+    "deleted": 3896,
+    "first": "2026-05-24T08:04:50Z",
+    "last": "2026-05-24T08:06:47Z"
+   },
+   {
+    "changeset": 183125427,
+    "created": 3870,
+    "deleted": 0,
+    "first": "2026-05-24T20:03:34Z",
+    "last": "2026-05-24T20:03:52Z"
+   }
+  ]
+ },
+ "deletion_changesets": {
+  "count": 408,
+  "buildings_per_changeset_median": 115.0,
+  "largest": [
+   [
+    183891185,
+    148
+   ],
+   [
+    183894439,
+    144
+   ],
+   [
+    183891411,
+    144
+   ]
+  ],
+  "smallest": 3
+ },
+ "overlap_within_5m": {
+  "added_deleted": {
+   "n": 46542,
+   "within_5m_of_an_earlier_building_centre": 6,
+   "within_5m_of_another_building_added_on_24_May": 311,
+   "within_5m_of_an_added_and_kept_building_centre": 0
+  },
+  "added_kept": {
+   "n": 36192,
+   "within_5m_of_an_earlier_building_centre": 21,
+   "within_5m_of_another_building_added_on_24_May": 159
+  }
+ },
+ "other_class_creations": [
+  {
+   "osm_id": 1544987456,
+   "created": "2026-07-27T04:27:45Z",
+   "deleted": ""
+  }
+ ],
+ "daily_count_first_last": [
+  [
+   "2026-04-15",
+   14468
+  ],
+  [
+   "2026-07-27",
+   50619
+  ]
+ ]
+}

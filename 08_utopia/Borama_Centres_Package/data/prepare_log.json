@@ -1,0 +1,37 @@
+{
+  "tile_sha256": "0b041be3fa35e973abc379336818e906028a3b4420003f7986f8de0be24e97bf",
+  "cut_lonlat": [
+    43.05,
+    9.8,
+    43.35,
+    10.05
+  ],
+  "footprints_in_cutout": 42388,
+  "repeated_plus_codes": 0,
+  "town_footprints": 30145,
+  "next_largest_cluster": 274,
+  "town_centre_e_n_m": [
+    300975,
+    1099023
+  ],
+  "town_centre_lon_lat": [
+    43.1846,
+    9.9373
+  ],
+  "town_extent_e_m": [
+    297492,
+    303986
+  ],
+  "town_extent_n_m": [
+    1095841,
+    1102261
+  ],
+  "footprint_extent_e_m": [
+    286159,
+    319155
+  ],
+  "footprint_extent_n_m": [
+    1083760,
+    1111534
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "window_lon_lat": [
+  42.4,
+  8.0,
+  49.3,
+  11.6
+ ],
+ "pixel_deg": 0.00025,
+ "water_threshold_pct": 10,
+ "permanent_threshold_pct": 50,
+ "smallest_body_km2": 0.01,
+ "pixels_with_any_water_ever": 50103,
+ "area_km2_with_any_water_ever": 39.1,
+ "water_pixels": 20757,
+ "permanent_pixels": 6790,
+ "bodies_total": 938,
+ "bodies_listed": 75,
+ "bodies_in_somaliland_unit": 29,
+ "dacar_budhuq_point_lon_lat": [
+  44.527,
+  9.857
+ ],
+ "tiles": {
+  "occurrence_40E_10Nv1_4_2021.tif": "e5f707ccfd9ec75806dfdd7b756be136c07d5eca8a8637c537b7bbdd67f58029",
+  "occurrence_40E_20Nv1_4_2021.tif": "4ff3acd9af2c234787254a91481774ca481f18589205eca7bfa74a5f039a566e"
+ }
+}

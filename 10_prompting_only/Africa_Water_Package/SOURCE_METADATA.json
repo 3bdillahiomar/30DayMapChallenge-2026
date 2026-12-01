@@ -1,0 +1,113 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, prompting only (kept with Day 10)",
+  "title": "Africa, drawn by water",
+  "sources": {
+    "rivers": {
+      "publisher": "HydroSHEDS (Lehner and Grill 2013), HydroRIVERS v1.0 Africa",
+      "file": "downloads/hydrorivers_africa/HydroRIVERS_v10_af_shp.zip (107,873,468 bytes)",
+      "sha256": "63cc615134d8812b73f27ee9dfd9d790c520af96bc609dfc97bcd47811fec125",
+      "request": "downloads/hydrorivers_africa/request.txt",
+      "licence": "HydroSHEDS terms: free to use with attribution; read https://www.hydrosheds.org/products/hydrorivers before republishing (not read in this session beyond the download page)"
+    },
+    "lakes": {
+      "publisher": "HydroSHEDS (Messager et al. 2016), HydroLAKES v1.0 polygons",
+      "file": "downloads/hydrolakes/HydroLAKES_polys_v10_shp.zip (820,295,132 bytes)",
+      "sha256": "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9",
+      "request": "downloads/hydrolakes/request.txt",
+      "note": "the first download was cut off at 347 MB by a connection reset and was resumed with curl -C - (server answered 206); the finished file has the size the server announced and passes unzip -t"
+    }
+  },
+  "results": {
+    "river_reaches_drawn": 819709,
+    "reaches_order_3_plus": 388733,
+    "reaches_below_order_3_in_arid_boxes": 430976,
+    "lake_polygons_drawn": 530,
+    "lake_min_km2": 10.0,
+    "reaches_by_order": {
+      "1": 292762,
+      "2": 138214,
+      "3": 191012,
+      "4": 103078,
+      "5": 53864,
+      "6": 27232,
+      "7": 8917,
+      "8": 4088,
+      "9": 542
+    },
+    "max_discharge_cms": 39636.8
+  },
+  "method": "see the docstring of africa_water_map.py: Lambert azimuthal equal-area (5 N, 20 E) by ogr2ogr; stream order 3 and above everywhere, order 1 and above in two arid boxes (Sahara and the south-west); lakes of 10 km2 or more with Continent = Africa; width and brightness from log discharge; smallest drawn first",
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON (SHA-256 compared)",
+    "the PNG was opened and criticised twice: the first render showed lakes from Turkey and Iraq at the top right (the lake box reached beyond Africa) and a Lake Tanganyika label that cut across the lake; lakes are now filtered by the Continent field and the long-lake label runs along the lake",
+    "the Sahara is not a blank hole: with order 1 and above it shows faint wadi networks, and the outline of the north-west and west coasts and of the Horn stays readable",
+    "Madagascar is drawn; nothing is clipped; no label overlaps another"
+  ],
+  "interpretation_limits": [
+    "stream order and discharge are HydroSHEDS model values (a 15 arc-second drainage network with modelled mean flow), not gauged flows; small streams in dry areas are where the network is least reliable",
+    "the coast of Libya and Egypt has almost no streams, so the outline there is implied by the neighbouring basins and the Nile, not drawn; the dark arc is real emptiness in the data, not a rendering gap",
+    "dry-belt reaches below order 3 are added only in two hand-chosen boxes; that choice, and the 10 km2 lake cut-off, are design judgements",
+    "the river labels sit beside the highest-discharge reach near a point chosen by hand (the Nile near 31.6 E 25.8 N, the Congo near 22.8 E 0.55 N, the Niger near 3.2 E 13.1 N, the Zambezi near 27.2 E 16.6 S, the Orange near 20.6 E 28.7 S); the lake labels use the HydroLAKES polygon of that name",
+    "widths are in points, so thin tributaries are about one pixel wide at 300 dpi and fade on a phone"
+  ],
+  "deviations_from_the_prompt": [
+    "none in the data source: HydroRIVERS Africa and HydroLAKES were downloaded from hydrosheds.org, so the Natural Earth fall-back was not needed",
+    "the prompt gave no day: the map is kept with the Day 10 (prompting only) maps"
+  ],
+  "not_checked": [
+    "the river label points against a gazetteer",
+    "colour-blind legibility of the thin lines",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 command-line tools"
+  },
+  "scripts": {
+    "africa_water_map.py": "c8eeab2019af6e95695b1599f0f0e56ffc5d561a677d6473e2728d7ab43d037b",
+    "package_outputs.py": "24b3b8692c5eb43167f30ee59ee3419a2087d724cdf888a1bc08680e30a3934f"
+  },
+  "outputs": {
+    "Africa_Water_Counts.csv": {
+      "sha256": "d0d697e31d44b9ec6b72153ea30bb2ce70d271b23c6229314f4aaef773cc4783",
+      "bytes": 335
+    },
+    "Africa_Water_Day10_Prompting_v1.png": {
+      "sha256": "69fd1ae3b9e681ea1a1102bc611f9a52871158c796bcbc18e849739eb2876fa9",
+      "bytes": 9045034
+    },
+    "Africa_Water_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "0736b79a92151f3c58eeced5b06b7df327cf63e99676d6d347d476f53191115a",
+      "bytes": 886527
+    },
+    "Africa_Water_Key_numbers.json": {
+      "sha256": "f3d9610fad099fe69da16d8f3e0427b7019604199e53d7003162d0c54826fb3a",
+      "bytes": 2058
+    }
+  },
+  "posting_copies": {
+    "africa_water_linkedin maps/Africa_Water_Day10_Prompting_v1.png": {
+      "sha256": "69fd1ae3b9e681ea1a1102bc611f9a52871158c796bcbc18e849739eb2876fa9",
+      "bytes": 9045034
+    },
+    "africa_water_linkedin maps/caption.txt": {
+      "sha256": "53423b718664c66837fd0777cfcea90895a7ef64a3d6f4640e9108a763188e68",
+      "bytes": 369
+    },
+    "africa_water_facebook maps/Africa_Water_Day10_Prompting_v1_facebook.jpg": {
+      "sha256": "0736b79a92151f3c58eeced5b06b7df327cf63e99676d6d347d476f53191115a",
+      "bytes": 886527
+    },
+    "africa_water_facebook maps/caption.txt": {
+      "sha256": "53423b718664c66837fd0777cfcea90895a7ef64a3d6f4640e9108a763188e68",
+      "bytes": 369
+    }
+  }
+}

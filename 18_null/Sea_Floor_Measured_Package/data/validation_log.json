@@ -1,0 +1,227 @@
+{
+ "1_placement_against_the_plain_text_route": {
+  "blocks": {
+   "ascii_check/off_berbera": {
+    "lat_range": [
+     10.78125,
+     10.82292
+    ],
+    "lon_range": [
+     44.98125,
+     45.02292
+    ],
+    "values": 121,
+    "values_that_differ": 0,
+    "values_that_would_differ_if_the_box_were_read_one_cell": {
+     "one cell north": 0,
+     "one cell south": 0,
+     "one cell east": 6,
+     "one cell west": 5
+    },
+    "codes": {
+     "11": 121
+    }
+   },
+   "ascii_check/open_ocean": {
+    "lat_range": [
+     4.98125,
+     5.02292
+    ],
+    "lon_range": [
+     54.98125,
+     55.02292
+    ],
+    "values": 121,
+    "values_that_differ": 0,
+    "values_that_would_differ_if_the_box_were_read_one_cell": {
+     "one cell north": 10,
+     "one cell south": 10,
+     "one cell east": 8,
+     "one cell west": 7
+    },
+    "codes": {
+     "40": 116,
+     "44": 5
+    }
+   },
+   "ascii_check/west_gulf_of_aden": {
+    "lat_range": [
+     11.98125,
+     12.02292
+    ],
+    "lon_range": [
+     43.48125,
+     43.52292
+    ],
+    "values": 121,
+    "values_that_differ": 0,
+    "values_that_would_differ_if_the_box_were_read_one_cell": {
+     "one cell north": 0,
+     "one cell south": 0,
+     "one cell east": 0,
+     "one cell west": 0
+    },
+    "codes": {
+     "11": 121
+    }
+   },
+   "ascii_check_edges/mixed": {
+    "lat_range": [
+     -2.28125,
+     -2.23958
+    ],
+    "lon_range": [
+     41.22708,
+     41.26875
+    ],
+    "values": 121,
+    "values_that_differ": 0,
+    "values_that_would_differ_if_the_box_were_read_one_cell": {
+     "one cell north": 94,
+     "one cell south": 90,
+     "one cell east": 93,
+     "one cell west": 87
+    },
+    "codes": {
+     "10": 7,
+     "40": 45,
+     "44": 69
+    }
+   },
+   "ascii_check_edges/coast": {
+    "lat_range": [
+     15.32708,
+     15.36875
+    ],
+    "lon_range": [
+     42.64792,
+     42.68958
+    ],
+    "values": 121,
+    "values_that_differ": 0,
+    "values_that_would_differ_if_the_box_were_read_one_cell": {
+     "one cell north": 70,
+     "one cell south": 67,
+     "one cell east": 67,
+     "one cell west": 66
+    },
+    "codes": {
+     "0": 2,
+     "16": 8,
+     "40": 80,
+     "44": 31
+    }
+   },
+   "ascii_check_edges/track": {
+    "lat_range": [
+     13.43958,
+     13.48125
+    ],
+    "lon_range": [
+     42.65625,
+     42.69792
+    ],
+    "values": 121,
+    "values_that_differ": 0,
+    "values_that_would_differ_if_the_box_were_read_one_cell": {
+     "one cell north": 63,
+     "one cell south": 70,
+     "one cell east": 59,
+     "one cell west": 55
+    },
+    "codes": {
+     "11": 16,
+     "17": 33,
+     "40": 59,
+     "44": 13
+    }
+   }
+  },
+  "passed": true
+ },
+ "2_cells_by_a_second_route": {
+  "cells_tested": 600,
+  "by_group": {
+   "land": 150,
+   "measured": 150,
+   "between soundings": 100,
+   "no measurement": 200
+  },
+  "same_code": 600,
+  "different": 0,
+  "different_because_of_an_inland_basin": 0,
+  "different_at_a_cell_edge": 0,
+  "different_for_no_known_reason": 0,
+  "passed": true
+ },
+ "3_shares_by_area_weighted_cells_from_the_box": {
+  "cells_drawn_from_the_box": 400000,
+  "inside_the_map_frame": 351536,
+  "of_which_sea": 229282,
+  "share_of_the_sea_pct_from_the_box_area_weighted": {
+   "measured": 18.219,
+   "between soundings": 1.629,
+   "no measurement": 80.152
+  },
+  "sampling_error_pct": {
+   "measured": 0.081,
+   "between soundings": 0.026,
+   "no measurement": 0.083
+  },
+  "share_of_the_sea_pct_counted_on_the_equal_area_grid": {
+   "measured": 18.25,
+   "between soundings": 1.64,
+   "no measurement": 80.12
+  },
+  "difference_pct_points": {
+   "measured": -0.031,
+   "between soundings": -0.011,
+   "no measurement": 0.032
+  },
+  "passed": true
+ },
+ "4_coast_against_natural_earth": {
+  "pct_of_cells_where_land_and_sea_differ_with_no_move": 0.1239,
+  "best_move_in_cells": {
+   "east": 0,
+   "south": 1
+  },
+  "pct_at_the_best_move": 0.119,
+  "pct_by_east_west_move": {
+   "-4": 0.2165,
+   "-3": 0.1839,
+   "-2": 0.1555,
+   "-1": 0.1342,
+   "0": 0.1239,
+   "1": 0.1266,
+   "2": 0.143,
+   "3": 0.1685,
+   "4": 0.1988
+  },
+  "pct_by_north_south_move": {
+   "-4": 0.2483,
+   "-3": 0.2104,
+   "-2": 0.1744,
+   "-1": 0.1439,
+   "0": 0.1239,
+   "1": 0.119,
+   "2": 0.1284,
+   "3": 0.1508,
+   "4": 0.1818
+  },
+  "passed": true
+ },
+ "5_inland_basins_closed_off": {
+  "cells_turned_back_into_land": 36703,
+  "km2": 9175.8,
+  "cells_of_sea_touching_them": 0,
+  "cells_with_code_40_in_the_box": 36655,
+  "cells_with_another_code_in_the_box": {
+   "14": 2,
+   "16": 45,
+   "44": 1
+  },
+  "km2_of_those_other_cells": 12.0,
+  "passed": true
+ }
+}

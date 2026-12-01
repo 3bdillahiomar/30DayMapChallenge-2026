@@ -1,0 +1,124 @@
+{
+ "thumbnails": {
+  "day01.png": {
+   "source": "01_points/day1_linkedin maps/Hargeisa_Schools_Day01_Points_v4.png",
+   "source_sha256": "be53da5db60c3a0a01348baa8744d40160506440b86984593cacba8f740e8b8d",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "937d775bab311caa8de39b48ad47e3cd6ddf3d2699820751e93e7d8511a43b46"
+  },
+  "day02.png": {
+   "source": "02_lines/day2_linkedin maps/Hargeisa_Roads_Day02_Lines_v1.png",
+   "source_sha256": "de26a788d694cbf8a69c01f017a664ed258eef342d3f799b4d5efbf5e09cad4a",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "efd564580988e0e1aef2a15191c91b9a148aa0dffecabf28a020170e1ae5d9a4"
+  },
+  "day03.png": {
+   "source": "03_polygons/day3_linkedin maps/Hargeisa_Buildings_Day03_Polygons_v4.png",
+   "source_sha256": "15a91ba267a27bfe656585a13247daa74a653889fe45eb2209adee76407de1c0",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "07bb90dabbae9464410c95a6955f7824ed886687d4f7ce1ddbbbcbf146bf5d22"
+  },
+  "day04.png": {
+   "source": "04_clusters/day4_linkedin maps/Mogadishu_Connect_Day04_Clusters_still.png",
+   "source_sha256": "e9797b5b2e626599a60d72da4c38863428313a357ecbac716a181d7641dc8f01",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "c972503422536309f91fd7a8f05fee9ce7a466138082371fcf277b1805ee6677"
+  },
+  "day05.png": {
+   "source": "05_sight/day5_linkedin maps/Ceerigaabo_Viewshed_Day05_Sight_v1.png",
+   "source_sha256": "7cee06f787d7599ebdf036c94d5b954329eb067b709bbaa942d8afc3bf7a6630",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "90b0add35e411ece8c82a5ae864c521fd69f00a07824dd7a885ea98984f131a9"
+  },
+  "day06.png": {
+   "source": "06_vintage/day6_linkedin maps/Berbera_Plan_Day06_Vintage_v1.png",
+   "source_sha256": "a1a7468813ccb1e9f479e4c148d81dc64a7a69a7a5490daa15e42165a688cb63",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "fe754ab9f187a5c39d027d62dae24925fb05e2009e8b9d55acfe98857767f53b"
+  },
+  "day07.png": {
+   "source": "07_10_minute_map/day7_linkedin maps/Berbera_Sea_Day07_10MinuteMap_v1.png",
+   "source_sha256": "5a41dd2962a17b31a044e2627a1b502a4cf68f2f793efca7854de0cbc53184dc",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "aed74be8f8e6ed21f7de21a487c252b036a298f86c0c45a5db82290039c86e88"
+  },
+  "day08.png": {
+   "source": "08_utopia/day8_linkedin maps/Hargeisa_Metro_Day08_Utopia_v1.png",
+   "source_sha256": "6623646b8c22713f8fabe164991b3e4734ff9741f793cd052f405a9f336b2df4",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "242e896b68a17aaec77d4a6fd96a465035241eeb4316685768c21bab517a1236"
+  },
+  "day09.png": {
+   "source": "09_urban_rural/City_Edge_Package/outputs/City_Edge_Day09_UrbanRural_v2.png",
+   "source_sha256": "864ee861139874e07f9ed893edba0114e4bed8ae66cdbe6ad97de0b90d0f03f8",
+   "source_size_px": [
+    3600,
+    4200
+   ],
+   "thumbnail_sha256": "61c38c59539cdbff031e7526954ada714dcec13f766a76839d42e23623487110"
+  }
+ },
+ "places": {
+  "Berbera": {
+   "lon": 45.00483,
+   "lat": 10.44212,
+   "ghsl_name": "Berbera",
+   "polygon_area_km2": 17.0
+  },
+  "Borama": {
+   "lon": 43.18138,
+   "lat": 9.94218,
+   "ghsl_name": "Borama",
+   "polygon_area_km2": 17.0
+  },
+  "Burco": {
+   "lon": 45.54376,
+   "lat": 9.5246,
+   "ghsl_name": "Burao",
+   "polygon_area_km2": 30.0
+  },
+  "Ceerigaabo": {
+   "lon": 47.36921,
+   "lat": 10.61166,
+   "ghsl_name": "Erigavo",
+   "polygon_area_km2": 6.0
+  },
+  "Hargeisa": {
+   "lon": 44.06574,
+   "lat": 9.55459,
+   "ghsl_name": "Hargeisa",
+   "polygon_area_km2": 84.0
+  },
+  "Mogadishu": {
+   "lon": 45.33187,
+   "lat": 2.03199,
+   "ghsl_name": "Mogadishu",
+   "polygon_area_km2": 186.0
+  }
+ },
+ "urban_centres_file_sha256": "c47951a923e048d470ba84b48d205d5f8d3085c15fa77054c320cfaae3aa9224"
+}

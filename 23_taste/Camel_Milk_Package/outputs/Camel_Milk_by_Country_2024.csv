@@ -1,0 +1,30 @@
+rank,country_fao,m49,tonnes_2024,share_of_world_pct,fao_flag,fao_flag_description,milk_animals_head,milk_animals_flag,drawn_on_the_map,labelled_on_the_map
+1,Kenya,404,1098082.31,26.222,I,Value imputed by a receiving agency,1679624.0,I,yes,yes
+2,Somalia,706,999966.74,23.879,I,Value imputed by a receiving agency,2509152.0,I,yes,yes
+3,Pakistan,586,968000.0,23.115,A,Official figure,431000.0,A,yes,yes
+4,Mali,466,299181.0,7.144,A,Official figure,452161.0,A,yes,yes
+5,Ethiopia,231,229857.89,5.489,E,Estimated value,277281.0,I,yes,yes
+6,Saudi Arabia,682,136204.44,3.253,E,Estimated value,278528.0,E,yes,yes
+7,Niger,562,111170.22,2.655,A,Official figure,248312.0,I,yes,yes
+8,United Arab Emirates,784,90683.7,2.165,E,Estimated value,353139.0,I,yes,yes
+9,Sudan,729,61493.16,1.468,I,Value imputed by a receiving agency,1692098.0,I,yes,yes
+10,Chad,148,36598.18,0.874,I,Value imputed by a receiving agency,297247.0,I,yes,yes
+11,Mauritania,478,26874.92,0.642,I,Value imputed by a receiving agency,110065.0,I,yes,yes
+12,"China, mainland",156,22730.32,0.543,I,Value imputed by a receiving agency,124225.0,I,yes,yes
+13,Qatar,634,17189.94,0.41,I,Value imputed by a receiving agency,29371.0,I,yes,no
+14,Kazakhstan,398,16313.4,0.39,A,Official figure,90000.0,E,yes,no
+15,Algeria,012,15407.46,0.368,I,Value imputed by a receiving agency,102669.0,I,yes,no
+16,Eritrea,232,12476.63,0.298,I,Value imputed by a receiving agency,78341.0,I,yes,no
+17,Morocco,504,9661.1,0.231,I,Value imputed by a receiving agency,37548.0,I,yes,no
+18,India,356,7976.41,0.19,E,Estimated value,47329.0,E,yes,no
+19,Afghanistan,004,6816.62,0.163,I,Value imputed by a receiving agency,21644.0,I,yes,no
+20,Turkmenistan,795,6200.75,0.148,A,Official figure,125751.0,I,yes,no
+21,Djibouti,262,6141.09,0.147,I,Value imputed by a receiving agency,30926.0,I,yes,no
+22,Yemen,887,3352.55,0.08,E,Estimated value,123546.0,I,yes,no
+23,Libya,434,2245.83,0.054,I,Value imputed by a receiving agency,10983.0,I,yes,no
+24,Tunisia,788,1108.83,0.026,I,Value imputed by a receiving agency,3652.0,I,yes,no
+25,Mongolia,496,826.52,0.02,A,Official figure,75568.0,A,yes,no
+26,Senegal,686,416.3,0.01,I,Value imputed by a receiving agency,1118.0,I,yes,no
+27,Iraq,368,397.03,0.009,I,Value imputed by a receiving agency,5919.0,E,yes,no
+28,Burkina Faso,854,267.52,0.006,E,Estimated value,2533.0,E,yes,no
+29,Russian Federation,643,28.33,0.001,I,Value imputed by a receiving agency,182.0,I,no,no

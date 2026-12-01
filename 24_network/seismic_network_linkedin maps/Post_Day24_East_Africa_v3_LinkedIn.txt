@@ -1,0 +1,11 @@
+Day 24: Network 🗺️ | #30DayMapChallenge
+
+Most of the 2,545 seismometer sites that open catalogues list in the area shown listened for under a year.
+
+I merged the station lists of five open data centres (EarthScope, GEOFON, EPOS-France, IPGP and Raspberry Shake) for East Africa. Each dot is a site, and bigger dots listened for more years. On the day I downloaded the lists, 63 of the 2,545 sites were listed as operating (terracotta); the others have ended (teal).
+
+Some caution. Most sites are short research deployments: 72 per cent listened for under a year, and 1,401 of them, from one deployment in 2012 and 2013, for about two days. A blank area means no site in these catalogues. Instruments that are not shared would not show up, and a station list says where a station was registered, not whether it recorded.
+
+Data: EarthScope, GEOFON, EPOS-France, IPGP Data Center and Raspberry Shake (data powered by Raspberry Shake, S.A., a citizen-science project, doi 10.7914/SN/AM). Land and borders: Natural Earth.
+
+#30DayMapChallenge #Seismology #EastAfrica #DataViz

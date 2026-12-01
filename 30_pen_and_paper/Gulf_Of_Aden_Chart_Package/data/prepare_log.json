@@ -1,0 +1,28 @@
+{
+ "sources": {
+  "ne_10m_land.zip": {
+   "copy": "downloads/natural_earth/ne_10m_land.zip",
+   "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+   "bytes": 3269070,
+   "source_package_copy": "18_null/World_Null_Package/downloads/natural_earth/land/ne_10m_land.zip"
+  },
+  "ne_10m_populated_places_simple.zip": {
+   "copy": "downloads/natural_earth/ne_10m_populated_places_simple.zip",
+   "sha256": "2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251",
+   "bytes": 652145,
+   "source_package_copy": "23_taste/Sea_Salt_Package/downloads/natural_earth/populated_places_simple/ne_10m_populated_places_simple.zip"
+  }
+ },
+ "clip": [
+  40.5,
+  3.5,
+  55.5,
+  17.7
+ ],
+ "land_polygons": 24,
+ "land_vertices": 2110,
+ "places_in_box": 57,
+ "places_in_chart": 53,
+ "places_drawn": 20,
+ "max_km_to_coast": 12.0
+}

@@ -1,0 +1,91 @@
+{
+  "built_on": "2026-11-03",
+  "challenge": "#30DayMapChallenge 2026, Day 2: Lines",
+  "roads_source": {
+    "publisher": "OpenStreetMap contributors",
+    "obtained_as": "local oex 0.3.0 export (github.com/osgeonepal/oex) of OpenStreetMap for Somalia, snapshot 2026-06-22, roads category, lines layer",
+    "files": "som_roads/roads_lines.shp (byte-identical to hotosm_som_roads_osm_shp/roads_lines.shp)",
+    "sha256_roads_lines_shp": "4402dfa6a1d806e26b69971eea50478f65864ff5e6fa825235345f2e4ecbd955",
+    "national_line_features": 330365,
+    "licence": "ODbL 1.0 (export metadata: hdx-odc-odbl); https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "derived_data": {
+    "file": "data/hargeisa_roads.geojson",
+    "sha256": "b02be87bea333ecec380b461127437529d37de8a8b3fdc9a7581c5e8d58b44c4",
+    "command": "ogr2ogr -f GeoJSON data/hargeisa_roads.geojson roads_lines.shp -spat 43.85 9.30 44.30 9.80 -spat_srs EPSG:4326 -t_srs EPSG:32638 -select id,name,name_en,highway,surface,oneway,bridge,layer -lco COORDINATE_PRECISION=1",
+    "note": "-spat keeps every segment that touches the window and does not cut segments at its edge; the script crops at the map frame when drawing and measuring.",
+    "features": 11325,
+    "geometry": "LineString only",
+    "crs": "EPSG:32638 (WGS 84 / UTM zone 38N)",
+    "unique_osm_ids": 11325,
+    "licence": "Derivative database of OpenStreetMap data, offered under ODbL 1.0"
+  },
+  "frame": {
+    "crs": "EPSG:32638",
+    "centre_e_n_m": [397000.0, 1055636.2],
+    "width_m": 27000,
+    "height_m": 31500,
+    "page": "3600 x 4200 px at 300 dpi",
+    "title_band_fraction": 0.115,
+    "legend_band_fraction": 0.135,
+    "how_chosen": "Centre of the Hargeisa urban polygon (admin2 SO1201, UrbanName Hargeysa; 43.920-44.186 E, 9.447-9.650 N) at 396,058 E / 1,055,636 N, moved 0.94 km east so the built-up area sits mid-frame. The polygon is used only to place the frame and is not bundled."
+  },
+  "classes": {
+    "Trunk & primary": ["trunk", "trunk_link", "primary", "primary_link"],
+    "Secondary": ["secondary", "secondary_link"],
+    "Tertiary": ["tertiary", "tertiary_link"],
+    "Local streets": ["residential", "unclassified", "living_street"],
+    "Service roads": ["service"],
+    "Tracks & paths": ["track", "path"],
+    "Planned bypass": ["construction"]
+  },
+  "results_in_map_window": {
+    "built_road_km": 2830.8,
+    "built_segments": 10117,
+    "named_segments": 233,
+    "named_share_pct": 2.3,
+    "planned_route_km_not_counted": 43.4,
+    "per_class_table": "outputs/Hargeisa_Roads_Stats.csv",
+    "length_method": "sum of segment lengths in projected metres after clipping each segment to the map window (Liang-Barsky); UTM 38N scale factor at 44.05 E is about 0.9997, so lengths are about 0.03% short of ellipsoidal"
+  },
+  "planned_route": {
+    "osm_way": "way/1208349473",
+    "osm_name": "Planned Route for Hargeysa Bypass Road",
+    "osm_tag": "highway=construction",
+    "length_m": 43407,
+    "treatment": "drawn dashed, labelled, excluded from built-road length and counts"
+  },
+  "junction_labels": {
+    "method": "vertices shared by two OSM ways of class trunk to tertiary that carry different names; found in a 34 km test window (before the frame was tightened): 37 such vertices, 30 after merging within 200 m; 7 chosen to spread across the city",
+    "name_tidying": "OSM spellings 'Road NO.1', 'Road Number 1' and 'Road No. 1' are shown as 'Road No. 1'; 'Road No 2' is shown as 'Road No. 2'. No other names are altered.",
+    "labelled": [
+      ["Hargeisa-Ina Guuxaa Highway", "Hargeisa-Baligubadle Highway", 397170, 1050119],
+      ["M.Mooge Road", "Hargeisa-Burao Highway", 401897, 1053067],
+      ["Road No. 1", "Wadada 150 Ka", 391579, 1058950],
+      ["Road No. 2", "Hero Awr Road", 397608, 1057257],
+      ["Road No. 1", "Ciro Road", 395858, 1056889],
+      ["Road No. 1", "Hero Awr Road", 393642, 1057433],
+      ["Cabaaye Road", "Wadada 150 Ka", 397420, 1059338]
+    ],
+    "review": "Chosen from the data; not yet confirmed by the map's author."
+  },
+  "checks_in_script": [
+    "all geometries are LineString",
+    "GeoJSON CRS is EPSG:32638",
+    "OSM ids unique and non-null",
+    "every highway value maps to a class (none left unassigned)",
+    "every labelled junction lies inside the map window",
+    "planned-route label anchor found on the line inside the window"
+  ],
+  "environment": {
+    "python": "3.14",
+    "packages": "matplotlib 3.10.8, numpy 2.3.5 (requirements.txt)",
+    "font": "DejaVu Sans",
+    "reproducibility": "re-running make_map.py in a fresh venv produced a byte-identical PNG"
+  },
+  "outputs": {
+    "outputs/Hargeisa_Roads_Day02_Lines_v1.png": "de26a788d694cbf8a69c01f017a664ed258eef342d3f799b4d5efbf5e09cad4a",
+    "outputs/Hargeisa_Roads_Stats.csv": "891866434e96a63e29b879c68791b829dfb17d9ba38906c2d65016379d54b7b6"
+  }
+}

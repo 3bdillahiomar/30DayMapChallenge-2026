@@ -1,0 +1,61 @@
+{
+ "inputs_sha256": {
+  "Road_Lden_London": "5e6737745c28df16138eeb76e77ea2b7f544e0a8207479364070e00f7ca31995",
+  "Rail_Lden_London": "a0c5d4f559adab88638276eac2c7cafc58d768e63e33000176801efbc8af123c"
+ },
+ "outline_sha256": "c2db37a31d454f10d6edaaac59c0894b5f96b931a42241b8f0b5b68434c2b287",
+ "grid": {
+  "origin_e_n_m": [
+   502560.0,
+   154850.0
+  ],
+  "cell_m": 10.0,
+  "size": [
+   6040,
+   4709
+  ]
+ },
+ "london_area_km2_from_grid": 1594.7,
+ "london_area_km2_from_outline_field": "see the outline HECTARES field (Greater London is about 1,572 km2)",
+ "area_km2_by_class_inside_london": {
+  "classes": [
+   "55.0-59.9",
+   "60.0-64.9",
+   "65.0-69.9",
+   "70.0-74.9",
+   ">=75.0"
+  ],
+  "road": [
+   190.35,
+   104.909,
+   61.601,
+   50.303,
+   24.844
+  ],
+  "rail": [
+   34.86,
+   23.46,
+   18.768,
+   10.557,
+   7.432
+  ],
+  "loud": [
+   204.876,
+   120.591,
+   77.786,
+   60.12,
+   32.041
+  ]
+ },
+ "share_of_london_pct_55_plus": {
+  "road": 27.09,
+  "rail": 5.96,
+  "loud": 31.07
+ },
+ "share_of_london_pct_65_plus": {
+  "road": 8.58,
+  "rail": 2.3,
+  "loud": 10.66
+ },
+ "cells_with_noise_outside_london": 1
+}

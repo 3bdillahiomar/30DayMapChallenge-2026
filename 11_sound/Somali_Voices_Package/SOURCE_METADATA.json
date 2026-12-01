@@ -1,0 +1,148 @@
+{
+  "built_on": "2026-11-11",
+  "challenge": "#30DayMapChallenge 2026, Day 11: Senses: Sound (third map; London noise and the Mogadishu road-hum estimate came first)",
+  "title": "Where Somali voices were born",
+  "version": "v1",
+  "what_it_is": "a map of recorded facts: the birthplaces of people described on Wikidata as singers, musicians, composers, reciters or poets with Somali or Somaliland citizenship; not an estimate or a model",
+  "sources": {
+    "people": {
+      "publisher": "Wikidata (query.wikidata.org), query in downloads/wikidata/query.rq, answer saved as downloads/wikidata/wikidata_musicians_raw.csv, fetched 2026-11-11",
+      "sha256": "46427ece0dc740de4b08665d70a7334466eba14e78da5a84f7e5d67b9205bf3b",
+      "query_sha256": "8ea9e7efc264a2731c2edf258286580c144808b90121ff9a333aec0e2711fa61",
+      "request": "downloads/wikidata/request.txt",
+      "licence": "Wikidata structured data is released under CC0 (stated from memory of Wikidata's terms, not re-read this session)"
+    },
+    "coastline": {
+      "publisher": "OpenStreetMap contributors, Geofabrik extract of Somalia (somalia-261109.osm.pbf, read from the Day 10 Water_Distance package), ways tagged natural=coastline only",
+      "sha256": "e95a125a7b7f207ba41524a6722b89d5c783e738ac13866cb244c1c8a8ad0142",
+      "licence": "ODbL 1.0 (attribution printed on the map)"
+    }
+  },
+  "query_definition": "people with citizenship (P27) Somalia (Q1045) or Somaliland (Q34754) and an occupation (P106) that is, or is a subclass of, musician (Q639669), singer (Q177220), composer (Q36834), singer-songwriter (Q488205), conductor (Q158852), poet (Q49757) or rapper (Q2252262), with a place of birth (P19) that has coordinates (P625)",
+  "results": {
+    "people_with_birthplace": 62,
+    "people_mapped": 36,
+    "towns": 15,
+    "sound": 19,
+    "poet_only": 17,
+    "mapped_by_town": {
+      "Mogadishu": 9,
+      "Hargeisa": 7,
+      "Barawa": 4,
+      "Berbera": 2,
+      "Kismayo": 2,
+      "Burao": 2,
+      "Buuhoodle": 2,
+      "Zeila": 1,
+      "Dinsoor": 1,
+      "Baidoa": 1,
+      "Beledweyne": 1,
+      "Jarahorato": 1,
+      "Dusmareb": 1,
+      "Garowe": 1,
+      "El Hur": 1
+    },
+    "not_mapped": {
+      "Bannaanka Dabagorayaale (a plain)": 1,
+      "Gobalka Gabiley (region, point is not the town)": 2,
+      "Mudug (region only)": 1,
+      "Puntland (state only)": 1,
+      "Sahil (region only)": 1,
+      "Somalia (country only)": 11,
+      "Somaliland (state only)": 1,
+      "abroad: Abu Dhabi": 1,
+      "abroad: Djibouti": 2,
+      "abroad: London": 1,
+      "abroad: Nairobi": 1,
+      "abroad: Rome": 1,
+      "abroad: Verona": 1
+    },
+    "unnamed_on_wikidata": 1
+  },
+  "decisions": "listed in the docstring of prepare_data.py: which birthplaces count as a mapped town, which are left out and why, and how the two classes are set",
+  "validation": {
+    "people_with_birthplace": 62,
+    "people_mapped": 36,
+    "sound": 19,
+    "poet_only": 17,
+    "per_town_equal": true,
+    "totals_equal": true,
+    "not_mapped_total": 26,
+    "not_mapped_in_json": 26,
+    "mapped_names_unique": true
+  },
+  "method": "see the docstrings of prepare_data.py and make_map.py: Lambert azimuthal equal-area (6 N, 47 E) by gdaltransform and ogr2ogr; one dot per birthplace sized by the number of people; names listed beside each dot; coastline only, no borders",
+  "checks": [
+    "two consecutive runs gave byte-identical PNG, CSV and JSON at 300 dpi and again at 600 dpi (SHA-256 compared); two runs of prepare_data.py gave identical data",
+    "the counts (62 with a birthplace, 36 mapped, 19 sound, 17 poet only, per town) were recomputed from the raw Wikidata answer by validate_counts.py with separate code and agree",
+    "the Wikidata item numbers used in the query were checked against their English labels: this caught that the item first used for \"Somali people\" (Q2086) is the racing driver Alberto Ascari, so the clause was removed and the query re-run; the answer was identical (same 244 rows, same 62 people), so no result changed",
+    "the PNG was opened and criticised twice: the Berbera names sat on the coastline, the Garowe block touched it and the leaders of left-hand blocks ended in empty space; all three were fixed, and an unverified remark about who is on Wikidata was replaced by what the data show"
+  ],
+  "interpretation_limits": [
+    "this shows who has a Wikidata entry, not a count of all Somali singers, musicians or poets; who gets an entry depends on who is written about online",
+    "the place is the birthplace recorded on Wikidata, not where the person worked or lived",
+    "only citizens of Somalia or Somaliland are included; people of Somali origin with another citizenship are not",
+    "26 of the 62 people with a recorded birthplace are not mapped: 11 with only \"Somalia\", 4 with only a state or region, 2 with \"Gobalka Gabiley\" (a region whose point is not the town), 1 with a plain, 7 born abroad, 1 with no English name on Wikidata",
+    "the split into \"sound\" and \"poet only\" follows the occupations listed on Wikidata; a poet may also sing without Wikidata saying so",
+    "occupations, birthplaces and spellings are as Wikidata gives them; none was checked against another source"
+  ],
+  "not_checked": [
+    "the occupations and birthplaces against other sources",
+    "the spelling of names",
+    "the number of people of Somali origin with another citizenship, who are excluded",
+    "display on LinkedIn and Facebook"
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Darwin arm64",
+    "packages": {
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pillow": "13.0.0"
+    },
+    "gdal": "GDAL 3.13.1 \"Iowa City\", released 2026/06/01"
+  },
+  "scripts": {
+    "prepare_data.py": "e401c7e3fc6fb891a6d004da0a7046cddcfdb67529ca6cbdc5d9c757293542b4",
+    "make_map.py": "daed08bd833dc4ca71872eaed4c44dcd797c7b3e70c51596d607280177af7658",
+    "validate_counts.py": "1aaf1a73f38886027818f1f6e7a02b3992cc523e35bcf8a4a6024c21f48c2f99",
+    "package_outputs.py": "67df608b27c00ef9c9c9f96cc19293f2815e90bb93e6868778cff13aa89be33f",
+    "write_metadata.py": "65754b49eec7bdd6c5e13cdadbc808e681a88da11c37346a887c7b625217658a"
+  },
+  "outputs": {
+    "Somali_Voices_Day11_Sound_v1.png": {
+      "sha256": "c09ee0b95e6613396388e8fea976e21dafb8c83df7887b4cac281b36d6bdf767",
+      "bytes": 815755
+    },
+    "Somali_Voices_Day11_Sound_v1_600dpi.png": {
+      "sha256": "03d38b3bc1aad53cb8758bd82ea02319b8eedbe4b7380fb6dd7368847ada6edf",
+      "bytes": 1797538
+    },
+    "Somali_Voices_Day11_Sound_v1_facebook.jpg": {
+      "sha256": "5d01ae70aacf8e59c5f41edb306414ff94c7088c5ce87e270cd5ee38ed7d6936",
+      "bytes": 383757
+    },
+    "Somali_Voices_Key_numbers.json": {
+      "sha256": "a21a2d7234ed8f14ef45a11dd2a103f094cab38856c971e8dacb68bff8288d1a",
+      "bytes": 967
+    },
+    "Somali_Voices_People.csv": {
+      "sha256": "6d6bbecd842adcc6c047c76a9bcf4aa5b8b7d11ea6a83efdd43b18ac8bba21cf",
+      "bytes": 1500
+    }
+  },
+  "posting_copies": {
+    "somali_voices_linkedin maps/Post_Day11_Voices_LinkedIn.txt": {
+      "sha256": "a8f0f6ba93707fe45aebc280e4dfec32a85ea1ea7bcfd7f1b569632f1aaa6a73",
+      "bytes": 888
+    },
+    "somali_voices_linkedin maps/Somali_Voices_Day11_Sound_v1_600dpi.png": {
+      "sha256": "03d38b3bc1aad53cb8758bd82ea02319b8eedbe4b7380fb6dd7368847ada6edf",
+      "bytes": 1797538
+    },
+    "somali_voices_facebook maps/Somali_Voices_Day11_Sound_v1_facebook.jpg": {
+      "sha256": "5d01ae70aacf8e59c5f41edb306414ff94c7088c5ce87e270cd5ee38ed7d6936",
+      "bytes": 383757
+    }
+  }
+}

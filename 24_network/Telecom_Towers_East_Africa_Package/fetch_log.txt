@@ -1,0 +1,19 @@
+box 0 (-12.500000,23.000000,-2.066667,32.666667): 726 objects, database time 2026-11-24T09:52:21Z
+box 1 (-12.500000,32.666667,-2.066667,42.333333): 1,102 objects, database time 2026-11-24T09:53:18Z
+box 2 (-12.500000,42.333333,-2.066667,52.000000): 22 objects, database time 2026-11-24T09:54:21Z
+  box 3: try 1 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+  box 3: try 2 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+  box 3: try 3 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+box 3 (-2.066667,23.000000,8.366667,32.666667): 1,138 objects, database time 2026-11-24T09:57:24Z
+  box 4: try 1 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+  box 4: try 2 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+box 4 (-2.066667,32.666667,8.366667,42.333333): 1,329 objects, database time 2026-11-24T10:00:34Z
+box 5 (-2.066667,42.333333,8.366667,52.000000): 671 objects, database time 2026-11-24T10:01:34Z
+box 6 (8.366667,23.000000,18.800000,32.666667): 733 objects, database time 2026-11-24T10:02:35Z
+  box 7: try 1 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+  box 7: try 2 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+  box 7: try 3 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+box 7 (8.366667,32.666667,18.800000,42.333333): 1,645 objects, database time 2026-11-24T10:05:32Z
+  box 8: try 1 failed (<HTTPError 502: 'Bad Gateway'>); waiting
+box 8 (8.366667,42.333333,18.800000,52.000000): 1,976 objects, database time 2026-11-24T10:07:32Z
+9342 objects in nine boxes
